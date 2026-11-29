@@ -440,6 +440,30 @@ class TestPasteAlbum(HelperCase):
         self.assertEqual(pg.get_attribute("#glih-apbox", "style") or "", "")
         self.assertEqual(self.errors, [])
 
+    def test_clear_mark_inside_the_box(self):
+        pg = self.open_albums()
+        pg.click("#glih-aptog")
+        pg.wait_for_timeout(400)
+        self.assertFalse(pg.is_visible("#glih-apclr"))  # 空のときは出ない
+        self.paste(pg, self.TEXT)
+        box, x = pg.locator("#glih-apsrc").bounding_box(), pg.locator("#glih-apclr").bounding_box()
+        self.assertTrue(box["x"] < x["x"] and x["x"] + x["width"] <= box["x"] + box["width"]
+                        and box["y"] <= x["y"] and x["y"] + x["height"] <= box["y"] + box["height"])
+        pg.click("#glih-apclr")
+        self.assertEqual(pg.input_value("#glih-apsrc"), "")
+        self.assertEqual(pg.inner_text("#glih-apinfo").strip(), "")
+        self.assertFalse(pg.is_visible("#glih-apclr"))
+        self.assertFalse(pg.is_visible("#glih-apgo"))
+        pg.click("#glih [data-tab=logs]")
+        pg.fill("#glih-fdd", "20261201")
+        pg.click("#glih-pjtog")
+        pg.fill("#glih-pjson", "{")
+        pg.wait_for_timeout(600)
+        pg.click("#glih-pjclr")
+        self.assertEqual(pg.input_value("#glih-pjson"), "")
+        self.assertFalse(pg.is_visible("#glih-pjclr"))
+        self.assertEqual(self.errors, [])
+
     def test_preview_shows_what_was_read(self):
         pg = self.open_albums()
         self.paste(pg, self.TEXT + "ここは読まない行\n")
