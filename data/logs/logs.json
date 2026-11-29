@@ -1854,6 +1854,33 @@
     "suffix": "開催記念日"
   },
   {
+    "logid": "d250668d522e",
+    "date": "20261129",
+    "time": "",
+    "contents": "SNS",
+    "title": "SNS　ワンダンス",
+    "groups": [
+      "G2",
+      "KIR"
+    ],
+    "sns": [
+      {
+        "type": "x",
+        "urls": [
+          {
+            "url": "https://x.com/wandance_movie/status/2126881413765235041?a=LNdHYmodoRuQvx036ek&s=19",
+            "member": [
+              "KIR"
+            ],
+            "tags": [
+              "ダンスの日"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
     "logid": "17d52d26c834",
     "date": "20261128",
     "time": "2000",
