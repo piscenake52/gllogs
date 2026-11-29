@@ -396,6 +396,13 @@ html:has(#glih), body:has(#glih), :has(> #glih), :has(#glih):not(#glih) { backgr
 
 <section id="glih-p-albums" hidden>
   <button type="button" class="go" id="glih-alnew">new</button>
+  <div id="glih-aprow"><button type="button" class="go pjgo" id="glih-aptog" aria-expanded="false">paste text &#9662;</button></div>
+  <div class="pjbox" id="glih-apbox" hidden>
+    <textarea id="glih-apsrc" class="jsonbox" spellcheck="false" autocomplete="off" autocapitalize="off" autocorrect="off" aria-label="release text" placeholder="date / type / title / price / catalog no. / track list"></textarea>
+    <button type="button" class="small" id="glih-apclr">clear</button>
+    <div class="cknote" id="glih-apinfo" role="status" aria-live="polite" style="white-space:pre-wrap"></div>
+    <div class="sendrow" id="glih-apsrow" hidden><button type="button" class="go" id="glih-apgo">apply to form</button></div>
+  </div>
   <div class="field"><label for="glih-alt">title</label><input type="text" id="glih-alt" class="fin" autocomplete="off" autocapitalize="off" spellcheck="false"></div>
   <div class="field top"><label for="glih-alty">type</label><div class="fgcol" id="glih-altyc"><input type="text" id="glih-alty" class="fin" autocomplete="off" autocapitalize="off" spellcheck="false"><div class="chipr" id="glih-aly"></div></div></div>
   <div class="field"><label for="glih-ald">date</label><input type="text" id="glih-ald" class="fin" autocomplete="off"></div>
@@ -3345,6 +3352,40 @@ html:has(#glih), body:has(#glih), :has(> #glih), :has(#glih):not(#glih) { backgr
     });
     return rows;
   }
+  // pasted release text -> { date, type, title, price, no, tracks, skip }. Only the lines that match are read; the rest is listed in skip.
+  var AL_PTYPE = { 'アルバム': 'album', 'album': 'album', 'シングル': 'single', 'single': 'single', 'ep': 'ep', 'ミニアルバム': 'mini album', 'ミニ・アルバム': 'mini album', 'mini album': 'mini album', '配信': 'digital', 'デジタル': 'digital', '配信限定': 'digital', 'digital': 'digital', 'ミュージックカード': 'musiccard', 'musiccard': 'musiccard', 'dvd': 'dvd', 'blu-ray': 'blu-ray', 'ブルーレイ': 'blu-ray' };
+  function alPaste(text) {
+    var out = { date: '', type: '', title: '', price: '', no: '', tracks: [], skip: [] };
+    var L = String(text || '').split(/\r?\n/).map(function (x) { return x.trim(); }).filter(Boolean), H = L.map(function (x) { return fwAscii(x).trim(); }); // H: half-width copies used for matching; titles are cut from the line as typed
+    var spaced = H.some(function (x) { return /^2\s+\S/.test(x); }); // "1 title" is a track line only when a "2 ..." line follows (a release title may start with a number)
+    function mark(i, want) { // is line i the head of track number `want`? -> { title } (title '' = it is on the next line)
+      var h = H[i], m;
+      if ((m = h.match(/^(\d{1,3})(?:\s*[.)]\s*(\d{1,3}))?\s*[.)]?$/))) return +m[1] === want && (!m[2] || +m[2] === want) ? { title: '' } : null;
+      if ((m = h.match(/^(\d{1,3})(\s*[.)](?!\d)\s*)/)) || (spaced && (m = h.match(/^(\d{1,3})(\s+)(?=\S)/)))) return +m[1] === want ? { title: L[i].slice(m[0].length).trim() } : null;
+      return null;
+    }
+    var prices = [];
+    for (var i = 0; i < L.length; i++) {
+      var k = mark(i, out.tracks.length + 1), h = H[i], m;
+      if (k) {
+        if (k.title) out.tracks.push({ title: k.title });
+        else if (i + 1 < L.length && !mark(i + 1, out.tracks.length + 2)) out.tracks.push({ title: L[++i] });
+        else out.skip.push(L[i]);
+        continue;
+      }
+      if (out.tracks.length) { out.skip.push(L[i]); continue; } // below the track list nothing else is read
+      if (!out.date && (m = h.match(/^(?:(?:発売日|リリース日?)\s*:?\s*)?(\d{4})\s*[.\/\-年]\s*(\d{1,2})\s*[.\/\-月]\s*(\d{1,2})\s*日?(?:\s*(?:発売|リリース))?$/))) {
+        var d = m[1] + ('0' + m[2]).slice(-2) + ('0' + m[3]).slice(-2); if (okDate(d)) { out.date = d; continue; }
+      }
+      var ty = h.toLowerCase(); if (!out.type && Object.prototype.hasOwnProperty.call(AL_PTYPE, ty)) { out.type = AL_PTYPE[ty]; continue; }
+      if ((m = h.match(/[\u00A5\uFFE5]\s*(\d[\d,]*)/) || h.match(/^(?:(?:価格|定価)\s*:?\s*)?(\d[\d,]*)\s*円/))) { prices.push({ v: m[1].replace(/,/g, ''), inc: h.indexOf('税込') >= 0, line: L[i] }); continue; }
+      if (!out.no && (m = h.match(/^(?:(?:品番|規格品番)\s*:?\s*)?([A-Z]{2,6}-\d{2,7}(?:\s*[~\u301C\/\-]\s*(?:[A-Z]{2,6}-)?\d{1,7})?)$/))) { out.no = m[1]; continue; }
+      if (!out.title) { out.title = L[i]; continue; }
+      out.skip.push(L[i]);
+    }
+    if (prices.length) { var pick = prices.filter(function (x) { return x.inc; })[0] || prices[0]; out.price = pick.v; prices.forEach(function (x) { if (x !== pick) out.skip.push(x.line); }); }
+    return out;
+  }
   function alFld(label, node, top) { var f = document.createElement('div'); f.className = 'field' + (top ? ' top' : ''); var l = document.createElement('label'); l.textContent = label; f.appendChild(l); f.appendChild(node); return f; }
   function alInput(ph, cls) { var i = document.createElement('input'); i.type = 'text'; i.className = 'fin' + (cls ? ' ' + cls : ''); i.setAttribute('autocomplete', 'off'); i.setAttribute('spellcheck', 'false'); return i; }
   // one tracklist: a text box (one line per track: `1. title`, `[heading]` = a section when cfg.sec, `DVD1. title` when cfg.extra) and ONE track frame below it. A line pressed in the text box goes into the frame; update puts the frame back (new or update, the order is inserted and the others are renumbered); delete removes the line; + track / + section empty the frame. cfg.extra: the number is a free label (DVD1 ...)
@@ -3496,7 +3537,7 @@ html:has(#glih), body:has(#glih), :has(> #glih), :has(#glih):not(#glih) { backgr
     var idCand = document.createElement('div'); idCand.className = 'fcand'; idCand.hidden = true; idFld.parentNode.insertBefore(idCand, idFld.nextSibling);
     var dtFld = dt.closest('.field'); dtFld.style.rowGap = '2px'; /* label-to-input gap like the logs / setlist date */ idCand.parentNode.insertBefore(dtFld, idCand.nextSibling); var wdDt = addWeekday(dt); dt.addEventListener('input', wdDt); // date: right under the id, with its weekday
     var tiFld = ti.closest('.field'), arFld = null, tiCand = null; // title / artist stay visible before a date is typed
-    function dateGate() { var ok = okDate(DG(dt.value)); wdDt(); for (var n = dtFld.nextSibling; n; n = n.nextSibling) if (n.nodeType === 1) n.classList.toggle('algated', !ok && n !== tiFld && n !== arFld && n !== tiCand); } // everything under the date stays hidden until a date is typed (or a release is loaded)
+    function dateGate() { var ok = okDate(DG(dt.value)); wdDt(); for (var n = dtFld.nextSibling; n; n = n.nextSibling) if (n.nodeType === 1) n.classList.toggle('algated', !ok && n !== tiFld && n !== arFld && n !== tiCand && n.id !== 'glih-aprow' && n.id !== 'glih-apbox'); } // everything under the date stays hidden until a date is typed (or a release is loaded)
     dt.addEventListener('input', dateGate);
     // the logs rows linked to this release (one row each; the first column of a logs row = its albumid)
     var lgBox = document.createElement('div');
@@ -3547,6 +3588,10 @@ html:has(#glih), body:has(#glih), :has(> #glih), :has(#glih):not(#glih) { backgr
     me.addEventListener('input', upd);
     var main = alTracks({ barTop: true, artist: function () { return ar.value; }, onchange: function () { upd(); } });
     $('altk').appendChild(main.el);
+    var miss = document.createElement('div'); miss.className = 'cknote'; miss.id = 'glih-almiss'; $('altk').appendChild(miss);
+    function missingSongs(tracks) { var si = songIdx(); if (!si) return []; return tracks.map(function (t) { return String(t.title || '').trim(); }).filter(function (t) { return t && !si.ex[t]; }); }
+    function drawMiss() { var m = missingSongs(main.get()); miss.textContent = m.length ? 'not in songs.json (' + m.length + '): ' + m.join(' / ') : ''; miss.hidden = !m.length; }
+    fetchData('songs').then(function () { drawMiss(); apRender(); }).catch(function () {});
     var cp = alInput('copy tracks from another release'); $('alcp').appendChild(cp);
     addSuggest(cp, function () { return (cache.albums || []).map(function (a) { var v = a.title + ' (' + a.type + ')'; return { v: v, k: normQ(v) }; }); }, $('alcp').closest('.field'), true);
     cp.addEventListener('input', function () { var a = findRec(cp.value); if (a) { main.set(a.tracks || []); cp.value = ''; upd(); } });
@@ -3584,6 +3629,9 @@ html:has(#glih), body:has(#glih), :has(> #glih), :has(#glih):not(#glih) { backgr
       ocol.appendChild(onote);
       ocol.appendChild(obt); box.appendChild(ownRow);
       [nm, fm, pr, nt].forEach(function (e) { e.addEventListener('input', upd); });
+      ob.noName = function () { var n = !nm.value.trim() && !!(fm.value.trim() || pr.value.trim() || nt.value.trim() || ex.get().length || own); nm.classList.toggle('bad', n); return n; }; // an edition with contents but no name would be dropped: it blocks the send
+      ob.peek = function () { return { name: nm.value.trim(), price: pr.value.trim(), note: nt.value.trim() }; };
+      ob.fill = function (price, note) { if (price) pr.value = price; if (note && nt.value.indexOf(note) < 0) nt.value = note; };
       ob.get = function () {
         var o = { name: nm.value.trim() }; if (!o.name) return null;
         if (fm.value.trim()) o.format = fm.value.trim(); var p = DG(pr.value); if (p !== '') o.price = +p; if (nt.value.trim()) o.note = nt.value.trim();
@@ -3662,18 +3710,61 @@ html:has(#glih), body:has(#glih), :has(> #glih), :has(#glih):not(#glih) { backgr
       (cache.albums || []).forEach(function (a) { if (a.id && a.id === albumId) exId = a; if (a.title + '|' + a.type === key) ex = a; });
       if (ex && ex.id && ex.id !== albumId) clash = true;
       var cur = exId || (ex && !ex.id ? ex : null);
-      var go = $('go-albums'), msg = '';
+      var go = $('go-albums'), msg = '', noName = eds.map(function (x) { return x.noName(); }).indexOf(true) >= 0;
+      drawMiss();
       if (!t || !type) msg = 'enter the title and choose the type';
       else if (dBad) msg = 'date: YYYY/MM/DD';
       else if (clash) msg = 'another release has the same title and type: find it above and edit that one';
       else if (cur && !logsReady) msg = 'loading the logs index ... (the linked logs rows are not known yet)';
+      else if (noName) msg = 'enter the edition name';
       else msg = cur ? 'update: this release already exists (empty parts are cleared); logs rows not listed lose the link' : 'new release';
-      var ok = !!(t && type && !dBad && !clash && !(cur && !logsReady)), url = '';
+      var ok = !!(t && type && !dBad && !clash && !noName && !(cur && !logsReady)), url = '';
       if (ok) { url = issueUrl(TPL_ALBUMS, { album_title: t, album_type: type, album_id: albumId, logids: links.join('\n'), album_json: JSON.stringify(body()) }); if (url.length > 7500) { ok = false; msg = 'too long to send in one form (' + url.length + ' chars). Split the editions.'; } }
       setLink(go, ok ? url : '');
       stl.textContent = msg;
     }
     ti.addEventListener('input', upd); dt.addEventListener('input', upd);
+    // paste text: read -> preview -> apply to the form (only the parts that were read are overwritten; nothing is sent)
+    var apBox = $('apsrc'), apTm = 0;
+    function apRead() {
+      var p = alPaste(apBox.value); p.any = !!(p.date || p.type || p.title || p.price || p.no || p.tracks.length); return p;
+    }
+    function apRender() {
+      var info = $('apinfo'); if (!apBox.value.trim()) { info.textContent = ''; $('apsrow').hidden = true; return; }
+      var p = apRead(), l = [];
+      [['date', p.date ? fmtD(p.date, '') : ''], ['type', p.type], ['title', p.title], ['price', p.price], ['note', p.no]].forEach(function (x) { l.push(x[0] + ': ' + (x[1] || '(not read)')); });
+      l.push('tracks: ' + (p.tracks.length || '(not read)')); p.tracks.forEach(function (t, i) { l.push('  ' + (i + 1) + '. ' + t.title); });
+      var m = missingSongs(p.tracks); if (m.length) l.push('not in songs.json (' + m.length + '): ' + m.join(' / '));
+      if (p.skip.length) l.push('ignored lines (' + p.skip.length + '): ' + p.skip.join(' / '));
+      if (p.title && p.type && (cache.albums || []).some(function (a) { return a && a.id !== albumId && a.title === p.title && a.type === p.type; })) l.push('already registered: pick it in the title list first, then apply again');
+      info.textContent = l.join('\n'); $('apsrow').hidden = !p.any;
+    }
+    function apApply() {
+      var p = apRead(); if (!p.any) return;
+      if (albumId && p.title && p.title !== ti.value.trim() && !window.confirm('The form holds another release (' + ti.value.trim() + ').\nOverwrite it with "' + p.title + '"?')) return;
+      if (p.date) dt.value = fmtDigits(p.date, 'date');
+      if (p.type) { type = p.type; syncType(); }
+      if (p.title) ti.value = p.title;
+      if (p.tracks.length) { var vo = Object.create(null); main.get().forEach(function (t) { if (t.artist) vo[t.title] = t.artist; }); main.set(p.tracks.map(function (t) { return { title: t.title, artist: vo[t.title] || '' }; })); }
+      if (p.price || p.no) { // the edition with the same catalog no., else a nameless one without a note, else (no catalog no.) the only one, else a new one
+        var hit = null;
+        if (p.no) eds.forEach(function (e) { if (!hit && e.peek().note.indexOf(p.no) >= 0) hit = e; });
+        if (!hit) eds.forEach(function (e) { var v = e.peek(); if (!hit && !v.name && !v.note) hit = e; });
+        if (!hit && !p.no && eds.length === 1) hit = eds[0];
+        if (!hit) { hit = edBlock(null); eds.push(hit); drawEds(); }
+        hit.fill(p.price, p.no);
+      }
+      dt.dispatchEvent(new Event('input', { bubbles: true })); hideTiC(); upd();
+      $('apinfo').textContent = 'applied. Check the artist and the edition name, then send.'; $('apsrow').hidden = true;
+    }
+    $('aptog').onclick = function () {
+      var open = $('aptog').getAttribute('aria-expanded') !== 'true';
+      $('aptog').setAttribute('aria-expanded', open ? 'true' : 'false'); $('aptog').textContent = 'paste text ' + (open ? '▴' : '▾'); $('apbox').hidden = !open;
+      if (open) apRender();
+    };
+    apBox.addEventListener('input', function () { clearTimeout(apTm); $('apsrow').hidden = true; apTm = setTimeout(apRender, 250); });
+    $('apclr').onclick = function () { clearTimeout(apTm); apBox.value = ''; apRender(); apBox.focus(); };
+    $('apgo').onclick = apApply;
     upd();
   }
 

@@ -64,7 +64,7 @@ def tearDownModule():
 @unittest.skipIf(sync_playwright is None, "playwright が無いので skip")
 @unittest.skipUnless(HELPER.exists(), "helper が見つからないので skip (HELPER_HTML で指定)")
 class HelperCase(Repo):
-    def open(self, path="#logs", token=True, logs=(LOG,), songs=(SONG,), setlists=(), result=None, put_status=201):
+    def open(self, path="#logs", token=True, logs=(LOG,), songs=(SONG,), setlists=(), result=None, put_status=201, albums=()):
         """helper を開く。self.sent に send した依頼(data/inbox/ への PUT)が入る"""
         ctx = _browser["b"].new_context(viewport={"width": 390, "height": 900},
                                         timezone_id="Asia/Tokyo", locale="ja-JP")
@@ -80,7 +80,7 @@ class HelperCase(Repo):
                 + HELPER.read_text(encoding="utf-8"))
         data = {"data/logs/logs.json": list(logs), "data/logs/logs_index.json": list(logs),
                 "data/songs/songs.json": list(songs), "data/setlist/setlist.json": list(setlists),
-                "data/setlist/setlist_index.json": list(setlists), "data/albums/albums.json": []}
+                "data/setlist/setlist_index.json": list(setlists), "data/albums/albums.json": list(albums)}
         cors = {"access-control-allow-origin": "*", "access-control-allow-headers": "*",
                 "access-control-allow-methods": "GET,PUT,OPTIONS"}
 
@@ -381,6 +381,104 @@ class TestPasteJson(HelperCase):
         res = self.read("data/inbox/results/20261120120000-test.json")
         self.assertEqual((res["status"], res["skipped"]), ("done", True), res)
         self.assertIn("2件目", " ".join(res["notes"]))
+
+
+class TestPasteAlbum(HelperCase):
+    """albums タブの paste text(貼った文章を読み取ってフォームに反映する)"""
+
+    TITLES = ["架空の曲A", "80's Lover", "＃キズナ", "テスト曲", "チュワ!"]
+    TEXT = ("2022.01.12\nアルバム\nWe are Girls²\n¥3,300税込\nAICL-4177\n\n"
+            + "".join(f"{i}. {i}\n{t}\n" for i, t in enumerate(TITLES, 1)))
+    GO = "#glih-go-albums"
+
+    def open_albums(self, **kw):
+        pg = self.open(**kw)
+        pg.click("#glih [data-tab=albums]")
+        pg.wait_for_timeout(500)
+        return pg
+
+    def paste(self, pg, text):
+        if not pg.is_visible("#glih-apsrc"):
+            pg.click("#glih-aptog")
+        pg.fill("#glih-apsrc", text)
+        pg.wait_for_timeout(600)
+
+    def apply(self, pg, text):
+        self.paste(pg, text)
+        pg.click("#glih-apgo")
+        pg.wait_for_timeout(300)
+
+    def editions(self, pg):
+        """[edition, format, price, note] の一覧"""
+        return pg.eval_on_selector_all("#glih-aled > .plbox", """els => els.map(e =>
+            [...e.querySelectorAll(':scope > .field input')].slice(0, 4).map(i => i.value))""")
+
+    def tracks(self, pg):
+        return pg.input_value("#glih-altk textarea")
+
+    def test_preview_shows_what_was_read(self):
+        pg = self.open_albums()
+        self.paste(pg, self.TEXT + "ここは読まない行\n")
+        info = pg.inner_text("#glih-apinfo")
+        for part in ("date: 2022-01-12", "type: album", "title: We are Girls²", "price: 3300", "note: AICL-4177",
+                     "tracks: 5", "not in songs.json (4)", "ignored lines (1): ここは読まない行"):
+            self.assertIn(part, info)
+        self.assertEqual(pg.input_value("#glih-alt"), "")  # 反映するまでフォームは変えない
+        self.assertEqual(self.errors, [])
+
+    def test_apply_needs_edition_name_then_registers(self):
+        pg = self.open_albums()
+        self.apply(pg, self.TEXT)
+        self.assertEqual(pg.input_value("#glih-alt"), "We are Girls²")
+        self.assertEqual(pg.input_value("#glih-alty"), "album")
+        self.assertEqual(self.tracks(pg).split("\n"), [f"{i}. {t}" for i, t in enumerate(self.TITLES, 1)])
+        self.assertEqual(self.editions(pg), [["", "", "3300", "AICL-4177"]])
+        self.assertIn("not in songs.json (4)", pg.inner_text("#glih-almiss"))
+        self.assertIsNone(self.issue(pg, self.GO))
+        self.assertEqual(pg.inner_text("#glih-alst"), "enter the edition name")
+        self.assertFalse(pg.locator(self.GO + " + .sendrow").is_visible())
+        self.assertEqual(self.sent, [])
+        pg.fill("#glih-aled input", "通常盤")
+        pg.click("#glih-p-albums .artgrid [data-v='Girls²']")
+        self.assertIsNotNone(self.issue(pg, self.GO))
+        self.register(self.send(pg, self.GO))
+        row = self.read("data/albums/albums.json")[0]
+        self.assertEqual((row["title"], row["type"], row["date"], row["artist"]),
+                         ("We are Girls²", "album", "20220112", "Girls²"))
+        self.assertEqual([t["title"] for t in row["tracks"]], self.TITLES)
+        self.assertEqual(row["editions"], [{"name": "通常盤", "price": 3300, "note": "AICL-4177"}])
+        self.assertEqual(self.errors, [])
+
+    def test_only_read_parts_are_overwritten_and_no_duplicate_edition(self):
+        pg = self.open_albums()
+        self.apply(pg, self.TEXT)
+        pg.fill("#glih-aled input", "通常盤")
+        self.apply(pg, "¥3,500税込\nAICL-4177")
+        self.assertEqual(pg.input_value("#glih-alt"), "We are Girls²")
+        self.assertEqual(len(self.tracks(pg).split("\n")), 5)
+        self.assertEqual(self.editions(pg), [["通常盤", "", "3500", "AICL-4177"]])
+        self.apply(pg, "¥4,400税込\nAICL-4175~6")
+        self.assertEqual(self.editions(pg), [["通常盤", "", "3500", "AICL-4177"], ["", "", "4400", "AICL-4175~6"]])
+
+    def test_other_line_formats(self):
+        pg = self.open_albums()
+        self.apply(pg, "発売日：2026年3月4日\nシングル\n1 Day\n定価 1,200円\n1. 曲あ\n2. 曲い\n")
+        self.assertEqual(pg.input_value("#glih-ald").replace("/", "").replace("-", ""), "20260304")
+        self.assertEqual(pg.input_value("#glih-alt"), "1 Day")
+        self.assertEqual(self.tracks(pg), "1. 曲あ\n2. 曲い")
+        self.assertEqual(self.editions(pg)[0][2], "1200")
+
+    def test_loaded_release_is_not_overwritten_without_confirm(self):
+        old = {"id": "def456def456", "title": "別の作品", "type": "single", "date": "20250101"}
+        pg = self.open_albums(albums=(old,))
+        pg.fill("#glih-alid", old["id"])
+        pg.wait_for_timeout(500)
+        self.assertEqual(pg.input_value("#glih-alt"), "別の作品")
+        asked = []
+        pg.once("dialog", lambda d: (asked.append(d.message), d.dismiss()))
+        self.apply(pg, self.TEXT)
+        self.assertEqual(len(asked), 1)
+        self.assertEqual(pg.input_value("#glih-alt"), "別の作品")
 
 
 class TestRepeat(HelperCase):
