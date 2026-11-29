@@ -416,6 +416,30 @@ class TestPasteAlbum(HelperCase):
     def tracks(self, pg):
         return pg.input_value("#glih-altk textarea")
 
+    def test_frame_is_under_the_title_and_opens_and_closes(self):
+        pg = self.open_albums()
+        self.assertTrue(pg.is_visible("#glih-aptog"))  # 日付が未入力でも使える
+        below = pg.evaluate("""() => document.getElementById('glih-apwrap').getBoundingClientRect().top
+            >= document.getElementById('glih-alt').getBoundingClientRect().bottom""")
+        self.assertTrue(below)
+        closed = pg.locator("#glih-apwrap").bounding_box()["height"]
+        pg.click("#glih-aptog")
+        pg.wait_for_timeout(400)
+        self.assertGreater(pg.locator("#glih-apwrap").bounding_box()["height"], closed + 100)
+        self.assertEqual(pg.get_attribute("#glih-apbox", "style") or "", "")  # 開いた後は中身に合わせて伸びる
+        pg.click("#glih-aptog")
+        pg.click("#glih-aptog")  # 閉じる途中で押し直しても開く
+        pg.wait_for_timeout(400)
+        self.assertTrue(pg.is_visible("#glih-apsrc"))
+        pg.click("#glih-aptog")
+        pg.wait_for_timeout(400)
+        self.assertFalse(pg.is_visible("#glih-apsrc"))
+        pg.emulate_media(reduced_motion="reduce")
+        pg.click("#glih-aptog")
+        self.assertTrue(pg.is_visible("#glih-apsrc"))
+        self.assertEqual(pg.get_attribute("#glih-apbox", "style") or "", "")
+        self.assertEqual(self.errors, [])
+
     def test_preview_shows_what_was_read(self):
         pg = self.open_albums()
         self.paste(pg, self.TEXT + "ここは読まない行\n")

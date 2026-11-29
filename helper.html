@@ -178,7 +178,7 @@ html:has(#glih), body:has(#glih), :has(> #glih), :has(#glih):not(#glih) { backgr
 #glih .fdiff b { color:var(--text); font-weight:600; }
 #glih .fdiff .rmk { color:var(--sub); opacity:.8; }
 #glih .fstat { font-size:12px; color:var(--sub); margin:0 0 10px; min-height:1.4em; }
-#glih button.go.pjgo { background:var(--btn); color:var(--text); box-shadow:inset 0 0 0 1px var(--line); } #glih .pjbox[hidden] { display:none; } #glih .pjbox { margin:0 0 14px; } #glih .pji { padding:6px 0; border-top:1px solid var(--line); font-size:12px; line-height:1.5; word-break:break-all; } #glih .pji:first-child { border-top:0; } #glih .pji .m { color:var(--sub); font-size:11px; } #glih .pji .e { color:#d33; font-size:11px; }
+#glih .pjwrap { margin:0 0 10px; background:var(--btn); border:1px solid var(--line); border-radius:10px; } #glih .pjwrap[hidden] { display:none; } #glih .pjwrap button.go.pjgo { background:none; color:var(--text); margin:0; } /* paste: the button and its input area are one frame that grows downwards */ #glih .pjbox[hidden] { display:none; } #glih .pjbox { overflow:hidden; } #glih .pjin { display:flow-root; padding:0 8px 8px; } #glih .pjin .jsonbox { margin-top:0; } #glih .pji { padding:6px 0; border-top:1px solid var(--line); font-size:12px; line-height:1.5; word-break:break-all; } #glih .pji:first-child { border-top:0; } #glih .pji .m { color:var(--sub); font-size:11px; } #glih .pji .e { color:#d33; font-size:11px; }
 #glih .jsonbox { width:100%; box-sizing:border-box; min-height:9em; margin:6px 0 4px; padding:8px; font:12px/1.4 ui-monospace,Menlo,Consolas,monospace; color:var(--text); background:var(--bg); border:1px solid var(--line); border-radius:8px; resize:vertical; box-shadow:none; }
 #glih .fw { flex:1; min-width:0; position:relative; display:block; }
 #glih .fw > .fin, #glih .fw > .fta { width:100%; padding-right:30px; }
@@ -396,14 +396,16 @@ html:has(#glih), body:has(#glih), :has(> #glih), :has(#glih):not(#glih) { backgr
 
 <section id="glih-p-albums" hidden>
   <button type="button" class="go" id="glih-alnew">new</button>
-  <div id="glih-aprow"><button type="button" class="go pjgo" id="glih-aptog" aria-expanded="false">paste text &#9662;</button></div>
-  <div class="pjbox" id="glih-apbox" hidden>
-    <textarea id="glih-apsrc" class="jsonbox" spellcheck="false" autocomplete="off" autocapitalize="off" autocorrect="off" aria-label="release text" placeholder="date / type / title / price / catalog no. / track list"></textarea>
-    <button type="button" class="small" id="glih-apclr">clear</button>
-    <div class="cknote" id="glih-apinfo" role="status" aria-live="polite" style="white-space:pre-wrap"></div>
-    <div class="sendrow" id="glih-apsrow" hidden><button type="button" class="go" id="glih-apgo">apply to form</button></div>
-  </div>
   <div class="field"><label for="glih-alt">title</label><input type="text" id="glih-alt" class="fin" autocomplete="off" autocapitalize="off" spellcheck="false"></div>
+  <div class="pjwrap" id="glih-apwrap">
+    <button type="button" class="go pjgo" id="glih-aptog" aria-expanded="false" aria-controls="glih-apbox">paste text &#9662;</button>
+    <div class="pjbox" id="glih-apbox" hidden><div class="pjin">
+      <textarea id="glih-apsrc" class="jsonbox" spellcheck="false" autocomplete="off" autocapitalize="off" autocorrect="off" aria-label="release text" placeholder="date / type / title / price / catalog no. / track list"></textarea>
+      <button type="button" class="small" id="glih-apclr">clear</button>
+      <div class="cknote" id="glih-apinfo" role="status" aria-live="polite" style="white-space:pre-wrap"></div>
+      <div class="sendrow" id="glih-apsrow" hidden><button type="button" class="go" id="glih-apgo">apply to form</button></div>
+    </div></div>
+  </div>
   <div class="field top"><label for="glih-alty">type</label><div class="fgcol" id="glih-altyc"><input type="text" id="glih-alty" class="fin" autocomplete="off" autocapitalize="off" spellcheck="false"><div class="chipr" id="glih-aly"></div></div></div>
   <div class="field"><label for="glih-ald">date</label><input type="text" id="glih-ald" class="fin" autocomplete="off"></div>
   <div class="field top"><label>tracks</label><div id="glih-altk" style="flex:1;min-width:0"></div></div>
@@ -420,14 +422,16 @@ html:has(#glih), body:has(#glih), :has(> #glih), :has(#glih):not(#glih) { backgr
   <div class="small" id="glih-fload" role="status" aria-live="polite" hidden style="border:0;background:none;padding:2px 0 6px;cursor:default;white-space:normal;color:var(--sub)"></div>
   <div class="field" id="glih-frd"><label for="glih-fdd">date</label><input type="text" id="glih-fdd" class="fin" autocomplete="off"><button type="button" class="small" id="glih-fdprev" title="prev day">&lt;</button><button type="button" class="small" id="glih-fdtoday">today</button><button type="button" class="small" id="glih-fdnext" title="next day">&gt;</button></div>
   <div class="field" id="glih-frt"><label for="glih-fdt">time</label><input type="text" id="glih-fdt" class="fin" autocomplete="off"><label class="chk" id="glih-fanyl" style="margin:0"><input type="checkbox" id="glih-fany">anytime</label></div>
-  <div id="glih-pjrow"><button type="button" class="go pjgo" id="glih-pjtog" aria-expanded="false">paste json &#9662;</button></div>
-  <div class="pjbox" id="glih-pjbox" hidden>
-    <textarea id="glih-pjson" class="jsonbox" spellcheck="false" autocomplete="off" autocapitalize="off" autocorrect="off" aria-label="logs json" placeholder="[ {...}, {...} ]  or  {...} per line"></textarea>
-    <button type="button" class="small" id="glih-pjclr">clear</button>
-    <div class="cknote" id="glih-pjinfo" role="status" aria-live="polite"></div>
-    <div class="bkl" id="glih-pjlist" hidden></div>
-    <div class="sendrow" id="glih-pjsrow" hidden><button type="button" class="go" id="glih-pjsend">send</button></div>
-    <div class="cknote sendst" id="glih-pjst"></div>
+  <div class="pjwrap" id="glih-pjwrap">
+    <button type="button" class="go pjgo" id="glih-pjtog" aria-expanded="false" aria-controls="glih-pjbox">paste json &#9662;</button>
+    <div class="pjbox" id="glih-pjbox" hidden><div class="pjin">
+      <textarea id="glih-pjson" class="jsonbox" spellcheck="false" autocomplete="off" autocapitalize="off" autocorrect="off" aria-label="logs json" placeholder="[ {...}, {...} ]  or  {...} per line"></textarea>
+      <button type="button" class="small" id="glih-pjclr">clear</button>
+      <div class="cknote" id="glih-pjinfo" role="status" aria-live="polite"></div>
+      <div class="bkl" id="glih-pjlist" hidden></div>
+      <div class="sendrow" id="glih-pjsrow" hidden><button type="button" class="go" id="glih-pjsend">send</button></div>
+      <div class="cknote sendst" id="glih-pjst"></div>
+    </div></div>
   </div>
   <div class="field" id="glih-fcprow" hidden><label for="glih-fcp">copy</label><label class="chk cpchip"><input type="checkbox" id="glih-fcp">COPY</label></div>
   <div class="field" id="glih-fcontrow" hidden><label>repeat</label><div class="chipr" id="glih-fcc"><button type="button" class="chip" data-m="interval" title="new entry on the same date, repeat: interval, next # number">interval</button><button type="button" class="chip" data-m="schedule" title="new entry on the same date, repeat: schedule, next # number">schedule</button><button type="button" class="chip" data-m="tour" title="new entry in tour mode (same title base / contents / url / groups; add shows)">tour</button></div></div>
@@ -972,7 +976,18 @@ html:has(#glih), body:has(#glih), :has(> #glih), :has(#glih):not(#glih) { backgr
     return r;
   }
   var pjS = { items: null, rows: [], byId: null, state: '', busy: false, done: null };
-  function pjShow() { var on = $('fkind').value === 'logs' && !found; /* hidden once a record to add / update is decided */ $('pjrow').hidden = !on; $('pjbox').hidden = !on || $('pjtog').getAttribute('aria-expanded') !== 'true'; }
+  function pjStill(box) { clearTimeout(box._pjt); box.style.transition = ''; box.style.height = ''; } // stops the opening / closing movement
+  function pjToggle(tog, box, label) { // the frame of a paste button grows / shrinks (0.18s; no movement with reduced motion). Returns true = now open
+    var open = tog.getAttribute('aria-expanded') !== 'true';
+    tog.setAttribute('aria-expanded', open ? 'true' : 'false'); tog.textContent = label + ' ' + (open ? '▴' : '▾');
+    var from = box.hidden ? 0 : box.offsetHeight; pjStill(box);
+    if (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) { box.hidden = !open; return open; }
+    box.hidden = false; var to = open ? box.scrollHeight : 0;
+    box.style.height = from + 'px'; void box.offsetHeight; box.style.transition = 'height .18s ease'; box.style.height = to + 'px';
+    box._pjt = setTimeout(function () { pjStill(box); box.hidden = !open; }, 200);
+    return open;
+  }
+  function pjShow() { var on = $('fkind').value === 'logs' && !found; /* hidden once a record to add / update is decided */ pjStill($('pjbox')); $('pjwrap').hidden = !on; $('pjbox').hidden = !on || $('pjtog').getAttribute('aria-expanded') !== 'true'; }
   function pjLoad() {
     pjS.state = 'loading';
     return fetchIndex('logs').then(function (d) { var m = Object.create(null); d.forEach(function (e) { if (e && e.logid) m[e.logid] = e; }); pjS.byId = m; pjS.state = 'ok'; }, function () { pjS.byId = null; pjS.state = 'ng'; }).then(pjRender);
@@ -1006,9 +1021,7 @@ html:has(#glih), body:has(#glih), :has(> #glih), :has(#glih):not(#glih) { backgr
   function pjInit() {
     var box = $('pjson'), st = $('pjst'), timer = 0;
     $('pjtog').onclick = function () {
-      var open = $('pjtog').getAttribute('aria-expanded') !== 'true';
-      $('pjtog').setAttribute('aria-expanded', open ? 'true' : 'false'); $('pjtog').textContent = 'paste json ' + (open ? '▴' : '▾'); $('pjbox').hidden = !open;
-      if (open) { if (pjS.state !== 'ok') pjLoad(); else pjRender(); box.focus(); }
+      if (pjToggle($('pjtog'), $('pjbox'), 'paste json')) { if (pjS.state !== 'ok') pjLoad(); else pjRender(); box.focus({ preventScroll: true }); }
     };
     box.addEventListener('input', function () { clearTimeout(timer); if (!pjS.busy) st.textContent = ''; $('pjsrow').hidden = !pjS.busy; timer = setTimeout(pjRender, 250); });
     $('pjclr').onclick = function () { if (pjS.busy) return; box.value = ''; st.textContent = ''; pjS.done = null; pjRender(); box.focus(); };
@@ -3537,7 +3550,7 @@ html:has(#glih), body:has(#glih), :has(> #glih), :has(#glih):not(#glih) { backgr
     var idCand = document.createElement('div'); idCand.className = 'fcand'; idCand.hidden = true; idFld.parentNode.insertBefore(idCand, idFld.nextSibling);
     var dtFld = dt.closest('.field'); dtFld.style.rowGap = '2px'; /* label-to-input gap like the logs / setlist date */ idCand.parentNode.insertBefore(dtFld, idCand.nextSibling); var wdDt = addWeekday(dt); dt.addEventListener('input', wdDt); // date: right under the id, with its weekday
     var tiFld = ti.closest('.field'), arFld = null, tiCand = null; // title / artist stay visible before a date is typed
-    function dateGate() { var ok = okDate(DG(dt.value)); wdDt(); for (var n = dtFld.nextSibling; n; n = n.nextSibling) if (n.nodeType === 1) n.classList.toggle('algated', !ok && n !== tiFld && n !== arFld && n !== tiCand && n.id !== 'glih-aprow' && n.id !== 'glih-apbox'); } // everything under the date stays hidden until a date is typed (or a release is loaded)
+    function dateGate() { var ok = okDate(DG(dt.value)); wdDt(); for (var n = dtFld.nextSibling; n; n = n.nextSibling) if (n.nodeType === 1) n.classList.toggle('algated', !ok && n !== tiFld && n !== arFld && n !== tiCand && n.id !== 'glih-apwrap'); } // everything under the date stays hidden until a date is typed (or a release is loaded)
     dt.addEventListener('input', dateGate);
     // the logs rows linked to this release (one row each; the first column of a logs row = its albumid)
     var lgBox = document.createElement('div');
@@ -3691,7 +3704,7 @@ html:has(#glih), body:has(#glih), :has(> #glih), :has(#glih):not(#glih) { backgr
       if (dd) rows = rows.filter(function (x) { return String(x.date || '').indexOf(dd) === 0; });
       rows = rows.slice(0, 30); drawCand(tiCand, rows, hideTiC); tiCand.hidden = !rows.length;
     }
-    ti.addEventListener('input', runTiSearch); ar.addEventListener('change', function () { if (ar.value.trim()) runTiSearch(); }); dt.addEventListener('input', function () { if (!tiCand.hidden) runTiSearch(); }); document.addEventListener('mousedown', function (e) { if (!tiCand.hidden && e.target !== ti && !tiCand.contains(e.target)) hideTiC(); }); var tiTm = 0; ti.addEventListener('focus', function () { clearTimeout(tiTm); if (!ti.value.trim()) runTiSearch(); }); ti.addEventListener('blur', function () { clearTimeout(tiTm); tiTm = setTimeout(hideTiC, 150); });
+    ti.addEventListener('input', runTiSearch); ar.addEventListener('change', function () { if (ar.value.trim()) runTiSearch(); }); dt.addEventListener('input', function () { if (!tiCand.hidden) runTiSearch(); }); document.addEventListener('mousedown', function (e) { if (!tiCand.hidden && e.target !== ti && !tiCand.contains(e.target) && !$('aptog').contains(e.target)) hideTiC(); }); var tiTm = 0; ti.addEventListener('focus', function () { clearTimeout(tiTm); if (!ti.value.trim()) runTiSearch(); }); ti.addEventListener('blur', function () { clearTimeout(tiTm); tiTm = setTimeout(hideTiC, 150); });
     idIn.addEventListener('input', function () { runIdSearch(false); });
     idIn.addEventListener('keydown', function (e) { if (e.key === 'Enter') { e.preventDefault(); runIdSearch(true); } });
     idIn.addEventListener('blur', function () { setTimeout(function () { if (idIn.value.trim() !== albumId) { idIn.value = albumId; idIn.dispatchEvent(new Event('input', { bubbles: true })); } hideIdC(); }, 150); });
@@ -3757,11 +3770,8 @@ html:has(#glih), body:has(#glih), :has(> #glih), :has(#glih):not(#glih) { backgr
       dt.dispatchEvent(new Event('input', { bubbles: true })); hideTiC(); upd();
       $('apinfo').textContent = 'applied. Check the artist and the edition name, then send.'; $('apsrow').hidden = true;
     }
-    $('aptog').onclick = function () {
-      var open = $('aptog').getAttribute('aria-expanded') !== 'true';
-      $('aptog').setAttribute('aria-expanded', open ? 'true' : 'false'); $('aptog').textContent = 'paste text ' + (open ? '▴' : '▾'); $('apbox').hidden = !open;
-      if (open) apRender();
-    };
+    $('aptog').onmousedown = function (e) { e.preventDefault(); }; // the title box keeps the cursor, so the list under it does not close and move the button before the click
+    $('aptog').onclick = function () { hideTiC(); if ($('aptog').getAttribute('aria-expanded') !== 'true') apRender(); pjToggle($('aptog'), $('apbox'), 'paste text'); };
     apBox.addEventListener('input', function () { clearTimeout(apTm); $('apsrow').hidden = true; apTm = setTimeout(apRender, 250); });
     $('apclr').onclick = function () { clearTimeout(apTm); apBox.value = ''; apRender(); apBox.focus(); };
     $('apgo').onclick = apApply;
