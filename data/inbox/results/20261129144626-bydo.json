@@ -1,0 +1,12 @@
+{
+ "id": "20261129144626-bydo",
+ "status": "done",
+ "time": "2026-11-29 14:46:43 JST",
+ "template": "queue_logs",
+ "queue_files": [
+  "data/logs/queue/20261129144626-bydo.json"
+ ],
+ "errors": [],
+ "notes": [],
+ "skipped": false
+}
