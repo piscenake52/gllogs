@@ -383,6 +383,93 @@ class TestPasteJson(HelperCase):
         self.assertIn("2件目", " ".join(res["notes"]))
 
 
+class TestPasteLog(HelperCase):
+    """logs タブの paste text(日付 / 時刻 / contents / メンバー名 / title / URL を行ごとに読み取る)"""
+
+    URL = "https://girls2-fc.jp/page/minamiBlog/1"
+    TEXT = "2026/11/30\n1200\nDIARY\n菱田未渚美\n架空の日記\n" + URL + "\n"
+    ROW = {"logid": "bbb222bbb222", "date": "20261129", "time": "1200", "contents": "DIARY", "title": "前の題",
+           "display_pc": "菱田未渚美\u3000前の題", "url": URL, "groups": ["G2", "MNM"], "tags": ["残る"]}
+
+    def paste(self, pg, text):
+        pg.click("#glih-lptog")
+        pg.fill("#glih-lpsrc", text)
+        pg.wait_for_timeout(700)
+
+    def apply(self, pg):
+        pg.click("#glih-lpgo")
+        pg.wait_for_timeout(700)
+
+    def query(self, pg):
+        return parse_qs(urlsplit(pg.get_attribute("#glih-go-find", "href")).query)
+
+    def values(self, pg):
+        return [pg.input_value("#glih-f-" + k) for k in ("date", "time", "contents", "groups", "title",
+                                                         "display_pc", "url")]
+
+    def test_new_entry(self):
+        pg = self.open("#logs", logs=())
+        self.paste(pg, self.TEXT)
+        self.apply(pg)
+        self.assertEqual(self.values(pg), ["20261130", "1200", "DIARY", "G2,MNM", "架空の日記",
+                                           "菱田未渚美\u3000架空の日記", self.URL])
+        q = self.query(pg)
+        self.assertNotIn("logid", q)
+        self.assertEqual((q["item_title"], q["display_pc"]), (["架空の日記"], ["菱田未渚美\u3000架空の日記"]))
+        self.assertFalse(pg.is_visible("#glih-lptog"))  # 入力中は隠れる
+        pg.click("#glih-topnew")
+        self.assertTrue(pg.is_visible("#glih-lptog"))
+        self.assertEqual(self.errors, [])
+
+    def test_registered_url_updates_that_row(self):
+        pg = self.open("#logs", logs=(self.ROW,))
+        self.paste(pg, self.TEXT)
+        self.assertIn("registered: apply updates", pg.inner_text("#glih-lpinfo"))
+        self.apply(pg)
+        self.assertEqual(self.values(pg)[:2], ["20261130", "1200"])
+        self.assertEqual(pg.input_value("#glih-f-tags"), "残る")
+        q = self.query(pg)
+        self.assertEqual((q["logid"], q["item_title"]), (["bbb222bbb222"], ["架空の日記"]))
+        self.assertNotIn("groups_free", q)  # 変わらない項目は送らない
+        self.assertEqual(self.errors, [])
+
+    def test_shared_url_is_picked_by_hand(self):
+        url = "https://example.test/radio"
+        rows = tuple({"logid": i * 12, "date": d, "time": "2000", "contents": "RADIO", "title": "架空ラジオ", "url": url,
+                      "groups": ["G2"]} for i, d in (("c", "20261116"), ("d", "20261123")))
+        pg = self.open("#logs", logs=rows)
+        self.paste(pg, "2026/11/30\n20:00\nradio\n架空ラジオ\n" + url)
+        self.assertFalse(pg.is_visible("#glih-lpgo"))
+        self.assertEqual(pg.locator("#glih-lprows button").count(), 3)
+        pg.click("#glih-lprows button[data-id=new]")
+        pg.wait_for_timeout(400)
+        self.apply(pg)
+        self.assertNotIn("logid", self.query(pg))
+        self.assertEqual(self.errors, [])
+
+    def test_same_url_other_contents_is_new_and_needs_date_and_time(self):
+        pg = self.open("#logs", logs=(self.ROW,))
+        self.paste(pg, "TICKET\n架空の受付\n" + self.URL)
+        info = pg.inner_text("#glih-lpinfo")
+        self.assertIn("another contents", info)
+        self.assertIn("needs the date and time", info)
+        self.assertFalse(pg.is_visible("#glih-lpgo"))
+        self.assertEqual(self.errors, [])
+
+    def test_frame_under_the_time_only_on_logs(self):
+        pg = self.open("#logs")
+        self.assertTrue(pg.evaluate("""() => document.getElementById('glih-lpwrap').getBoundingClientRect().top
+            >= document.getElementById('glih-fdt').getBoundingClientRect().bottom"""))
+        pg.click("#glih [data-tab=setlist]")
+        self.assertFalse(pg.is_visible("#glih-lptog"))
+        pg.click("#glih [data-tab=logs]")
+        self.assertTrue(pg.is_visible("#glih-lptog"))
+        self.paste(pg, self.TEXT)
+        pg.click("#glih-lpclr")
+        self.assertEqual(pg.inner_text("#glih-lpinfo").strip(), "")
+        self.assertEqual(self.errors, [])
+
+
 class TestPasteSetlist(HelperCase):
     """setlist タブの paste text(貼ったセットリストを読み取ってフォームに反映する)"""
 

@@ -179,7 +179,7 @@ html:has(#glih), body:has(#glih), :has(> #glih), :has(#glih):not(#glih) { backgr
 #glih .fdiff .rmk { color:var(--sub); opacity:.8; }
 #glih .fstat { font-size:12px; color:var(--sub); margin:0 0 10px; min-height:1.4em; }
 #glih .pjwrap { margin:0 0 10px; background:var(--btn); border:1px solid var(--line); border-radius:10px; } #glih .pjwrap[hidden] { display:none; } #glih .pjwrap button.go.pjgo { background:none; color:var(--text); margin:0; } /* paste: the button and its input area are one frame that grows downwards */ #glih .pjbox[hidden] { display:none; } #glih .pjbox { overflow:hidden; } #glih .pjin { display:flow-root; padding:0 8px 8px; } #glih .pjin .jsonbox { margin-top:0; padding-right:44px; } #glih .pjin .fx.ta { right:18px; } /* the clear mark stays left of the scroll bar */ #glih .pji { padding:6px 0; border-top:1px solid var(--line); font-size:12px; line-height:1.5; word-break:break-all; } #glih .pji:first-child { border-top:0; } #glih .pji .m { color:var(--sub); font-size:11px; } #glih .pji .e { color:#d33; font-size:11px; }
-#glih .sptimes { display:flex; flex-direction:column; gap:4px; margin:4px 0; } #glih .sptimes button { text-align:left; white-space:normal; line-height:1.4; height:auto; word-break:break-all; } #glih .sptimes button.on { border-color:var(--text); font-weight:600; }
+#glih .sptimes[hidden] { display:none; } #glih .sptimes { display:flex; flex-direction:column; gap:4px; margin:4px 0; } #glih .sptimes button { text-align:left; white-space:normal; line-height:1.4; height:auto; word-break:break-all; } #glih .sptimes button.on { border-color:var(--text); font-weight:600; }
 #glih .jsonbox { width:100%; box-sizing:border-box; min-height:9em; margin:6px 0 4px; padding:8px; font:12px/1.4 ui-monospace,Menlo,Consolas,monospace; color:var(--text); background:var(--bg); border:1px solid var(--line); border-radius:8px; resize:vertical; box-shadow:none; }
 #glih .fw { flex:1; min-width:0; position:relative; display:block; }
 #glih .fw > .fin, #glih .fw > .fta { width:100%; padding-right:30px; }
@@ -438,6 +438,15 @@ html:has(#glih), body:has(#glih), :has(> #glih), :has(#glih):not(#glih) { backgr
       <div id="glih-sptimes" hidden></div>
       <div class="cknote" id="glih-spinfo" role="status" aria-live="polite" style="white-space:pre-wrap"></div>
       <div class="sendrow" id="glih-spsrow" hidden><button type="button" class="go" id="glih-spgo">apply to form</button></div>
+    </div></div>
+  </div>
+  <div class="pjwrap" id="glih-lpwrap">
+    <button type="button" class="go pjgo" id="glih-lptog" aria-expanded="false" aria-controls="glih-lpbox">paste text &#9662;</button>
+    <div class="pjbox" id="glih-lpbox" hidden><div class="pjin">
+      <textarea id="glih-lpsrc" class="jsonbox" spellcheck="false" autocomplete="off" autocapitalize="off" autocorrect="off" aria-label="log text" placeholder="date / time / contents / member / title / url"></textarea>
+      <div id="glih-lprows" hidden></div>
+      <div class="cknote" id="glih-lpinfo" role="status" aria-live="polite" style="white-space:pre-wrap"></div>
+      <div class="sendrow" id="glih-lpsrow" hidden><button type="button" class="go" id="glih-lpgo">apply to form</button></div>
     </div></div>
   </div>
   <div class="pjwrap" id="glih-pjwrap">
@@ -1009,7 +1018,7 @@ html:has(#glih), body:has(#glih), :has(> #glih), :has(#glih):not(#glih) { backgr
     box._pjt = setTimeout(function () { pjStill(box); box.hidden = !open; }, 200);
     return open;
   }
-  function pjShow() { spShow(); var on = $('fkind').value === 'logs' && !found; /* hidden once a record to add / update is decided */ pjStill($('pjbox')); $('pjwrap').hidden = !on; $('pjbox').hidden = !on || $('pjtog').getAttribute('aria-expanded') !== 'true'; }
+  function pjShow() { spShow(); lpShow(); var on = $('fkind').value === 'logs' && !found; /* hidden once a record to add / update is decided */ pjStill($('pjbox')); $('pjwrap').hidden = !on; $('pjbox').hidden = !on || $('pjtog').getAttribute('aria-expanded') !== 'true'; }
   function pjLoad() {
     pjS.state = 'loading';
     return fetchIndex('logs').then(function (d) { var m = Object.create(null); d.forEach(function (e) { if (e && e.logid) m[e.logid] = e; }); pjS.byId = m; pjS.state = 'ok'; }, function () { pjS.byId = null; pjS.state = 'ng'; }).then(pjRender);
@@ -3496,6 +3505,108 @@ html:has(#glih), body:has(#glih), :has(> #glih), :has(#glih):not(#glih) { backgr
     ['fdd', 'fdt'].forEach(function (id) { $(id).addEventListener('change', function () { if (box.value.trim() && !$('spbox').hidden) spRender(); }); });
     $('spgo').onclick = spApply;
   }
+  // ---- logs tab: paste text (one entry: date / time / contents / member / title / url, one per line) ----
+  function lpShow() { var w = $('lpwrap'), on = $('fkind').value === 'logs' && !found; pjStill($('lpbox')); w.hidden = !on; $('lpbox').hidden = !on || $('lptog').getAttribute('aria-expanded') !== 'true'; }
+  function lpParse(text) { // -> { date, time, contents, members, name, title, url, skip }. A line is told by its form; the first line that is none of the others = the title
+    var out = { date: '', time: '', contents: '', members: [], name: '', title: '', url: '', skip: [] };
+    String(text || '').split(/\r?\n/).forEach(function (raw) {
+      var line = raw.trim(); if (!line) return;
+      var h = fwAscii(line).trim(), m, mem;
+      if (/^https?:\/\/\S+$/i.test(line)) { if (!out.url) out.url = line; else out.skip.push(line); return; }
+      if (!out.date && (m = h.match(/^(\d{4})\s*[.\/\-年]\s*(\d{1,2})\s*[.\/\-月]\s*(\d{1,2})\s*日?\s*(?:\([^)]{1,4}\))?$/) || h.match(/^(20\d\d)(\d\d)(\d\d)$/))) {
+        var d = m[1] + ('0' + m[2]).slice(-2) + ('0' + m[3]).slice(-2); if (okDate(d)) { out.date = d; return; }
+      }
+      if (!out.time && (m = h.match(/^(\d{1,2}):(\d{2})$/) || h.match(/^(\d{2})(\d{2})$/))) { var t = ('0' + m[1]).slice(-2) + m[2]; if (okTime(t)) { out.time = t; return; } }
+      if (!out.contents && CONTENTS_LIST.indexOf(h.toUpperCase()) >= 0) { out.contents = h.toUpperCase(); return; }
+      if (!out.members.length && (mem = spMembers(line))) { out.members = mem; out.name = mem.map(function (c) { return SP_NAMES[c]; }).join('・'); return; }
+      if (!out.title) { out.title = line; return; }
+      out.skip.push(line);
+    });
+    return out;
+  }
+  function lpGroups(members) {
+    var g = [];
+    if (members.some(function (c) { return FOLD_G2.indexOf(c) >= 0; })) g.push('G2');
+    if (members.some(function (c) { return FOLD_L2.indexOf(c) >= 0; })) g.push('L2');
+    return g.concat(members);
+  }
+  // the registered rows with the same url (and the same contents, when it was read). One url can be shared (e.g. opening / closing rows, a weekly programme), so:
+  // the single row of the same date, or the single row of a DIARY = the row to update; any other match is picked by hand (or registered as new).
+  function lpMatch(p, d) {
+    var all = p.url ? (d || []).filter(function (r) { return r && r.logid && String(r.url || '').trim() === p.url; }) : [];
+    var same = all.filter(function (r) { return !p.contents || String(r.contents || '').toUpperCase() === p.contents; });
+    var day = same.filter(function (r) { return String(r.date) === p.date; });
+    var auto = day.length === 1 ? day[0] : same.length === 1 && String(same[0].contents).toUpperCase() === 'DIARY' ? same[0] : null;
+    return { all: all, same: same, auto: auto };
+  }
+  var lpPick = '', lpTm = 0, lpSeq = 0; // lpPick: '' = not chosen, 'new', or a logid
+  function lpTarget(m) { // -> a row (update), 'new', or null (must be chosen)
+    var hit = m.same.filter(function (r) { return r.logid === lpPick; })[0];
+    if (hit) return hit;
+    if (lpPick === 'new') return 'new';
+    return m.auto || (m.same.length ? null : 'new');
+  }
+  function lpRender() {
+    var info = $('lpinfo'), box = $('lprows'), text = $('lpsrc').value, seq = ++lpSeq;
+    box.hidden = true; box.textContent = ''; $('lpsrow').hidden = true;
+    if (!text.trim()) { info.textContent = ''; lpPick = ''; return; }
+    var p = lpParse(text);
+    if (p.url) info.textContent = 'loading logs ...';
+    (p.url ? fetchData('logs').catch(function () { return null; }) : Promise.resolve([])).then(function (d) {
+      if (seq !== lpSeq) return;
+      var m = lpMatch(p, d), tg = lpTarget(m), l = [];
+      var show = function (r) { return fmtD(String(r.date || ''), '') + ' ' + (r.contents || '') + ' ' + (r.title || r.display_pc || '') + ' (' + r.logid + ')'; };
+      if (m.same.length && (m.same.length > 1 || !m.auto)) {
+        box.hidden = false; box.className = 'sptimes';
+        m.same.slice(-8).reverse().concat('new').forEach(function (r) {
+          var key = r === 'new' ? 'new' : r.logid, on = tg === 'new' ? key === 'new' : !!tg && tg.logid === key;
+          var b = wbtn(r === 'new' ? 'register as new' : 'update: ' + show(r), function () { lpPick = key; lpRender(); });
+          b.setAttribute('data-id', key); b.setAttribute('aria-pressed', on ? 'true' : 'false'); if (on) b.className += ' on'; box.appendChild(b);
+        });
+      }
+      ['date', 'time', 'contents'].forEach(function (k) { l.push(k + ': ' + (p[k] ? (k === 'date' ? fmtD(p[k], '') : k === 'time' ? fmtDigits(p[k], 'time') : p[k]) : '(not read)')); });
+      l.push('groups: ' + (p.members.length ? lpGroups(p.members).join(', ') + ' (' + p.name + ')' : '(not read)'));
+      l.push('title: ' + (p.title || '(not read)'));
+      if (p.contents === 'DIARY' && p.name && p.title) l.push('display_pc: ' + p.name + '　' + p.title);
+      l.push('url: ' + (p.url || '(not read)'));
+      if (!d) l.push('could not load logs: the url is not checked');
+      if (tg && tg !== 'new') l.push('registered: apply updates ' + show(tg));
+      else if (m.same.length) l.push(tg === 'new' ? 'a new entry (the url is registered ' + m.same.length + ' time(s))' : 'the url is registered ' + m.same.length + ' time(s): pick one above');
+      else if (m.all.length) l.push('the url is registered with another contents (' + m.all.slice(-3).map(show).join(' / ') + '): apply makes a new entry');
+      var need = tg === 'new' && !(p.date && p.time);
+      if (need) l.push('a new entry needs the date and time lines');
+      if (p.skip.length) l.push('ignored lines (' + p.skip.length + '): ' + p.skip.join(' / '));
+      info.textContent = l.join('\n'); $('lpsrow').hidden = !(tg && !need && (p.date || p.title || p.url || p.contents || p.members.length));
+    });
+  }
+  function lpApply() {
+    var text = $('lpsrc').value, p = lpParse(text);
+    (p.url ? fetchData('logs') : Promise.resolve([])).then(function (d) {
+      if ($('lpsrc').value !== text || $('fkind').value !== 'logs' || found) return;
+      var tg = lpTarget(lpMatch(p, d)); if (!tg || (tg === 'new' && !(p.date && p.time))) return;
+      $('fid').value = ''; hideCands(); clearFound();
+      if (tg === 'new') {
+        $('fany').checked = false; $('fdd').value = fmtDigits(p.date, 'date'); $('fdt').value = fmtDigits(p.time, 'time'); $('fdl').hidden = true; topChanged();
+      } else { $('fid').value = tg.logid; renderFound('logs', tg.logid, tg); if (p.date) setVal('date', p.date); if (p.time) setVal('time', p.time); }
+      if (p.contents) setVal('contents', p.contents);
+      if (p.title) setVal('title', p.title);
+      if (p.members.length) { // the same set of codes in another order is not a change
+        var g = lpGroups(p.members), cur = (($('f-groups') || {}).value || '').split(',').filter(Boolean);
+        if (cur.slice().sort().join() !== g.slice().sort().join()) setVal('groups', g.join(','));
+      }
+      var title = p.title || (($('f-title') || {}).value || '');
+      if (($('f-contents') || {}).value === 'DIARY' && p.name && title) setVal('display_pc', p.name + '　' + title);
+      if (p.url) setVal('url', p.url);
+      updateFind(); applyModeUI(); $('lpsrc').value = ''; $('lpsrc').dispatchEvent(new Event('input', { bubbles: true })); // the frame is hidden while an entry is open: the text is used up
+    }).catch(function (e) { $('lpinfo').textContent = 'Load error: ' + e.message + ' (press again to retry)'; });
+  }
+  function lpInit() {
+    var box = $('lpsrc');
+    $('lptog').onclick = function () { if (pjToggle($('lptog'), $('lpbox'), 'paste text')) lpRender(); };
+    box.addEventListener('input', function () { clearTimeout(lpTm); lpSeq++; lpPick = ''; $('lpsrow').hidden = true; lpTm = setTimeout(lpRender, 250); });
+    pjClearMark(box, 'lpclr', function () { clearTimeout(lpTm); box.value = ''; lpPick = ''; lpRender(); });
+    $('lpgo').onclick = lpApply;
+  }
   // songs: artist / title / YouTube url / uta-net url (one song). One line that is not a url = the title.
   function sgParse(text) {
     var out = { artist: '', title: '', link: '', lyrics: '', skip: [] }, names = [];
@@ -4524,6 +4635,7 @@ html:has(#glih), body:has(#glih), :has(> #glih), :has(#glih):not(#glih) { backgr
   if (location.hash === '#setting') setOpen(true);
   pjInit();
   spInit();
+  lpInit();
   tab(location.hash === '#setlist' ? 'setlist' : location.hash === '#songs' ? 'songs' : location.hash === '#check' ? 'check' : location.hash === '#bulk' ? 'bulk' : 'logs'); // the first view is the logs tab (#find is the same as #logs)
   if (location.hash === '#songs' && songApi) { // opened with ?artist=...&title=... (the 3-tap on the viewer's song bar): load that song in the songs tab
     var qa = '', qt = '';
