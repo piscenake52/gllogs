@@ -96,6 +96,10 @@
       {
         "type": "Performance",
         "url": "https://www.youtube.com/watch?v=YoyQTJwrOjc"
+      },
+      {
+        "type": "YouTube ver.",
+        "url": "https://www.youtube.com/watch?v=anUF_bQNd68"
       }
     ]
   },
@@ -113,6 +117,10 @@
       {
         "type": "MV",
         "url": "https://www.youtube.com/watch?v=7XBsp2MsEBE"
+      },
+      {
+        "type": "YouTube ver.",
+        "url": "https://www.youtube.com/watch?v=Zg5tQWS1zGc"
       }
     ]
   },
@@ -129,6 +137,10 @@
       {
         "type": "MV",
         "url": "https://www.youtube.com/watch?v=AV4hTIZNjGE"
+      },
+      {
+        "type": "YouTube ver.",
+        "url": "https://www.youtube.com/watch?v=EmrfIxAa_X0"
       }
     ]
   },
@@ -160,6 +172,10 @@
       {
         "type": "MV",
         "url": "https://www.youtube.com/watch?v=S5wig04U5cE"
+      },
+      {
+        "type": "YouTube ver.",
+        "url": "https://www.youtube.com/watch?v=-ybi6n1ZLUI"
       }
     ]
   },
@@ -176,6 +192,10 @@
       {
         "type": "MV",
         "url": "https://www.youtube.com/watch?v=nABFtNKp54U"
+      },
+      {
+        "type": "YouTube ver.",
+        "url": "https://www.youtube.com/watch?v=OuFkZRDam14"
       }
     ]
   },
@@ -199,6 +219,10 @@
       {
         "type": "MV",
         "url": "https://www.youtube.com/watch?v=uPN4YNIO7eU"
+      },
+      {
+        "type": "YouTube ver.",
+        "url": "https://www.youtube.com/watch?v=LslyUm9uw5w"
       }
     ]
   },
@@ -454,6 +478,10 @@
       {
         "type": "MV",
         "url": "https://www.youtube.com/watch?v=1EhvaOukD0U"
+      },
+      {
+        "type": "YouTube ver.",
+        "url": "https://www.youtube.com/watch?v=5kYimrBtsBU"
       }
     ]
   },
@@ -465,6 +493,10 @@
       {
         "type": "MV",
         "url": "https://www.youtube.com/watch?v=A23p5V3Dpnw"
+      },
+      {
+        "type": "YouTube ver.",
+        "url": "https://www.youtube.com/watch?v=vWfvDRsnKtI"
       }
     ]
   },
@@ -922,6 +954,10 @@
       {
         "type": "Performance",
         "url": "https://www.youtube.com/watch?v=rGYzPkWnjhk"
+      },
+      {
+        "type": "YouTube ver.",
+        "url": "https://www.youtube.com/watch?v=J53I8_DDcUs"
       }
     ]
   },
@@ -1083,6 +1119,10 @@
       {
         "type": "Performance",
         "url": "https://www.youtube.com/watch?v=UDVOCsdUc_w"
+      },
+      {
+        "type": "Other",
+        "url": "https://www.youtube.com/watch?v=gSuPbbaa_LI"
       }
     ]
   },
@@ -1172,6 +1212,10 @@
       {
         "type": "Dance Practice",
         "url": "https://www.youtube.com/watch?v=iDsHPgqQHDg"
+      },
+      {
+        "type": "Dance Edit",
+        "url": "https://www.youtube.com/watch?v=xVnFPu0xFks"
       }
     ]
   },
@@ -1452,6 +1496,10 @@
       {
         "type": "Performance",
         "url": "https://www.youtube.com/watch?v=XXBXNP8aLHU"
+      },
+      {
+        "type": "YouTube ver.",
+        "url": "https://www.youtube.com/watch?v=z07MqxrJRG4"
       }
     ]
   },
@@ -1490,6 +1538,10 @@
       {
         "type": "Performance",
         "url": "https://www.youtube.com/watch?v=1-gX-Zy1eeo"
+      },
+      {
+        "type": "YouTube ver.",
+        "url": "https://www.youtube.com/watch?v=RJT-ceslrTQ"
       }
     ]
   },
@@ -1552,6 +1604,10 @@
       {
         "type": "MV",
         "url": "https://www.youtube.com/watch?v=739zqZ0wWGw"
+      },
+      {
+        "type": "YouTube ver.",
+        "url": "https://www.youtube.com/watch?v=IqIdLVPh__M"
       }
     ]
   },
@@ -1637,7 +1693,13 @@
   {
     "artist": "east²",
     "title": "サクラ道！",
-    "link": "https://music.youtube.com/watch?v=DzdpLvtXDLo&si=f9tUSl5L66mu73Q0"
+    "link": "https://music.youtube.com/watch?v=DzdpLvtXDLo&si=f9tUSl5L66mu73Q0",
+    "videos": [
+      {
+        "type": "Other",
+        "url": "https://www.youtube.com/watch?v=5IbpPNsBLac"
+      }
+    ]
   },
   {
     "artist": "south²",
@@ -1758,6 +1820,10 @@
       {
         "type": "MV",
         "url": "https://www.youtube.com/watch?v=eXi4hESN9F0"
+      },
+      {
+        "type": "YouTube ver.",
+        "url": "https://www.youtube.com/watch?v=WBuzXnW074Q"
       }
     ]
   },
@@ -1774,6 +1840,10 @@
       {
         "type": "MV",
         "url": "https://www.youtube.com/watch?v=seozWtBahtc"
+      },
+      {
+        "type": "YouTube ver.",
+        "url": "https://www.youtube.com/watch?v=ryjqp9ctU9k"
       }
     ]
   },
@@ -1794,6 +1864,10 @@
       {
         "type": "Lyric",
         "url": "https://www.youtube.com/watch?v=EFLUiuHBIKc"
+      },
+      {
+        "type": "YouTube ver.",
+        "url": "https://www.youtube.com/watch?v=OWl1zYAbN-0"
       }
     ]
   },
@@ -1841,6 +1915,10 @@
       {
         "type": "MV",
         "url": "https://www.youtube.com/watch?v=cQCobYVOvcE"
+      },
+      {
+        "type": "YouTube ver.",
+        "url": "https://www.youtube.com/watch?v=HEzeQFR1OMI"
       }
     ]
   },
@@ -1861,6 +1939,10 @@
       {
         "type": "Performance",
         "url": "https://www.youtube.com/watch?v=fH7IAhOmFlY"
+      },
+      {
+        "type": "YouTube ver.",
+        "url": "https://www.youtube.com/watch?v=iPPHxPTQZlg"
       }
     ]
   },
@@ -1897,6 +1979,10 @@
       {
         "type": "Performance",
         "url": "https://www.youtube.com/watch?v=rPCrlogPQvw"
+      },
+      {
+        "type": "YouTube ver.",
+        "url": "https://www.youtube.com/watch?v=mPQiUgnhvj8"
       }
     ]
   },
@@ -1930,6 +2016,10 @@
       {
         "type": "MV",
         "url": "https://www.youtube.com/watch?v=A4PfoCRlC4E"
+      },
+      {
+        "type": "YouTube ver.",
+        "url": "https://www.youtube.com/watch?v=20wlBnB5qe4"
       }
     ]
   },
@@ -1941,6 +2031,10 @@
       {
         "type": "MV",
         "url": "https://www.youtube.com/watch?v=5nrsaPP6hbg"
+      },
+      {
+        "type": "YouTube ver.",
+        "url": "https://www.youtube.com/watch?v=QzVCathJhUI"
       }
     ]
   },
@@ -1968,6 +2062,10 @@
       {
         "type": "MV",
         "url": "https://www.youtube.com/watch?v=e2vIoiXH_pY"
+      },
+      {
+        "type": "YouTube ver.",
+        "url": "https://www.youtube.com/watch?v=FR6027mljV4"
       }
     ]
   },
@@ -1979,6 +2077,10 @@
       {
         "type": "MV",
         "url": "https://www.youtube.com/watch?v=PyR0KvZwXdA"
+      },
+      {
+        "type": "YouTube ver.",
+        "url": "https://www.youtube.com/watch?v=4jmLRJaaVCM"
       }
     ]
   },
@@ -1999,6 +2101,10 @@
       {
         "type": "Performance",
         "url": "https://www.youtube.com/watch?v=43QFlogVEN8"
+      },
+      {
+        "type": "YouTube ver.",
+        "url": "https://www.youtube.com/watch?v=wH_wWpCRM4k"
       }
     ]
   },
@@ -2015,6 +2121,10 @@
       {
         "type": "MV",
         "url": "https://www.youtube.com/watch?v=L7KUMSY3n94"
+      },
+      {
+        "type": "YouTube ver.",
+        "url": "https://www.youtube.com/watch?v=fLyF_IVEdXQ"
       }
     ]
   },
