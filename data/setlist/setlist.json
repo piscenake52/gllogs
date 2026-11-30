@@ -3826,7 +3826,106 @@
       "YZH"
     ],
     "title": "miracle² SPECIAL LIVE\n愛知",
-    "venue": "Zepp Nagoya"
+    "venue": "Zepp Nagoya",
+    "songs": [
+      {
+        "order": 1,
+        "title": "Catch Me!",
+        "type": "song",
+        "original": "",
+        "notes": ""
+      },
+      {
+        "order": 2,
+        "title": "Happy",
+        "type": "song",
+        "original": "",
+        "notes": ""
+      },
+      {
+        "order": 3,
+        "title": "天マデトドケ☆",
+        "type": "song",
+        "original": "",
+        "notes": ""
+      },
+      {
+        "order": 4,
+        "title": "Catch Me!",
+        "type": "dt",
+        "original": "",
+        "notes": "ダンスメドレー"
+      },
+      {
+        "order": 5,
+        "title": "KIRA☆TUNE! - カノン -",
+        "type": "song",
+        "original": "",
+        "notes": ""
+      },
+      {
+        "order": 6,
+        "title": "パラレルWorld",
+        "type": "song",
+        "original": "",
+        "notes": "カリカリ"
+      },
+      {
+        "order": 7,
+        "title": "ハートのジュエル",
+        "type": "song",
+        "original": "",
+        "notes": ""
+      },
+      {
+        "order": 8,
+        "title": "週末ダンスフロア",
+        "type": "song",
+        "original": "",
+        "notes": ""
+      },
+      {
+        "order": 9,
+        "title": "まわれ☆まわれ",
+        "type": "song",
+        "original": "",
+        "notes": ""
+      },
+      {
+        "order": 10,
+        "title": "JUMP!",
+        "type": "song",
+        "original": "",
+        "notes": ""
+      },
+      {
+        "order": 11,
+        "title": "愛について",
+        "type": "song",
+        "original": "",
+        "notes": "magical²",
+        "member": [
+          "MMK",
+          "MSK",
+          "YOK",
+          "KUR"
+        ]
+      },
+      {
+        "order": 12,
+        "title": "Catch Me!",
+        "type": "song",
+        "original": "",
+        "notes": "miracle² & magical²",
+        "member": [
+          "YZH",
+          "MMK",
+          "MSK",
+          "YOK",
+          "KUR"
+        ]
+      }
+    ]
   },
   {
     "setlistid": "201710191830",
