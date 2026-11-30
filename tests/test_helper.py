@@ -383,6 +383,152 @@ class TestPasteJson(HelperCase):
         self.assertIn("2件目", " ".join(res["notes"]))
 
 
+class TestPasteSetlist(HelperCase):
+    """setlist タブの paste text(貼ったセットリストを読み取ってフォームに反映する)"""
+
+    SONGS = [{"artist": "Girls²", "title": x} for x in
+             ["架空の曲A", "チュワ!", "架空の曲B", "架空の曲C（Live）", "LET ME GO"]]
+    ROW = {"logid": "aaa111aaa111", "date": "20260626", "time": "1800", "contents": "LIVE",
+           "title": "Girls² 架空の公演", "venue": "logsの会場", "groups": ["G2"], "setlistid": "202606261800"}
+    TEXT = ("架空の公演\n2026年6月26日架空ホール\n\n1. 架空の曲A\n2. チュワ！\n3. 架空の曲B（架空の人が参加）\n"
+            "4. 架空の曲C（Live）\n5. 知らない曲（Dreamカバー）\n6. 架空の曲A（柚葉・來亜）\n"
+            "7. 架空の曲B（桜花エレキギター、百花DJ）\n8. （EN）LET ME GO\n")
+    LINES = ["1: 架空の曲A", "2: チュワ!", "3: 架空の曲B |  |  | 架空の人が参加", "4: 架空の曲C（Live）",
+             "5: 知らない曲 | cover | Dream", "6: 架空の曲A {YZH,KUR}",
+             "7: 架空の曲B |  |  | 桜花エレキギター、百花DJ", "8: LET ME GO | encore"]
+
+    def open_setlist(self, **kw):
+        kw.setdefault("songs", self.SONGS)
+        kw.setdefault("logs", (self.ROW,))
+        return self.open("#setlist", **kw)
+
+    def paste(self, pg, text):
+        if not pg.is_visible("#glih-spsrc"):
+            pg.click("#glih-sptog")
+        pg.fill("#glih-spsrc", text)
+        pg.wait_for_timeout(700)
+
+    def value(self, pg, key):
+        return pg.input_value("#glih-f-" + key)
+
+    def test_pick_a_logs_row_apply_and_send(self):
+        pg = self.open_setlist()
+        self.paste(pg, self.TEXT)
+        self.assertFalse(pg.is_visible("#glih-spgo"))  # 時刻が決まるまで反映できない
+        info = pg.inner_text("#glih-spinfo")
+        self.assertIn("adjusted to songs.json (1): チュワ！ → チュワ!", info)
+        self.assertIn("not in songs.json (1): 知らない曲", info)
+        pg.click("#glih-sptimes button")
+        pg.wait_for_timeout(500)
+        pg.click("#glih-spgo")
+        pg.wait_for_timeout(600)
+        self.assertEqual((pg.input_value("#glih-fdd"), pg.input_value("#glih-fdt")), ("2026/06/26", "18:00"))
+        self.assertEqual(self.value(pg, "title"), "Girls² 架空の公演")  # logs の title
+        self.assertEqual(self.value(pg, "venue"), "架空ホール")
+        self.assertEqual(self.value(pg, "artist"), "")  # artist は手動
+        self.assertEqual(self.value(pg, "songs").split("\n"), self.LINES)
+        self.assertIsNone(pg.get_attribute("#glih-go-find", "href"))
+        for v in ("G2", "YZH"):  # G2 でメンバーの行を開き、メンバーを選ぶと artist が入る
+            pg.click("#glih .field:has(#glih-f-artist) .chip[data-v=%s]" % v)
+        pg.wait_for_timeout(300)
+        self.assertEqual(self.value(pg, "artist"), "Girls²")
+        q = parse_qs(urlsplit(pg.get_attribute("#glih-go-find", "href")).query)
+        self.assertEqual(q["setlistid"], ["202606261800"])
+        self.assertEqual(q["songs"][0].split("\n"), self.LINES)
+        self.assertEqual(self.errors, [])
+
+    def test_time_box_when_there_is_no_logs_row(self):
+        pg = self.open_setlist(logs=())
+        self.paste(pg, self.TEXT)
+        self.assertIn("type it in the time box", pg.inner_text("#glih-spinfo"))
+        pg.fill("#glih-fdd", "20260626")
+        pg.fill("#glih-fdt", "1700")
+        pg.locator("#glih-fdt").dispatch_event("change")
+        pg.wait_for_timeout(600)
+        pg.click("#glih-spgo")
+        pg.wait_for_timeout(600)
+        self.assertEqual(self.value(pg, "title"), "架空の公演")
+        self.assertEqual(self.value(pg, "songs").split("\n"), self.LINES)
+        self.assertEqual(self.errors, [])
+
+    def test_registered_setlist_asks_before_overwriting(self):
+        old = {"setlistid": "202606261800", "artist": "Girls²", "title": "登録済み", "venue": "前の会場",
+               "songs": [{"order": 1, "title": "架空の曲A", "type": "song", "original": "", "notes": ""}]}
+        pg = self.open_setlist(setlists=(old,))
+        self.paste(pg, "2026/6/26\n1. 架空の曲B\n")
+        pg.click("#glih-sptimes button")
+        pg.wait_for_timeout(500)
+        asked = []
+        pg.once("dialog", lambda d: (asked.append(d.message), d.dismiss()))
+        pg.click("#glih-spgo")
+        pg.wait_for_timeout(600)
+        self.assertEqual(len(asked), 1)
+        self.assertEqual(pg.locator("#glih-f-songs").count(), 0)  # やめたら何も開かない
+        pg.once("dialog", lambda d: d.accept())
+        pg.click("#glih-spgo")
+        pg.wait_for_timeout(600)
+        self.assertEqual(self.value(pg, "songs"), "1: 架空の曲B")
+        self.assertEqual(self.value(pg, "artist"), "Girls²")
+        self.assertEqual(self.value(pg, "venue"), "logsの会場")
+        self.assertEqual(self.errors, [])
+
+    def test_frame_only_on_the_setlist_tab_under_the_time(self):
+        pg = self.open_setlist()
+        self.assertTrue(pg.evaluate("""() => document.getElementById('glih-spwrap').getBoundingClientRect().top
+            >= document.getElementById('glih-fdt').getBoundingClientRect().bottom"""))
+        pg.click("#glih [data-tab=logs]")
+        self.assertFalse(pg.is_visible("#glih-sptog"))
+        self.assertTrue(pg.is_visible("#glih-pjtog"))
+        pg.click("#glih [data-tab=setlist]")
+        self.assertTrue(pg.is_visible("#glih-sptog"))
+        self.assertFalse(pg.is_visible("#glih-pjtog"))
+        self.paste(pg, self.TEXT)
+        pg.click("#glih-spclr")
+        self.assertEqual(pg.input_value("#glih-spsrc"), "")
+        self.assertEqual(pg.inner_text("#glih-spinfo").strip(), "")
+        self.assertEqual(self.errors, [])
+
+
+class TestPasteSong(HelperCase):
+    """songs タブの paste text"""
+
+    TEXT = ("Laki\n架空の新曲\nhttps://music.youtube.com/watch?v=aaaaaaaaaaa&si=x\n"
+            "https://www.uta-net.com/song/1/\n")
+
+    def open_songs(self, text):
+        pg = self.open("#songs")
+        pg.click("#glih-sgtog")
+        pg.fill("#glih-sgsrc", text)
+        pg.wait_for_timeout(600)
+        return pg
+
+    def values(self, pg):
+        return [pg.input_value("#glih-" + k) for k in ("sa", "st", "sl", "sy")]
+
+    def test_apply_and_send_button(self):
+        pg = self.open_songs(self.TEXT)
+        pg.click("#glih-sggo")
+        pg.wait_for_timeout(500)
+        self.assertEqual(self.values(pg), self.TEXT.strip().split("\n"))
+        q = parse_qs(urlsplit(pg.get_attribute("#glih-go-songs", "href")).query)
+        self.assertEqual((q["artist_free"], q["item_title"]), (["Laki"], ["架空の新曲"]))
+        self.assertIn("lyrics", q)
+        self.assertEqual(self.errors, [])
+
+    def test_title_only_keeps_the_artist_and_asks_for_another_song(self):
+        pg = self.open_songs("別の曲\n")
+        pg.fill("#glih-sa", "Girls²")
+        pg.fill("#glih-st", "テスト曲")
+        pg.once("dialog", lambda d: d.dismiss())
+        pg.click("#glih-sggo")
+        self.assertEqual(self.values(pg)[:2], ["Girls²", "テスト曲"])
+        pg.once("dialog", lambda d: d.accept())
+        pg.click("#glih-sggo")
+        pg.wait_for_timeout(500)
+        self.assertEqual(self.values(pg)[:2], ["Girls²", "別の曲"])
+        self.assertEqual(self.errors, [])
+
+
 class TestPasteAlbum(HelperCase):
     """albums タブの paste text(貼った文章を読み取ってフォームに反映する)"""
 

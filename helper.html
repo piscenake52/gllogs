@@ -179,6 +179,7 @@ html:has(#glih), body:has(#glih), :has(> #glih), :has(#glih):not(#glih) { backgr
 #glih .fdiff .rmk { color:var(--sub); opacity:.8; }
 #glih .fstat { font-size:12px; color:var(--sub); margin:0 0 10px; min-height:1.4em; }
 #glih .pjwrap { margin:0 0 10px; background:var(--btn); border:1px solid var(--line); border-radius:10px; } #glih .pjwrap[hidden] { display:none; } #glih .pjwrap button.go.pjgo { background:none; color:var(--text); margin:0; } /* paste: the button and its input area are one frame that grows downwards */ #glih .pjbox[hidden] { display:none; } #glih .pjbox { overflow:hidden; } #glih .pjin { display:flow-root; padding:0 8px 8px; } #glih .pjin .jsonbox { margin-top:0; padding-right:44px; } #glih .pjin .fx.ta { right:18px; } /* the clear mark stays left of the scroll bar */ #glih .pji { padding:6px 0; border-top:1px solid var(--line); font-size:12px; line-height:1.5; word-break:break-all; } #glih .pji:first-child { border-top:0; } #glih .pji .m { color:var(--sub); font-size:11px; } #glih .pji .e { color:#d33; font-size:11px; }
+#glih .sptimes { display:flex; flex-direction:column; gap:4px; margin:4px 0; } #glih .sptimes button { text-align:left; white-space:normal; line-height:1.4; height:auto; word-break:break-all; } #glih .sptimes button.on { border-color:var(--text); font-weight:600; }
 #glih .jsonbox { width:100%; box-sizing:border-box; min-height:9em; margin:6px 0 4px; padding:8px; font:12px/1.4 ui-monospace,Menlo,Consolas,monospace; color:var(--text); background:var(--bg); border:1px solid var(--line); border-radius:8px; resize:vertical; box-shadow:none; }
 #glih .fw { flex:1; min-width:0; position:relative; display:block; }
 #glih .fw > .fin, #glih .fw > .fta { width:100%; padding-right:30px; }
@@ -385,6 +386,14 @@ html:has(#glih), body:has(#glih), :has(> #glih), :has(#glih):not(#glih) { backgr
 
 <section id="glih-p-songs" hidden>
   <button type="button" class="go" id="glih-songnew">new</button>
+  <div class="pjwrap" id="glih-sgwrap">
+    <button type="button" class="go pjgo" id="glih-sgtog" aria-expanded="false" aria-controls="glih-sgbox">paste text &#9662;</button>
+    <div class="pjbox" id="glih-sgbox" hidden><div class="pjin">
+      <textarea id="glih-sgsrc" class="jsonbox" spellcheck="false" autocomplete="off" autocapitalize="off" autocorrect="off" aria-label="song text" placeholder="artist / title / YouTube url / uta-net url"></textarea>
+      <div class="cknote" id="glih-sginfo" role="status" aria-live="polite" style="white-space:pre-wrap"></div>
+      <div class="sendrow" id="glih-sgsrow" hidden><button type="button" class="go" id="glih-sggo">apply to form</button></div>
+    </div></div>
+  </div>
   <div class="field"><label for="glih-sa">artist</label><input type="text" id="glih-sa" class="fin" autocomplete="off" autocapitalize="off" spellcheck="false"></div>
   <div class="field"><label for="glih-svo">vocal</label><input type="text" id="glih-svo" class="fin" autocomplete="off" autocapitalize="off" spellcheck="false"></div>
   <div class="field"><label for="glih-st">title</label><input type="text" id="glih-st" class="fin" autocomplete="off" autocapitalize="off" spellcheck="false"></div>
@@ -421,6 +430,15 @@ html:has(#glih), body:has(#glih), :has(> #glih), :has(#glih):not(#glih) { backgr
   <div class="small" id="glih-fload" role="status" aria-live="polite" hidden style="border:0;background:none;padding:2px 0 6px;cursor:default;white-space:normal;color:var(--sub)"></div>
   <div class="field" id="glih-frd"><label for="glih-fdd">date</label><input type="text" id="glih-fdd" class="fin" autocomplete="off"><button type="button" class="small" id="glih-fdprev" title="prev day">&lt;</button><button type="button" class="small" id="glih-fdtoday">today</button><button type="button" class="small" id="glih-fdnext" title="next day">&gt;</button></div>
   <div class="field" id="glih-frt"><label for="glih-fdt">time</label><input type="text" id="glih-fdt" class="fin" autocomplete="off"><label class="chk" id="glih-fanyl" style="margin:0"><input type="checkbox" id="glih-fany">anytime</label></div>
+  <div class="pjwrap" id="glih-spwrap" hidden>
+    <button type="button" class="go pjgo" id="glih-sptog" aria-expanded="false" aria-controls="glih-spbox">paste text &#9662;</button>
+    <div class="pjbox" id="glih-spbox" hidden><div class="pjin">
+      <textarea id="glih-spsrc" class="jsonbox" spellcheck="false" autocomplete="off" autocapitalize="off" autocorrect="off" aria-label="setlist text" placeholder="title / date venue / numbered songs"></textarea>
+      <div id="glih-sptimes" hidden></div>
+      <div class="cknote" id="glih-spinfo" role="status" aria-live="polite" style="white-space:pre-wrap"></div>
+      <div class="sendrow" id="glih-spsrow" hidden><button type="button" class="go" id="glih-spgo">apply to form</button></div>
+    </div></div>
+  </div>
   <div class="pjwrap" id="glih-pjwrap">
     <button type="button" class="go pjgo" id="glih-pjtog" aria-expanded="false" aria-controls="glih-pjbox">paste json &#9662;</button>
     <div class="pjbox" id="glih-pjbox" hidden><div class="pjin">
@@ -990,7 +1008,7 @@ html:has(#glih), body:has(#glih), :has(> #glih), :has(#glih):not(#glih) { backgr
     box._pjt = setTimeout(function () { pjStill(box); box.hidden = !open; }, 200);
     return open;
   }
-  function pjShow() { var on = $('fkind').value === 'logs' && !found; /* hidden once a record to add / update is decided */ pjStill($('pjbox')); $('pjwrap').hidden = !on; $('pjbox').hidden = !on || $('pjtog').getAttribute('aria-expanded') !== 'true'; }
+  function pjShow() { spShow(); var on = $('fkind').value === 'logs' && !found; /* hidden once a record to add / update is decided */ pjStill($('pjbox')); $('pjwrap').hidden = !on; $('pjbox').hidden = !on || $('pjtog').getAttribute('aria-expanded') !== 'true'; }
   function pjLoad() {
     pjS.state = 'loading';
     return fetchIndex('logs').then(function (d) { var m = Object.create(null); d.forEach(function (e) { if (e && e.logid) m[e.logid] = e; }); pjS.byId = m; pjS.state = 'ok'; }, function () { pjS.byId = null; pjS.state = 'ng'; }).then(pjRender);
@@ -3155,6 +3173,7 @@ html:has(#glih), body:has(#glih), :has(> #glih), :has(#glih):not(#glih) { backgr
     var idIn = alInput(''); idIn.id = 'glih-sid'; idIn.setAttribute('autocapitalize', 'off');
     var idFld = alFld('id', idIn); $('songnew').parentNode.insertBefore(idFld, $('songnew').nextSibling); addClear(idIn);
     var idCand = document.createElement('div'); idCand.className = 'fcand'; idCand.hidden = true; idFld.parentNode.insertBefore(idCand, idFld.nextSibling);
+    sgInit(idCand);
     function hideSidC() { idCand.hidden = true; idCand.innerHTML = ''; }
     function loadSong(r) { hideSidC(); idIn.value = ''; idIn.dispatchEvent(new Event('input', { bubbles: true })); idIn.blur(); songApi.open(String(r.artist || '').trim(), String(r.title || '').trim()); }
     function sidRows(q) {
@@ -3341,6 +3360,188 @@ html:has(#glih), body:has(#glih), :has(> #glih), :has(#glih):not(#glih) { backgr
     } };
     upd();
     fetchData('songs').then(function () { upd(); }).catch(function () {});
+  }
+  // ---- setlist / songs tabs: paste text (read pasted text into the form; nothing is sent until the send button) ----
+  function spShow() { var w = $('spwrap'), on = $('fkind').value === 'setlist'; if (w.hidden === !on) return; pjStill($('spbox')); w.hidden = !on; $('spbox').hidden = !on || $('sptog').getAttribute('aria-expanded') !== 'true'; }
+  function widthKey(t) { return fwAscii(String(t || '')).trim(); } // only the full-width / half-width difference of the symbols and letters is ignored
+  function registeredTitle(t, hint) { // the title as written in songs.json ('' = not registered); only a width difference is adjusted
+    var si = songIdx(); if (!si) return '';
+    if (si.ex[t]) return t;
+    var k = widthKey(t), hit = si.list.filter(function (o) { return widthKey(o.t) === k; });
+    var mine = hit.filter(function (o) { return !artistNote(si, o.t, hint); });
+    return hit.length ? (mine[0] || hit[0]).t : '';
+  }
+  var SP_NAMES = { YZH: '小田柚葉', MMK: '隅谷百花', MSK: '鶴屋美咲', YOK: '小川桜花', KUR: '増田來亜', MNM: '菱田未渚美', KIR: '山口綺羅', TOA: '原田都愛', RAN: '石井蘭', RIN: '山口莉愛', TBK: '永山椿', HIR: '深澤日彩', YUW: '比嘉優和', KAN: '佐藤栞奈', RRK: '上村梨々香', AKR: '森朱里', KIK: '佐藤妃希', YUR: '杉浦優來' };
+  var SP_GIVEN = { YZH: '柚葉', MMK: '百花', MSK: '美咲', YOK: '桜花', KUR: '來亜', MNM: '未渚美', KIR: '綺羅', TOA: '都愛', RAN: '蘭', RIN: '莉愛', TBK: '椿', HIR: '日彩', YUW: '優和', KAN: '栞奈', RRK: '梨々香', AKR: '朱里', KIK: '妃希', YUR: '優來' };
+  function spMembers(text) { // member codes when the text is nothing but member names, else null
+    var parts = text.split(/[・･、,，＆&\/／\s　]+/).filter(Boolean), out = [];
+    for (var i = 0; i < parts.length; i++) {
+      var c = Object.keys(SP_NAMES).filter(function (k) { return parts[i] === SP_NAMES[k] || parts[i] === SP_GIVEN[k]; })[0]; if (!c) return null;
+      if (out.indexOf(c) < 0) out.push(c);
+    }
+    return out.length ? out : null;
+  }
+  function spSong(raw, hint) { // one numbered line (without its number) -> { title, type, original, notes, member, from }
+    var t = raw.trim(), types = [], original = '', notes = [], member = [], m, reg;
+    if ((m = t.match(/^[（(]\s*(?:EN|ＥＮ)\s*\d*\s*[）)]\s*/i))) { types.push('encore'); t = t.slice(m[0].length).trim(); }
+    var typed = t;
+    while (!(reg = registeredTitle(t, hint)) && /[）)]$/.test(t)) { // a trailing (...) that is not part of a registered title
+      var depth = 0, i = t.length - 1;
+      for (; i >= 0; i--) { var ch = t.charAt(i); if (ch === '）' || ch === ')') depth++; else if (ch === '（' || ch === '(') { depth--; if (!depth) break; } }
+      if (i <= 0) break;
+      var inner = t.slice(i + 1, -1).trim(); t = t.slice(0, i).trim(); typed = t;
+      var mem, c = inner.match(/^(.*?)\s*カバー$/);
+      if (c) { if (types.indexOf('cover') < 0) types.push('cover'); original = c[1]; }
+      else if ((mem = spMembers(inner))) member = mem.concat(member);
+      else if (inner) notes.unshift(inner);
+    }
+    return { title: reg || t, type: types.join(','), original: original, notes: notes.join(' / '), member: member, noOrd: false, from: reg && reg !== typed ? typed : '', unknown: !reg && !!songIdx() };
+  }
+  function spParse(text, hint) { // -> { title, date, venue, songs, skip, nums }
+    var out = { title: '', date: '', venue: '', songs: [], skip: [], jump: false };
+    String(text || '').split(/\r?\n/).forEach(function (raw) {
+      var line = raw.replace(CIRC_RE, function (c) { return (c.charCodeAt(0) - 0x245f) + '. '; }).trim(); if (!line) return;
+      var h = fwAscii(line), m;
+      if ((m = h.match(/^(\d{1,3})\s*(?:[.):、](?!\d)|\.(?=\d{1,2}['’]))\s*(?=\S)/))) { if (+m[1] !== out.songs.length + 1) out.jump = true; out.songs.push(spSong(line.slice(m[0].length), hint)); return; }
+      if (out.songs.length) { out.skip.push(line); return; }
+      if (!out.date && (m = h.match(/^(?:(?:日程|日時|開催日)\s*:?\s*)?(\d{4})\s*[.\/\-年]\s*(\d{1,2})\s*[.\/\-月]\s*(\d{1,2})\s*日?\s*(?:\([^)]{1,4}\))?/))) {
+        var d = m[1] + ('0' + m[2]).slice(-2) + ('0' + m[3]).slice(-2);
+        if (okDate(d)) { out.date = d; var rest = line.slice(m[0].length).replace(/^\s*(?:(?:開場|開演)?\s*\d{1,2}[:：]\d{2}\s*(?:開場|開演)?\s*[\/／]?\s*)+/, '').replace(/^[\s　@＠:：\/／]+/, '').trim(); out.venue = rest; return; }
+      }
+      if (!out.title) { out.title = line; return; }
+      out.skip.push(line);
+    });
+    return out;
+  }
+  var spPick = '', spTm = 0, spSeq = 0;
+  function spRows(date, d) { // the logs rows of that day that can have a setlist: one per setlist id
+    var by = Object.create(null);
+    (d || []).forEach(function (r) {
+      if (!r || r.ref || String(r.date) !== date || r.contents === 'ANNIVERSARY' || (SID_CONTENTS.indexOf(String(r.contents || '').toUpperCase()) < 0 && !r.setlistid)) return;
+      var sid = String(r.setlistid || ''); if (!/^\d{12}$/.test(sid)) sid = /^\d{4}$/.test(String(r.time || '')) ? date + r.time : '';
+      if (sid.slice(0, 8) !== date) return;
+      if (!by[sid] || (!by[sid].venue && r.venue)) by[sid] = r;
+    });
+    return Object.keys(by).sort().map(function (k) { return { id: k, row: by[k] }; });
+  }
+  function spTarget(date) { // the setlist id to fill: the chosen logs row, else the loaded setlist of that day, else the date / time boxes
+    if (spPick && (!date || spPick.slice(0, 8) === date)) return spPick;
+    if (found && found.kind === 'setlist' && /^\d{12}$/.test(found.id) && (!date || found.id.slice(0, 8) === date)) return found.id;
+    var dv = digits($('fdd').value), tv = digits($('fdt').value), d = date || (okDate(dv) ? dv : '');
+    return d && okTime(tv) && (dv === '' || dv === d) ? d + tv : '';
+  }
+  function spRender() {
+    var info = $('spinfo'), box = $('sptimes'), text = $('spsrc').value, seq = ++spSeq;
+    if (!text.trim()) { info.textContent = ''; box.hidden = true; box.textContent = ''; $('spsrow').hidden = true; spPick = ''; return; }
+    Promise.all([fetchData('songs').catch(function () { return null; }), fetchIndex('logs').catch(function () { return null; })]).then(function (a) {
+      if (seq !== spSeq) return;
+      var p = spParse(text, ($('f-artist') || {}).value), l = [], rows = p.date ? spRows(p.date, a[1]) : [];
+      if (!rows.some(function (r) { return r.id === spPick; })) spPick = '';
+      box.textContent = ''; box.className = 'sptimes'; box.hidden = !rows.length;
+      rows.forEach(function (r) {
+        var b = wbtn(fmtDigits(r.id.slice(8), 'time') + '  ' + (r.row.contents || '') + '  ' + (r.row.title || ''), function () { spPick = spPick === r.id ? '' : r.id; spRender(); });
+        b.setAttribute('data-sid', r.id); b.setAttribute('aria-pressed', spPick === r.id ? 'true' : 'false'); if (spPick === r.id) b.className += ' on'; box.appendChild(b);
+      });
+      var id = spTarget(p.date), pick = rows.filter(function (r) { return r.id === spPick; })[0];
+      l.push('title: ' + ((pick && pick.row.title) || p.title || '(not read)') + (pick && pick.row.title ? ' (from logs)' : ''));
+      l.push('date: ' + (p.date ? fmtD(p.date, '') : '(not read)'));
+      l.push('venue: ' + (p.venue || (pick && pick.row.venue) || '(not read)'));
+      l.push('time: ' + (id ? fmtDigits(id.slice(8), 'time') : rows.length ? '(pick a logs row above)' : '(type it in the time box)'));
+      l.push('songs: ' + (p.songs.length || '(not read)'));
+      p.songs.forEach(function (r, i) { l.push('  ' + (i + 1) + '. ' + r.title + [r.type, r.original, r.member.join(','), r.notes].filter(Boolean).map(function (x) { return ' | ' + x; }).join('')); });
+      if (p.jump) l.push('the numbers are not in order: the songs are numbered from 1 in the order of the lines');
+      var adj = p.songs.filter(function (r) { return r.from; }); if (adj.length) l.push('adjusted to songs.json (' + adj.length + '): ' + adj.map(function (r) { return r.from + ' → ' + r.title; }).join(' / '));
+      var miss = p.songs.filter(function (r) { return r.unknown; }); if (miss.length) l.push('not in songs.json (' + miss.length + '): ' + miss.map(function (r) { return r.title; }).join(' / '));
+      if (!a[0]) l.push('could not load songs: titles are not checked');
+      if (!a[1]) l.push('could not load logs: no time candidates');
+      if (p.skip.length) l.push('ignored lines (' + p.skip.length + '): ' + p.skip.join(' / '));
+      info.textContent = l.join('\n'); $('spsrow').hidden = !(id && (p.title || p.venue || p.songs.length || pick));
+    });
+  }
+  function spApply() {
+    var text = $('spsrc').value;
+    Promise.all([fetchData('songs').catch(function () { return null; }), fetchIndex('logs').catch(function () { return null; }), fetchData('setlist')]).then(function (a) {
+      if ($('spsrc').value !== text || $('fkind').value !== 'setlist') return;
+      var p = spParse(text, ($('f-artist') || {}).value), id = spTarget(p.date); if (!id) return;
+      var pick = p.date ? spRows(p.date, a[1]).filter(function (r) { return r.id === spPick; })[0] : null;
+      var reg = (a[2] || []).filter(function (r) { return r && String(r.setlistid) === id; })[0];
+      var same = found && found.kind === 'setlist' && found.id === id;
+      var lines = p.songs.map(function (r, i) { var c = { title: r.title, type: r.type, original: r.original.replace(/[|｜]/g, '/'), notes: r.notes, member: r.member, noOrd: false }; return slLine(c, i); }).join('\n');
+      var had = same ? $('f-songs').value.trim() : reg && reg.songs && reg.songs.length ? 'x' : '';
+      if (lines && had && had !== lines && !window.confirm(id + (reg ? ' is registered' : ' already has input') + ' with a song list.\nOverwrite it with the pasted ' + p.songs.length + ' songs?')) return;
+      if (!same) {
+        var keep = found && found.kind === 'setlist' && found.isNew ? { artist: $('f-artist').value, member: $('f-member').value } : null;
+        $('fid').value = ''; hideCands(); clearFound();
+        if (reg) { $('fid').value = id; fstat('Found: ' + id); renderFound('setlist', id, reg); }
+        else {
+          seedId = id; // the form is filled from the pasted text, not from the logs row
+          $('fdd').value = fmtDigits(id.slice(0, 8), 'date'); $('fdt').value = fmtDigits(id.slice(8), 'time'); $('fany').checked = false; $('fdl').hidden = true; wdTop(); fstat('new: ' + id);
+          renderFound('setlist', id, {}, true); seedId = id;
+          if (keep) { setVal('artist', keep.artist); setVal('member', keep.member); }
+        }
+      }
+      var title = (pick && pick.row.title) || p.title, venue = p.venue || (pick && pick.row.venue) || '';
+      if (title) setVal('title', title);
+      if (venue) setVal('venue', venue);
+      if (lines) { setVal('songs', lines); var el = $('f-songs'); if (el._slReload) el._slReload(); }
+      updateFind(); $('spinfo').textContent = 'applied. Check the artist, then send.'; $('spsrow').hidden = true; $('sptimes').hidden = true; spSeq++;
+    }).catch(function (e) { $('spinfo').textContent = 'Load error: ' + e.message + ' (press again to retry)'; });
+  }
+  function spInit() {
+    var box = $('spsrc');
+    $('sptog').onclick = function () { if (pjToggle($('sptog'), $('spbox'), 'paste text')) spRender(); };
+    box.addEventListener('input', function () { clearTimeout(spTm); spSeq++; $('spsrow').hidden = true; spTm = setTimeout(spRender, 250); });
+    pjClearMark(box, 'spclr', function () { clearTimeout(spTm); box.value = ''; spRender(); });
+    ['fdd', 'fdt'].forEach(function (id) { $(id).addEventListener('change', function () { if (box.value.trim() && !$('spbox').hidden) spRender(); }); });
+    $('spgo').onclick = spApply;
+  }
+  // songs: artist / title / YouTube url / uta-net url (one song). One line that is not a url = the title.
+  function sgParse(text) {
+    var out = { artist: '', title: '', link: '', lyrics: '', skip: [] }, names = [];
+    String(text || '').split(/\r?\n/).forEach(function (raw) {
+      var l = raw.trim(); if (!l) return;
+      if (/^https?:\/\//i.test(l)) {
+        if (!out.link && /^https?:\/\/(www\.|m\.|music\.)?(youtube\.com|youtu\.be)\//i.test(l)) out.link = l;
+        else if (!out.lyrics && l.indexOf('https://www.uta-net.com/') === 0) out.lyrics = l;
+        else out.skip.push(l);
+      } else names.push(l);
+    });
+    if (names.length === 1) out.title = names[0];
+    else if (names.length) { out.artist = names[0]; out.title = names[1]; out.skip = out.skip.concat(names.slice(2)); }
+    return out;
+  }
+  function sgInit(after) {
+    var box = $('sgsrc'), tm = 0, w = $('sgwrap');
+    after.parentNode.insertBefore(w, after.nextSibling); // under the id box and its candidates
+    function render() {
+      var info = $('sginfo'); if (!box.value.trim()) { info.textContent = ''; $('sgsrow').hidden = true; return; }
+      var p = sgParse(box.value), l = [], a = p.artist || $('sa').value.trim();
+      ['artist', 'title', 'link', 'lyrics'].forEach(function (k) { l.push(k + ': ' + (p[k] || '(not read)')); });
+      if (p.title) {
+        var list = cache.songs || [], key = function (r, x, y) { return widthKey(r.artist) === widthKey(x) && widthKey(r.title) === widthKey(y); };
+        var hit = a && list.filter(function (r) { return r && String(r.artist || '').trim() === a && String(r.title || '').trim() === p.title; })[0];
+        var near = !hit && a && list.filter(function (r) { return r && key(r, a, p.title); })[0];
+        if (hit) { var df = ['link', 'lyrics'].filter(function (k) { return p[k] && p[k] !== String(hit[k] || '').trim(); }); l.push('registered: ' + (df.length ? 'differs in ' + df.join(', ') : 'no change')); }
+        if (near) l.push('similar song registered (width differs): ' + near.artist + ' / ' + near.title);
+      }
+      if (!a && p.title) l.push('choose the artist after apply');
+      if (p.skip.length) l.push('ignored lines (' + p.skip.length + '): ' + p.skip.join(' / '));
+      info.textContent = l.join('\n'); $('sgsrow').hidden = !(p.title || p.link || p.lyrics);
+    }
+    $('sgtog').onclick = function () { if (pjToggle($('sgtog'), $('sgbox'), 'paste text')) render(); };
+    box.addEventListener('input', function () { clearTimeout(tm); $('sgsrow').hidden = true; tm = setTimeout(render, 250); });
+    pjClearMark(box, 'sgclr', function () { clearTimeout(tm); box.value = ''; render(); });
+    $('sggo').onclick = function () {
+      var p = sgParse(box.value), sa = $('sa'), st = $('st'), a = p.artist || sa.value.trim(), t = p.title || st.value.trim();
+      if (a !== sa.value.trim() || t !== st.value.trim()) {
+        if (st.value.trim() && !window.confirm('The form holds another song (' + st.value.trim() + ').\nOverwrite it with "' + t + '"?')) return;
+        songApi.open(a, t);
+      }
+      [['sl', p.link], ['sy', p.lyrics]].forEach(function (x) { if (!x[1]) return; var e = $(x[0]); e.value = x[1]; e.dispatchEvent(new Event('input', { bubbles: true })); });
+      [].forEach.call($('p-songs').querySelectorAll('.fsug'), function (e) { e.hidden = true; }); // the lists opened by the filled boxes are closed
+      $('sginfo').textContent = 'applied. Check the form, then send.'; $('sgsrow').hidden = true;
+    };
+    fetchData('songs').then(function () { if (box.value.trim()) render(); }).catch(function () {});
   }
   // ---- albums tab: release (album / ep / single) tracklist + editions -> one Issue (add_albums.yml). Key = title + type. ----
   var alReady = false, AL_TYPES = ['single', 'ep', 'album', 'mini album', 'digital', 'musiccard', 'dvd', 'blu-ray']; // two rows of 4
@@ -4322,6 +4523,7 @@ html:has(#glih), body:has(#glih), :has(> #glih), :has(#glih):not(#glih) { backgr
   $('setbtn').onclick = function () { setOpen($('p-set').hidden); };
   if (location.hash === '#setting') setOpen(true);
   pjInit();
+  spInit();
   tab(location.hash === '#setlist' ? 'setlist' : location.hash === '#songs' ? 'songs' : location.hash === '#check' ? 'check' : location.hash === '#bulk' ? 'bulk' : 'logs'); // the first view is the logs tab (#find is the same as #logs)
   if (location.hash === '#songs' && songApi) { // opened with ?artist=...&title=... (the 3-tap on the viewer's song bar): load that song in the songs tab
     var qa = '', qt = '';
