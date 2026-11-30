@@ -2374,6 +2374,47 @@
     ]
   },
   {
+    "logid": "6264563a6b65",
+    "date": "20261129",
+    "time": "",
+    "contents": "SNS",
+    "title": "SNS　Laki",
+    "groups": [
+      "L2",
+      "RIN",
+      "TBK",
+      "HIR",
+      "YUW",
+      "KAN",
+      "RRK",
+      "AKR",
+      "KIK"
+    ],
+    "sns": [
+      {
+        "type": "x",
+        "urls": [
+          {
+            "url": "https://x.com/Laki922official/status/2127012814833516883?a=UoJ5Pz2jM4UXcdiTtqc&s=19",
+            "member": [
+              "RIN",
+              "TBK",
+              "HIR",
+              "YUW",
+              "KAN",
+              "RRK",
+              "AKR",
+              "KIK"
+            ],
+            "tags": [
+              "ありがとうございました"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
     "logid": "17d52d26c834",
     "date": "20261128",
     "time": "2000",
