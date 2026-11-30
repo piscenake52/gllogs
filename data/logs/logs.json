@@ -1323,6 +1323,20 @@
     ]
   },
   {
+    "logid": "df85b3e52740",
+    "date": "20261206",
+    "time": "1159",
+    "contents": "CLOSE",
+    "title": "TVer「種から植えるTV」 配信終了",
+    "url": "https://tver.jp/episodes/eptanys1vx",
+    "groups": [
+      "G2",
+      "MSK",
+      "YOK",
+      "KIR"
+    ]
+  },
+  {
     "logid": "2357e7438679",
     "date": "20261206",
     "time": "",
@@ -2305,6 +2319,20 @@
       "たくさん無敵スマイル",
       "たくさんボケ",
       "サライの頃から"
+    ]
+  },
+  {
+    "logid": "d585674e2e2b",
+    "date": "20261129",
+    "time": "1200",
+    "contents": "TV",
+    "title": "TVer「種から植えるTV」 配信開始",
+    "url": "https://tver.jp/episodes/eptanys1vx",
+    "groups": [
+      "G2",
+      "MSK",
+      "YOK",
+      "KIR"
     ]
   },
   {

@@ -1,0 +1,30 @@
+{
+  "date": "20261129",
+  "time": "1200",
+  "contents": "TV",
+  "title": "TVer「種から植えるTV」",
+  "url": "https://tver.jp/episodes/eptanys1vx",
+  "groups": [
+    "G2",
+    "MSK",
+    "YOK",
+    "KIR"
+  ],
+  "_repeat": [
+    {
+      "date": "20261129",
+      "time": "1200",
+      "title": "TVer「種から植えるTV」 配信開始",
+      "contents": "TV",
+      "url": "https://tver.jp/episodes/eptanys1vx"
+    },
+    {
+      "date": "20261206",
+      "time": "1159",
+      "title": "TVer「種から植えるTV」 配信終了",
+      "contents": "CLOSE",
+      "url": "https://tver.jp/episodes/eptanys1vx"
+    }
+  ],
+  "_issue": "3984"
+}
