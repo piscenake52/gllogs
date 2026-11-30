@@ -2230,6 +2230,45 @@
     ]
   },
   {
+    "logid": "17166c03f002",
+    "date": "20261129",
+    "time": "",
+    "contents": "SNS",
+    "title": "SNS　Girls²",
+    "groups": [
+      "G2",
+      "YZH",
+      "MMK",
+      "MSK",
+      "YOK",
+      "KUR",
+      "MNM",
+      "KIR"
+    ],
+    "sns": [
+      {
+        "type": "x",
+        "urls": [
+          {
+            "url": "https://x.com/Girls2_official/status/2127002135103705495",
+            "member": [
+              "YZH",
+              "MMK",
+              "MSK",
+              "YOK",
+              "KUR",
+              "MNM",
+              "KIR"
+            ],
+            "tags": [
+              "THANK YOU"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
     "logid": "17d52d26c834",
     "date": "20261128",
     "time": "2000",
