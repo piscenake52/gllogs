@@ -178,7 +178,7 @@ html:has(#glih), body:has(#glih), :has(> #glih), :has(#glih):not(#glih) { backgr
 #glih .fdiff b { color:var(--text); font-weight:600; }
 #glih .fdiff .rmk { color:var(--sub); opacity:.8; }
 #glih .fstat { font-size:12px; color:var(--sub); margin:0 0 10px; min-height:1.4em; }
-#glih .pjwrap { margin:0 0 10px; background:var(--btn); border:1px solid var(--line); border-radius:10px; } #glih .pjwrap[hidden] { display:none; } #glih .pjwrap button.go.pjgo { background:none; color:var(--text); margin:0; } /* paste: the button and its input area are one frame that grows downwards */ #glih .pjbox[hidden] { display:none; } #glih .pjbox { overflow:hidden; } #glih .pjin { display:flow-root; padding:0 8px 8px; } #glih .pjin .jsonbox { margin-top:0; padding-right:44px; } #glih .pjin .fx.ta { right:18px; } /* the clear mark stays left of the scroll bar */ #glih .pji { padding:6px 0; border-top:1px solid var(--line); font-size:12px; line-height:1.5; word-break:break-all; } #glih .pji:first-child { border-top:0; } #glih .pji .m { color:var(--sub); font-size:11px; } #glih .pji .e { color:#d33; font-size:11px; }
+#glih .pjwrap { margin:20px 0; background:var(--btn); border:1px solid var(--line); border-radius:10px; } #glih .pjwrap[hidden] { display:none; } #glih .pjwrap:has(+ .pjwrap:not([hidden])) { margin-bottom:10px; } #glih .pjwrap:not([hidden]) + .pjwrap { margin-top:0; } /* wider gap to the normal input items, narrow between the paste frames */ #glih .pjwrap button.go.pjgo { background:none; color:var(--text); margin:0; } /* paste: the button and its input area are one frame that grows downwards */ #glih .pjbox[hidden] { display:none; } #glih .pjbox { overflow:hidden; } #glih .pjin { display:flow-root; padding:0 8px 8px; } #glih .pjin .jsonbox { margin-top:0; padding-right:44px; } #glih .pjin .fx.ta { right:18px; } /* the clear mark stays left of the scroll bar */ #glih .pji { padding:6px 0; border-top:1px solid var(--line); font-size:12px; line-height:1.5; word-break:break-all; } #glih .pji:first-child { border-top:0; } #glih .pji .m { color:var(--sub); font-size:11px; } #glih .pji .e { color:#d33; font-size:11px; }
 #glih .sptimes[hidden] { display:none; } #glih .sptimes { display:flex; flex-direction:column; gap:4px; margin:4px 0; } #glih .sptimes button { text-align:left; white-space:normal; line-height:1.4; height:auto; word-break:break-all; } #glih .sptimes button.on { border-color:var(--text); font-weight:600; }
 #glih .jsonbox { width:100%; box-sizing:border-box; min-height:9em; margin:6px 0 4px; padding:8px; font:12px/1.4 ui-monospace,Menlo,Consolas,monospace; color:var(--text); background:var(--bg); border:1px solid var(--line); border-radius:8px; resize:vertical; box-shadow:none; }
 #glih .fw { flex:1; min-width:0; position:relative; display:block; }
@@ -318,7 +318,7 @@ html:has(#glih), body:has(#glih), :has(> #glih), :has(#glih):not(#glih) { backgr
 #glih .snsh .fin.num { flex:0 0 4.2em; width:4.2em; }
 #glih .snsh .fin.mid { flex:1 1 7em; }
 #glih .fcand.fsug { margin:0; max-height:12em; }
-#glih .fsug:not([hidden]) + #glih-sgwrap { margin-top:10px; } /* a gap between the title list and the paste frame below it */
+#glih .fsug:not([hidden]) + #glih-sgwrap { margin-top:20px; } /* a gap between the title list and the paste frame below it */
 #glih .fsug button.sel { background:var(--btn); }
 #glih a.fx { display:block; text-decoration:none !important; }
 #glih a.fx svg { width:14px; height:14px; vertical-align:middle; margin-top:-2px; }
