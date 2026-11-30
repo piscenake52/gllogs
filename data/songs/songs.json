@@ -26,7 +26,13 @@
   {
     "artist": "Girls²",
     "title": "Make My Day",
-    "link": "https://music.youtube.com/watch?v=HhGOJEKXrUM&si=cSc32mbToHzqSFAq"
+    "link": "https://music.youtube.com/watch?v=HhGOJEKXrUM&si=cSc32mbToHzqSFAq",
+    "videos": [
+      {
+        "type": "Dance Practice",
+        "url": "https://www.youtube.com/watch?v=nb6Eq8sn1yQ"
+      }
+    ]
   },
   {
     "artist": "Girls²",
@@ -81,7 +87,17 @@
   {
     "artist": "mirage²",
     "title": "じゃん☆けん☆ぽん",
-    "link": "https://music.youtube.com/watch?v=9nrZpMJayRc&si=kU4u0V8l_0GJEGZH"
+    "link": "https://music.youtube.com/watch?v=9nrZpMJayRc&si=kU4u0V8l_0GJEGZH",
+    "videos": [
+      {
+        "type": "MV",
+        "url": "https://www.youtube.com/watch?v=5mN9EVLAB5E"
+      },
+      {
+        "type": "Performance",
+        "url": "https://www.youtube.com/watch?v=YoyQTJwrOjc"
+      }
+    ]
   },
   {
     "artist": "mirage²",
@@ -92,7 +108,13 @@
   {
     "artist": "mirage²",
     "title": "ドキ☆ドキ",
-    "link": "https://music.youtube.com/watch?v=evfcxSlJb9M&si=SfiiPjFOYl-Mkaze"
+    "link": "https://music.youtube.com/watch?v=evfcxSlJb9M&si=SfiiPjFOYl-Mkaze",
+    "videos": [
+      {
+        "type": "MV",
+        "url": "https://www.youtube.com/watch?v=7XBsp2MsEBE"
+      }
+    ]
   },
   {
     "artist": "mirage²",
@@ -102,7 +124,13 @@
   {
     "artist": "mirage²",
     "title": "キセキ",
-    "link": "https://music.youtube.com/watch?v=PjmxeUPztzI&si=P0vqmJzvm95JnFl0"
+    "link": "https://music.youtube.com/watch?v=PjmxeUPztzI&si=P0vqmJzvm95JnFl0",
+    "videos": [
+      {
+        "type": "MV",
+        "url": "https://www.youtube.com/watch?v=AV4hTIZNjGE"
+      }
+    ]
   },
   {
     "artist": "mirage²",
@@ -127,7 +155,13 @@
   {
     "artist": "おはガール from Girls²",
     "title": "走れ！月火水木金曜日！",
-    "link": "https://music.youtube.com/watch?v=YxTPG66pWU0&si=lDTRR6j_71V-VsI8"
+    "link": "https://music.youtube.com/watch?v=YxTPG66pWU0&si=lDTRR6j_71V-VsI8",
+    "videos": [
+      {
+        "type": "MV",
+        "url": "https://www.youtube.com/watch?v=S5wig04U5cE"
+      }
+    ]
   },
   {
     "artist": "おはガール from Girls²",
@@ -137,18 +171,36 @@
   {
     "artist": "おはガール from Girls²",
     "title": "おはようのスマイル",
-    "link": "https://music.youtube.com/watch?v=m0YQF_supRM&si=P_sFfN_eyEOyRfGl"
+    "link": "https://music.youtube.com/watch?v=m0YQF_supRM&si=P_sFfN_eyEOyRfGl",
+    "videos": [
+      {
+        "type": "MV",
+        "url": "https://www.youtube.com/watch?v=nABFtNKp54U"
+      }
+    ]
   },
   {
     "artist": "ミサキクレア from Girls²",
     "title": "フレンドシップNo.1",
-    "link": "https://music.youtube.com/watch?v=oVSxdSpWlzE&si=ahDXDX_vXNbGBE6u"
+    "link": "https://music.youtube.com/watch?v=oVSxdSpWlzE&si=ahDXDX_vXNbGBE6u",
+    "videos": [
+      {
+        "type": "Performance",
+        "url": "https://www.youtube.com/watch?v=DKIZHmHsdNU"
+      }
+    ]
   },
   {
     "artist": "おはガール from Girls²",
     "title": "Girl meets Girl",
     "link": "https://music.youtube.com/watch?v=cLsF7mkd0ZI&si=kbXNq6j2PVHIp7Nl",
-    "lyrics": "https://www.uta-net.com/song/281738/"
+    "lyrics": "https://www.uta-net.com/song/281738/",
+    "videos": [
+      {
+        "type": "MV",
+        "url": "https://www.youtube.com/watch?v=uPN4YNIO7eU"
+      }
+    ]
   },
   {
     "artist": "おはガール from Girls²",
@@ -158,7 +210,13 @@
   {
     "artist": "おはガール from Girls²",
     "title": "SUPER☆OHA☆TIME! 2021",
-    "link": "https://music.youtube.com/watch?v=Ugjijb0RWQA&si=xOnGy5UxtNkFe1Gq"
+    "link": "https://music.youtube.com/watch?v=Ugjijb0RWQA&si=xOnGy5UxtNkFe1Gq",
+    "videos": [
+      {
+        "type": "Performance",
+        "url": "https://www.youtube.com/watch?v=zNFIso0hQ5U"
+      }
+    ]
   },
   {
     "artist": "おはガール from Lucky²",
@@ -169,6 +227,10 @@
       {
         "type": "Performance",
         "url": "https://youtu.be/E89WcM8yvJ8?si=IZrzR92mucW2uE1D"
+      },
+      {
+        "type": "Performance",
+        "url": "https://www.youtube.com/watch?v=fly4ir3odyc"
       }
     ]
   },
@@ -221,23 +283,51 @@
     "artist": "Laki",
     "title": "Dub♡Love!!",
     "link": "https://music.youtube.com/watch?v=iP-fpeuj3n8&si=qOrcHe48XXMfHfl6",
-    "lyrics": "https://www.uta-net.com/song/356781/"
+    "lyrics": "https://www.uta-net.com/song/356781/",
+    "videos": [
+      {
+        "type": "Dance Practice",
+        "url": "https://www.youtube.com/watch?v=UtW0SpKJinM"
+      }
+    ]
   },
   {
     "artist": "Laki",
     "title": "バグって急接近！？",
-    "link": "https://music.youtube.com/watch?v=ckN8iHZ8MHM&si=VirhqfBYQTKFO4Be"
+    "link": "https://music.youtube.com/watch?v=ckN8iHZ8MHM&si=VirhqfBYQTKFO4Be",
+    "videos": [
+      {
+        "type": "Dance Practice",
+        "url": "https://www.youtube.com/watch?v=Dvwceh5lQWk"
+      }
+    ]
   },
   {
     "artist": "Laki",
     "title": "CLOVER",
     "link": "https://music.youtube.com/watch?v=-5SxylanJMc&si=C7XkhNLqQ0Zqv3WD",
-    "lyrics": "https://www.uta-net.com/song/364026/"
+    "lyrics": "https://www.uta-net.com/song/364026/",
+    "videos": [
+      {
+        "type": "MV",
+        "url": "https://www.youtube.com/watch?v=dkka91Bhda8"
+      },
+      {
+        "type": "Dance Practice",
+        "url": "https://www.youtube.com/watch?v=peWpvz6a1pQ"
+      }
+    ]
   },
   {
     "artist": "Laki",
     "title": "Song for you",
-    "link": "https://music.youtube.com/watch?v=mtL6NeiMUr0&si=IKICjLIMYG6oTlkQ"
+    "link": "https://music.youtube.com/watch?v=mtL6NeiMUr0&si=IKICjLIMYG6oTlkQ",
+    "videos": [
+      {
+        "type": "Dance Practice",
+        "url": "https://www.youtube.com/watch?v=vlmSJvRXD2U"
+      }
+    ]
   },
   {
     "artist": "Laki",
@@ -283,22 +373,58 @@
     "artist": "Laki",
     "title": "ずっとずっとずっと",
     "link": "https://music.youtube.com/watch?v=oMO3eUFNho0&si=QoVMhEYlJxNQv2Tp",
-    "lyrics": "https://www.uta-net.com/song/349049/"
+    "lyrics": "https://www.uta-net.com/song/349049/",
+    "videos": [
+      {
+        "type": "MV",
+        "url": "https://www.youtube.com/watch?v=prFbpy43WFM"
+      },
+      {
+        "type": "Dance Practice",
+        "url": "https://www.youtube.com/watch?v=9qP_dPwkqi0"
+      },
+      {
+        "type": "Dance Practice",
+        "url": "https://www.youtube.com/watch?v=npyVqdioJM8"
+      }
+    ]
   },
   {
     "artist": "Laki",
     "title": "Dreams, Stand Up!",
-    "link": "https://music.youtube.com/watch?v=sxTLWl6VIkc&si=fGIKwmiaYW6HQdeK"
+    "link": "https://music.youtube.com/watch?v=sxTLWl6VIkc&si=fGIKwmiaYW6HQdeK",
+    "videos": [
+      {
+        "type": "Dance Practice",
+        "url": "https://www.youtube.com/watch?v=531t9E_kcH4"
+      }
+    ]
   },
   {
     "artist": "Laki",
     "title": "まっさら",
-    "link": "https://music.youtube.com/watch?v=ABNQLV0-lCs&si=B5NKQsmoBBwG-wd9"
+    "link": "https://music.youtube.com/watch?v=ABNQLV0-lCs&si=B5NKQsmoBBwG-wd9",
+    "videos": [
+      {
+        "type": "Dance Practice",
+        "url": "https://www.youtube.com/watch?v=vnOkiZa-kT4"
+      }
+    ]
   },
   {
     "artist": "Laki",
     "title": "夢空に羽",
-    "link": "https://music.youtube.com/watch?v=Ruqo_BksvkA&si=bpMlb-e0UBzqW-Ft"
+    "link": "https://music.youtube.com/watch?v=Ruqo_BksvkA&si=bpMlb-e0UBzqW-Ft",
+    "videos": [
+      {
+        "type": "MV",
+        "url": "https://www.youtube.com/watch?v=UhlCXue_H8I"
+      },
+      {
+        "type": "Performance",
+        "url": "https://www.youtube.com/watch?v=CYtf-nTUVGQ"
+      }
+    ]
   },
   {
     "artist": "Laki",
@@ -323,12 +449,24 @@
   {
     "artist": "Laki",
     "title": "DISCO TIME",
-    "link": "https://music.youtube.com/watch?v=rzzlMQKR31M&si=1aJP8YiyXEEqcm0b"
+    "link": "https://music.youtube.com/watch?v=rzzlMQKR31M&si=1aJP8YiyXEEqcm0b",
+    "videos": [
+      {
+        "type": "MV",
+        "url": "https://www.youtube.com/watch?v=1EhvaOukD0U"
+      }
+    ]
   },
   {
     "artist": "Laki",
     "title": "Fun!Fun!Fun! ～夢∞～",
-    "link": "https://music.youtube.com/watch?v=GXYdlhBg4l4&si=lbJFZbDW239CoLIh"
+    "link": "https://music.youtube.com/watch?v=GXYdlhBg4l4&si=lbJFZbDW239CoLIh",
+    "videos": [
+      {
+        "type": "MV",
+        "url": "https://www.youtube.com/watch?v=A23p5V3Dpnw"
+      }
+    ]
   },
   {
     "artist": "Laki",
@@ -393,7 +531,13 @@
     "artist": "Laki",
     "title": "アイコトバ",
     "link": "https://music.youtube.com/watch?v=YHw_iRv24nA&si=IotNReegRIIouETt",
-    "lyrics": "https://www.uta-net.com/song/321594/"
+    "lyrics": "https://www.uta-net.com/song/321594/",
+    "videos": [
+      {
+        "type": "MV",
+        "url": "https://www.youtube.com/watch?v=HJnllI2n118"
+      }
+    ]
   },
   {
     "artist": "Laki",
@@ -552,7 +696,13 @@
   {
     "artist": "Laki",
     "title": "ラキラキLOVE!",
-    "link": "https://music.youtube.com/watch?v=Ho4KKo9QAmg&si=v29233Xcj1QaYY2k"
+    "link": "https://music.youtube.com/watch?v=Ho4KKo9QAmg&si=v29233Xcj1QaYY2k",
+    "videos": [
+      {
+        "type": "MV",
+        "url": "https://www.youtube.com/watch?v=0Kvls2y4GAg"
+      }
+    ]
   },
   {
     "artist": "Laki",
@@ -647,7 +797,17 @@
   {
     "artist": "Girls²",
     "title": "Melty Love",
-    "link": "https://music.youtube.com/watch?v=t6hRP2oh004&si=Bl3ZolrXk-L_fqy7"
+    "link": "https://music.youtube.com/watch?v=t6hRP2oh004&si=Bl3ZolrXk-L_fqy7",
+    "videos": [
+      {
+        "type": "MV",
+        "url": "https://www.youtube.com/watch?v=cmrkhz52CIw"
+      },
+      {
+        "type": "Dance Practice",
+        "url": "https://www.youtube.com/watch?v=i8nsT5p9_fA"
+      }
+    ]
   },
   {
     "artist": "Girls²",
@@ -697,32 +857,84 @@
     "artist": "Girls²",
     "title": "Countdown",
     "link": "https://music.youtube.com/watch?v=Zm_rMvWI738&si=lFcxLGu0zTNnb0Dx",
-    "lyrics": "https://www.uta-net.com/song/335853/"
+    "lyrics": "https://www.uta-net.com/song/335853/",
+    "videos": [
+      {
+        "type": "MV",
+        "url": "https://www.youtube.com/watch?v=7tRi55Sn_bY"
+      },
+      {
+        "type": "Dance Practice",
+        "url": "https://www.youtube.com/watch?v=Gmv7AYGP_n0"
+      }
+    ]
   },
   {
     "artist": "Girls²",
     "title": "CLICK",
-    "link": "https://music.youtube.com/watch?v=oqbM9lLhGHE&si=ugAQEJ0CCSuU7-4q"
+    "link": "https://music.youtube.com/watch?v=oqbM9lLhGHE&si=ugAQEJ0CCSuU7-4q",
+    "videos": [
+      {
+        "type": "Dance Practice",
+        "url": "https://www.youtube.com/watch?v=wizf2zgtTKE"
+      }
+    ]
   },
   {
     "artist": "Girls²",
     "title": "LET ME DANCE",
-    "link": "https://music.youtube.com/watch?v=qKKzdhagGNs&si=vMEt0ZZ6jPTe3N7h"
+    "link": "https://music.youtube.com/watch?v=qKKzdhagGNs&si=vMEt0ZZ6jPTe3N7h",
+    "videos": [
+      {
+        "type": "MV",
+        "url": "https://www.youtube.com/watch?v=cR44asHrlqw"
+      }
+    ]
   },
   {
     "artist": "Girls²",
     "title": "I wanna 宣言",
-    "link": "https://music.youtube.com/watch?v=nV2bhngru8g&si=INFDkBOCSVSLCGbs"
+    "link": "https://music.youtube.com/watch?v=nV2bhngru8g&si=INFDkBOCSVSLCGbs",
+    "videos": [
+      {
+        "type": "MV",
+        "url": "https://www.youtube.com/watch?v=PkwhRk-5FQE"
+      },
+      {
+        "type": "Dance Practice",
+        "url": "https://www.youtube.com/watch?v=5holKmhPZ48"
+      }
+    ]
   },
   {
     "artist": "Girls²",
     "title": "チュワパネ!",
-    "link": "https://music.youtube.com/watch?v=xElC-R9Uj_s&si=mCjBnvDrlZkvp8RW"
+    "link": "https://music.youtube.com/watch?v=xElC-R9Uj_s&si=mCjBnvDrlZkvp8RW",
+    "videos": [
+      {
+        "type": "MV",
+        "url": "https://www.youtube.com/watch?v=QEIxhhJsirk"
+      },
+      {
+        "type": "Lyric",
+        "url": "https://www.youtube.com/watch?v=3YPCVdK_ULw"
+      },
+      {
+        "type": "Performance",
+        "url": "https://www.youtube.com/watch?v=rGYzPkWnjhk"
+      }
+    ]
   },
   {
     "artist": "Girls²",
     "title": "私がモテてどうすんだ",
-    "link": "https://music.youtube.com/watch?v=IpBjzvS-oSQ&si=EvMu5QEgKxYJry0f"
+    "link": "https://music.youtube.com/watch?v=IpBjzvS-oSQ&si=EvMu5QEgKxYJry0f",
+    "videos": [
+      {
+        "type": "Lyric",
+        "url": "https://www.youtube.com/watch?v=cRT24iWUHTY"
+      }
+    ]
   },
   {
     "artist": "Girls²",
@@ -737,7 +949,17 @@
   {
     "artist": "Girls²",
     "title": "弾心　～ダンシン～",
-    "link": "https://music.youtube.com/watch?v=dLMRAJu9amM&si=7ghP82bQutsak49P"
+    "link": "https://music.youtube.com/watch?v=dLMRAJu9amM&si=7ghP82bQutsak49P",
+    "videos": [
+      {
+        "type": "MV",
+        "url": "https://www.youtube.com/watch?v=sYhieiUF4Io"
+      },
+      {
+        "type": "Performance",
+        "url": "https://www.youtube.com/watch?v=4TBQmfFO1A4"
+      }
+    ]
   },
   {
     "artist": "Girls²",
@@ -752,7 +974,13 @@
   {
     "artist": "Girls²",
     "title": "ぐるぐる",
-    "link": "https://music.youtube.com/watch?v=XYBE0RCnmDw&si=cFzCZlSDxeQtmfy9"
+    "link": "https://music.youtube.com/watch?v=XYBE0RCnmDw&si=cFzCZlSDxeQtmfy9",
+    "videos": [
+      {
+        "type": "Dance Practice",
+        "url": "https://www.youtube.com/watch?v=GJoVWuECANo"
+      }
+    ]
   },
   {
     "artist": "Girls²",
@@ -818,12 +1046,24 @@
   {
     "artist": "Girls²",
     "title": "Good Days",
-    "link": "https://music.youtube.com/watch?v=hsm9FjKS_MM&si=_6WOtvqjzLxvvQiG"
+    "link": "https://music.youtube.com/watch?v=hsm9FjKS_MM&si=_6WOtvqjzLxvvQiG",
+    "videos": [
+      {
+        "type": "MV",
+        "url": "https://www.youtube.com/watch?v=Px0w0z3IzIA"
+      }
+    ]
   },
   {
     "artist": "Girls²",
     "title": "Enjoy",
-    "link": "https://music.youtube.com/watch?v=xGgCH5f-SCc&si=0mNhTcXpckjalGsZ"
+    "link": "https://music.youtube.com/watch?v=xGgCH5f-SCc&si=0mNhTcXpckjalGsZ",
+    "videos": [
+      {
+        "type": "MV",
+        "url": "https://www.youtube.com/watch?v=lIqPl_FRU7U"
+      }
+    ]
   },
   {
     "artist": "Girls²",
@@ -834,28 +1074,70 @@
   {
     "artist": "Girls²",
     "title": "80's Lover",
-    "link": "https://music.youtube.com/watch?v=Tim34vcjmwQ&si=xgtVBo_mY4JD0rQF"
+    "link": "https://music.youtube.com/watch?v=Tim34vcjmwQ&si=xgtVBo_mY4JD0rQF",
+    "videos": [
+      {
+        "type": "MV",
+        "url": "https://www.youtube.com/watch?v=ZWGhs1mADQk"
+      },
+      {
+        "type": "Performance",
+        "url": "https://www.youtube.com/watch?v=UDVOCsdUc_w"
+      }
+    ]
   },
   {
     "artist": "Girls²",
     "title": "人人人生紹介ソング",
     "link": "https://music.youtube.com/watch?v=COcVdtVKq9w&si=4g8_s-X24HebBxYx",
-    "lyrics": "https://www.uta-net.com/song/312829/"
+    "lyrics": "https://www.uta-net.com/song/312829/",
+    "videos": [
+      {
+        "type": "Lyric",
+        "url": "https://www.youtube.com/watch?v=rj0psXRziAw"
+      }
+    ]
   },
   {
     "artist": "Girls²",
     "title": "C'mon Neo Zipang!!!",
-    "link": "https://music.youtube.com/watch?v=ugZE77_l-Yw&si=8ltbo1-MulIkw_xN"
+    "link": "https://music.youtube.com/watch?v=ugZE77_l-Yw&si=8ltbo1-MulIkw_xN",
+    "videos": [
+      {
+        "type": "MV",
+        "url": "https://www.youtube.com/watch?v=TGqqefqXzeo"
+      },
+      {
+        "type": "Performance",
+        "url": "https://www.youtube.com/watch?v=Npqrk6tSFvg"
+      }
+    ]
   },
   {
     "artist": "Girls²",
     "title": "Juga Juga JUNGLE",
-    "link": "https://music.youtube.com/watch?v=elW9XcWPnpY&si=w1qsHbfIcggytUrE"
+    "link": "https://music.youtube.com/watch?v=elW9XcWPnpY&si=w1qsHbfIcggytUrE",
+    "videos": [
+      {
+        "type": "MV",
+        "url": "https://www.youtube.com/watch?v=ia91puZUAqo"
+      },
+      {
+        "type": "Performance",
+        "url": "https://www.youtube.com/watch?v=l_kv9w5U9I4"
+      }
+    ]
   },
   {
     "artist": "Girls²",
     "title": "Flutter",
-    "link": "https://music.youtube.com/watch?v=Iru7-3R9tr4&si=K5PaGj6ByGWdzlPX"
+    "link": "https://music.youtube.com/watch?v=Iru7-3R9tr4&si=K5PaGj6ByGWdzlPX",
+    "videos": [
+      {
+        "type": "Lyric",
+        "url": "https://www.youtube.com/watch?v=jZNG2nJdDF4"
+      }
+    ]
   },
   {
     "artist": "Girls²",
@@ -870,12 +1152,28 @@
   {
     "artist": "Girls²",
     "title": "Seventeen's Summer",
-    "link": "https://music.youtube.com/watch?v=OM2RHwHkqiQ&si=gkOgX5u52GRRd4sK"
+    "link": "https://music.youtube.com/watch?v=OM2RHwHkqiQ&si=gkOgX5u52GRRd4sK",
+    "videos": [
+      {
+        "type": "MV",
+        "url": "https://www.youtube.com/watch?v=0lqA3bP6U3o"
+      }
+    ]
   },
   {
     "artist": "Girls²",
     "title": "Swipe up",
-    "link": "https://music.youtube.com/watch?v=eEa_i9cL7rw&si=F5Ty4J4XfC8pmFLp"
+    "link": "https://music.youtube.com/watch?v=eEa_i9cL7rw&si=F5Ty4J4XfC8pmFLp",
+    "videos": [
+      {
+        "type": "MV",
+        "url": "https://www.youtube.com/watch?v=OcoNop66_OM"
+      },
+      {
+        "type": "Dance Practice",
+        "url": "https://www.youtube.com/watch?v=iDsHPgqQHDg"
+      }
+    ]
   },
   {
     "artist": "Girls²",
@@ -896,12 +1194,28 @@
   {
     "artist": "Girls²",
     "title": "Bye-Bye-Bye",
-    "link": "https://music.youtube.com/watch?v=GYK5mxLizeQ&si=OKT56xvo3Oo71smZ"
+    "link": "https://music.youtube.com/watch?v=GYK5mxLizeQ&si=OKT56xvo3Oo71smZ",
+    "videos": [
+      {
+        "type": "Dance Practice",
+        "url": "https://www.youtube.com/watch?v=BV0vLyqyb00"
+      }
+    ]
   },
   {
     "artist": "Girls²",
     "title": "Love Genic",
-    "link": "https://music.youtube.com/watch?v=QjEff_yQzGk&si=FMUrD-JB-TG8ed0W"
+    "link": "https://music.youtube.com/watch?v=QjEff_yQzGk&si=FMUrD-JB-TG8ed0W",
+    "videos": [
+      {
+        "type": "MV",
+        "url": "https://www.youtube.com/watch?v=c6HIz8o7BsQ"
+      },
+      {
+        "type": "Dance Practice",
+        "url": "https://www.youtube.com/watch?v=IbkM0fH6Kd4"
+      }
+    ]
   },
   {
     "artist": "Girls²",
@@ -929,17 +1243,43 @@
   {
     "artist": "Girls²",
     "title": "LETTERS",
-    "link": "https://music.youtube.com/watch?v=aRrmkjzDQZI&si=7HK6g2jBBCBS8UF6"
+    "link": "https://music.youtube.com/watch?v=aRrmkjzDQZI&si=7HK6g2jBBCBS8UF6",
+    "videos": [
+      {
+        "type": "MV",
+        "url": "https://www.youtube.com/watch?v=IcjrGkQHZSw"
+      }
+    ]
   },
   {
     "artist": "Girls² × iScream",
     "title": "Rock Steady",
-    "link": "https://music.youtube.com/watch?v=0SWA_9x_jq8&si=-u0IUNJ59EoCHMQb"
+    "link": "https://music.youtube.com/watch?v=0SWA_9x_jq8&si=-u0IUNJ59EoCHMQb",
+    "videos": [
+      {
+        "type": "MV",
+        "url": "https://www.youtube.com/watch?v=a2ZrlE_cFF8"
+      },
+      {
+        "type": "Dance Practice",
+        "url": "https://www.youtube.com/watch?v=HEdGTobxRIw"
+      }
+    ]
   },
   {
     "artist": "Girls² × iScream",
     "title": "The Finest",
-    "link": "https://music.youtube.com/watch?v=ZfJwWk2xBBQ&si=EJ1exBDwjbfXoyuk"
+    "link": "https://music.youtube.com/watch?v=ZfJwWk2xBBQ&si=EJ1exBDwjbfXoyuk",
+    "videos": [
+      {
+        "type": "MV",
+        "url": "https://www.youtube.com/watch?v=JU_KToTjP0o"
+      },
+      {
+        "type": "Dance Practice",
+        "url": "https://www.youtube.com/watch?v=ujg3ROb0dMw"
+      }
+    ]
   },
   {
     "artist": "Girls²",
@@ -984,12 +1324,24 @@
   {
     "artist": "Girls²",
     "title": "どっち！？",
-    "link": "https://music.youtube.com/watch?v=pnBZKNavQ0o&si=5v-NDeQsJtWBVAHT"
+    "link": "https://music.youtube.com/watch?v=pnBZKNavQ0o&si=5v-NDeQsJtWBVAHT",
+    "videos": [
+      {
+        "type": "Dance Practice",
+        "url": "https://www.youtube.com/watch?v=Is7RUfqJG-4"
+      }
+    ]
   },
   {
     "artist": "Girls² × iScream",
     "title": "D.N.A.",
-    "link": "https://music.youtube.com/watch?v=gdmjdLmCWfU&si=zqTXLWjb35evxXvp"
+    "link": "https://music.youtube.com/watch?v=gdmjdLmCWfU&si=zqTXLWjb35evxXvp",
+    "videos": [
+      {
+        "type": "MV",
+        "url": "https://www.youtube.com/watch?v=CHXTu-yR2lg"
+      }
+    ]
   },
   {
     "artist": "Girls² × iScream",
@@ -1000,7 +1352,21 @@
     "artist": "Girls²",
     "title": "寄り道 -Take it easy baby-",
     "link": "https://music.youtube.com/watch?v=EiYjEKxjv9c&si=pl2xZoB8GMlAkhQw",
-    "lyrics": "https://www.uta-net.com/song/358855/"
+    "lyrics": "https://www.uta-net.com/song/358855/",
+    "videos": [
+      {
+        "type": "MV",
+        "url": "https://www.youtube.com/watch?v=0xH7nzAl8Ig"
+      },
+      {
+        "type": "Dance Practice",
+        "url": "https://www.youtube.com/watch?v=XqpSnNy0FBI"
+      },
+      {
+        "type": "Lyric",
+        "url": "https://www.youtube.com/watch?v=_Vc5eCDvJq0"
+      }
+    ]
   },
   {
     "artist": "Girls²",
@@ -1011,13 +1377,25 @@
     "artist": "Girls²",
     "title": "BFF",
     "link": "https://music.youtube.com/watch?v=GW6wVPCxz5k&si=G84nAu1LTbPOS14J",
-    "lyrics": "https://www.uta-net.com/song/360609/"
+    "lyrics": "https://www.uta-net.com/song/360609/",
+    "videos": [
+      {
+        "type": "Dance Practice",
+        "url": "https://www.youtube.com/watch?v=8L3DcMojfno"
+      }
+    ]
   },
   {
     "artist": "Girls²",
     "title": "Good Night Santa",
     "link": "https://music.youtube.com/watch?v=uOW53K7c2Ro&si=YIjCfJkzsfkS2Cs7",
-    "lyrics": "https://www.uta-net.com/song/362752/"
+    "lyrics": "https://www.uta-net.com/song/362752/",
+    "videos": [
+      {
+        "type": "Dance Practice",
+        "url": "https://www.youtube.com/watch?v=NYE8xKqOWzE"
+      }
+    ]
   },
   {
     "artist": "Girls²",
@@ -1027,7 +1405,13 @@
   {
     "artist": "Girls²",
     "title": "♡桃色片想い♡ feat. Gorie",
-    "link": "https://music.youtube.com/watch?v=y9yfHeCQwec&si=71BjmvnOzKXMiZkb"
+    "link": "https://music.youtube.com/watch?v=y9yfHeCQwec&si=71BjmvnOzKXMiZkb",
+    "videos": [
+      {
+        "type": "MV",
+        "url": "https://www.youtube.com/watch?v=cyqrd5CLhEI"
+      }
+    ]
   },
   {
     "artist": "Girls²",
@@ -1043,7 +1427,13 @@
   {
     "artist": "Girls²",
     "title": "TIP TOP",
-    "link": "https://music.youtube.com/watch?v=XfUy-szRDu8&si=BFQU7MexEietX7lS"
+    "link": "https://music.youtube.com/watch?v=XfUy-szRDu8&si=BFQU7MexEietX7lS",
+    "videos": [
+      {
+        "type": "Dance Practice",
+        "url": "https://www.youtube.com/watch?v=NqwWE_ilISo"
+      }
+    ]
   },
   {
     "artist": "Girls²",
@@ -1053,29 +1443,67 @@
   {
     "artist": "Girls²",
     "title": "ダイジョウブ",
-    "link": "https://music.youtube.com/watch?v=odkRUl5xreU&si=YA0V9Q4hQPVWSsXt"
+    "link": "https://music.youtube.com/watch?v=odkRUl5xreU&si=YA0V9Q4hQPVWSsXt",
+    "videos": [
+      {
+        "type": "MV",
+        "url": "https://www.youtube.com/watch?v=Ej6by6T9zNI"
+      },
+      {
+        "type": "Performance",
+        "url": "https://www.youtube.com/watch?v=XXBXNP8aLHU"
+      }
+    ]
   },
   {
     "artist": "Girls²",
     "title": "Ring Ring♪",
-    "link": "https://music.youtube.com/watch?v=F0xWdciaf-I&si=UYerSWv2Ao3unlHq"
+    "link": "https://music.youtube.com/watch?v=F0xWdciaf-I&si=UYerSWv2Ao3unlHq",
+    "videos": [
+      {
+        "type": "Performance",
+        "url": "https://www.youtube.com/watch?v=UNKy6yS3O5A"
+      }
+    ]
   },
   {
     "artist": "Girls²",
     "title": "スキップ！",
-    "link": "https://music.youtube.com/watch?v=BUL8UOinGrU&si=oDNnVn22HxlC6hqa"
+    "link": "https://music.youtube.com/watch?v=BUL8UOinGrU&si=oDNnVn22HxlC6hqa",
+    "videos": [
+      {
+        "type": "Performance",
+        "url": "https://www.youtube.com/watch?v=KXOLbY95P8g"
+      }
+    ]
   },
   {
     "artist": "Girls²",
     "title": "恋するカモ",
     "link": "https://music.youtube.com/watch?v=-hbK9ZBKgKw&si=dgQMQliJOVDct3_J",
-    "lyrics": "https://www.uta-net.com/song/276518/"
+    "lyrics": "https://www.uta-net.com/song/276518/",
+    "videos": [
+      {
+        "type": "MV",
+        "url": "https://www.youtube.com/watch?v=qNMXZhZfvNI"
+      },
+      {
+        "type": "Performance",
+        "url": "https://www.youtube.com/watch?v=1-gX-Zy1eeo"
+      }
+    ]
   },
   {
     "artist": "Girls²",
     "title": "ハッピーメリクリ！",
     "link": "https://music.youtube.com/watch?v=0c2DJ8VIU34&si=47QE-jxJS9LmMfTG",
-    "lyrics": "https://www.uta-net.com/song/276516/"
+    "lyrics": "https://www.uta-net.com/song/276516/",
+    "videos": [
+      {
+        "type": "Dance Practice",
+        "url": "https://www.youtube.com/watch?v=usFKDIrC80c"
+      }
+    ]
   },
   {
     "artist": "Girls²",
@@ -1091,12 +1519,24 @@
   {
     "artist": "Girls²",
     "title": "ABCDEFガール",
-    "link": "https://music.youtube.com/watch?v=CtT1ZVVf6Ak&si=lj3zaGwz_O2tISNa"
+    "link": "https://music.youtube.com/watch?v=CtT1ZVVf6Ak&si=lj3zaGwz_O2tISNa",
+    "videos": [
+      {
+        "type": "Dance Practice",
+        "url": "https://www.youtube.com/watch?v=Z9I2YuqkT04"
+      }
+    ]
   },
   {
     "artist": "Girls²",
     "title": "フレフレ 2020",
-    "link": "https://music.youtube.com/watch?v=SGrbHP1yjmY&si=w0R8gI-OUeubg70b"
+    "link": "https://music.youtube.com/watch?v=SGrbHP1yjmY&si=w0R8gI-OUeubg70b",
+    "videos": [
+      {
+        "type": "Dance Practice",
+        "url": "https://www.youtube.com/watch?v=Wxuwbna11Qc"
+      }
+    ]
   },
   {
     "artist": "Girls²",
@@ -1107,17 +1547,35 @@
     "artist": "Girls²",
     "title": "Girls Revolution",
     "link": "https://music.youtube.com/watch?v=8ul4OEkHj7s&si=ysuzhgbb-FucKlMu",
-    "lyrics": "https://www.uta-net.com/song/297185/"
+    "lyrics": "https://www.uta-net.com/song/297185/",
+    "videos": [
+      {
+        "type": "MV",
+        "url": "https://www.youtube.com/watch?v=739zqZ0wWGw"
+      }
+    ]
   },
   {
     "artist": "Girls²",
     "title": "STARRRT!",
-    "link": "https://music.youtube.com/watch?v=1nSEahoFNgc&si=Yj2-VFmlci31a8lj"
+    "link": "https://music.youtube.com/watch?v=1nSEahoFNgc&si=Yj2-VFmlci31a8lj",
+    "videos": [
+      {
+        "type": "MV",
+        "url": "https://www.youtube.com/watch?v=Pix8AW0caW0"
+      }
+    ]
   },
   {
     "artist": "Girls²",
     "title": "Party Time!",
-    "link": "https://music.youtube.com/watch?v=NT2D9L6PyLU&si=qLlwa_uvCRkJCNQ6"
+    "link": "https://music.youtube.com/watch?v=NT2D9L6PyLU&si=qLlwa_uvCRkJCNQ6",
+    "videos": [
+      {
+        "type": "MV",
+        "url": "https://www.youtube.com/watch?v=hcVe4_qYloE"
+      }
+    ]
   },
   {
     "artist": "Girls²",
@@ -1220,12 +1678,24 @@
   {
     "artist": "east²",
     "title": "Shine！",
-    "link": "https://music.youtube.com/watch?v=iX5BZOqZyKY&si=E5NH0jIhVnQdGNtL"
+    "link": "https://music.youtube.com/watch?v=iX5BZOqZyKY&si=E5NH0jIhVnQdGNtL",
+    "videos": [
+      {
+        "type": "Performance",
+        "url": "https://www.youtube.com/watch?v=U8IrD0EBcQg"
+      }
+    ]
   },
   {
     "artist": "west²",
     "title": "ワチャ×２",
-    "link": "https://music.youtube.com/watch?v=ETzFpvOpH_0&si=u9WMzeHG2QsFXGe-"
+    "link": "https://music.youtube.com/watch?v=ETzFpvOpH_0&si=u9WMzeHG2QsFXGe-",
+    "videos": [
+      {
+        "type": "Performance",
+        "url": "https://www.youtube.com/watch?v=9zSRpXk74i4"
+      }
+    ]
   },
   {
     "artist": "west²",
@@ -1245,7 +1715,13 @@
   {
     "artist": "south²",
     "title": "Congratulations ～新しい夢の扉～",
-    "link": "https://music.youtube.com/watch?v=3Tm0_PUvzMk&si=gOZRXxBHHtVELaOL"
+    "link": "https://music.youtube.com/watch?v=3Tm0_PUvzMk&si=gOZRXxBHHtVELaOL",
+    "videos": [
+      {
+        "type": "Performance",
+        "url": "https://www.youtube.com/watch?v=bcgWhtCYhss"
+      }
+    ]
   },
   {
     "artist": "east²",
@@ -1256,7 +1732,13 @@
   {
     "artist": "Girls²",
     "title": "ツナグツナグ",
-    "link": "https://music.youtube.com/watch?v=SnyVKx7MoNc&si=CUT9Q-w_ZWzg_KYP"
+    "link": "https://music.youtube.com/watch?v=SnyVKx7MoNc&si=CUT9Q-w_ZWzg_KYP",
+    "videos": [
+      {
+        "type": "Performance",
+        "url": "https://www.youtube.com/watch?v=yVApjb-iH1Q"
+      }
+    ]
   },
   {
     "artist": "south²",
@@ -1271,7 +1753,13 @@
   {
     "artist": "miracle²",
     "title": "Catch Me!",
-    "link": "https://music.youtube.com/watch?v=40VORWwehkA&si=MwWVzut4-1vNb8_b"
+    "link": "https://music.youtube.com/watch?v=40VORWwehkA&si=MwWVzut4-1vNb8_b",
+    "videos": [
+      {
+        "type": "MV",
+        "url": "https://www.youtube.com/watch?v=eXi4hESN9F0"
+      }
+    ]
   },
   {
     "artist": "miracle²",
@@ -1281,7 +1769,13 @@
   {
     "artist": "miracle²",
     "title": "JUMP!",
-    "link": "https://music.youtube.com/watch?v=pZkJb7jzAnI&si=Vzvq6zXyFoYy388w"
+    "link": "https://music.youtube.com/watch?v=pZkJb7jzAnI&si=Vzvq6zXyFoYy388w",
+    "videos": [
+      {
+        "type": "MV",
+        "url": "https://www.youtube.com/watch?v=seozWtBahtc"
+      }
+    ]
   },
   {
     "artist": "miracle²",
@@ -1291,7 +1785,17 @@
   {
     "artist": "miracle²",
     "title": "天マデトドケ☆",
-    "link": "https://music.youtube.com/watch?v=8kLOaU9oj2Q&si=-4EuMne0q8OpP2UW"
+    "link": "https://music.youtube.com/watch?v=8kLOaU9oj2Q&si=-4EuMne0q8OpP2UW",
+    "videos": [
+      {
+        "type": "MV",
+        "url": "https://www.youtube.com/watch?v=Pctgyabqv7E"
+      },
+      {
+        "type": "Lyric",
+        "url": "https://www.youtube.com/watch?v=EFLUiuHBIKc"
+      }
+    ]
   },
   {
     "artist": "miracle²",
@@ -1332,7 +1836,13 @@
   {
     "artist": "magical²",
     "title": "愛について",
-    "link": "https://music.youtube.com/watch?v=R1DKetjC-XM&si=mGHjQMGFp5WmmV5-"
+    "link": "https://music.youtube.com/watch?v=R1DKetjC-XM&si=mGHjQMGFp5WmmV5-",
+    "videos": [
+      {
+        "type": "MV",
+        "url": "https://www.youtube.com/watch?v=cQCobYVOvcE"
+      }
+    ]
   },
   {
     "artist": "magical²",
@@ -1342,7 +1852,17 @@
   {
     "artist": "magical²",
     "title": "晴れるさ☀",
-    "link": "https://music.youtube.com/watch?v=3gRcyP20uE8&si=mixoVfWVyaMn1myc"
+    "link": "https://music.youtube.com/watch?v=3gRcyP20uE8&si=mixoVfWVyaMn1myc",
+    "videos": [
+      {
+        "type": "MV",
+        "url": "https://www.youtube.com/watch?v=q-ZPJbNM5zU"
+      },
+      {
+        "type": "Performance",
+        "url": "https://www.youtube.com/watch?v=fH7IAhOmFlY"
+      }
+    ]
   },
   {
     "artist": "magical²",
@@ -1368,12 +1888,28 @@
   {
     "artist": "magical²",
     "title": "ミルミル　～未来ミエル～",
-    "link": "https://music.youtube.com/watch?v=rvmuqqn7S_o&si=1bHJuh1p5O2F8cmf"
+    "link": "https://music.youtube.com/watch?v=rvmuqqn7S_o&si=1bHJuh1p5O2F8cmf",
+    "videos": [
+      {
+        "type": "MV",
+        "url": "https://www.youtube.com/watch?v=zWR1pZAhCOQ"
+      },
+      {
+        "type": "Performance",
+        "url": "https://www.youtube.com/watch?v=rPCrlogPQvw"
+      }
+    ]
   },
   {
     "artist": "magical²",
     "title": "フレフレ",
-    "link": "https://music.youtube.com/watch?v=21HtrJJ2My8&si=nNu2DDcWfa5lmxW_"
+    "link": "https://music.youtube.com/watch?v=21HtrJJ2My8&si=nNu2DDcWfa5lmxW_",
+    "videos": [
+      {
+        "type": "Dance Practice",
+        "url": "https://www.youtube.com/watch?v=lCiSdU5ELBo"
+      }
+    ]
   },
   {
     "artist": "magical²",
@@ -1389,12 +1925,24 @@
   {
     "artist": "magical²",
     "title": "TOY BOY",
-    "link": "https://music.youtube.com/watch?v=n_tqvOp7UVs&si=LKxvtlDlIwcf3JXn"
+    "link": "https://music.youtube.com/watch?v=n_tqvOp7UVs&si=LKxvtlDlIwcf3JXn",
+    "videos": [
+      {
+        "type": "MV",
+        "url": "https://www.youtube.com/watch?v=A4PfoCRlC4E"
+      }
+    ]
   },
   {
     "artist": "mirage²",
     "title": "咲いて²",
-    "link": "https://music.youtube.com/watch?v=v0hTdAg5SfI&si=mHY6-vKrGAV76O_9"
+    "link": "https://music.youtube.com/watch?v=v0hTdAg5SfI&si=mHY6-vKrGAV76O_9",
+    "videos": [
+      {
+        "type": "MV",
+        "url": "https://www.youtube.com/watch?v=5nrsaPP6hbg"
+      }
+    ]
   },
   {
     "artist": "mirage²",
@@ -1404,17 +1952,35 @@
   {
     "artist": "mirage²",
     "title": "歩きだそう",
-    "link": "https://music.youtube.com/watch?v=QSK3k_gDu9A&si=PBX8B0EpaE8kQzKD"
+    "link": "https://music.youtube.com/watch?v=QSK3k_gDu9A&si=PBX8B0EpaE8kQzKD",
+    "videos": [
+      {
+        "type": "Performance",
+        "url": "https://www.youtube.com/watch?v=1lLssrW6qGU"
+      }
+    ]
   },
   {
     "artist": "lovely²",
     "title": "〇✕△　～まる・ばつ・さんかく～",
-    "link": "https://music.youtube.com/watch?v=z4o9Uice1gE&si=1ig514cZNJy-dYXA"
+    "link": "https://music.youtube.com/watch?v=z4o9Uice1gE&si=1ig514cZNJy-dYXA",
+    "videos": [
+      {
+        "type": "MV",
+        "url": "https://www.youtube.com/watch?v=e2vIoiXH_pY"
+      }
+    ]
   },
   {
     "artist": "lovely²",
     "title": "〇✕△□　～まる・ばつ・さんかく・しかく～（feat. CRAZY四角形）",
-    "link": "https://music.youtube.com/watch?v=6_AFpPPiaIc&si=zS9MAfGbl8ePPlf8"
+    "link": "https://music.youtube.com/watch?v=6_AFpPPiaIc&si=zS9MAfGbl8ePPlf8",
+    "videos": [
+      {
+        "type": "MV",
+        "url": "https://www.youtube.com/watch?v=PyR0KvZwXdA"
+      }
+    ]
   },
   {
     "artist": "lovely²",
@@ -1424,7 +1990,17 @@
   {
     "artist": "lovely²",
     "title": "とぅわりんりんたんたん",
-    "link": "https://music.youtube.com/watch?v=aYFoJdzKHKQ&si=I-Nd9TSHPofeufVm"
+    "link": "https://music.youtube.com/watch?v=aYFoJdzKHKQ&si=I-Nd9TSHPofeufVm",
+    "videos": [
+      {
+        "type": "MV",
+        "url": "https://www.youtube.com/watch?v=_hokJhLMyBA"
+      },
+      {
+        "type": "Performance",
+        "url": "https://www.youtube.com/watch?v=43QFlogVEN8"
+      }
+    ]
   },
   {
     "artist": "lovely²",
@@ -1434,7 +2010,13 @@
   {
     "artist": "lovely²",
     "title": "LOVE²",
-    "link": "https://music.youtube.com/watch?v=3fXU4zjD-Q8&si=F7LWM-jpKtP-91r5"
+    "link": "https://music.youtube.com/watch?v=3fXU4zjD-Q8&si=F7LWM-jpKtP-91r5",
+    "videos": [
+      {
+        "type": "MV",
+        "url": "https://www.youtube.com/watch?v=L7KUMSY3n94"
+      }
+    ]
   },
   {
     "artist": "lovely²",
@@ -1444,18 +2026,40 @@
   {
     "artist": "lovely²",
     "title": "夢みたい伝えたい",
-    "link": "https://music.youtube.com/watch?v=CIWz1kIbWY0&si=U4PTL67Vi8XtSnbr"
+    "link": "https://music.youtube.com/watch?v=CIWz1kIbWY0&si=U4PTL67Vi8XtSnbr",
+    "videos": [
+      {
+        "type": "Dance Practice",
+        "url": "https://www.youtube.com/watch?v=byaa3qZq5xM"
+      }
+    ]
   },
   {
     "artist": "Girls²",
     "title": "センチメートル",
     "link": "https://music.youtube.com/watch?v=x0ACFSn4wSU&si=MyP9uhBvmrEGzbNu",
-    "lyrics": "https://www.uta-net.com/song/285261/"
+    "lyrics": "https://www.uta-net.com/song/285261/",
+    "videos": [
+      {
+        "type": "Performance",
+        "url": "https://www.youtube.com/watch?v=kx-NeOXxIZc"
+      }
+    ]
   },
   {
     "artist": "Girls²",
     "title": "Magic",
-    "link": "https://music.youtube.com/watch?v=Nj4MM8usJnk&si=izffMnVcIqyWZuZz"
+    "link": "https://music.youtube.com/watch?v=Nj4MM8usJnk&si=izffMnVcIqyWZuZz",
+    "videos": [
+      {
+        "type": "MV",
+        "url": "https://www.youtube.com/watch?v=L6OGDYh68g8"
+      },
+      {
+        "type": "Dance Practice",
+        "url": "https://www.youtube.com/watch?v=3qevvwvHIsU"
+      }
+    ]
   },
   {
     "artist": "おはスタALLSTARS",
@@ -1731,7 +2335,13 @@
     "artist": "Girls²",
     "title": "Give Me ❤",
     "link": "https://music.youtube.com/watch?v=v6mUxJDmApA",
-    "lyrics": "https://www.uta-net.com/song/276517/"
+    "lyrics": "https://www.uta-net.com/song/276517/",
+    "videos": [
+      {
+        "type": "Dance Practice",
+        "url": "https://www.youtube.com/watch?v=k4dcvwjB7ow"
+      }
+    ]
   },
   {
     "artist": "Girls²",
