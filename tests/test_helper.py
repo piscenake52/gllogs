@@ -515,6 +515,18 @@ class TestPasteSong(HelperCase):
         self.assertIn("lyrics", q)
         self.assertEqual(self.errors, [])
 
+    def test_frame_under_the_title(self):
+        pg = self.open("#songs")
+        pg.fill("#glih-sa", "Girls²")
+        pg.fill("#glih-st", "架空の新曲")
+        pg.locator("#glih-st").blur()
+        pg.wait_for_timeout(600)
+        title, frame, link = pg.evaluate("""() => ['glih-st', 'glih-sgwrap', 'glih-sl'].map(
+            i => document.getElementById(i).getBoundingClientRect()).map(r => [r.top, r.bottom])""")
+        self.assertGreaterEqual(frame[0], title[1])
+        self.assertLessEqual(frame[1], link[0])
+        self.assertEqual(self.errors, [])
+
     def test_title_only_keeps_the_artist_and_asks_for_another_song(self):
         pg = self.open_songs("別の曲\n")
         pg.fill("#glih-sa", "Girls²")

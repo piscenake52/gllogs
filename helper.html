@@ -318,6 +318,7 @@ html:has(#glih), body:has(#glih), :has(> #glih), :has(#glih):not(#glih) { backgr
 #glih .snsh .fin.num { flex:0 0 4.2em; width:4.2em; }
 #glih .snsh .fin.mid { flex:1 1 7em; }
 #glih .fcand.fsug { margin:0; max-height:12em; }
+#glih .fsug:not([hidden]) + #glih-sgwrap { margin-top:10px; } /* a gap between the title list and the paste frame below it */
 #glih .fsug button.sel { background:var(--btn); }
 #glih a.fx { display:block; text-decoration:none !important; }
 #glih a.fx svg { width:14px; height:14px; vertical-align:middle; margin-top:-2px; }
@@ -386,6 +387,9 @@ html:has(#glih), body:has(#glih), :has(> #glih), :has(#glih):not(#glih) { backgr
 
 <section id="glih-p-songs" hidden>
   <button type="button" class="go" id="glih-songnew">new</button>
+  <div class="field"><label for="glih-sa">artist</label><input type="text" id="glih-sa" class="fin" autocomplete="off" autocapitalize="off" spellcheck="false"></div>
+  <div class="field"><label for="glih-svo">vocal</label><input type="text" id="glih-svo" class="fin" autocomplete="off" autocapitalize="off" spellcheck="false"></div>
+  <div class="field"><label for="glih-st">title</label><input type="text" id="glih-st" class="fin" autocomplete="off" autocapitalize="off" spellcheck="false"></div>
   <div class="pjwrap" id="glih-sgwrap">
     <button type="button" class="go pjgo" id="glih-sgtog" aria-expanded="false" aria-controls="glih-sgbox">paste text &#9662;</button>
     <div class="pjbox" id="glih-sgbox" hidden><div class="pjin">
@@ -394,9 +398,6 @@ html:has(#glih), body:has(#glih), :has(> #glih), :has(#glih):not(#glih) { backgr
       <div class="sendrow" id="glih-sgsrow" hidden><button type="button" class="go" id="glih-sggo">apply to form</button></div>
     </div></div>
   </div>
-  <div class="field"><label for="glih-sa">artist</label><input type="text" id="glih-sa" class="fin" autocomplete="off" autocapitalize="off" spellcheck="false"></div>
-  <div class="field"><label for="glih-svo">vocal</label><input type="text" id="glih-svo" class="fin" autocomplete="off" autocapitalize="off" spellcheck="false"></div>
-  <div class="field"><label for="glih-st">title</label><input type="text" id="glih-st" class="fin" autocomplete="off" autocapitalize="off" spellcheck="false"></div>
   <div class="field"><label for="glih-sl">link</label><input type="text" id="glih-sl" class="fin" autocomplete="off" autocapitalize="off" spellcheck="false"></div>
   <div class="field"><label for="glih-sy">lyrics</label><input type="text" id="glih-sy" class="fin" autocomplete="off" autocapitalize="off" spellcheck="false"></div>
   <div class="field top"><label>videos</label><div class="fgcol" id="glih-svid"><div id="glih-svrows"></div><div class="chipr" id="glih-svch"></div><div class="snstog" id="glih-svtog"></div><div class="chipr snsl" id="glih-svreg" hidden></div></div></div>
@@ -3173,7 +3174,7 @@ html:has(#glih), body:has(#glih), :has(> #glih), :has(#glih):not(#glih) { backgr
     var idIn = alInput(''); idIn.id = 'glih-sid'; idIn.setAttribute('autocapitalize', 'off');
     var idFld = alFld('id', idIn); $('songnew').parentNode.insertBefore(idFld, $('songnew').nextSibling); addClear(idIn);
     var idCand = document.createElement('div'); idCand.className = 'fcand'; idCand.hidden = true; idFld.parentNode.insertBefore(idCand, idFld.nextSibling);
-    sgInit(idCand);
+    sgInit();
     function hideSidC() { idCand.hidden = true; idCand.innerHTML = ''; }
     function loadSong(r) { hideSidC(); idIn.value = ''; idIn.dispatchEvent(new Event('input', { bubbles: true })); idIn.blur(); songApi.open(String(r.artist || '').trim(), String(r.title || '').trim()); }
     function sidRows(q) {
@@ -3510,9 +3511,8 @@ html:has(#glih), body:has(#glih), :has(> #glih), :has(#glih):not(#glih) { backgr
     else if (names.length) { out.artist = names[0]; out.title = names[1]; out.skip = out.skip.concat(names.slice(2)); }
     return out;
   }
-  function sgInit(after) {
-    var box = $('sgsrc'), tm = 0, w = $('sgwrap');
-    after.parentNode.insertBefore(w, after.nextSibling); // under the id box and its candidates
+  function sgInit() {
+    var box = $('sgsrc'), tm = 0;
     function render() {
       var info = $('sginfo'); if (!box.value.trim()) { info.textContent = ''; $('sgsrow').hidden = true; return; }
       var p = sgParse(box.value), l = [], a = p.artist || $('sa').value.trim();
