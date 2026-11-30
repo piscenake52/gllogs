@@ -1137,7 +1137,18 @@
   {
     "artist": "KIRA",
     "title": "Pretty Boss",
-    "link": "https://music.youtube.com/watch?v=tl-jH9htVTo&si=qX0afwrUi2RCxKYf"
+    "link": "https://music.youtube.com/watch?v=tl-jH9htVTo&si=qX0afwrUi2RCxKYf",
+    "lyrics": "https://www.uta-net.com/song/380323/",
+    "videos": [
+      {
+        "type": "MV",
+        "url": "https://youtu.be/CvNPqTfRgrs?si=BvRxDrReBirVjyG-"
+      },
+      {
+        "type": "Performance",
+        "url": "https://youtu.be/zRV1Zpq9z7I?si=GVwIqeZw0TfDVorA"
+      }
+    ]
   },
   {
     "artist": "Girls²",
