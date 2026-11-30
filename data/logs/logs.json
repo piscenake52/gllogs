@@ -1899,6 +1899,37 @@
     ]
   },
   {
+    "logid": "5b008d91b09e",
+    "date": "20261130",
+    "time": "",
+    "contents": "SNS",
+    "title": "SNS　Girls²",
+    "groups": [
+      "G2",
+      "YZH",
+      "MMK",
+      "MSK",
+      "YOK",
+      "KUR",
+      "MNM",
+      "KIR"
+    ],
+    "sns": [
+      {
+        "type": "x",
+        "urls": [
+          {
+            "url": "https://x.com/Girls2_official/status/2127238688912633968?a=0eccR7ae-x_kcutqbbc&s=19",
+            "member": [],
+            "tags": [
+              "配信チケット販売中"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
     "logid": "546102244903",
     "date": "20261129",
     "time": "1700",
