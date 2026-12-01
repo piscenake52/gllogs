@@ -172,7 +172,8 @@
   {
     "artist": "mirage²",
     "title": "キミは最高Friends !",
-    "link": "https://music.youtube.com/watch?v=RfAgdVnhBuQ&si=36LuepFHuKu0acbJ"
+    "link": "https://music.youtube.com/watch?v=RfAgdVnhBuQ&si=36LuepFHuKu0acbJ",
+    "lyrics": "https://www.uta-net.com/song/279503/"
   },
   {
     "artist": "おはガール from Girls²",
@@ -2305,6 +2306,7 @@
     "artist": "south²",
     "title": "Congratulations ～新しい夢の扉～",
     "link": "https://music.youtube.com/watch?v=3Tm0_PUvzMk&si=gOZRXxBHHtVELaOL",
+    "lyrics": "https://utaten.com/lyric/mi21032508/",
     "videos": [
       {
         "type": "Performance",
@@ -2890,7 +2892,8 @@
   {
     "artist": "mirage²",
     "title": "キミは最高Friends ! (DJ和MIX)",
-    "link": "https://music.youtube.com/watch?v=dA-_QXKf-cg&si=uXuzmDBT-sFrcMmh"
+    "link": "https://music.youtube.com/watch?v=dA-_QXKf-cg&si=uXuzmDBT-sFrcMmh",
+    "lyrics": "https://www.uta-net.com/song/279503/"
   },
   {
     "artist": "mirage²",
@@ -3215,5 +3218,17 @@
   {
     "artist": "Girls²",
     "title": "Good Night Santa (Instrumental)"
+  },
+  {
+    "artist": "Girls²",
+    "title": "C'mon Neo Zipang!!!（カラオケ）"
+  },
+  {
+    "artist": "Girls²",
+    "title": "Juga Juga JUNGLE（カラオケ）"
+  },
+  {
+    "artist": "Girls²",
+    "title": "Flutter（カラオケ）"
   }
 ]
