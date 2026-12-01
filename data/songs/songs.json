@@ -1173,6 +1173,7 @@
     "artist": "Girls²",
     "title": "C'mon Neo Zipang!!!",
     "link": "https://music.youtube.com/watch?v=ugZE77_l-Yw&si=8ltbo1-MulIkw_xN",
+    "lyrics": "https://www.uta-net.com/song/317793/",
     "videos": [
       {
         "type": "MV",
@@ -1181,6 +1182,27 @@
       {
         "type": "Performance",
         "url": "https://www.youtube.com/watch?v=Npqrk6tSFvg"
+      },
+      {
+        "type": "Fancam",
+        "url": "https://www.youtube.com/watch?v=12ILe8PWMi4",
+        "tags": [
+          "バンコク日本博"
+        ]
+      },
+      {
+        "type": "Fancam",
+        "url": "https://www.youtube.com/watch?v=EgyeophFLs4",
+        "tags": [
+          "バンコク日本博"
+        ]
+      },
+      {
+        "type": "Other",
+        "url": "https://youtu.be/exJZ0oKK20I?si=VwOThPHcf3t7IFwG&t=67",
+        "tags": [
+          "恋イタメドレー"
+        ]
       }
     ]
   },
