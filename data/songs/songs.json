@@ -1311,7 +1311,23 @@
     "artist": "Girls²",
     "title": "チョコモーモー",
     "link": "https://music.youtube.com/watch?v=C92f7d3wTLI&si=QnnJ4VGOMYihnn9o",
-    "lyrics": "https://www.uta-net.com/song/288243/"
+    "lyrics": "https://www.uta-net.com/song/288243/",
+    "videos": [
+      {
+        "type": "Other",
+        "url": "https://www.youtube.com/watch?v=ptkg8VmVbCc",
+        "tags": [
+          "Dance lecture"
+        ]
+      },
+      {
+        "type": "Other",
+        "url": "https://www.youtube.com/watch?v=kcgK6YPuNxo",
+        "tags": [
+          "WEB CM"
+        ]
+      }
+    ]
   },
   {
     "artist": "Girls²",
