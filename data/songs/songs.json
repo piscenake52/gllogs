@@ -2568,7 +2568,23 @@
     "artist": "おはスタALLSTARS",
     "title": "明日をつくろう (月曜日レギュラー ver.)",
     "link": "https://music.youtube.com/watch?v=FcxFkk8s9FQ&si=5SN_vQiQOoRe5Oh-",
-    "lyrics": "https://www.uta-net.com/song/290317/"
+    "lyrics": "https://www.uta-net.com/song/290317/",
+    "videos": [
+      {
+        "type": "Other",
+        "url": "https://www.youtube.com/watch?v=I6f07f-RP5Q",
+        "tags": [
+          "月曜メンバー ver."
+        ]
+      },
+      {
+        "type": "Dance Practice",
+        "url": "https://www.youtube.com/watch?v=NyilbUtxebQ",
+        "tags": [
+          "反転ダンス ver."
+        ]
+      }
+    ]
   },
   {
     "artist": "おはスタALLSTARS",
