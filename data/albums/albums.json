@@ -612,6 +612,166 @@
     ]
   },
   {
+    "id": "d3b945812644",
+    "title": "Seven Blooms",
+    "type": "album",
+    "artist": "Girls²",
+    "member": [
+      "YZH",
+      "MMK",
+      "MSK",
+      "YOK",
+      "KUR",
+      "MNM",
+      "KIR"
+    ],
+    "date": "20260624",
+    "tracks": [
+      {
+        "no": 1,
+        "title": "BLOOM! BLOOM! BLOOM!"
+      },
+      {
+        "no": 2,
+        "title": "Eagle Eyes"
+      },
+      {
+        "no": 3,
+        "title": "LET ME DANCE"
+      },
+      {
+        "no": 4,
+        "title": "LET ME GO"
+      },
+      {
+        "no": 5,
+        "title": "FIRE!!"
+      },
+      {
+        "no": 6,
+        "title": "さくら、届け"
+      },
+      {
+        "no": 7,
+        "title": "♡桃色片想い♡ feat. Gorie"
+      },
+      {
+        "no": 8,
+        "title": "Melty Love"
+      },
+      {
+        "no": 9,
+        "title": "First Love"
+      },
+      {
+        "no": 10,
+        "title": "ヒマワリ"
+      },
+      {
+        "no": 11,
+        "title": "Feel Like Home"
+      },
+      {
+        "no": 12,
+        "title": "TIP TOP"
+      }
+    ],
+    "editions": [
+      {
+        "name": "初回生産限定 豪華盤",
+        "format": "CD+DVD",
+        "note": "RZCD-67617/B",
+        "price": 9900,
+        "extra": [
+          {
+            "no": "DVD1",
+            "title": "7 Flowers - それぞれが咲く理由 -"
+          }
+        ]
+      },
+      {
+        "name": "初回生産限定 豪華盤",
+        "format": "CD+BD",
+        "note": "RZCD-67618/B",
+        "price": 9900,
+        "extra": [
+          {
+            "no": "BD1",
+            "title": "7 Flowers - それぞれが咲く理由 -"
+          }
+        ]
+      },
+      {
+        "name": "MV盤",
+        "format": "CD+DVD",
+        "note": "RZCD-67619/B",
+        "price": 5500
+      },
+      {
+        "name": "MV盤",
+        "format": "CD+BD",
+        "note": "RZCD-67620/B",
+        "price": 5500
+      },
+      {
+        "name": "通常盤",
+        "format": "CD",
+        "note": "RZCD-67621",
+        "price": 3300,
+        "tracks": [
+          {
+            "no": 1,
+            "title": "BLOOM! BLOOM! BLOOM!"
+          },
+          {
+            "no": 2,
+            "title": "Eagle Eyes"
+          },
+          {
+            "no": 3,
+            "title": "LET ME DANCE"
+          },
+          {
+            "no": 4,
+            "title": "LET ME GO"
+          },
+          {
+            "no": 5,
+            "title": "FIRE!!"
+          },
+          {
+            "no": 6,
+            "title": "さくら、届け"
+          },
+          {
+            "no": 7,
+            "title": "♡桃色片想い♡ feat. Gorie"
+          },
+          {
+            "no": 8,
+            "title": "Melty Love"
+          },
+          {
+            "no": 9,
+            "title": "First Love"
+          },
+          {
+            "no": 10,
+            "title": "ヒマワリ"
+          },
+          {
+            "no": 11,
+            "title": "Feel Like Home"
+          },
+          {
+            "no": 12,
+            "title": "TIP TOP"
+          }
+        ]
+      }
+    ]
+  },
+  {
     "id": "338460cbed01",
     "title": "Pancake",
     "type": "musiccard",
@@ -699,6 +859,831 @@
         "format": "MUSIC CARD",
         "note": "RZZ1-67576/B",
         "price": 2000
+      }
+    ]
+  },
+  {
+    "id": "6765831cb405",
+    "title": "Melty Love",
+    "type": "ep",
+    "artist": "Girls²",
+    "member": [
+      "YZH",
+      "MMK",
+      "MSK",
+      "YOK",
+      "KUR",
+      "MNM",
+      "KIR"
+    ],
+    "date": "20260401",
+    "tracks": [
+      {
+        "no": 1,
+        "title": "Melty Love"
+      },
+      {
+        "no": 2,
+        "title": "TIP TOP"
+      },
+      {
+        "no": 3,
+        "title": "FIRE!!"
+      },
+      {
+        "no": 4,
+        "title": "snowflakes (Live)"
+      },
+      {
+        "no": 5,
+        "title": "Unmelting Snow (Live)"
+      },
+      {
+        "no": 6,
+        "title": "Melty Love (Live)"
+      }
+    ],
+    "editions": [
+      {
+        "name": "MV盤",
+        "format": "CD+DVD / CD+BD",
+        "note": "RZCD-67557/B",
+        "extra": [
+          {
+            "no": "BD1",
+            "title": "Melty Love (Music Video)"
+          },
+          {
+            "no": "BD2",
+            "title": "Melty Love (Music Video Making Movie)"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "02b739344c18",
+    "title": "Infinity",
+    "type": "ep",
+    "artist": "Laki",
+    "member": [
+      "RIN",
+      "TBK",
+      "HIR",
+      "YUW",
+      "KAN",
+      "RRK",
+      "AKR",
+      "KIK"
+    ],
+    "date": "20251224",
+    "tracks": [
+      {
+        "no": 1,
+        "title": "Like it!!"
+      },
+      {
+        "no": 2,
+        "title": "Unicorn Dance"
+      },
+      {
+        "no": 3,
+        "title": "Love is Magic"
+      },
+      {
+        "no": 4,
+        "title": "Ladybug"
+      }
+    ],
+    "editions": [
+      {
+        "name": "CD+DVD",
+        "format": "CD+DVD",
+        "note": "RZCD-67419/B",
+        "price": 5000,
+        "extra": [
+          {
+            "no": "DVD1",
+            "title": "Like it!! (Music Video)"
+          },
+          {
+            "no": "DVD2",
+            "title": "Like it!! (Performance Video)"
+          },
+          {
+            "no": "DVD3",
+            "title": "Like it!! (Music Video Making Movie)"
+          },
+          {
+            "no": "DVD4",
+            "title": "Unicorn Dance (Dance Practice Video)"
+          },
+          {
+            "no": "DVD5",
+            "title": "Love is Magic (Dance Practice Video)"
+          }
+        ]
+      },
+      {
+        "name": "CD+BD",
+        "format": "CD+BD",
+        "note": "RZCD-67420/B",
+        "price": 5000,
+        "extra": [
+          {
+            "no": "BD1",
+            "title": "Like it!! (Music Video)"
+          },
+          {
+            "no": "BD2",
+            "title": "Like it!! (Performance Video)"
+          },
+          {
+            "no": "BD3",
+            "title": "Like it!! (Music Video Making Movie)"
+          },
+          {
+            "no": "BD4",
+            "title": "Unicorn Dance (Dance Practice Video)"
+          },
+          {
+            "no": "BD5",
+            "title": "Love is Magic (Dance Practice Video)"
+          }
+        ]
+      },
+      {
+        "name": "CD ONLY",
+        "format": "CD",
+        "note": "RZCD-67421",
+        "price": 2000
+      }
+    ]
+  },
+  {
+    "id": "6b39e2e654a4",
+    "title": "New Era",
+    "type": "ep",
+    "artist": "Girls²",
+    "member": [
+      "YZH",
+      "MMK",
+      "MSK",
+      "YOK",
+      "KUR",
+      "MNM",
+      "KIR"
+    ],
+    "date": "20250924",
+    "tracks": [
+      {
+        "no": 1,
+        "title": "LET ME DANCE"
+      },
+      {
+        "no": 2,
+        "title": "♡桃色片想い♡ feat. Gorie"
+      },
+      {
+        "no": 3,
+        "title": "さくら、届け"
+      },
+      {
+        "no": 4,
+        "title": "First Love"
+      },
+      {
+        "no": 5,
+        "title": "Pretty Boss",
+        "artist": "KIRA"
+      }
+    ],
+    "editions": [
+      {
+        "name": "LIVE盤",
+        "format": "CD+DVD",
+        "note": "RZCD-67370/B～C",
+        "price": 7700,
+        "extra": [
+          {
+            "no": "DVD1",
+            "title": "『Girls² LIVE TOUR 2025 -ガルガルエイト- 6th Anniversary Party』ライブ本編"
+          },
+          {
+            "no": "DVD2",
+            "title": "『Girls² LIVE TOUR 2025 -ガルガルエイト-』ドキュメンタリー映像"
+          }
+        ]
+      },
+      {
+        "name": "LIVE盤",
+        "format": "CD+BD",
+        "note": "RZCD-67371/B～C",
+        "price": 7700,
+        "extra": [
+          {
+            "no": "BD1",
+            "title": "『Girls² LIVE TOUR 2025 -ガルガルエイト- 6th Anniversary Party』ライブ本編"
+          },
+          {
+            "no": "BD2",
+            "title": "『Girls² LIVE TOUR 2025 -ガルガルエイト-』ドキュメンタリー映像"
+          }
+        ]
+      },
+      {
+        "name": "MV盤",
+        "format": "CD+DVD",
+        "note": "RZCD-67372/B",
+        "price": 4400,
+        "extra": [
+          {
+            "no": "DVD1",
+            "title": "LET ME DANCE (Music Video)"
+          },
+          {
+            "no": "DVD2",
+            "title": "♡桃色片想い♡ feat. Gorie (Music Video)"
+          },
+          {
+            "no": "DVD3",
+            "title": "LET ME DANCE (Music Video Making Movie)"
+          },
+          {
+            "no": "DVD4",
+            "title": "♡桃色片想い♡ feat. Gorie (Music Video Making Movie)"
+          }
+        ]
+      },
+      {
+        "name": "MV盤",
+        "format": "CD+BD",
+        "note": "RZCD-67373/B",
+        "price": 4400,
+        "extra": [
+          {
+            "no": "BD1",
+            "title": "LET ME DANCE (Music Video)"
+          },
+          {
+            "no": "BD2",
+            "title": "♡桃色片想い♡ feat. Gorie (Music Video)"
+          },
+          {
+            "no": "BD3",
+            "title": "LET ME DANCE (Music Video Making Movie)"
+          },
+          {
+            "no": "BD4",
+            "title": "♡桃色片想い♡ feat. Gorie (Music Video Making Movie)"
+          }
+        ]
+      },
+      {
+        "name": "CD ONLY",
+        "format": "CD",
+        "note": "RZCD-67374",
+        "price": 2500,
+        "tracks": [
+          {
+            "no": 1,
+            "title": "LET ME DANCE"
+          },
+          {
+            "no": 2,
+            "title": "♡桃色片想い♡ feat. Gorie"
+          },
+          {
+            "no": 3,
+            "title": "さくら、届け"
+          },
+          {
+            "no": 4,
+            "title": "First Love"
+          },
+          {
+            "no": 5,
+            "title": "Pretty Boss",
+            "artist": "KIRA"
+          },
+          {
+            "no": 6,
+            "title": "LET ME DANCE (Instrumental)"
+          },
+          {
+            "no": 7,
+            "title": "♡桃色片想い♡ feat. Gorie (Instrumental)"
+          },
+          {
+            "no": 8,
+            "title": "さくら、届け (Instrumental)"
+          },
+          {
+            "no": 9,
+            "title": "First Love (Instrumental)"
+          },
+          {
+            "no": 10,
+            "title": "Pretty Boss (Instrumental)",
+            "artist": "KIRA"
+          },
+          {
+            "no": 11,
+            "title": "LET ME DANCE (Live)"
+          },
+          {
+            "no": 12,
+            "title": "♡桃色片想い♡ feat. Gorie (Live)"
+          },
+          {
+            "no": 13,
+            "title": "さくら、届け (Live)"
+          }
+        ]
+      },
+      {
+        "name": "CD ONLY Release Partyチケット付き",
+        "format": "CD",
+        "note": "RZC1-67375",
+        "price": 8000,
+        "tracks": [
+          {
+            "no": 1,
+            "title": "LET ME DANCE"
+          },
+          {
+            "no": 2,
+            "title": "♡桃色片想い♡ feat. Gorie"
+          },
+          {
+            "no": 3,
+            "title": "さくら、届け"
+          },
+          {
+            "no": 4,
+            "title": "First Love"
+          },
+          {
+            "no": 5,
+            "title": "Pretty Boss",
+            "artist": "KIRA"
+          },
+          {
+            "no": 6,
+            "title": "LET ME DANCE (Instrumental)"
+          },
+          {
+            "no": 7,
+            "title": "♡桃色片想い♡ feat. Gorie (Instrumental)"
+          },
+          {
+            "no": 8,
+            "title": "さくら、届け (Instrumental)"
+          },
+          {
+            "no": 9,
+            "title": "First Love (Instrumental)"
+          },
+          {
+            "no": 10,
+            "title": "Pretty Boss (Instrumental)",
+            "artist": "KIRA"
+          },
+          {
+            "no": 11,
+            "title": "LET ME DANCE (Live)"
+          },
+          {
+            "no": 12,
+            "title": "♡桃色片想い♡ feat. Gorie (Live)"
+          },
+          {
+            "no": 13,
+            "title": "さくら、届け (Live)"
+          }
+        ]
+      },
+      {
+        "name": "会場限定盤",
+        "format": "CD",
+        "note": "RZC1-67398",
+        "price": 1500,
+        "tracks": [
+          {
+            "no": 1,
+            "title": "LET ME DANCE"
+          },
+          {
+            "no": 2,
+            "title": "♡桃色片想い♡ feat. Gorie"
+          },
+          {
+            "no": 3,
+            "title": "さくら、届け"
+          },
+          {
+            "no": 4,
+            "title": "First Love"
+          },
+          {
+            "no": 5,
+            "title": "LET ME DANCE (Instrumental)"
+          },
+          {
+            "no": 6,
+            "title": "♡桃色片想い♡ feat. Gorie (Instrumental)"
+          },
+          {
+            "no": 7,
+            "title": "さくら、届け (Instrumental)"
+          },
+          {
+            "no": 8,
+            "title": "First Love (Instrumental)"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "c633d414b354",
+    "title": "CLOVER",
+    "type": "album",
+    "artist": "Laki",
+    "member": [
+      "RIN",
+      "YUR",
+      "TBK",
+      "HIR",
+      "YUW",
+      "KAN",
+      "RRK",
+      "AKR",
+      "KIK"
+    ],
+    "date": "20241218",
+    "tracks": [
+      {
+        "no": 1,
+        "title": "CLOVER"
+      },
+      {
+        "no": 2,
+        "title": "ずっとずっとずっと"
+      },
+      {
+        "no": 3,
+        "title": "Dub♡Love!!"
+      },
+      {
+        "no": 4,
+        "title": "Song for you"
+      },
+      {
+        "no": 5,
+        "title": "夢空に羽"
+      },
+      {
+        "no": 6,
+        "title": "まっさら"
+      },
+      {
+        "no": 7,
+        "title": "こくご・さんすう・りか・恋愛！"
+      },
+      {
+        "no": 8,
+        "title": "ラキラキLOVE!"
+      },
+      {
+        "no": 9,
+        "title": "君はダーリン"
+      },
+      {
+        "no": 10,
+        "title": "神様Noでも僕らはYes"
+      },
+      {
+        "no": 11,
+        "title": "Shooting Star"
+      },
+      {
+        "no": 12,
+        "title": "Brand New World!"
+      },
+      {
+        "no": 13,
+        "title": "キミすき"
+      },
+      {
+        "no": 14,
+        "title": "アイコトバ"
+      },
+      {
+        "no": 15,
+        "title": "DISCO TIME"
+      },
+      {
+        "no": 16,
+        "title": "Fun!Fun!Fun! ～夢∞～"
+      }
+    ],
+    "editions": [
+      {
+        "name": "初回限定盤",
+        "format": "CD+BD",
+        "note": "AICL-4672～4673",
+        "price": 6600,
+        "extra": [
+          {
+            "no": "BD1",
+            "title": "CLOVER (Music Video)"
+          },
+          {
+            "no": "BD2",
+            "title": "CLOVER (Music Video Behind)"
+          },
+          {
+            "no": "BD3",
+            "title": "Fun!Fun!Fun! ～夢∞～ (Music Video)"
+          },
+          {
+            "no": "BD4",
+            "title": "Fun!Fun!Fun! ～夢∞～ (Dance Performance Video)"
+          },
+          {
+            "no": "BD5",
+            "title": "Fun!Fun!Fun! ～夢∞～ (Music Video Behind)"
+          },
+          {
+            "no": "BD6",
+            "title": "キミすき (Music Video)"
+          },
+          {
+            "no": "BD7",
+            "title": "キミすき (Dance Performance Video)"
+          },
+          {
+            "no": "BD8",
+            "title": "キミすき (Music Video Behind)"
+          },
+          {
+            "no": "BD9",
+            "title": "Lucky Time (Dance Performance Video) / おはガール from Lucky²"
+          },
+          {
+            "no": "BD10",
+            "title": "Brand New World! (Dance Practice Video)"
+          },
+          {
+            "no": "BD11",
+            "title": "君はダーリン (Dance Practice Video)"
+          },
+          {
+            "no": "BD12",
+            "title": "DISCO TIME (Music Video)"
+          },
+          {
+            "no": "BD13",
+            "title": "DISCO TIME (Dance Performance Video)"
+          },
+          {
+            "no": "BD14",
+            "title": "DISCO TIME (Music Video Behind)"
+          },
+          {
+            "no": "BD15",
+            "title": "アイコトバ (Music Video)"
+          },
+          {
+            "no": "BD16",
+            "title": "アイコトバ (Dance Performance Video)"
+          },
+          {
+            "no": "BD17",
+            "title": "ラキラキLOVE! (Music Video)"
+          },
+          {
+            "no": "BD18",
+            "title": "ラキラキLOVE! (Dance Performance Video)"
+          },
+          {
+            "no": "BD19",
+            "title": "ラキラキLOVE! (Music Video Behind)"
+          },
+          {
+            "no": "BD20",
+            "title": "夢空に羽 (Music Video)"
+          },
+          {
+            "no": "BD21",
+            "title": "夢空に羽 (Dance Performance Video)"
+          },
+          {
+            "no": "BD22",
+            "title": "夢空に羽 (Music Video Behind)"
+          },
+          {
+            "no": "BD23",
+            "title": "ずっとずっとずっと (Music Video)"
+          },
+          {
+            "no": "BD24",
+            "title": "ずっとずっとずっと (Dance Performance Video)"
+          },
+          {
+            "no": "BD25",
+            "title": "こくご・さんすう・りか・恋愛！ (Music Video)"
+          },
+          {
+            "no": "BD26",
+            "title": "こくご・さんすう・りか・恋愛！ (Music Video Behind)"
+          }
+        ]
+      },
+      {
+        "name": "初回限定盤",
+        "format": "CD+DVD",
+        "note": "AICL-4674～4675",
+        "price": 6600,
+        "extra": [
+          {
+            "no": "DVD1",
+            "title": "CLOVER (Music Video)"
+          },
+          {
+            "no": "DVD2",
+            "title": "CLOVER (Music Video Behind)"
+          },
+          {
+            "no": "DVD3",
+            "title": "Fun!Fun!Fun! ～夢∞～ (Music Video)"
+          },
+          {
+            "no": "DVD4",
+            "title": "Fun!Fun!Fun! ～夢∞～ (Dance Performance Video)"
+          },
+          {
+            "no": "DVD5",
+            "title": "Fun!Fun!Fun! ～夢∞～ (Music Video Behind)"
+          },
+          {
+            "no": "DVD6",
+            "title": "キミすき (Music Video)"
+          },
+          {
+            "no": "DVD7",
+            "title": "キミすき (Dance Performance Video)"
+          },
+          {
+            "no": "DVD8",
+            "title": "キミすき (Music Video Behind)"
+          },
+          {
+            "no": "DVD9",
+            "title": "Lucky Time (Dance Performance Video) / おはガール from Lucky²"
+          },
+          {
+            "no": "DVD10",
+            "title": "Brand New World! (Dance Practice Video)"
+          },
+          {
+            "no": "DVD11",
+            "title": "君はダーリン (Dance Practice Video)"
+          },
+          {
+            "no": "DVD12",
+            "title": "DISCO TIME (Music Video)"
+          },
+          {
+            "no": "DVD13",
+            "title": "DISCO TIME (Dance Performance Video)"
+          },
+          {
+            "no": "DVD14",
+            "title": "DISCO TIME (Music Video Behind)"
+          },
+          {
+            "no": "DVD15",
+            "title": "アイコトバ (Music Video)"
+          },
+          {
+            "no": "DVD16",
+            "title": "アイコトバ (Dance Performance Video)"
+          },
+          {
+            "no": "DVD17",
+            "title": "ラキラキLOVE! (Music Video)"
+          },
+          {
+            "no": "DVD18",
+            "title": "ラキラキLOVE! (Dance Performance Video)"
+          },
+          {
+            "no": "DVD19",
+            "title": "ラキラキLOVE! (Music Video Behind)"
+          },
+          {
+            "no": "DVD20",
+            "title": "夢空に羽 (Music Video)"
+          },
+          {
+            "no": "DVD21",
+            "title": "夢空に羽 (Dance Performance Video)"
+          },
+          {
+            "no": "DVD22",
+            "title": "夢空に羽 (Music Video Behind)"
+          },
+          {
+            "no": "DVD23",
+            "title": "ずっとずっとずっと (Music Video)"
+          },
+          {
+            "no": "DVD24",
+            "title": "ずっとずっとずっと (Dance Performance Video)"
+          },
+          {
+            "no": "DVD25",
+            "title": "こくご・さんすう・りか・恋愛！ (Music Video)"
+          },
+          {
+            "no": "DVD26",
+            "title": "こくご・さんすう・りか・恋愛！ (Music Video Behind)"
+          }
+        ]
+      },
+      {
+        "name": "通常盤",
+        "format": "CD",
+        "note": "AICL-4676",
+        "price": 3600,
+        "tracks": [
+          {
+            "no": 1,
+            "title": "CLOVER"
+          },
+          {
+            "no": 2,
+            "title": "ずっとずっとずっと"
+          },
+          {
+            "no": 3,
+            "title": "Dub♡Love!!"
+          },
+          {
+            "no": 4,
+            "title": "Song for you"
+          },
+          {
+            "no": 5,
+            "title": "夢空に羽"
+          },
+          {
+            "no": 6,
+            "title": "まっさら"
+          },
+          {
+            "no": 7,
+            "title": "こくご・さんすう・りか・恋愛！"
+          },
+          {
+            "no": 8,
+            "title": "ラキラキLOVE!"
+          },
+          {
+            "no": 9,
+            "title": "君はダーリン"
+          },
+          {
+            "no": 10,
+            "title": "神様Noでも僕らはYes"
+          },
+          {
+            "no": 11,
+            "title": "Shooting Star"
+          },
+          {
+            "no": 12,
+            "title": "Brand New World!"
+          },
+          {
+            "no": 13,
+            "title": "キミすき"
+          },
+          {
+            "no": 14,
+            "title": "アイコトバ"
+          },
+          {
+            "no": 15,
+            "title": "DISCO TIME"
+          },
+          {
+            "no": 16,
+            "title": "Fun!Fun!Fun! ～夢∞～"
+          }
+        ]
       }
     ]
   },
@@ -873,6 +1858,1188 @@
     ]
   },
   {
+    "id": "77eb5b4949c2",
+    "title": "D.N.A.",
+    "type": "single",
+    "artist": "Girls² × iScream",
+    "member": [
+      "YZH",
+      "MMK",
+      "MSK",
+      "YOK",
+      "KUR",
+      "MNM",
+      "KIR",
+      "TOA"
+    ],
+    "date": "20240619",
+    "tracks": [
+      {
+        "no": 1,
+        "title": "D.N.A."
+      },
+      {
+        "no": 2,
+        "title": "Be Real"
+      }
+    ],
+    "editions": [
+      {
+        "name": "初回生産限定盤",
+        "format": "CD+DVD",
+        "note": "AICL-4578～4579",
+        "price": 2500,
+        "extra": [
+          {
+            "no": "DVD1",
+            "title": "D.N.A. -Music Video-"
+          },
+          {
+            "no": "DVD2",
+            "title": "D.N.A. -Music Video Making Movie-"
+          }
+        ]
+      },
+      {
+        "name": "通常盤",
+        "format": "CD",
+        "note": "AICL-4580",
+        "price": 1400,
+        "tracks": [
+          {
+            "no": 1,
+            "title": "D.N.A."
+          },
+          {
+            "no": 2,
+            "title": "Be Real"
+          },
+          {
+            "no": 3,
+            "title": "D.N.A. (Instrumental)"
+          },
+          {
+            "no": 4,
+            "title": "Be Real (Instrumental)"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "6e562761b09c",
+    "title": "We are Girls² -Ⅱ-",
+    "type": "album",
+    "artist": "Girls²",
+    "member": [
+      "YZH",
+      "MMK",
+      "MSK",
+      "YOK",
+      "KUR",
+      "MNM",
+      "KIR",
+      "TOA"
+    ],
+    "date": "20240320",
+    "tracks": [
+      {
+        "no": 1,
+        "title": "Magic"
+      },
+      {
+        "no": 2,
+        "title": "I wanna 宣言"
+      },
+      {
+        "no": 3,
+        "title": "C'mon Neo Zipang!!!"
+      },
+      {
+        "no": 4,
+        "title": "Countdown"
+      },
+      {
+        "no": 5,
+        "title": "Swipe Up"
+      },
+      {
+        "no": 6,
+        "title": "人人人生紹介ソング - 続編 -"
+      },
+      {
+        "no": 7,
+        "title": "Make My Day"
+      },
+      {
+        "no": 8,
+        "title": "Rock Steady"
+      },
+      {
+        "no": 9,
+        "title": "Shangri-la"
+      },
+      {
+        "no": 10,
+        "title": "Love Genic"
+      },
+      {
+        "no": 11,
+        "title": "Flutter"
+      },
+      {
+        "no": 12,
+        "title": "The Finest"
+      },
+      {
+        "no": 13,
+        "title": "Juga Juga JUNGLE"
+      },
+      {
+        "no": 14,
+        "title": "Rise & Shine"
+      },
+      {
+        "no": 15,
+        "title": "LETTERS"
+      },
+      {
+        "no": 16,
+        "title": "センチメートル - 岡崎体育 Remix -"
+      }
+    ],
+    "editions": [
+      {
+        "name": "初回生産限定ダンス盤",
+        "format": "CD+BD / CD+DVD",
+        "price": 6600,
+        "extra": [
+          {
+            "no": "BD1",
+            "title": "Magic - Music Video -"
+          },
+          {
+            "no": "BD2",
+            "title": "Magic - Music Video Making Movie -"
+          },
+          {
+            "no": "BD3",
+            "title": "Magic - Dance Performance Video -"
+          },
+          {
+            "no": "BD4",
+            "title": "C'mon Neo Zipang!!! – Music Video –"
+          },
+          {
+            "no": "BD5",
+            "title": "C'mon Neo Zipang!!! – Dance Performance Video –"
+          },
+          {
+            "no": "BD6",
+            "title": "Juga Juga JUNGLE – Music Video –"
+          },
+          {
+            "no": "BD7",
+            "title": "Juga Juga JUNGLE – Dance Performance Video –"
+          },
+          {
+            "no": "BD8",
+            "title": "Shangri-la - Music Video -"
+          },
+          {
+            "no": "BD9",
+            "title": "Shangri-la - Dance Performance Video –"
+          },
+          {
+            "no": "BD10",
+            "title": "Shangri-la - Dance Practice Video -"
+          },
+          {
+            "no": "BD11",
+            "title": "Swipe Up - Music Video -"
+          },
+          {
+            "no": "BD12",
+            "title": "Swipe Up - Dance Performance Video -"
+          },
+          {
+            "no": "BD13",
+            "title": "Swipe Up - Dance Practice Video -"
+          },
+          {
+            "no": "BD14",
+            "title": "Seventeen's Summer - Music Video -"
+          },
+          {
+            "no": "BD15",
+            "title": "Love Genic - Music Video -"
+          },
+          {
+            "no": "BD16",
+            "title": "Love Genic - Dance Practice Video -"
+          },
+          {
+            "no": "BD17",
+            "title": "Bye-Bye-Bye - Dance Practice Video -"
+          },
+          {
+            "no": "BD18",
+            "title": "UNCOOL - Music Video -"
+          },
+          {
+            "no": "BD19",
+            "title": "UNCOOL - Dance Practice Video -"
+          },
+          {
+            "no": "BD20",
+            "title": "あなたがくれた奇跡 / 鶴屋美咲＆小川桜花 - Lyric Video -"
+          },
+          {
+            "no": "BD21",
+            "title": "Countdown feat. APOKI - Music Video -"
+          },
+          {
+            "no": "BD22",
+            "title": "Countdown feat. APOKI - Dance Practice Video -"
+          },
+          {
+            "no": "BD23",
+            "title": "CLICK - Dance Practice Video -"
+          },
+          {
+            "no": "BD24",
+            "title": "LETTERS - Music Video -"
+          },
+          {
+            "no": "BD25",
+            "title": "Rock Steady - Music Video - / Girls²×iScream"
+          },
+          {
+            "no": "BD26",
+            "title": "The Finest - Music Video - / Girls²×iScream"
+          },
+          {
+            "no": "BD27",
+            "title": "I wanna 宣言 - Music Video -"
+          },
+          {
+            "no": "BD28",
+            "title": "I wanna 宣言 - Dance Practice Video -"
+          },
+          {
+            "no": "BD29",
+            "title": "どっち！？ - Dance Practice Video -"
+          },
+          {
+            "no": "BD30",
+            "title": "Rise & Shine - Dance Practice Video -"
+          }
+        ]
+      },
+      {
+        "name": "初回生産限定ライブ盤",
+        "format": "CD+BD / CD+DVD",
+        "price": 6600,
+        "extra": [
+          {
+            "no": "BD1",
+            "title": "Girls² LIVE TOUR 2023 -activate- 2023.12.24 at 東京ガーデンシアター"
+          },
+          {
+            "no": "BD2",
+            "title": "Rise & Shine"
+          },
+          {
+            "no": "BD3",
+            "title": "80's Lover"
+          },
+          {
+            "no": "BD4",
+            "title": "Juga Juga JUNGLE"
+          },
+          {
+            "no": "BD5",
+            "title": "CLICK"
+          },
+          {
+            "no": "BD6",
+            "title": "人人人生紹介ソング – 続編 –"
+          },
+          {
+            "no": "BD7",
+            "title": "C'mon Neo Zipang!!!"
+          },
+          {
+            "no": "BD8",
+            "title": "Love Genic"
+          },
+          {
+            "no": "BD9",
+            "title": "どっち！？"
+          },
+          {
+            "no": "BD10",
+            "title": "Swipe Up"
+          },
+          {
+            "no": "BD11",
+            "title": "Seventeen's Summer"
+          },
+          {
+            "no": "BD12",
+            "title": "Dance Tracks"
+          },
+          {
+            "no": "BD13",
+            "title": "Bye- Bye- Bye"
+          },
+          {
+            "no": "BD14",
+            "title": "点描の唄"
+          },
+          {
+            "no": "BD15",
+            "title": "Flutter"
+          },
+          {
+            "no": "BD16",
+            "title": "あなたがくれた奇跡"
+          },
+          {
+            "no": "BD17",
+            "title": "スキップ!"
+          },
+          {
+            "no": "BD18",
+            "title": "#キズナプラス"
+          },
+          {
+            "no": "BD19",
+            "title": "Girls Revolution"
+          },
+          {
+            "no": "BD20",
+            "title": "Medley：センチメートル (岡崎体育Remix) ~ Party Time!~ Countdown feat. APOKI~Shangri-la~私がモテてどうすんだ~大事なモノ~ダイジョウブ~チョコモーモー~恋するカモ"
+          },
+          {
+            "no": "BD21",
+            "title": "チュワパネ!"
+          },
+          {
+            "no": "BD22",
+            "title": "DJ TOA：STARRRT!~ABCDEFガール~Ring Ring♪~Chu-Lu-Chu-Chu~ C'mon Neo Zipang!!!"
+          },
+          {
+            "no": "BD23",
+            "title": "ハッピーメリクリ！"
+          },
+          {
+            "no": "BD24",
+            "title": "I wanna 宣言"
+          },
+          {
+            "no": "BD25",
+            "title": "HERE WE GO"
+          },
+          {
+            "no": "BD26",
+            "title": "LETTERS"
+          }
+        ]
+      },
+      {
+        "name": "通常盤初回仕様",
+        "format": "CD",
+        "price": 3600,
+        "tracks": [
+          {
+            "no": 1,
+            "title": "Magic"
+          },
+          {
+            "no": 2,
+            "title": "I wanna 宣言"
+          },
+          {
+            "no": 3,
+            "title": "C'mon Neo Zipang!!!"
+          },
+          {
+            "no": 4,
+            "title": "Countdown"
+          },
+          {
+            "no": 5,
+            "title": "Swipe Up"
+          },
+          {
+            "no": 6,
+            "title": "人人人生紹介ソング - 続編 -"
+          },
+          {
+            "no": 7,
+            "title": "Make My Day"
+          },
+          {
+            "no": 8,
+            "title": "Rock Steady"
+          },
+          {
+            "no": 9,
+            "title": "Shangri-la"
+          },
+          {
+            "no": 10,
+            "title": "Love Genic"
+          },
+          {
+            "no": 11,
+            "title": "Flutter"
+          },
+          {
+            "no": 12,
+            "title": "The Finest"
+          },
+          {
+            "no": 13,
+            "title": "Juga Juga JUNGLE"
+          },
+          {
+            "no": 14,
+            "title": "Rise & Shine"
+          },
+          {
+            "no": 15,
+            "title": "LETTERS"
+          },
+          {
+            "no": 16,
+            "title": "センチメートル - 岡崎体育 Remix -"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "92c3f0bca7dd",
+    "title": "ずっとずっとずっと",
+    "type": "ep",
+    "artist": "Laki",
+    "member": [
+      "RIN",
+      "YUR",
+      "TBK",
+      "HIR",
+      "YUW",
+      "KAN",
+      "RRK",
+      "AKR",
+      "KIK"
+    ],
+    "date": "20240228",
+    "tracks": [
+      {
+        "no": 1,
+        "title": "ずっとずっとずっと"
+      },
+      {
+        "no": 2,
+        "title": "Dreams, Stand Up!"
+      },
+      {
+        "no": 3,
+        "title": "まっさら"
+      }
+    ],
+    "editions": [
+      {
+        "name": "初回生産限定盤",
+        "format": "CD+DVD",
+        "note": "AICL-4526～4527",
+        "price": 5500,
+        "extra": [
+          {
+            "no": "DVD1",
+            "title": "「ずっとずっとずっと」ミュージックビデオ"
+          },
+          {
+            "no": "DVD2",
+            "title": "『Lucky² LIVE TOUR 2023 \"Happy Summer\"』2023.8.13 Zepp Haneda (TOKYO)"
+          }
+        ]
+      },
+      {
+        "name": "通常盤初回仕様",
+        "format": "CD",
+        "note": "AICL-4528",
+        "price": 2000,
+        "tracks": [
+          {
+            "no": 1,
+            "title": "ずっとずっとずっと"
+          },
+          {
+            "no": 2,
+            "title": "Dreams, Stand Up!"
+          },
+          {
+            "no": 3,
+            "title": "まっさら"
+          },
+          {
+            "no": 4,
+            "title": "ずっとずっとずっと (Instrumental)"
+          },
+          {
+            "no": 5,
+            "title": "Dreams, Stand Up! (Instrumental)"
+          },
+          {
+            "no": 6,
+            "title": "まっさら (Instrumental)"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "b72c040293fc",
+    "title": "アクセラレイト",
+    "type": "ep",
+    "artist": "Girls²",
+    "member": [
+      "YZH",
+      "MMK",
+      "MSK",
+      "YOK",
+      "KUR",
+      "MNM",
+      "KIR",
+      "TOA"
+    ],
+    "date": "20231220",
+    "tracks": [
+      {
+        "no": 1,
+        "title": "I wanna 宣言"
+      },
+      {
+        "no": 2,
+        "title": "どっち！？"
+      },
+      {
+        "no": 3,
+        "title": "Rise & Shine"
+      },
+      {
+        "no": 4,
+        "title": "人人人生紹介ソング - 続編 -"
+      }
+    ],
+    "editions": [
+      {
+        "name": "初回生産限定盤",
+        "format": "CD+BD",
+        "note": "AICL-4474～4475",
+        "price": 3300,
+        "extra": [
+          {
+            "no": "BD1",
+            "title": "I wanna 宣言 - Music Video -"
+          },
+          {
+            "no": "BD2",
+            "title": "I wanna 宣言 - Music Video Making Movie -"
+          },
+          {
+            "no": "BD3",
+            "title": "I wanna 宣言 - Dance Practice Video -"
+          },
+          {
+            "no": "BD4",
+            "title": "どっち！？ - Dance Practice Video -"
+          },
+          {
+            "no": "BD5",
+            "title": "Rise & Shine - Dance Practice Video -"
+          }
+        ]
+      },
+      {
+        "name": "初回生産限定盤",
+        "format": "CD+DVD",
+        "note": "AICL-4476～4477",
+        "price": 3300,
+        "extra": [
+          {
+            "no": "DVD1",
+            "title": "I wanna 宣言 - Music Video -"
+          },
+          {
+            "no": "DVD2",
+            "title": "I wanna 宣言 - Music Video Making Movie -"
+          },
+          {
+            "no": "DVD3",
+            "title": "I wanna 宣言 - Dance Practice Video -"
+          },
+          {
+            "no": "DVD4",
+            "title": "どっち！？ - Dance Practice Video -"
+          },
+          {
+            "no": "DVD5",
+            "title": "Rise & Shine - Dance Practice Video -"
+          }
+        ]
+      },
+      {
+        "name": "通常盤",
+        "format": "CD",
+        "note": "AICL-4478",
+        "price": 1980,
+        "tracks": [
+          {
+            "no": 1,
+            "title": "I wanna 宣言"
+          },
+          {
+            "no": 2,
+            "title": "どっち！？"
+          },
+          {
+            "no": 3,
+            "title": "Rise & Shine"
+          },
+          {
+            "no": 4,
+            "title": "人人人生紹介ソング - 続編 -"
+          },
+          {
+            "no": 5,
+            "title": "I wanna 宣言 (Instrumental)"
+          },
+          {
+            "no": 6,
+            "title": "どっち！？ (Instrumental)"
+          },
+          {
+            "no": 7,
+            "title": "Rise & Shine (Instrumental)"
+          },
+          {
+            "no": 8,
+            "title": "人人人生紹介ソング - 続編 - (Instrumental)"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "0c6d24d93368",
+    "title": "夢空に羽",
+    "type": "ep",
+    "artist": "Laki",
+    "member": [
+      "RIN",
+      "YUR",
+      "TBK",
+      "HIR",
+      "YUW",
+      "KAN",
+      "RRK",
+      "AKR",
+      "KIK"
+    ],
+    "date": "20231004",
+    "tracks": [
+      {
+        "no": 1,
+        "title": "夢空に羽"
+      },
+      {
+        "no": 2,
+        "title": "夏の魔法"
+      },
+      {
+        "no": 3,
+        "title": "Shooting Star"
+      }
+    ],
+    "editions": [
+      {
+        "name": "初回生産限定盤",
+        "format": "CD+DVD",
+        "note": "AICL-4403～4404",
+        "price": 5280
+      },
+      {
+        "name": "通常盤",
+        "format": "CD",
+        "note": "AICL-4405",
+        "price": 1650
+      }
+    ]
+  },
+  {
+    "id": "b10ab5ceed06",
+    "title": "Rock Steady",
+    "type": "single",
+    "artist": "Girls² × iScream",
+    "member": [
+      "YZH",
+      "MMK",
+      "MSK",
+      "YOK",
+      "KUR",
+      "MNM",
+      "KIR",
+      "TOA"
+    ],
+    "date": "20230906",
+    "tracks": [
+      {
+        "no": 1,
+        "title": "Rock Steady"
+      },
+      {
+        "no": 2,
+        "title": "The Finest"
+      }
+    ],
+    "editions": [
+      {
+        "name": "初回生産限定盤",
+        "format": "CD+DVD",
+        "note": "AICL-4415～4416",
+        "price": 2420,
+        "extra": [
+          {
+            "no": "DVD1",
+            "title": "Rock Steady - Music Video -"
+          },
+          {
+            "no": "DVD2",
+            "title": "Rock Steady - Music Video Making -"
+          }
+        ]
+      },
+      {
+        "name": "通常盤",
+        "format": "CD",
+        "note": "AICL-4417",
+        "price": 1320,
+        "tracks": [
+          {
+            "no": 1,
+            "title": "Rock Steady"
+          },
+          {
+            "no": 2,
+            "title": "The Finest"
+          },
+          {
+            "no": 3,
+            "title": "Rock Steady (Instrumental)"
+          },
+          {
+            "no": 4,
+            "title": "The Finest (Instrumental)"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "dfeca9f82d41",
+    "title": "Countdown",
+    "type": "ep",
+    "artist": "Girls²",
+    "member": [
+      "YZH",
+      "MMK",
+      "MSK",
+      "YOK",
+      "KUR",
+      "MNM",
+      "KIR",
+      "TOA"
+    ],
+    "date": "20230524",
+    "tracks": [
+      {
+        "no": 1,
+        "title": "Countdown"
+      },
+      {
+        "no": 2,
+        "title": "CLICK"
+      },
+      {
+        "no": 3,
+        "title": "LETTERS"
+      }
+    ],
+    "editions": [
+      {
+        "name": "初回生産限定ダンス盤",
+        "format": "CD+BD",
+        "note": "AICL-4380～4381",
+        "price": 3080,
+        "extra": [
+          {
+            "no": "BD1",
+            "title": "Countdown feat. APOKI - Music Video -"
+          },
+          {
+            "no": "BD2",
+            "title": "Countdown feat. APOKI - Dance Practice Video -"
+          },
+          {
+            "no": "BD3",
+            "title": "CLICK - Dance Practice Video -"
+          },
+          {
+            "no": "BD4",
+            "title": "LETTERS - Music Video -"
+          }
+        ]
+      },
+      {
+        "name": "初回生産限定ダンス盤",
+        "format": "CD+DVD",
+        "note": "AICL-4382～4383",
+        "price": 3080,
+        "extra": [
+          {
+            "no": "DVD1",
+            "title": "Countdown feat. APOKI - Music Video -"
+          },
+          {
+            "no": "DVD2",
+            "title": "Countdown feat. APOKI - Dance Practice Video -"
+          },
+          {
+            "no": "DVD3",
+            "title": "CLICK - Dance Practice Video -"
+          },
+          {
+            "no": "DVD4",
+            "title": "LETTERS - Music Video -"
+          }
+        ]
+      },
+      {
+        "name": "初回生産限定ライブ盤",
+        "format": "CD+BD",
+        "note": "AICL-4384～4385",
+        "price": 4950,
+        "extra": [
+          {
+            "no": "BD1",
+            "title": "『Girls² Live Tour 2022 \"Shangri-la\"』2022.12.25 at 東京ガーデンシアター"
+          }
+        ]
+      },
+      {
+        "name": "初回生産限定ライブ盤",
+        "format": "CD+DVD",
+        "note": "AICL-4386～4387",
+        "price": 4950,
+        "extra": [
+          {
+            "no": "DVD1",
+            "title": "『Girls² Live Tour 2022 \"Shangri-la\"』2022.12.25 at 東京ガーデンシアター"
+          }
+        ]
+      },
+      {
+        "name": "通常盤",
+        "format": "CD",
+        "note": "AICL-4388",
+        "price": 1650,
+        "tracks": [
+          {
+            "no": 1,
+            "title": "Countdown"
+          },
+          {
+            "no": 2,
+            "title": "CLICK"
+          },
+          {
+            "no": 3,
+            "title": "LETTERS"
+          },
+          {
+            "no": 4,
+            "title": "Countdown (Instrumental)"
+          },
+          {
+            "no": 5,
+            "title": "CLICK (Instrumental)"
+          },
+          {
+            "no": 6,
+            "title": "LETTERS (Instrumental)"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "134d0c21afa0",
+    "title": "ラキラキLOVE!",
+    "type": "single",
+    "artist": "Laki",
+    "member": [
+      "RIN",
+      "YUR",
+      "TBK",
+      "HIR",
+      "YUW",
+      "KAN",
+      "RRK",
+      "AKR",
+      "KIK"
+    ],
+    "date": "20230222",
+    "tracks": [
+      {
+        "no": 1,
+        "title": "ラキラキLOVE!"
+      },
+      {
+        "no": 2,
+        "title": "Baby Steps!!"
+      }
+    ],
+    "editions": [
+      {
+        "name": "初回生産限定盤",
+        "format": "CD+DVD",
+        "note": "AICL-4340～4341",
+        "price": 2200,
+        "extra": [
+          {
+            "no": "DVD1",
+            "title": "ラキラキLOVE! - ミュージックビデオ -"
+          },
+          {
+            "no": "DVD2",
+            "title": "ラキラキLOVE! - ダンスパフォーマンスビデオ -"
+          },
+          {
+            "no": "DVD3",
+            "title": "ラキラキLOVE! - ドラマエンディングノンクレジットver. -"
+          }
+        ]
+      },
+      {
+        "name": "通常盤",
+        "format": "CD",
+        "note": "AICL-4342",
+        "price": 1320,
+        "tracks": [
+          {
+            "no": 1,
+            "title": "ラキラキLOVE!"
+          },
+          {
+            "no": 2,
+            "title": "Baby Steps!!"
+          },
+          {
+            "no": 3,
+            "title": "ラキラキLOVE! (カラオケ)"
+          },
+          {
+            "no": 4,
+            "title": "Baby Steps!! (カラオケ)"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "3b65bf714a81",
+    "title": "Love Genic / Bye-Bye-Bye",
+    "type": "ep",
+    "artist": "Girls²",
+    "member": [
+      "YZH",
+      "MMK",
+      "MSK",
+      "YOK",
+      "KUR",
+      "MNM",
+      "KIR",
+      "TOA",
+      "RAN"
+    ],
+    "date": "20221221",
+    "tracks": [
+      {
+        "no": 1,
+        "title": "Love Genic"
+      },
+      {
+        "no": 2,
+        "title": "Bye-Bye-Bye"
+      },
+      {
+        "no": 3,
+        "title": "UNCOOL"
+      },
+      {
+        "no": 4,
+        "title": "あなたがくれた奇跡"
+      },
+      {
+        "no": 5,
+        "title": "点描の唄"
+      }
+    ],
+    "editions": [
+      {
+        "name": "初回生産限定ダンス盤",
+        "format": "CD+BD",
+        "note": "AICL-4311～4312",
+        "price": 3300,
+        "extra": [
+          {
+            "no": "BD1",
+            "title": "Love Genic - Music Video -"
+          },
+          {
+            "no": "BD2",
+            "title": "Love Genic - Music Video Making Movie -"
+          },
+          {
+            "no": "BD3",
+            "title": "Love Genic - Dance Practice Video -"
+          },
+          {
+            "no": "BD4",
+            "title": "Bye-Bye-Bye - Dance Practice Video -"
+          },
+          {
+            "no": "BD5",
+            "title": "あなたがくれた奇跡 - Lyric Video -"
+          },
+          {
+            "no": "BD6",
+            "title": "点描の唄 - Lyric Video -"
+          }
+        ]
+      },
+      {
+        "name": "初回生産限定ダンス盤",
+        "format": "CD+DVD",
+        "note": "AICL-4313～4314",
+        "price": 3300,
+        "extra": [
+          {
+            "no": "DVD1",
+            "title": "Love Genic - Music Video -"
+          },
+          {
+            "no": "DVD2",
+            "title": "Love Genic - Music Video Making Movie -"
+          },
+          {
+            "no": "DVD3",
+            "title": "Love Genic - Dance Practice Video -"
+          },
+          {
+            "no": "DVD4",
+            "title": "Bye-Bye-Bye - Dance Practice Video -"
+          },
+          {
+            "no": "DVD5",
+            "title": "あなたがくれた奇跡 - Lyric Video -"
+          },
+          {
+            "no": "DVD6",
+            "title": "点描の唄 - Lyric Video -"
+          }
+        ]
+      },
+      {
+        "name": "初回生産限定ライブ盤",
+        "format": "CD+BD",
+        "note": "AICL-4315～4316",
+        "price": 4950,
+        "extra": [
+          {
+            "no": "BD1",
+            "title": "『Girls² 3rd Anniversary Live -ダイジョウブ-』@ぴあアリーナMM"
+          }
+        ]
+      },
+      {
+        "name": "初回生産限定ライブ盤",
+        "format": "CD+DVD",
+        "note": "AICL-4317～4318",
+        "price": 4950,
+        "extra": [
+          {
+            "no": "DVD1",
+            "title": "『Girls² 3rd Anniversary Live -ダイジョウブ-』@ぴあアリーナMM"
+          }
+        ]
+      },
+      {
+        "name": "通常盤",
+        "format": "CD",
+        "note": "AICL-4319",
+        "price": 1980,
+        "tracks": [
+          {
+            "no": 1,
+            "title": "Love Genic"
+          },
+          {
+            "no": 2,
+            "title": "Bye-Bye-Bye"
+          },
+          {
+            "no": 3,
+            "title": "UNCOOL"
+          },
+          {
+            "no": 4,
+            "title": "あなたがくれた奇跡"
+          },
+          {
+            "no": 5,
+            "title": "点描の唄"
+          },
+          {
+            "no": 6,
+            "title": "Love Genic (Instrumental)"
+          },
+          {
+            "no": 7,
+            "title": "Bye-Bye-Bye (Instrumental)"
+          },
+          {
+            "no": 8,
+            "title": "UNCOOL (Instrumental)"
+          },
+          {
+            "no": 9,
+            "title": "あなたがくれた奇跡 (Instrumental)"
+          },
+          {
+            "no": 10,
+            "title": "点描の唄 (Instrumental)"
+          }
+        ]
+      }
+    ]
+  },
+  {
     "id": "4d6bf5976d69",
     "title": "アイコトバ",
     "type": "single",
@@ -963,6 +3130,278 @@
           {
             "no": 4,
             "title": "Girls Revolution(カラオケ)"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "2ee55123062a",
+    "title": "Shangri-la",
+    "type": "ep",
+    "artist": "Girls²",
+    "member": [
+      "YZH",
+      "MMK",
+      "MSK",
+      "YOK",
+      "KUR",
+      "MNM",
+      "KIR",
+      "TOA",
+      "RAN"
+    ],
+    "date": "20220824",
+    "tracks": [
+      {
+        "no": 1,
+        "title": "Shangri-la"
+      },
+      {
+        "no": 2,
+        "title": "Swipe Up"
+      },
+      {
+        "no": 3,
+        "title": "Seventeen's Summer"
+      }
+    ],
+    "editions": [
+      {
+        "name": "初回生産限定盤",
+        "format": "CD+BD",
+        "note": "AICL-4264～4265",
+        "price": 4400,
+        "extra": [
+          {
+            "no": "BD1",
+            "title": "Shangri-la - Music Video -"
+          },
+          {
+            "no": "BD2",
+            "title": "Shangri-la - Dance Performance Video -"
+          },
+          {
+            "no": "BD3",
+            "title": "Shangri-la - Dance Practice Video -"
+          },
+          {
+            "no": "BD4",
+            "title": "Shangri-la - Music Video Making Movie -"
+          },
+          {
+            "no": "BD5",
+            "title": "Swipe Up - Music Video -"
+          },
+          {
+            "no": "BD6",
+            "title": "Swipe Up - Dance Performance Video -"
+          },
+          {
+            "no": "BD7",
+            "title": "Swipe Up - Dance Practice Video -"
+          },
+          {
+            "no": "BD8",
+            "title": "Swipe Up - Music Video Making Movie -"
+          },
+          {
+            "no": "BD9",
+            "title": "Seventeen's Summer - Music Video -"
+          },
+          {
+            "no": "BD10",
+            "title": "LIVE - Girls²ファンミーティング by GL² family at 豊洲PIT - 2022.2.15"
+          }
+        ]
+      },
+      {
+        "name": "初回生産限定盤",
+        "format": "CD+DVD",
+        "note": "AICL-4266～4267",
+        "price": 4400,
+        "extra": [
+          {
+            "no": "DVD1",
+            "title": "Shangri-la - Music Video -"
+          },
+          {
+            "no": "DVD2",
+            "title": "Shangri-la - Dance Performance Video -"
+          },
+          {
+            "no": "DVD3",
+            "title": "Shangri-la - Dance Practice Video -"
+          },
+          {
+            "no": "DVD4",
+            "title": "Shangri-la - Music Video Making Movie -"
+          },
+          {
+            "no": "DVD5",
+            "title": "Swipe Up - Music Video -"
+          },
+          {
+            "no": "DVD6",
+            "title": "Swipe Up - Dance Performance Video -"
+          },
+          {
+            "no": "DVD7",
+            "title": "Swipe Up - Dance Practice Video -"
+          },
+          {
+            "no": "DVD8",
+            "title": "Swipe Up - Music Video Making Movie -"
+          },
+          {
+            "no": "DVD9",
+            "title": "Seventeen's Summer - Music Video -"
+          },
+          {
+            "no": "DVD10",
+            "title": "LIVE - Girls²ファンミーティング by GL² family at 豊洲PIT - 2022.2.15"
+          }
+        ]
+      },
+      {
+        "name": "通常盤",
+        "format": "CD",
+        "note": "AICL-4268",
+        "price": 1650,
+        "tracks": [
+          {
+            "no": 1,
+            "title": "Shangri-la"
+          },
+          {
+            "no": 2,
+            "title": "Swipe Up"
+          },
+          {
+            "no": 3,
+            "title": "Seventeen's Summer"
+          },
+          {
+            "no": 4,
+            "title": "Shangri-la (Instrumental)"
+          },
+          {
+            "no": 5,
+            "title": "Swipe Up (Instrumental)"
+          },
+          {
+            "no": 6,
+            "title": "Seventeen's Summer (Instrumental)"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "3c8ff20d246d",
+    "title": "Brand New World! / DISCO TIME",
+    "type": "ep",
+    "artist": "Laki",
+    "member": [
+      "RIN",
+      "YUR",
+      "TBK",
+      "HIR",
+      "YUW",
+      "KAN",
+      "RRK",
+      "AKR",
+      "KIK"
+    ],
+    "date": "20220601",
+    "tracks": [
+      {
+        "no": 1,
+        "title": "Brand New World!"
+      },
+      {
+        "no": 2,
+        "title": "君はダーリン"
+      },
+      {
+        "no": 3,
+        "title": "DISCO TIME"
+      }
+    ],
+    "editions": [
+      {
+        "name": "初回限定盤",
+        "format": "CD+DVD",
+        "note": "AICL-4246～4247",
+        "price": 3000,
+        "extra": [
+          {
+            "no": "DVD1",
+            "title": "DISCO TIME - ミュージックビデオ -"
+          },
+          {
+            "no": "DVD2",
+            "title": "DISCO TIME - ダンスパフォーマンスビデオ -"
+          },
+          {
+            "no": "DVD3",
+            "title": "DISCO TIME - ドラマエンディングノンクレジット ver. -"
+          },
+          {
+            "no": "DVD4",
+            "title": "Brand New World! - ダンスプラクティスビデオ -"
+          },
+          {
+            "no": "DVD5",
+            "title": "Brand New World! - ドラマオープニングノンクレジット ver. -"
+          },
+          {
+            "no": "DVD6",
+            "title": "君はダーリン - ダンスプラクティスビデオ -"
+          },
+          {
+            "no": "DVD7",
+            "title": "君はダーリン - ドラマエンディングノンクレジットver. -"
+          },
+          {
+            "no": "DVD8",
+            "title": "キラパワ変身ダンス(キラリ,ユヅキ,ホノカ,コユキver.)"
+          },
+          {
+            "no": "DVD9",
+            "title": "ビッ友ダンス(キラリ,ユヅキ,ホノカ,コユキver.)"
+          }
+        ]
+      },
+      {
+        "name": "通常盤",
+        "format": "CD",
+        "note": "AICL-4248",
+        "price": 1650,
+        "tracks": [
+          {
+            "no": 1,
+            "title": "Brand New World!"
+          },
+          {
+            "no": 2,
+            "title": "君はダーリン"
+          },
+          {
+            "no": 3,
+            "title": "DISCO TIME"
+          },
+          {
+            "no": 4,
+            "title": "Brand New World! (カラオケ)"
+          },
+          {
+            "no": 5,
+            "title": "君はダーリン (カラオケ)"
+          },
+          {
+            "no": 6,
+            "title": "DISCO TIME (カラオケ)"
           }
         ]
       }
@@ -1206,6 +3645,296 @@
     ]
   },
   {
+    "id": "69455ddcf3c1",
+    "title": "おはガール☆THE BEST -2019～2022-",
+    "type": "album",
+    "artist": "おはガール from Girls²",
+    "member": [
+      "YZH",
+      "MMK",
+      "MSK",
+      "YOK",
+      "KUR",
+      "MNM",
+      "KIR",
+      "TOA",
+      "RAN",
+      "RIN",
+      "TBK",
+      "HIR",
+      "YUW",
+      "KAN",
+      "YUR"
+    ],
+    "date": "20220223",
+    "tracks": [
+      {
+        "no": 1,
+        "title": "走れ！月火水木金曜日！"
+      },
+      {
+        "no": 2,
+        "title": "School Happiness"
+      },
+      {
+        "no": 3,
+        "title": "おはようのスマイル"
+      },
+      {
+        "no": 4,
+        "title": "フレンドシップNo.1"
+      },
+      {
+        "no": 5,
+        "title": "Girl meets Girl"
+      },
+      {
+        "no": 6,
+        "title": "SUPER☆OHA☆TIME!"
+      },
+      {
+        "no": 7,
+        "title": "SUPER☆OHA☆TIME! 2021"
+      },
+      {
+        "no": 8,
+        "title": "Lucky Time"
+      }
+    ],
+    "editions": [
+      {
+        "name": "初回限定盤",
+        "format": "CD+BD",
+        "note": "AICL-4196～4197",
+        "price": 3900
+      },
+      {
+        "name": "初回限定盤",
+        "format": "CD+DVD",
+        "note": "AICL-4198～4199",
+        "price": 3900
+      },
+      {
+        "name": "通常盤",
+        "format": "CD",
+        "note": "AICL-4200",
+        "price": 2500,
+        "tracks": [
+          {
+            "no": 1,
+            "title": "走れ！月火水木金曜日！"
+          },
+          {
+            "no": 2,
+            "title": "School Happiness"
+          },
+          {
+            "no": 3,
+            "title": "おはようのスマイル"
+          },
+          {
+            "no": 4,
+            "title": "フレンドシップNo.1"
+          },
+          {
+            "no": 5,
+            "title": "Girl meets Girl"
+          },
+          {
+            "no": 6,
+            "title": "SUPER☆OHA☆TIME!"
+          },
+          {
+            "no": 7,
+            "title": "SUPER☆OHA☆TIME! 2021"
+          },
+          {
+            "no": 8,
+            "title": "Lucky Time"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "3a3db8b754c9",
+    "title": "We are Girls²",
+    "type": "album",
+    "artist": "Girls²",
+    "member": [
+      "YZH",
+      "MMK",
+      "MSK",
+      "YOK",
+      "KUR",
+      "MNM",
+      "KIR",
+      "TOA",
+      "RAN"
+    ],
+    "date": "20220112",
+    "tracks": [
+      {
+        "no": 1,
+        "title": "ダイジョウブ"
+      },
+      {
+        "no": 2,
+        "title": "スキップ！"
+      },
+      {
+        "no": 3,
+        "title": "恋するカモ"
+      },
+      {
+        "no": 4,
+        "title": "チュワパネ!"
+      },
+      {
+        "no": 5,
+        "title": "私がモテてどうすんだ"
+      },
+      {
+        "no": 6,
+        "title": "大事なモノ"
+      },
+      {
+        "no": 7,
+        "title": "#キズナプラス"
+      },
+      {
+        "no": 8,
+        "title": "HERE WE GO"
+      },
+      {
+        "no": 9,
+        "title": "Girls Revolution"
+      },
+      {
+        "no": 10,
+        "title": "Party Time!"
+      },
+      {
+        "no": 11,
+        "title": "Enjoy"
+      },
+      {
+        "no": 12,
+        "title": "Good Days"
+      },
+      {
+        "no": 13,
+        "title": "Chu-Lu-Chu-Chu"
+      },
+      {
+        "no": 14,
+        "title": "80's Lover"
+      }
+    ],
+    "editions": [
+      {
+        "name": "初回限定ダンス盤",
+        "format": "CD+BD",
+        "note": "AICL-4169～4170",
+        "price": 5800
+      },
+      {
+        "name": "初回限定ライブ盤",
+        "format": "CD+BD",
+        "note": "AICL-4171～4172",
+        "price": 5800,
+        "extra": [
+          {
+            "no": "BD1",
+            "title": "「Girls² First Live Tour -Enjoy The Good Days-」2021/10/31 東京公演 全編収録"
+          }
+        ]
+      },
+      {
+        "name": "初回限定ダンス盤",
+        "format": "CD+DVD",
+        "note": "AICL-4173～4174",
+        "price": 5800
+      },
+      {
+        "name": "初回限定ライブ盤",
+        "format": "CD+DVD",
+        "note": "AICL-4175～4176",
+        "price": 5800,
+        "extra": [
+          {
+            "no": "DVD1",
+            "title": "「Girls² First Live Tour -Enjoy The Good Days-」2021/10/31 東京公演 全編収録"
+          }
+        ]
+      },
+      {
+        "name": "通常盤",
+        "format": "CD",
+        "note": "AICL-4177",
+        "price": 3300,
+        "tracks": [
+          {
+            "no": 1,
+            "title": "ダイジョウブ"
+          },
+          {
+            "no": 2,
+            "title": "スキップ！"
+          },
+          {
+            "no": 3,
+            "title": "恋するカモ"
+          },
+          {
+            "no": 4,
+            "title": "チュワパネ!"
+          },
+          {
+            "no": 5,
+            "title": "私がモテてどうすんだ"
+          },
+          {
+            "no": 6,
+            "title": "大事なモノ"
+          },
+          {
+            "no": 7,
+            "title": "#キズナプラス"
+          },
+          {
+            "no": 8,
+            "title": "HERE WE GO"
+          },
+          {
+            "no": 9,
+            "title": "Girls Revolution"
+          },
+          {
+            "no": 10,
+            "title": "Party Time!"
+          },
+          {
+            "no": 11,
+            "title": "Enjoy"
+          },
+          {
+            "no": 12,
+            "title": "Good Days"
+          },
+          {
+            "no": 13,
+            "title": "Chu-Lu-Chu-Chu"
+          },
+          {
+            "no": 14,
+            "title": "80's Lover"
+          }
+        ]
+      }
+    ]
+  },
+  {
     "id": "972bcce8160d",
     "title": "Lucky Time",
     "type": "digital",
@@ -1361,6 +4090,787 @@
     ]
   },
   {
+    "id": "16097894a577",
+    "title": "Enjoy / Good Days",
+    "type": "ep",
+    "artist": "Girls²",
+    "member": [
+      "YZH",
+      "MMK",
+      "MSK",
+      "YOK",
+      "KUR",
+      "MNM",
+      "KIR",
+      "TOA",
+      "RAN"
+    ],
+    "date": "20210825",
+    "tracks": [
+      {
+        "no": 1,
+        "title": "Enjoy"
+      },
+      {
+        "no": 2,
+        "title": "Good Days"
+      }
+    ],
+    "editions": [
+      {
+        "name": "初回限定盤",
+        "format": "CD+BD",
+        "note": "AICL-4100～4101",
+        "price": 3000,
+        "extra": [
+          {
+            "no": "BD1",
+            "title": "「Enjoy」ミュージックビデオ"
+          },
+          {
+            "no": "BD2",
+            "title": "「Good Days」ミュージックビデオ"
+          },
+          {
+            "no": "BD3",
+            "title": "「Good Days」ダンスパフォーマンスビデオ"
+          }
+        ]
+      },
+      {
+        "name": "初回限定盤",
+        "format": "CD+DVD",
+        "note": "AICL-4102～4103",
+        "price": 2800,
+        "extra": [
+          {
+            "no": "DVD1",
+            "title": "「Enjoy」ミュージックビデオ"
+          },
+          {
+            "no": "DVD2",
+            "title": "「Good Days」ミュージックビデオ"
+          },
+          {
+            "no": "DVD3",
+            "title": "「Good Days」ダンスパフォーマンスビデオ"
+          }
+        ]
+      },
+      {
+        "name": "通常盤",
+        "format": "CD",
+        "note": "AICL-4104",
+        "price": 1650
+      }
+    ]
+  },
+  {
+    "id": "ce990f5ecd52",
+    "title": "LOVELY☆BEST -Complete lovely² Songs-",
+    "type": "album",
+    "artist": "lovely²",
+    "member": [
+      "RIN",
+      "YUR"
+    ],
+    "date": "20210602",
+    "tracks": [
+      {
+        "no": 1,
+        "title": "〇✕△　～まる・ばつ・さんかく～"
+      },
+      {
+        "no": 2,
+        "title": "３２１！　～スリー・ツー・ワン～"
+      },
+      {
+        "no": 3,
+        "title": "とぅわりんりんたんたん"
+      },
+      {
+        "no": 4,
+        "title": "STEP！"
+      },
+      {
+        "no": 5,
+        "title": "LOVE²"
+      },
+      {
+        "no": 6,
+        "title": "銀河とクジラの船"
+      },
+      {
+        "no": 7,
+        "title": "夢みたい伝えたい"
+      },
+      {
+        "no": 8,
+        "title": "〇✕△□　～まる・ばつ・さんかく・しかく～（feat. CRAZY四角形）"
+      },
+      {
+        "no": 9,
+        "title": "lovely² メンバースペシャルトーク"
+      }
+    ],
+    "editions": [
+      {
+        "name": "初回生産限定盤",
+        "format": "CD+DVD",
+        "note": "AICL-4061～4062",
+        "price": 5280,
+        "extra": [
+          {
+            "no": "DVD1",
+            "title": "夢みたい伝えたい - ドラマエンディングノンクレジットver. -"
+          },
+          {
+            "no": "DVD2",
+            "title": "〇×△ - ミュージックビデオ -"
+          },
+          {
+            "no": "DVD3",
+            "title": "〇×△ - ダンスパフォーマンスビデオ -"
+          },
+          {
+            "no": "DVD4",
+            "title": "〇×△□ feat. CRAZY 四角形 - ミュージックビデオ -"
+          },
+          {
+            "no": "DVD5",
+            "title": "〇×△ - ドラマエンディングノンクレジットver. -"
+          },
+          {
+            "no": "DVD6",
+            "title": "〇×△ - ミュージックビデオメイキング -"
+          },
+          {
+            "no": "DVD7",
+            "title": "ラブパト変身ダンス (ツバサ・サライ ver.)"
+          },
+          {
+            "no": "DVD8",
+            "title": "ラブタイホダンス (ツバサ・サライ ver.)"
+          },
+          {
+            "no": "DVD9",
+            "title": "とぅわりんりんたんたん - ミュージックビデオ -"
+          },
+          {
+            "no": "DVD10",
+            "title": "とぅわりんりんたんたん - ダンスパフォーマンスビデオ -"
+          },
+          {
+            "no": "DVD11",
+            "title": "とぅわりんりんたんたん - ドラマエンディングノンクレジットver. -"
+          },
+          {
+            "no": "DVD12",
+            "title": "とぅわりんりんたんたん - ミュージックビデオメイキング -"
+          },
+          {
+            "no": "DVD13",
+            "title": "ラブパト変身ダンス (ツバサ・サライ・コハナver.)"
+          },
+          {
+            "no": "DVD14",
+            "title": "ラブタイホダンス (ツバサ・サライ・コハナver.)"
+          },
+          {
+            "no": "DVD15",
+            "title": "LOVE² - ミュージックビデオ -"
+          },
+          {
+            "no": "DVD16",
+            "title": "LOVE² - ダンスパフォーマンスビデオ -"
+          },
+          {
+            "no": "DVD17",
+            "title": "LOVE² - ドラマエンディングノンクレジットver. -"
+          },
+          {
+            "no": "DVD18",
+            "title": "LOVE² - ミュージックビデオメイキング -"
+          },
+          {
+            "no": "DVD19",
+            "title": "ラブパト変身ダンス (ツバサ・サライ・コハナ・ソラver.)"
+          },
+          {
+            "no": "DVD20",
+            "title": "ラブタイホダンス (ツバサ・サライ・コハナ・ソラver.)"
+          },
+          {
+            "no": "DVD21",
+            "title": "ラブピョコリーナ変身ダンス"
+          },
+          {
+            "no": "DVD22",
+            "title": "ピョコピョコダンス"
+          }
+        ]
+      },
+      {
+        "name": "通常盤",
+        "format": "CD",
+        "note": "AICL-4063",
+        "price": 3300
+      }
+    ]
+  },
+  {
+    "id": "472cc1abb3a8",
+    "title": "Girls Revolution / Party Time!",
+    "type": "ep",
+    "artist": "Girls²",
+    "member": [
+      "YZH",
+      "MMK",
+      "MSK",
+      "YOK",
+      "KUR",
+      "MNM",
+      "KIR",
+      "TOA",
+      "RAN"
+    ],
+    "date": "20210428",
+    "tracks": [
+      {
+        "no": 1,
+        "title": "Girls Revolution"
+      },
+      {
+        "no": 2,
+        "title": "STARRRT!"
+      },
+      {
+        "no": 3,
+        "title": "弾心　～ダンシン～"
+      },
+      {
+        "no": 4,
+        "title": "Party Time!"
+      }
+    ],
+    "editions": [
+      {
+        "name": "初回限定盤",
+        "format": "CD+BD",
+        "note": "AICL-4056～4057",
+        "price": 5800,
+        "extra": [
+          {
+            "no": "BD1",
+            "title": "Girls Revolution -ミュージックビデオ-"
+          },
+          {
+            "no": "BD2",
+            "title": "Girls Revolution -ダンスパフォーマンスビデオ-"
+          },
+          {
+            "no": "BD3",
+            "title": "Girls Revolution -ドラマオープニングノンクレジットver.-"
+          },
+          {
+            "no": "BD4",
+            "title": "STARRRT! -ミュージックビデオ-"
+          },
+          {
+            "no": "BD5",
+            "title": "弾心 ～ダンシン～ feat.黒木啓司,EXILE NESMITH -ミュージックビデオ-"
+          },
+          {
+            "no": "BD6",
+            "title": "Party Time! -ミュージックビデオ-"
+          },
+          {
+            "no": "BD7",
+            "title": "『Girls² Online Live 2020』完全収録"
+          }
+        ]
+      },
+      {
+        "name": "初回限定盤",
+        "format": "CD+DVD",
+        "note": "AICL-4058～4059",
+        "price": 5600,
+        "extra": [
+          {
+            "no": "DVD1",
+            "title": "Girls Revolution -ミュージックビデオ-"
+          },
+          {
+            "no": "DVD2",
+            "title": "Girls Revolution -ダンスパフォーマンスビデオ-"
+          },
+          {
+            "no": "DVD3",
+            "title": "Girls Revolution -ドラマオープニングノンクレジットver.-"
+          },
+          {
+            "no": "DVD4",
+            "title": "STARRRT! -ミュージックビデオ-"
+          },
+          {
+            "no": "DVD5",
+            "title": "弾心 ～ダンシン～ feat.黒木啓司,EXILE NESMITH -ミュージックビデオ-"
+          },
+          {
+            "no": "DVD6",
+            "title": "Party Time! -ミュージックビデオ-"
+          },
+          {
+            "no": "DVD7",
+            "title": "『Girls² Online Live 2020』完全収録"
+          }
+        ]
+      },
+      {
+        "name": "通常盤",
+        "format": "CD",
+        "note": "AICL-4060",
+        "price": 1650,
+        "tracks": [
+          {
+            "no": 1,
+            "title": "Girls Revolution"
+          },
+          {
+            "no": 2,
+            "title": "STARRRT!"
+          },
+          {
+            "no": 3,
+            "title": "弾心　～ダンシン～"
+          },
+          {
+            "no": 4,
+            "title": "Party Time!"
+          },
+          {
+            "no": 5,
+            "title": "Girls Revolution (カラオケ)"
+          },
+          {
+            "no": 6,
+            "title": "STARRRT! (カラオケ)"
+          },
+          {
+            "no": 7,
+            "title": "弾心　～ダンシン～ (カラオケ)"
+          },
+          {
+            "no": 8,
+            "title": "Party Time! (カラオケ)"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "e8505568432e",
+    "title": "TVアニメ『ガル学。～聖ガールズスクエア学院～』コンプリート・ベスト",
+    "type": "album",
+    "artist": "Girls²",
+    "member": [
+      "YZH",
+      "MMK",
+      "MSK",
+      "YOK",
+      "KUR",
+      "MNM",
+      "KIR",
+      "TOA",
+      "RAN"
+    ],
+    "date": "20210324",
+    "tracks": [
+      {
+        "no": 1,
+        "title": "センチメートル"
+      },
+      {
+        "no": 2,
+        "title": "サクラ道！"
+      },
+      {
+        "no": 3,
+        "title": "Shining You, Shining Me ～夢のチカラで～ (ミサキ, クレア, キラ ver.)"
+      },
+      {
+        "no": 4,
+        "title": "ワチャ×２"
+      },
+      {
+        "no": 5,
+        "title": "セーノでGO！"
+      },
+      {
+        "no": 6,
+        "title": "オールOK！"
+      },
+      {
+        "no": 7,
+        "title": "ねっ！"
+      },
+      {
+        "no": 8,
+        "title": "愛×２"
+      },
+      {
+        "no": 9,
+        "title": "サ×３　サイコー"
+      },
+      {
+        "no": 10,
+        "title": "Never Give Up ～うつむかず顔を上へあげて～ (ミサキ, クレア, キラ ver.)"
+      },
+      {
+        "no": 11,
+        "title": "ありがとう　～ひとことあなたに～"
+      },
+      {
+        "no": 12,
+        "title": "Shine！"
+      },
+      {
+        "no": 13,
+        "title": "Holy Magic ～大人になっても解けない魔法～"
+      },
+      {
+        "no": 14,
+        "title": "ワキ　アイ×2"
+      },
+      {
+        "no": 15,
+        "title": "Congratulations ～新しい夢の扉～"
+      },
+      {
+        "no": 16,
+        "title": "つなぐ！"
+      },
+      {
+        "no": 17,
+        "title": "ツナグツナグ"
+      },
+      {
+        "no": 18,
+        "title": "Shining You, Shining Me ～夢のチカラで～ (ミサキ, ヨウカ, クレア, キラ ver.)"
+      },
+      {
+        "no": 19,
+        "title": "Never Give Up ～うつむかず顔を上へあげて～ (ミサキ, ヨウカ, クレア, キラ ver.)"
+      }
+    ],
+    "editions": [
+      {
+        "name": "初回限定盤",
+        "format": "CD+DVD",
+        "note": "AICL-4041～4042",
+        "price": 4620
+      },
+      {
+        "name": "通常盤",
+        "format": "CD",
+        "note": "AICL-4043",
+        "price": 3520,
+        "tracks": [
+          {
+            "no": 1,
+            "title": "センチメートル"
+          },
+          {
+            "no": 2,
+            "title": "サクラ道！"
+          },
+          {
+            "no": 3,
+            "title": "Shining You, Shining Me ～夢のチカラで～ (ミサキ, クレア, キラ ver.)"
+          },
+          {
+            "no": 4,
+            "title": "ワチャ×２"
+          },
+          {
+            "no": 5,
+            "title": "セーノでGO！"
+          },
+          {
+            "no": 6,
+            "title": "オールOK！"
+          },
+          {
+            "no": 7,
+            "title": "ねっ！"
+          },
+          {
+            "no": 8,
+            "title": "愛×２"
+          },
+          {
+            "no": 9,
+            "title": "サ×３　サイコー"
+          },
+          {
+            "no": 10,
+            "title": "Never Give Up ～うつむかず顔を上へあげて～ (ミサキ, クレア, キラ ver.)"
+          },
+          {
+            "no": 11,
+            "title": "ありがとう　～ひとことあなたに～"
+          },
+          {
+            "no": 12,
+            "title": "Shine！"
+          },
+          {
+            "no": 13,
+            "title": "Holy Magic ～大人になっても解けない魔法～"
+          },
+          {
+            "no": 14,
+            "title": "ワキ　アイ×2"
+          },
+          {
+            "no": 15,
+            "title": "Congratulations ～新しい夢の扉～"
+          },
+          {
+            "no": 16,
+            "title": "つなぐ！"
+          },
+          {
+            "no": 17,
+            "title": "ツナグツナグ"
+          },
+          {
+            "no": 18,
+            "title": "Shining You, Shining Me ～夢のチカラで～ (ミサキ, ヨウカ, クレア, キラ ver.)"
+          },
+          {
+            "no": 19,
+            "title": "Never Give Up ～うつむかず顔を上へあげて～ (ミサキ, ヨウカ, クレア, キラ ver.)"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "9bdfb6447853",
+    "title": "LOVE²",
+    "type": "single",
+    "artist": "lovely²",
+    "member": [
+      "RIN",
+      "YUR"
+    ],
+    "date": "20210210",
+    "tracks": [
+      {
+        "no": 1,
+        "title": "LOVE²"
+      },
+      {
+        "no": 2,
+        "title": "銀河とクジラの船"
+      }
+    ],
+    "editions": [
+      {
+        "name": "初回限定盤",
+        "format": "CD+DVD",
+        "note": "AICL-4013～4014",
+        "price": 2200,
+        "extra": [
+          {
+            "no": "DVD1",
+            "title": "LOVE² -ミュージックビデオ-"
+          },
+          {
+            "no": "DVD2",
+            "title": "LOVE² -ダンスパフォーマンスビデオ-"
+          },
+          {
+            "no": "DVD3",
+            "title": "LOVE² -ドラマエンディングノンクレジットver.-"
+          },
+          {
+            "no": "DVD4",
+            "title": "ラブパト変身ダンス(ツバサ・サライ・コハナ・ソラver.)"
+          },
+          {
+            "no": "DVD5",
+            "title": "ラブタイホダンス(ツバサ・サライ・コハナ・ソラver.)"
+          }
+        ]
+      },
+      {
+        "name": "通常盤",
+        "format": "CD",
+        "note": "AICL-4015",
+        "price": 1320,
+        "tracks": [
+          {
+            "no": 1,
+            "title": "LOVE²"
+          },
+          {
+            "no": 2,
+            "title": "銀河とクジラの船"
+          },
+          {
+            "no": 3,
+            "title": "LOVE² (カラオケ)"
+          },
+          {
+            "no": 4,
+            "title": "銀河とクジラの船 (カラオケ)"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "c65cbdc36e6b",
+    "title": "ジャパニーズSTAR",
+    "type": "ep",
+    "artist": "Girls²",
+    "member": [
+      "YZH",
+      "MMK",
+      "MSK",
+      "YOK",
+      "KUR",
+      "MNM",
+      "KIR",
+      "TOA",
+      "RAN"
+    ],
+    "date": "20210113",
+    "tracks": [
+      {
+        "no": 1,
+        "title": "ジャパニーズSTAR"
+      },
+      {
+        "no": 2,
+        "title": "ねこねこ日本史おぼえ歌～全時代丸分かり♪～"
+      },
+      {
+        "no": 3,
+        "title": "ぐるぐる"
+      }
+    ],
+    "editions": [
+      {
+        "name": "初回仕様限定盤",
+        "format": "CD+DVD",
+        "note": "AICL-3995～3996",
+        "price": 2530,
+        "extra": [
+          {
+            "no": "DVD1",
+            "title": "ジャパニーズSTAR - アニメオープニングノンクレジットver. -"
+          },
+          {
+            "no": "DVD2",
+            "title": "ジャパニーズSTAR - ダンスプラクティスビデオ -"
+          },
+          {
+            "no": "DVD3",
+            "title": "ねこねこ日本史おぼえ歌〜全時代丸分かり♪〜 飛鳥時代 -アニメエンディングノンクレジットver. -"
+          },
+          {
+            "no": "DVD4",
+            "title": "ねこねこ日本史おぼえ歌〜全時代丸分かり♪〜 奈良時代 -アニメエンディングノンクレジットver. -"
+          },
+          {
+            "no": "DVD5",
+            "title": "ねこねこ日本史おぼえ歌〜全時代丸分かり♪〜 鎌倉時代 -アニメエンディングノンクレジットver. -"
+          },
+          {
+            "no": "DVD6",
+            "title": "ねこねこ日本史おぼえ歌〜全時代丸分かり♪〜 室町時代 -アニメエンディングノンクレジットver. -"
+          },
+          {
+            "no": "DVD7",
+            "title": "ねこねこ日本史おぼえ歌〜全時代丸分かり♪〜 江戸時代前期 -アニメエンディングノンクレジットver. -"
+          },
+          {
+            "no": "DVD8",
+            "title": "ねこねこ日本史おぼえ歌〜全時代丸分かり♪〜 江戸時代後期 -アニメエンディングノンクレジットver. -"
+          },
+          {
+            "no": "DVD9",
+            "title": "ぐるぐる -アニメオープニングノンクレジットver. -"
+          },
+          {
+            "no": "DVD10",
+            "title": "ぐるぐる -ダンスプラクティスビデオ -"
+          }
+        ],
+        "tracks": [
+          {
+            "no": 1,
+            "title": "ジャパニーズSTAR"
+          },
+          {
+            "no": 2,
+            "title": "ねこねこ日本史おぼえ歌～全時代丸分かり♪～"
+          },
+          {
+            "no": 3,
+            "title": "ぐるぐる"
+          },
+          {
+            "no": 4,
+            "title": "ジャパニーズSTAR (カラオケ)"
+          },
+          {
+            "no": 5,
+            "title": "ねこねこ日本史おぼえ歌～全時代丸分かり♪～ (カラオケ)"
+          },
+          {
+            "no": 6,
+            "title": "ぐるぐる (カラオケ)"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ffea0bbf5ab5",
+    "title": "とぅわりんりんたんたん",
+    "type": "single",
+    "artist": "lovely²",
+    "member": [
+      "RIN",
+      "YUR"
+    ],
+    "date": "20201223",
+    "tracks": [
+      {
+        "no": 1,
+        "title": "とぅわりんりんたんたん"
+      }
+    ],
+    "editions": [
+      {
+        "name": "初回限定盤",
+        "format": "CD+DVD",
+        "note": "AICL-3967～3968",
+        "price": 2200
+      },
+      {
+        "name": "通常盤",
+        "format": "CD",
+        "note": "AICL-3969",
+        "price": 1320
+      }
+    ]
+  },
+  {
     "id": "da9e716e8f3d",
     "title": "大事なモノ / #キズナプラス",
     "type": "ep",
@@ -1463,6 +4973,651 @@
           {
             "no": 6,
             "title": "HERE WE GO (カラオケ)"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "4071cc6f2b6c",
+    "title": "〇×△ ～まる・ばつ・さんかく～",
+    "type": "single",
+    "artist": "lovely²",
+    "member": [
+      "RIN",
+      "YUR"
+    ],
+    "date": "20200930",
+    "tracks": [
+      {
+        "no": 1,
+        "title": "〇✕△　～まる・ばつ・さんかく～"
+      },
+      {
+        "no": 2,
+        "title": "〇✕△□　～まる・ばつ・さんかく・しかく～（feat. CRAZY四角形）"
+      },
+      {
+        "no": 3,
+        "title": "３２１！　～スリー・ツー・ワン～"
+      }
+    ],
+    "editions": [
+      {
+        "name": "通常盤",
+        "format": "CD",
+        "note": "AICL-3927",
+        "price": 1320,
+        "tracks": [
+          {
+            "no": 1,
+            "title": "〇✕△　～まる・ばつ・さんかく～"
+          },
+          {
+            "no": 2,
+            "title": "〇✕△□　～まる・ばつ・さんかく・しかく～（feat. CRAZY四角形）"
+          },
+          {
+            "no": 3,
+            "title": "３２１！　～スリー・ツー・ワン～"
+          },
+          {
+            "no": 4,
+            "title": "〇✕△　～まる・ばつ・さんかく～ (カラオケ)"
+          },
+          {
+            "no": 5,
+            "title": "〇✕△□　～まる・ばつ・さんかく・しかく～（feat. CRAZY四角形） (カラオケ)"
+          },
+          {
+            "no": 6,
+            "title": "３２１！　～スリー・ツー・ワン～ (カラオケ)"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "dad84cbaf57c",
+    "title": "私がモテてどうすんだ",
+    "type": "ep",
+    "artist": "Girls²",
+    "member": [
+      "YZH",
+      "MMK",
+      "MSK",
+      "YOK",
+      "KUR",
+      "MNM",
+      "KIR",
+      "TOA",
+      "RAN"
+    ],
+    "date": "20200729",
+    "tracks": [
+      {
+        "no": 1,
+        "title": "私がモテてどうすんだ"
+      },
+      {
+        "no": 2,
+        "title": "JEWEL GIRL"
+      }
+    ],
+    "editions": [
+      {
+        "name": "初回限定盤",
+        "format": "CD+DVD",
+        "note": "AICL-3910～3911",
+        "price": 3850,
+        "extra": [
+          {
+            "no": "DVD1",
+            "title": "ドキュメンタリー「Girls² ～9人のキセキ～」完全版"
+          }
+        ]
+      },
+      {
+        "name": "通常盤",
+        "format": "CD",
+        "note": "AICL-3912",
+        "price": 1320,
+        "tracks": [
+          {
+            "no": 1,
+            "title": "私がモテてどうすんだ"
+          },
+          {
+            "no": 2,
+            "title": "JEWEL GIRL"
+          },
+          {
+            "no": 3,
+            "title": "私がモテてどうすんだ (カラオケ)"
+          },
+          {
+            "no": 4,
+            "title": "JEWEL GIRL (カラオケ)"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "8631fb1f2b4a",
+    "title": "MIRAGE☆BEST -Complete mirage² Songs-",
+    "type": "album",
+    "artist": "mirage²",
+    "member": [
+      "MNM",
+      "KIR",
+      "TOA",
+      "RAN"
+    ],
+    "date": "20200624",
+    "tracks": [
+      {
+        "no": 1,
+        "title": "歩きだそう"
+      },
+      {
+        "no": 2,
+        "title": "じゃん☆けん☆ぽん"
+      },
+      {
+        "no": 3,
+        "title": "ドキ☆ドキ"
+      },
+      {
+        "no": 4,
+        "title": "Sweet Time"
+      },
+      {
+        "no": 5,
+        "title": "シング・ア・ソング"
+      },
+      {
+        "no": 6,
+        "title": "遊びましょ♪",
+        "artist": "サキ&セイラ"
+      },
+      {
+        "no": 7,
+        "title": "ピース！"
+      },
+      {
+        "no": 8,
+        "title": "キセキ"
+      },
+      {
+        "no": 9,
+        "title": "キミは最高Friends !"
+      },
+      {
+        "no": 10,
+        "title": "キラリ！夢のカケラ",
+        "artist": "ココミ&ヨツバ"
+      },
+      {
+        "no": 11,
+        "title": "咲いて²"
+      },
+      {
+        "no": 12,
+        "title": "Dear ママ"
+      },
+      {
+        "no": 13,
+        "title": "ダイジョウブ (mirage² ver.)"
+      },
+      {
+        "no": 14,
+        "title": "恋するカモ (mirage² ver.)"
+      }
+    ],
+    "editions": [
+      {
+        "name": "初回生産限定盤",
+        "format": "CD+DVD",
+        "note": "AICL-3893～3894",
+        "price": 5500
+      },
+      {
+        "name": "通常盤",
+        "format": "CD",
+        "note": "AICL-3895",
+        "price": 3520,
+        "tracks": [
+          {
+            "no": 1,
+            "title": "歩きだそう"
+          },
+          {
+            "no": 2,
+            "title": "じゃん☆けん☆ぽん"
+          },
+          {
+            "no": 3,
+            "title": "ドキ☆ドキ"
+          },
+          {
+            "no": 4,
+            "title": "Sweet Time"
+          },
+          {
+            "no": 5,
+            "title": "シング・ア・ソング"
+          },
+          {
+            "no": 6,
+            "title": "遊びましょ♪",
+            "artist": "サキ&セイラ"
+          },
+          {
+            "no": 7,
+            "title": "ピース！"
+          },
+          {
+            "no": 8,
+            "title": "キセキ"
+          },
+          {
+            "no": 9,
+            "title": "キミは最高Friends !"
+          },
+          {
+            "no": 10,
+            "title": "キラリ！夢のカケラ",
+            "artist": "ココミ&ヨツバ"
+          },
+          {
+            "no": 11,
+            "title": "咲いて²"
+          },
+          {
+            "no": 12,
+            "title": "Dear ママ"
+          },
+          {
+            "no": 13,
+            "title": "ダイジョウブ (mirage² ver.)"
+          },
+          {
+            "no": 14,
+            "title": "恋するカモ (mirage² ver.)"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "44d27c47638b",
+    "title": "チュワパネ!",
+    "type": "mini album",
+    "artist": "Girls²",
+    "member": [
+      "YZH",
+      "MMK",
+      "MSK",
+      "YOK",
+      "KUR",
+      "MNM",
+      "KIR",
+      "TOA",
+      "RAN"
+    ],
+    "date": "20200520",
+    "tracks": [
+      {
+        "no": 1,
+        "title": "チュワパネ!"
+      },
+      {
+        "no": 2,
+        "title": "ABCDEFガール"
+      },
+      {
+        "no": 3,
+        "title": "フレフレ 2020"
+      },
+      {
+        "no": 4,
+        "title": "ぐるぐる"
+      },
+      {
+        "no": 5,
+        "title": "ズッ友Heart Beats!"
+      }
+    ],
+    "editions": [
+      {
+        "name": "初回限定盤",
+        "format": "CD+DVD",
+        "note": "AICL-3890～3891",
+        "price": 3630,
+        "extra": [
+          {
+            "no": "DVD1",
+            "title": "チュワパネ! - ミュージックビデオ -"
+          },
+          {
+            "no": "DVD2",
+            "title": "チュワパネ! - ダンスパフォーマンスビデオ -"
+          },
+          {
+            "no": "DVD3",
+            "title": "チュワパネ! - ドラマオープニングノンクレジットver. -"
+          },
+          {
+            "no": "DVD4",
+            "title": "ABCDEFガール - ダンスプラクティスビデオ -"
+          },
+          {
+            "no": "DVD5",
+            "title": "ぐるぐる - ダンスプラクティスビデオ -"
+          },
+          {
+            "no": "DVD6",
+            "title": "フレフレ 2020 - ダンスパフォーマンスビデオ -"
+          },
+          {
+            "no": "DVD7",
+            "title": "ズッ友 Heart Beats! - TVアニメ「GO!GO!アトム」オリジナルビデオver. -"
+          }
+        ]
+      },
+      {
+        "name": "通常盤",
+        "format": "CD",
+        "note": "AICL-3892",
+        "price": 1980,
+        "tracks": [
+          {
+            "no": 1,
+            "title": "チュワパネ!"
+          },
+          {
+            "no": 2,
+            "title": "ABCDEFガール"
+          },
+          {
+            "no": 3,
+            "title": "フレフレ 2020"
+          },
+          {
+            "no": 4,
+            "title": "ぐるぐる"
+          },
+          {
+            "no": 5,
+            "title": "ズッ友Heart Beats!"
+          },
+          {
+            "no": 6,
+            "title": "チュワパネ! (カラオケ)"
+          },
+          {
+            "no": 7,
+            "title": "ABCDEFガール (カラオケ)"
+          },
+          {
+            "no": 8,
+            "title": "フレフレ 2020 (カラオケ)"
+          },
+          {
+            "no": 9,
+            "title": "ぐるぐる (カラオケ)"
+          },
+          {
+            "no": 10,
+            "title": "ズッ友Heart Beats! (カラオケ)"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "5253dfb4e974",
+    "title": "咲いて²",
+    "type": "single",
+    "artist": "mirage²",
+    "member": [
+      "MNM",
+      "KIR",
+      "TOA",
+      "RAN"
+    ],
+    "date": "20200205",
+    "tracks": [
+      {
+        "no": 1,
+        "title": "咲いて²"
+      },
+      {
+        "no": 2,
+        "title": "Dear ママ"
+      }
+    ],
+    "editions": [
+      {
+        "name": "初回生産限定盤",
+        "format": "CD+DVD",
+        "note": "AICL-3813～3814",
+        "price": 2200,
+        "extra": [
+          {
+            "no": "DVD1",
+            "title": "咲いて² - ミュージックビデオ -"
+          },
+          {
+            "no": "DVD2",
+            "title": "咲いて² - ダンスパフォーマンスビデオ -"
+          },
+          {
+            "no": "DVD3",
+            "title": "咲いて² - ドラマエンディングノンクレジットver. -"
+          },
+          {
+            "no": "DVD4",
+            "title": "ファントミキズナスタイルダンス"
+          }
+        ]
+      },
+      {
+        "name": "通常盤",
+        "format": "CD",
+        "note": "AICL-3815",
+        "price": 1320,
+        "tracks": [
+          {
+            "no": 1,
+            "title": "咲いて²"
+          },
+          {
+            "no": 2,
+            "title": "Dear ママ"
+          },
+          {
+            "no": 3,
+            "title": "咲いて² (カラオケ)"
+          },
+          {
+            "no": 4,
+            "title": "Dear ママ (カラオケ)"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "8b0a106640fe",
+    "title": "キセキ",
+    "type": "mini album",
+    "artist": "mirage²",
+    "member": [
+      "MNM",
+      "KIR",
+      "TOA",
+      "RAN"
+    ],
+    "date": "20191225",
+    "tracks": [
+      {
+        "no": 1,
+        "title": "キセキ"
+      },
+      {
+        "no": 2,
+        "title": "Sweet Time"
+      },
+      {
+        "no": 3,
+        "title": "キラリ！夢のカケラ",
+        "artist": "ココミ&ヨツバ"
+      },
+      {
+        "no": 4,
+        "title": "遊びましょ♪",
+        "artist": "サキ&セイラ"
+      },
+      {
+        "no": 5,
+        "title": "キミは最高Friends !"
+      }
+    ],
+    "editions": [
+      {
+        "name": "初回生産限定盤",
+        "format": "CD+DVD",
+        "note": "AICL-3791～3792",
+        "price": 3190
+      },
+      {
+        "name": "通常盤",
+        "format": "CD",
+        "note": "AICL-3793",
+        "price": 1980,
+        "tracks": [
+          {
+            "no": 1,
+            "title": "キセキ"
+          },
+          {
+            "no": 2,
+            "title": "Sweet Time"
+          },
+          {
+            "no": 3,
+            "title": "キラリ！夢のカケラ",
+            "artist": "ココミ&ヨツバ"
+          },
+          {
+            "no": 4,
+            "title": "遊びましょ♪",
+            "artist": "サキ&セイラ"
+          },
+          {
+            "no": 5,
+            "title": "キミは最高Friends !"
+          },
+          {
+            "no": 6,
+            "title": "キセキ (カラオケ)"
+          },
+          {
+            "no": 7,
+            "title": "Sweet Time (カラオケ)"
+          },
+          {
+            "no": 8,
+            "title": "キラリ！夢のカケラ (カラオケ)",
+            "artist": "ココミ&ヨツバ"
+          },
+          {
+            "no": 9,
+            "title": "遊びましょ♪ (カラオケ)",
+            "artist": "サキ&セイラ"
+          },
+          {
+            "no": 10,
+            "title": "キミは最高Friends ! (カラオケ)"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "00796f67c6b6",
+    "title": "おはようのスマイル",
+    "type": "single",
+    "artist": "おはガール from Girls²",
+    "member": [
+      "YZH",
+      "MMK",
+      "MSK",
+      "YOK",
+      "KUR",
+      "MNM",
+      "KIR",
+      "TOA",
+      "RAN"
+    ],
+    "date": "20191218",
+    "tracks": [
+      {
+        "no": 1,
+        "title": "おはようのスマイル"
+      },
+      {
+        "no": 2,
+        "title": "フレンドシップNo.1",
+        "artist": "ミサキクレア from Girls²"
+      }
+    ],
+    "editions": [
+      {
+        "name": "CD+DVD",
+        "format": "CD+DVD",
+        "extra": [
+          {
+            "no": "DVD1",
+            "title": "おはようのスマイル - ミュージックビデオ -"
+          },
+          {
+            "no": "DVD2",
+            "title": "おはようのスマイル - ダンスパフォーマンスビデオ -"
+          },
+          {
+            "no": "DVD3",
+            "title": "ミサキクレア出演「フレンドシップNo.1」オリジナルCMスポット(4バージョン)"
+          },
+          {
+            "no": "DVD4",
+            "title": "ミサキクレア出演「フレンドシップNo.1」オリジナルCMスポット - メイキングムービー -"
+          },
+          {
+            "no": "DVD5",
+            "title": "フレンドシップNo.1"
+          }
+        ],
+        "tracks": [
+          {
+            "no": 1,
+            "title": "おはようのスマイル"
+          },
+          {
+            "no": 2,
+            "title": "フレンドシップNo.1",
+            "artist": "ミサキクレア from Girls²"
+          },
+          {
+            "no": 3,
+            "title": "おはようのスマイル (カラオケ)"
+          },
+          {
+            "no": 4,
+            "title": "フレンドシップNo.1 (カラオケ)",
+            "artist": "ミサキクレア from Girls²"
           }
         ]
       }
@@ -1578,7 +5733,987 @@
         "name": "通常盤",
         "format": "CD",
         "note": "AICL-3777",
-        "price": 1980
+        "price": 1980,
+        "tracks": [
+          {
+            "no": 1,
+            "title": "恋するカモ"
+          },
+          {
+            "no": 2,
+            "title": "Give Me ❤"
+          },
+          {
+            "no": 3,
+            "title": "ハッピーメリクリ！"
+          },
+          {
+            "no": 4,
+            "title": "学校行っちゃお"
+          },
+          {
+            "no": 5,
+            "title": "恋するカモ (mirage² ver.)"
+          },
+          {
+            "no": 6,
+            "title": "恋するカモ（カラオケ）"
+          },
+          {
+            "no": 7,
+            "title": "GIVE ME LOVE（カラオケ）"
+          },
+          {
+            "no": 8,
+            "title": "ハッピーメリクリ！（カラオケ）"
+          },
+          {
+            "no": 9,
+            "title": "学校行っちゃお（カラオケ）"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "b6d8e2309d27",
+    "title": "ドキ☆ドキ",
+    "type": "single",
+    "artist": "mirage²",
+    "member": [
+      "MNM",
+      "KIR",
+      "TOA",
+      "RAN"
+    ],
+    "date": "20190918",
+    "tracks": [
+      {
+        "no": 1,
+        "title": "ドキ☆ドキ"
+      }
+    ],
+    "editions": [
+      {
+        "name": "初回生産限定盤",
+        "format": "CD+DVD",
+        "note": "AICL-3766～3767",
+        "price": 2200
+      },
+      {
+        "name": "通常盤",
+        "format": "CD",
+        "note": "AICL-3768",
+        "price": 1320
+      }
+    ]
+  },
+  {
+    "id": "3d2783ac6e42",
+    "title": "走れ！月火水木金曜日！",
+    "type": "single",
+    "artist": "おはガール from Girls²",
+    "member": [
+      "YZH",
+      "MMK",
+      "MSK",
+      "YOK",
+      "KUR",
+      "MNM",
+      "KIR",
+      "TOA",
+      "RAN"
+    ],
+    "date": "20190807",
+    "tracks": [
+      {
+        "no": 1,
+        "title": "走れ！月火水木金曜日！"
+      },
+      {
+        "no": 2,
+        "title": "School Happiness"
+      }
+    ],
+    "editions": [
+      {
+        "name": "期間生産限定盤",
+        "format": "CD+DVD",
+        "price": 2160,
+        "extra": [
+          {
+            "no": "DVD1",
+            "title": "走れ！月火水木金曜日！ - ミュージックビデオ -"
+          },
+          {
+            "no": "DVD2",
+            "title": "走れ！月火水木金曜日！ - ダンスビデオ -"
+          }
+        ],
+        "tracks": [
+          {
+            "no": 1,
+            "title": "走れ！月火水木金曜日！"
+          },
+          {
+            "no": 2,
+            "title": "School Happiness"
+          },
+          {
+            "no": 3,
+            "title": "走れ！月火水木金曜日！ (カラオケ)"
+          },
+          {
+            "no": 4,
+            "title": "School Happiness (カラオケ)"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "09b62882ec7d",
+    "title": "ダイジョウブ",
+    "type": "single",
+    "artist": "Girls²",
+    "member": [
+      "YZH",
+      "MMK",
+      "MSK",
+      "YOK",
+      "KUR",
+      "MNM",
+      "KIR",
+      "TOA"
+    ],
+    "date": "20190626",
+    "tracks": [
+      {
+        "no": 1,
+        "title": "ダイジョウブ"
+      }
+    ],
+    "editions": [
+      {
+        "name": "期間生産限定盤",
+        "format": "CD+DVD",
+        "note": "AICL-3714～3715",
+        "price": 4400
+      }
+    ]
+  },
+  {
+    "id": "45b019c77ea7",
+    "title": "じゃん☆けん☆ぽん",
+    "type": "single",
+    "artist": "mirage²",
+    "member": [
+      "MNM",
+      "KIR",
+      "TOA"
+    ],
+    "date": "20190605",
+    "tracks": [
+      {
+        "no": 1,
+        "title": "じゃん☆けん☆ぽん"
+      }
+    ],
+    "editions": [
+      {
+        "name": "初回生産限定盤",
+        "format": "CD+DVD",
+        "note": "AICL-3696～3697",
+        "price": 2037
+      },
+      {
+        "name": "通常盤",
+        "format": "CD",
+        "note": "AICL-3698",
+        "price": 1222
+      }
+    ]
+  },
+  {
+    "id": "4957e8b8607c",
+    "title": "MAGICAL☆BEST -Complete magical² Songs-",
+    "type": "album",
+    "artist": "magical²",
+    "member": [
+      "YZH",
+      "MMK",
+      "MSK",
+      "YOK",
+      "KUR"
+    ],
+    "date": "20190213",
+    "tracks": [
+      {
+        "no": 1,
+        "title": "ミルミル　～未来ミエル～"
+      },
+      {
+        "no": 2,
+        "title": "サンキュー"
+      },
+      {
+        "no": 3,
+        "title": "フレフレ"
+      },
+      {
+        "no": 4,
+        "title": "TOY BOY"
+      },
+      {
+        "no": 5,
+        "title": "愛について - パワーアップ バージョン -"
+      },
+      {
+        "no": 6,
+        "title": "晴れるさ☀"
+      },
+      {
+        "no": 7,
+        "title": "OK"
+      },
+      {
+        "no": 8,
+        "title": "最強友情girl - モモカ＆リン -"
+      },
+      {
+        "no": 9,
+        "title": "magical dream - ミツキ＆シオリ -"
+      },
+      {
+        "no": 10,
+        "title": "絶対友情宣言！"
+      },
+      {
+        "no": 11,
+        "title": "超ラッキー☆"
+      },
+      {
+        "no": 12,
+        "title": "愛について"
+      }
+    ],
+    "editions": [
+      {
+        "name": "ライブDVD盤",
+        "format": "CD+DVD",
+        "note": "AICL-3638～3639",
+        "price": 5093
+      },
+      {
+        "name": "ダンスDVD盤",
+        "format": "CD+DVD",
+        "note": "AICL-3640～3641",
+        "price": 5093
+      },
+      {
+        "name": "CD ONLY盤",
+        "format": "CD",
+        "note": "AICL-3642",
+        "price": 3259,
+        "tracks": [
+          {
+            "no": 1,
+            "title": "ミルミル　～未来ミエル～"
+          },
+          {
+            "no": 2,
+            "title": "サンキュー"
+          },
+          {
+            "no": 3,
+            "title": "フレフレ"
+          },
+          {
+            "no": 4,
+            "title": "TOY BOY"
+          },
+          {
+            "no": 5,
+            "title": "愛について - パワーアップ バージョン -"
+          },
+          {
+            "no": 6,
+            "title": "晴れるさ☀"
+          },
+          {
+            "no": 7,
+            "title": "OK"
+          },
+          {
+            "no": 8,
+            "title": "最強友情girl - モモカ＆リン -"
+          },
+          {
+            "no": 9,
+            "title": "magical dream - ミツキ＆シオリ -"
+          },
+          {
+            "no": 10,
+            "title": "絶対友情宣言！"
+          },
+          {
+            "no": 11,
+            "title": "超ラッキー☆"
+          },
+          {
+            "no": 12,
+            "title": "愛について"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "bc6220e34af7",
+    "title": "ミルミル ～未来ミエル～",
+    "type": "single",
+    "artist": "magical²",
+    "member": [
+      "YZH",
+      "MMK",
+      "MSK",
+      "YOK",
+      "KUR"
+    ],
+    "date": "20181212",
+    "tracks": [
+      {
+        "no": 1,
+        "title": "ミルミル　～未来ミエル～"
+      },
+      {
+        "no": 2,
+        "title": "OK"
+      }
+    ],
+    "editions": [
+      {
+        "name": "初回生産限定盤",
+        "format": "CD+DVD",
+        "note": "AICL-3601～3602",
+        "price": 3259
+      },
+      {
+        "name": "通常盤",
+        "format": "CD",
+        "note": "AICL-3603",
+        "price": 1222,
+        "tracks": [
+          {
+            "no": 1,
+            "title": "ミルミル　～未来ミエル～"
+          },
+          {
+            "no": 2,
+            "title": "OK"
+          },
+          {
+            "no": 3,
+            "title": "ミルミル　～未来ミエル～ (カラオケ)"
+          },
+          {
+            "no": 4,
+            "title": "OK (カラオケ)"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "96207aa81139",
+    "title": "晴れるさ☀",
+    "type": "single",
+    "artist": "magical²",
+    "member": [
+      "YZH",
+      "MMK",
+      "MSK",
+      "YOK"
+    ],
+    "date": "20180926",
+    "tracks": [
+      {
+        "no": 1,
+        "title": "晴れるさ☀"
+      },
+      {
+        "no": 2,
+        "title": "絶対友情宣言！"
+      },
+      {
+        "no": 3,
+        "title": "magical dream - ミツキ＆シオリ -"
+      },
+      {
+        "no": 4,
+        "title": "最強友情girl - モモカ＆リン -"
+      },
+      {
+        "no": 5,
+        "title": "愛について - パワーアップ バージョン -"
+      }
+    ],
+    "editions": [
+      {
+        "name": "初回生産限定盤",
+        "format": "CD+DVD",
+        "note": "AICL-3568～3569",
+        "price": 2954,
+        "extra": [
+          {
+            "no": "DVD1",
+            "title": "晴れるさ☀ - ミュージックビデオ -"
+          },
+          {
+            "no": "DVD2",
+            "title": "晴れるさ☀ - ダンスビデオ -"
+          },
+          {
+            "no": "DVD3",
+            "title": "晴れるさ☀ - ドラマエンディングノンクレジットver. -"
+          },
+          {
+            "no": "DVD4",
+            "title": "変身"
+          },
+          {
+            "no": "DVD5",
+            "title": "ピュアライズダンス（モモカ・リン・ミツキ・シオリver.）"
+          }
+        ]
+      },
+      {
+        "name": "通常盤",
+        "format": "CD",
+        "note": "AICL-3570",
+        "price": 1834,
+        "tracks": [
+          {
+            "no": 1,
+            "title": "晴れるさ☀"
+          },
+          {
+            "no": 2,
+            "title": "絶対友情宣言！"
+          },
+          {
+            "no": 3,
+            "title": "magical dream - ミツキ＆シオリ -"
+          },
+          {
+            "no": 4,
+            "title": "最強友情girl - モモカ＆リン -"
+          },
+          {
+            "no": 5,
+            "title": "愛について - パワーアップ バージョン -"
+          },
+          {
+            "no": 6,
+            "title": "晴れるさ☀ (カラオケ)"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "f31b37b8c1a8",
+    "title": "愛について♡ / 超ラッキー☆",
+    "type": "single",
+    "artist": "magical²",
+    "member": [
+      "YZH",
+      "MMK",
+      "MSK"
+    ],
+    "date": "20180613",
+    "tracks": [
+      {
+        "no": 1,
+        "title": "愛について"
+      },
+      {
+        "no": 2,
+        "title": "超ラッキー☆"
+      }
+    ],
+    "editions": [
+      {
+        "name": "初回生産限定盤",
+        "format": "CD+DVD",
+        "note": "AICL-3522～3523",
+        "price": 2037
+      },
+      {
+        "name": "通常盤",
+        "format": "CD",
+        "note": "AICL-3524",
+        "price": 1222,
+        "tracks": [
+          {
+            "no": 1,
+            "title": "愛について"
+          },
+          {
+            "no": 2,
+            "title": "超ラッキー☆"
+          },
+          {
+            "no": 3,
+            "title": "愛について (カラオケ)"
+          },
+          {
+            "no": 4,
+            "title": "超ラッキー☆ (カラオケ)"
+          }
+        ]
+      },
+      {
+        "name": "期間生産限定盤",
+        "format": "CD+DVD",
+        "note": "AICL-3525～3526",
+        "price": 3565,
+        "extra": [
+          {
+            "no": "DVD1",
+            "title": "Catch Me!"
+          },
+          {
+            "no": "DVD2",
+            "title": "Happy"
+          },
+          {
+            "no": "DVD3",
+            "title": "天マデトドケ☆"
+          },
+          {
+            "no": "DVD4",
+            "title": "Catch Me! ダンスメドレー"
+          },
+          {
+            "no": "DVD5",
+            "title": "KIRA☆TUNE! - カノン -"
+          },
+          {
+            "no": "DVD6",
+            "title": "パラレルWorld - カリカリ -"
+          },
+          {
+            "no": "DVD7",
+            "title": "ハートのジュエル♡"
+          },
+          {
+            "no": "DVD8",
+            "title": "週末ダンスフロア"
+          },
+          {
+            "no": "DVD9",
+            "title": "まわれ☆まわれ"
+          },
+          {
+            "no": "DVD10",
+            "title": "JUMP!"
+          },
+          {
+            "no": "DVD11",
+            "title": "愛について♡ - magical² -"
+          },
+          {
+            "no": "DVD12",
+            "title": "Catch Me! - miracle² & magical² -"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "612ef3153a13",
+    "title": "MIRACLE☆BEST -Complete miracle² Songs-",
+    "type": "album",
+    "artist": "miracle²",
+    "member": [
+      "YZH"
+    ],
+    "date": "20180214",
+    "tracks": [
+      {
+        "no": 1,
+        "title": "天マデトドケ☆"
+      },
+      {
+        "no": 2,
+        "title": "まわれ☆まわれ"
+      },
+      {
+        "no": 3,
+        "title": "KIRA☆TUNE! - カノン -"
+      },
+      {
+        "no": 4,
+        "title": "週末ダンスフロア"
+      },
+      {
+        "no": 5,
+        "title": "Catch Me! - パワーアップバージョン -"
+      },
+      {
+        "no": 6,
+        "title": "ハートのジュエル"
+      },
+      {
+        "no": 7,
+        "title": "パラレルWorld - カリカリ -"
+      },
+      {
+        "no": 8,
+        "title": "Happy"
+      },
+      {
+        "no": 9,
+        "title": "JUMP!"
+      },
+      {
+        "no": 10,
+        "title": "Catch Me! - ロック フルver. -"
+      },
+      {
+        "no": 11,
+        "title": "Catch Me! - 演歌 フルver. -"
+      },
+      {
+        "no": 12,
+        "title": "Catch Me! - HIPHOP ～ テクノ ver.-"
+      },
+      {
+        "no": 13,
+        "title": "Catch Me!"
+      }
+    ],
+    "editions": [
+      {
+        "name": "初回生産限定盤",
+        "format": "CD+DVD",
+        "note": "AICL-3472～3473",
+        "price": 4991
+      },
+      {
+        "name": "通常盤",
+        "format": "CD",
+        "note": "AICL-3474",
+        "price": 2852,
+        "tracks": [
+          {
+            "no": 1,
+            "title": "天マデトドケ☆"
+          },
+          {
+            "no": 2,
+            "title": "まわれ☆まわれ"
+          },
+          {
+            "no": 3,
+            "title": "KIRA☆TUNE! - カノン -"
+          },
+          {
+            "no": 4,
+            "title": "週末ダンスフロア"
+          },
+          {
+            "no": 5,
+            "title": "Catch Me! - パワーアップバージョン -"
+          },
+          {
+            "no": 6,
+            "title": "ハートのジュエル"
+          },
+          {
+            "no": 7,
+            "title": "パラレルWorld - カリカリ -"
+          },
+          {
+            "no": 8,
+            "title": "Happy"
+          },
+          {
+            "no": 9,
+            "title": "JUMP!"
+          },
+          {
+            "no": 10,
+            "title": "Catch Me! - ロック フルver. -"
+          },
+          {
+            "no": 11,
+            "title": "Catch Me! - 演歌 フルver. -"
+          },
+          {
+            "no": 12,
+            "title": "Catch Me! - HIPHOP ～ テクノ ver.-"
+          },
+          {
+            "no": 13,
+            "title": "Catch Me!"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "064fdfd5c795",
+    "title": "天マデトドケ☆",
+    "type": "single",
+    "artist": "miracle²",
+    "member": [
+      "YZH"
+    ],
+    "date": "20171220",
+    "tracks": [
+      {
+        "no": 1,
+        "title": "天マデトドケ☆"
+      },
+      {
+        "no": 2,
+        "title": "Happy"
+      }
+    ],
+    "editions": [
+      {
+        "name": "初回生産限定盤",
+        "format": "CD+DVD",
+        "note": "AICL-3446～3447",
+        "price": 2037,
+        "extra": [
+          {
+            "no": "DVD1",
+            "title": "天マデトドケ☆ - ミュージックビデオ -"
+          },
+          {
+            "no": "DVD2",
+            "title": "天マデトドケ☆ - ダンスビデオ -"
+          }
+        ]
+      },
+      {
+        "name": "通常盤",
+        "format": "CD",
+        "note": "AICL-3448",
+        "price": 1222,
+        "tracks": [
+          {
+            "no": 1,
+            "title": "天マデトドケ☆"
+          },
+          {
+            "no": 2,
+            "title": "Happy"
+          },
+          {
+            "no": 3,
+            "title": "天マデトドケ☆ (カラオケ)"
+          },
+          {
+            "no": 4,
+            "title": "Happy (カラオケ)"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "2460afaaa697",
+    "title": "JUMP!",
+    "type": "single",
+    "artist": "miracle²",
+    "member": [
+      "YZH"
+    ],
+    "date": "20170927",
+    "tracks": [
+      {
+        "no": 1,
+        "title": "JUMP!"
+      },
+      {
+        "no": 2,
+        "title": "Catch Me! - パワーアップバージョン -"
+      }
+    ],
+    "editions": [
+      {
+        "name": "初回生産限定盤",
+        "format": "CD+DVD",
+        "note": "AICL-3396～3397",
+        "price": 2037,
+        "extra": [
+          {
+            "no": "DVD1",
+            "title": "JUMP! - ミュージックビデオ -"
+          },
+          {
+            "no": "DVD2",
+            "title": "JUMP! - ダンスビデオ -"
+          },
+          {
+            "no": "DVD3",
+            "title": "JUMP! - ドラマエンディングノンクレジットver. -"
+          },
+          {
+            "no": "DVD4",
+            "title": "パラレルWorld - カリカリ - ミュージックビデオ"
+          },
+          {
+            "no": "DVD5",
+            "title": "ミラちゅーダンス～変身～"
+          },
+          {
+            "no": "DVD6",
+            "title": "ミラちゅーダンス～ミラクルチューンアップ～"
+          }
+        ]
+      },
+      {
+        "name": "通常盤",
+        "format": "CD",
+        "note": "AICL-3398",
+        "price": 1222,
+        "tracks": [
+          {
+            "no": 1,
+            "title": "JUMP!"
+          },
+          {
+            "no": 2,
+            "title": "Catch Me! - パワーアップバージョン -"
+          },
+          {
+            "no": 3,
+            "title": "JUMP! (カラオケ)"
+          },
+          {
+            "no": 4,
+            "title": "Catch Me! - パワーアップバージョン - (カラオケ)"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "2751f483c0f9",
+    "title": "Catch Me!",
+    "type": "single",
+    "artist": "miracle²",
+    "member": [
+      "YZH"
+    ],
+    "date": "20170621",
+    "tracks": [
+      {
+        "no": 1,
+        "title": "Catch Me!"
+      },
+      {
+        "no": 2,
+        "title": "ハートのジュエル"
+      }
+    ],
+    "editions": [
+      {
+        "name": "初回生産限定盤",
+        "format": "CD+DVD",
+        "note": "AICL-3370～3371",
+        "price": 2037,
+        "extra": [
+          {
+            "no": "DVD1",
+            "title": "Catch Me! - ミュージックビデオ -"
+          },
+          {
+            "no": "DVD2",
+            "title": "Catch Me! - ダンスビデオ -"
+          },
+          {
+            "no": "DVD3",
+            "title": "Catch Me! - ドラマオープニングノンクレジットver. -"
+          },
+          {
+            "no": "DVD4",
+            "title": "ハートのジュエル♡ - ドラマエンディングノンクレジットver. -"
+          },
+          {
+            "no": "DVD5",
+            "title": "ミラちゅーダンス～変身～（カノン・マイ・フウカver.）"
+          },
+          {
+            "no": "DVD6",
+            "title": "ミラちゅーダンス～ミラクルチューンアップ～（カノン・マイ・フウカver.）"
+          }
+        ]
+      },
+      {
+        "name": "通常盤",
+        "format": "CD",
+        "note": "AICL-3372",
+        "price": 1222,
+        "tracks": [
+          {
+            "no": 1,
+            "title": "Catch Me!"
+          },
+          {
+            "no": 2,
+            "title": "ハートのジュエル"
+          },
+          {
+            "no": 3,
+            "title": "Catch Me! (カラオケ)"
+          },
+          {
+            "no": 4,
+            "title": "ハートのジュエル (カラオケ)"
+          }
+        ]
+      },
+      {
+        "name": "期間生産限定盤 カノン盤",
+        "format": "CD",
+        "note": "AICL-3373",
+        "price": 509,
+        "tracks": [
+          {
+            "no": 1,
+            "title": "Catch Me!"
+          }
+        ]
+      },
+      {
+        "name": "期間生産限定盤 マイ盤",
+        "format": "CD",
+        "note": "AICL-3374",
+        "price": 509,
+        "tracks": [
+          {
+            "no": 1,
+            "title": "Catch Me!"
+          }
+        ]
+      },
+      {
+        "name": "期間生産限定盤 フウカ盤",
+        "format": "CD",
+        "note": "AICL-3375",
+        "price": 509,
+        "tracks": [
+          {
+            "no": 1,
+            "title": "Catch Me!"
+          }
+        ]
       }
     ]
   }
