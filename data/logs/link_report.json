@@ -1,8 +1,8 @@
 {
- "updated": "2026-11-30T00:01:00Z",
- "total": 11832,
- "checked": 9496,
- "ng": 4,
+ "updated": "2026-12-01T08:37:36Z",
+ "total": 11853,
+ "checked": 9746,
+ "ng": 5,
  "items": [
   {
    "url": "https://girls2-fc.jp/page/magicaltelephone/Girls2_65",
@@ -26,6 +26,17 @@
    ],
    "reason": "page not found (site title only)",
    "since": 1795493484
+  },
+  {
+   "url": "https://girls2-fc.jp/page/gtube",
+   "logids": [
+    "7d50b81c12f4"
+   ],
+   "fields": [
+    "url"
+   ],
+   "reason": "page not found (site title only)",
+   "since": 1796114256
   },
   {
    "url": "https://girls2-fc.jp/page/forms/garuraji_2026_October",
