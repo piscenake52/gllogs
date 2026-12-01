@@ -1,0 +1,21 @@
+{
+  "artist": "Laki",
+  "title": "Starry pop Canvas",
+  "videos": [
+    {
+      "type": "Dance Practice",
+      "url": "https://youtu.be/Mg3Di54Dhi8?si=FrvcNMb-ISCYb2ED"
+    },
+    {
+      "type": "Call Lecture",
+      "url": "https://youtu.be/sIQIIBb0BCE?si=Q46-ODvc9ogfeuU8"
+    },
+    {
+      "type": "Fancam",
+      "url": "https://www.youtube.com/watch?v=FwWYht5zO9A",
+      "tags": [
+        "ヒューリックホール"
+      ]
+    }
+  ]
+}
