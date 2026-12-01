@@ -819,7 +819,20 @@
     "artist": "Laki",
     "title": "Love is Magic",
     "link": "https://music.youtube.com/watch?v=oL7kFlo_p94&si=cgyrkVry0QrfhwkP",
-    "lyrics": "https://www.uta-net.com/song/385466/"
+    "lyrics": "https://www.uta-net.com/song/385466/",
+    "videos": [
+      {
+        "type": "Dance Practice",
+        "url": "https://youtu.be/z0h4T0Zxt1E?si=Bh2nfp5csbGIOlHw"
+      },
+      {
+        "type": "Fancam",
+        "url": "https://www.youtube.com/watch?v=e9XIgNPv8vk",
+        "tags": [
+          "ららぽーと新三郷"
+        ]
+      }
+    ]
   },
   {
     "artist": "Laki",
