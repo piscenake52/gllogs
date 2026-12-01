@@ -125683,40 +125683,14 @@
     ]
   },
   {
-    "logid": "0b32cccab8be",
-    "date": "20231014",
-    "time": "1200",
-    "contents": "DIARY",
-    "title": "映画見たよ",
-    "display_pc": "増田來亜　映画見たよ",
-    "display_sp": "増田來亜　映画見たよ",
-    "url": "https://girls2-fc.jp/page/kureaBlog/842786516647280641",
-    "groups": [
-      "G2",
-      "KUR"
-    ]
-  },
-  {
-    "logid": "fd34ede7372c",
-    "date": "20231014",
-    "time": "1200",
-    "contents": "DIARY",
-    "title": "🪽夢羽🩵",
-    "display_pc": "深澤日彩　🪽夢羽🩵",
-    "display_sp": "深澤日彩　🪽夢羽🩵",
-    "url": "https://girls2-fc.jp/page/lucky2blogs/842791345490755584",
-    "groups": [
-      "L2",
-      "HIR"
-    ]
-  },
-  {
     "logid": "47b72c67377d",
     "date": "20231014",
-    "time": "",
+    "time": "1600",
     "contents": "TOUR",
     "title": "Girls² LIVE TOUR 2023 -activate- 北海道公演",
     "url": "https://girls2-fc.jp/page/activateLP",
+    "venue": "カナモトホール",
+    "map": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2915.0202245709697!2d141.35277897527854!3d43.06204219046548!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x5f0b299d7d5478c3%3A0x98c5662528153423!2z44Kr44OK44Oi44OI44Ob44O844OrKOacreW5jOW4guawkeODm-ODvOODqyk!5e0!3m2!1sja!2sjp!4v1796085748836!5m2!1sja!2sjp",
     "groups": [
       "G2",
       "YZH",
@@ -125728,8 +125702,9 @@
       "KIR",
       "TOA"
     ],
+    "setlistid": "202310141600",
     "tags": [
-      "カナモトホール"
+      "activate"
     ],
     "sns": [
       {
@@ -125771,6 +125746,34 @@
           }
         ]
       }
+    ]
+  },
+  {
+    "logid": "0b32cccab8be",
+    "date": "20231014",
+    "time": "1200",
+    "contents": "DIARY",
+    "title": "映画見たよ",
+    "display_pc": "増田來亜　映画見たよ",
+    "display_sp": "増田來亜　映画見たよ",
+    "url": "https://girls2-fc.jp/page/kureaBlog/842786516647280641",
+    "groups": [
+      "G2",
+      "KUR"
+    ]
+  },
+  {
+    "logid": "fd34ede7372c",
+    "date": "20231014",
+    "time": "1200",
+    "contents": "DIARY",
+    "title": "🪽夢羽🩵",
+    "display_pc": "深澤日彩　🪽夢羽🩵",
+    "display_sp": "深澤日彩　🪽夢羽🩵",
+    "url": "https://girls2-fc.jp/page/lucky2blogs/842791345490755584",
+    "groups": [
+      "L2",
+      "HIR"
     ]
   },
   {
