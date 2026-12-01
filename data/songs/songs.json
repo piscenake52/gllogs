@@ -2311,10 +2311,14 @@
     "artist": "south²",
     "title": "Congratulations ～新しい夢の扉～",
     "link": "https://music.youtube.com/watch?v=3Tm0_PUvzMk&si=gOZRXxBHHtVELaOL",
+    "lyrics": "https://www.uta-net.com/song/299427/",
     "videos": [
       {
         "type": "Performance",
-        "url": "https://www.youtube.com/watch?v=bcgWhtCYhss"
+        "url": "https://www.youtube.com/watch?v=bcgWhtCYhss",
+        "tags": [
+          "YouTube ver."
+        ]
       }
     ]
   },
