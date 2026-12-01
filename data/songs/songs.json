@@ -486,7 +486,16 @@
     "artist": "Laki",
     "title": "夏の魔法",
     "link": "https://music.youtube.com/watch?v=-PQQzzaSgEk&si=ftOYwa3GN6L0Yywl",
-    "lyrics": "https://www.uta-net.com/song/341480/"
+    "lyrics": "https://www.uta-net.com/song/341480/",
+    "videos": [
+      {
+        "type": "Live",
+        "url": "https://www.youtube.com/watch?v=TVwLVtagiVs",
+        "tags": [
+          "親子三代夏祭り"
+        ]
+      }
+    ]
   },
   {
     "artist": "Laki",
