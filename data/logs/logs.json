@@ -2094,6 +2094,54 @@
     ]
   },
   {
+    "logid": "0532b3e2cec0",
+    "date": "20261201",
+    "time": "",
+    "contents": "SNS",
+    "title": "SNS　Girls²",
+    "groups": [
+      "G2",
+      "MSK",
+      "YOK",
+      "MNM"
+    ],
+    "sns": [
+      {
+        "type": "x",
+        "urls": [
+          {
+            "url": "https://x.com/Girls2_official/status/2127720322938105908?a=8Pbb02BslLfgaAHCq1s&s=19",
+            "member": [
+              "MSK",
+              "YOK",
+              "MNM"
+            ],
+            "tags": [
+              "TikTok更新"
+            ]
+          }
+        ]
+      },
+      {
+        "type": "tiktok",
+        "urls": [
+          {
+            "url": "https://vt.tiktok.com/ZSsHMfNHw/",
+            "member": [
+              "MSK",
+              "YOK",
+              "MNM"
+            ],
+            "tags": [
+              "Gorgeous",
+              "EXILE AKIRA"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
     "logid": "a6e3736139d6",
     "date": "20261130",
     "time": "2359",
