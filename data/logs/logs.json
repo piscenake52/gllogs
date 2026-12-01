@@ -1960,7 +1960,15 @@
     "contents": "SNS",
     "title": "SNS　Laki",
     "groups": [
-      "L2"
+      "L2",
+      "RIN",
+      "TBK",
+      "HIR",
+      "YUW",
+      "KAN",
+      "RRK",
+      "AKR",
+      "KIK"
     ],
     "sns": [
       {
@@ -1971,6 +1979,52 @@
             "member": [],
             "tags": [
               "CL WEEKLY SCHEDULE"
+            ]
+          },
+          {
+            "url": "https://x.com/Laki922official/status/2127703554706346277?a=YFa9EgkptwhfmenKn1w&s=19",
+            "member": [
+              "RIN",
+              "TBK",
+              "HIR",
+              "YUW",
+              "KAN",
+              "RRK",
+              "AKR",
+              "KIK"
+            ],
+            "tags": [
+              "TikTok更新"
+            ]
+          }
+        ]
+      },
+      {
+        "type": "tiktok",
+        "urls": [
+          {
+            "url": "https://vt.tiktok.com/ZSsHdHn42/",
+            "member": [
+              "RIN",
+              "TBK",
+              "HIR",
+              "YUW",
+              "KAN",
+              "RRK",
+              "AKR",
+              "KIK"
+            ],
+            "with": [
+              "YZH",
+              "MMK",
+              "MSK",
+              "YOK",
+              "KUR",
+              "MNM",
+              "KIR"
+            ],
+            "tags": [
+              "DWMN"
             ]
           }
         ]
