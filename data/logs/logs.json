@@ -2137,9 +2137,13 @@
     "title": "SNS　Girls²",
     "groups": [
       "G2",
+      "YZH",
+      "MMK",
       "MSK",
       "YOK",
-      "MNM"
+      "KUR",
+      "MNM",
+      "KIR"
     ],
     "sns": [
       {
@@ -2171,6 +2175,27 @@
             "tags": [
               "Gorgeous",
               "EXILE AKIRA"
+            ]
+          }
+        ]
+      },
+      {
+        "type": "instagram",
+        "urls": [
+          {
+            "url": "https://www.instagram.com/p/DgaMLgvk7Q5/?img_index=2&dmpr=MTl1anpnb2VuZ25kMQ==",
+            "member": [
+              "YZH",
+              "MMK",
+              "MSK",
+              "YOK",
+              "KUR",
+              "MNM",
+              "KIR"
+            ],
+            "tags": [
+              "ミーグリ",
+              "EXILE TAKAHIRO"
             ]
           }
         ]
