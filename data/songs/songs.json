@@ -1258,6 +1258,7 @@
     "artist": "Girls²",
     "title": "Swipe Up",
     "link": "https://music.youtube.com/watch?v=eEa_i9cL7rw&si=F5Ty4J4XfC8pmFLp",
+    "lyrics": "https://www.uta-net.com/song/322540/",
     "videos": [
       {
         "type": "MV",
@@ -1270,6 +1271,13 @@
       {
         "type": "Dance Edit",
         "url": "https://www.youtube.com/watch?v=xVnFPu0xFks"
+      },
+      {
+        "type": "Other",
+        "url": "https://youtu.be/exJZ0oKK20I?si=UVrCuWDRGU20S6z4",
+        "tags": [
+          "恋イタメドレー"
+        ]
       }
     ]
   },
