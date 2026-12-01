@@ -1,0 +1,27 @@
+{
+  "artist": "おはスタALLSTARS",
+  "title": "明日をつくろう",
+  "videos": [
+    {
+      "type": "Other",
+      "url": "https://www.youtube.com/watch?v=dHPPYSVfNjE",
+      "tags": [
+        "大集合 ver."
+      ]
+    },
+    {
+      "type": "Other",
+      "url": "https://www.youtube.com/watch?v=MH0IQc3L-tM",
+      "tags": [
+        "おはガール ver."
+      ]
+    },
+    {
+      "type": "Performance",
+      "url": "https://www.youtube.com/watch?v=LlMCVABHxO4",
+      "tags": [
+        "全員集合ダンス ver."
+      ]
+    }
+  ]
+}

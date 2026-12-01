@@ -2539,7 +2539,30 @@
     "artist": "おはスタALLSTARS",
     "title": "明日をつくろう",
     "link": "https://music.youtube.com/watch?v=uwL2VCQe6N0&si=199kL-x9im6jdTiY",
-    "lyrics": "https://www.uta-net.com/song/290317/"
+    "lyrics": "https://www.uta-net.com/song/290317/",
+    "videos": [
+      {
+        "type": "Other",
+        "url": "https://www.youtube.com/watch?v=dHPPYSVfNjE",
+        "tags": [
+          "大集合 ver."
+        ]
+      },
+      {
+        "type": "Other",
+        "url": "https://www.youtube.com/watch?v=MH0IQc3L-tM",
+        "tags": [
+          "おはガール ver."
+        ]
+      },
+      {
+        "type": "Performance",
+        "url": "https://www.youtube.com/watch?v=LlMCVABHxO4",
+        "tags": [
+          "全員集合ダンス ver."
+        ]
+      }
+    ]
   },
   {
     "artist": "おはスタALLSTARS",
