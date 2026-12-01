@@ -125043,54 +125043,14 @@
     ]
   },
   {
-    "logid": "74e69015c38b",
-    "date": "20231022",
-    "time": "1200",
-    "contents": "DIARY",
-    "title": "楽しい日々の日記",
-    "display_pc": "小田柚葉　楽しい日々の日記",
-    "display_sp": "小田柚葉　楽しい日々の日記",
-    "url": "https://girls2-fc.jp/page/yuzuhaBlog/845836400988258306",
-    "groups": [
-      "G2",
-      "YZH"
-    ]
-  },
-  {
-    "logid": "e9c6b73c971f",
-    "date": "20231022",
-    "time": "1200",
-    "contents": "DIARY",
-    "title": "nail",
-    "display_pc": "隅谷百花　nail",
-    "display_sp": "隅谷百花　nail",
-    "url": "https://girls2-fc.jp/page/momokaBlog/845832632183816192",
-    "groups": [
-      "G2",
-      "MMK"
-    ]
-  },
-  {
-    "logid": "dccafe953846",
-    "date": "20231022",
-    "time": "1200",
-    "contents": "DIARY",
-    "title": "ディズニー・ハロウィン🎃🕷️🕸️👻",
-    "display_pc": "上村梨々香　ディズニー・ハロウィン🎃🕷️🕸️👻",
-    "display_sp": "上村梨々香　ディズニー・ハロウィン🎃🕷️🕸️👻",
-    "url": "https://girls2-fc.jp/page/lucky2blogs/845838543329689602",
-    "groups": [
-      "L2",
-      "RRK"
-    ]
-  },
-  {
     "logid": "a7f6c7afba5d",
     "date": "20231022",
-    "time": "",
+    "time": "1700",
     "contents": "TOUR",
     "title": "Girls² LIVE TOUR 2023 -activate- 大阪公演",
     "url": "https://girls2-fc.jp/page/activateLP",
+    "venue": "グランキューブ大阪",
+    "map": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3280.626006402308!2d135.48362507481653!3d34.68938738382162!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x6000e658eb20202f%3A0xc3e1552c4163ec4!2z44Kw44Op44Oz44Kt44Ol44O844OW5aSn6ZiqKOWkp-mYquW6nOeri-Wbvemam-S8muitsOWgtO-8iQ!5e0!3m2!1sja!2sjp!4v1796085826473!5m2!1sja!2sjp",
     "groups": [
       "G2",
       "YZH",
@@ -125102,8 +125062,8 @@
       "KIR",
       "TOA"
     ],
+    "setlistid": "202310221700",
     "tags": [
-      "グランキューブ大阪",
       "activate"
     ],
     "sns": [
@@ -125143,6 +125103,48 @@
           }
         ]
       }
+    ]
+  },
+  {
+    "logid": "74e69015c38b",
+    "date": "20231022",
+    "time": "1200",
+    "contents": "DIARY",
+    "title": "楽しい日々の日記",
+    "display_pc": "小田柚葉　楽しい日々の日記",
+    "display_sp": "小田柚葉　楽しい日々の日記",
+    "url": "https://girls2-fc.jp/page/yuzuhaBlog/845836400988258306",
+    "groups": [
+      "G2",
+      "YZH"
+    ]
+  },
+  {
+    "logid": "e9c6b73c971f",
+    "date": "20231022",
+    "time": "1200",
+    "contents": "DIARY",
+    "title": "nail",
+    "display_pc": "隅谷百花　nail",
+    "display_sp": "隅谷百花　nail",
+    "url": "https://girls2-fc.jp/page/momokaBlog/845832632183816192",
+    "groups": [
+      "G2",
+      "MMK"
+    ]
+  },
+  {
+    "logid": "dccafe953846",
+    "date": "20231022",
+    "time": "1200",
+    "contents": "DIARY",
+    "title": "ディズニー・ハロウィン🎃🕷️🕸️👻",
+    "display_pc": "上村梨々香　ディズニー・ハロウィン🎃🕷️🕸️👻",
+    "display_sp": "上村梨々香　ディズニー・ハロウィン🎃🕷️🕸️👻",
+    "url": "https://girls2-fc.jp/page/lucky2blogs/845838543329689602",
+    "groups": [
+      "L2",
+      "RRK"
     ]
   },
   {
