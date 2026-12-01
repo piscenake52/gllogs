@@ -1,0 +1,35 @@
+{
+  "artist": "Laki",
+  "title": "Shooting Star",
+  "lyrics": "https://www.uta-net.com/song/344184/",
+  "videos": [
+    {
+      "type": "Live",
+      "url": "https://www.youtube.com/watch?v=DC5xziHBadY",
+      "tags": [
+        "Zepp Haneda"
+      ]
+    },
+    {
+      "type": "Fancam",
+      "url": "https://www.youtube.com/watch?v=TA8bLfVMMtk",
+      "tags": [
+        "千葉親子三代夏祭り"
+      ]
+    },
+    {
+      "type": "Fancam",
+      "url": "https://www.youtube.com/watch?v=zTnBI_qeNos",
+      "tags": [
+        "アリオ橋本"
+      ]
+    },
+    {
+      "type": "Fancam",
+      "url": "https://www.youtube.com/watch?v=8mY3fMXhRM4",
+      "tags": [
+        "アリオ橋本"
+      ]
+    }
+  ]
+}
