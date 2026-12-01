@@ -729,10 +729,33 @@
     "artist": "Laki",
     "title": "ラキラキLOVE!",
     "link": "https://music.youtube.com/watch?v=Ho4KKo9QAmg&si=v29233Xcj1QaYY2k",
+    "lyrics": "https://www.uta-net.com/song/332084/",
     "videos": [
       {
         "type": "MV",
         "url": "https://www.youtube.com/watch?v=0Kvls2y4GAg"
+      },
+      {
+        "type": "Performance",
+        "url": "https://youtu.be/khPS90co4lQ?si=SSWgE9LKVUcEjqxg"
+      },
+      {
+        "type": "Live",
+        "url": "https://youtu.be/UwvlbSN5gbw?si=yPAufh1_ugS4ZVza",
+        "tags": [
+          "ナカGフェス"
+        ]
+      },
+      {
+        "type": "Other",
+        "url": "https://www.youtube.com/watch?v=resBrqL0DhE",
+        "tags": [
+          "目隠しダンス"
+        ]
+      },
+      {
+        "type": "Call Lecture",
+        "url": "https://www.youtube.com/watch?v=iz8YHJJPSEU"
       }
     ]
   },
