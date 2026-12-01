@@ -448,10 +448,15 @@
     "artist": "Laki",
     "title": "Dreams, Stand Up!",
     "link": "https://music.youtube.com/watch?v=sxTLWl6VIkc&si=fGIKwmiaYW6HQdeK",
+    "lyrics": "https://www.uta-net.com/song/350868/",
     "videos": [
       {
         "type": "Dance Practice",
         "url": "https://www.youtube.com/watch?v=531t9E_kcH4"
+      },
+      {
+        "type": "Call Lecture",
+        "url": "https://www.youtube.com/watch?v=pdegbSEfFtc"
       }
     ]
   },
