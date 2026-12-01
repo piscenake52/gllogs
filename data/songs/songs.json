@@ -723,7 +723,21 @@
   {
     "artist": "Laki",
     "title": "Pancake",
-    "link": "https://music.youtube.com/watch?v=NAMKJVZnsiY&si=9Fnx9muEqV2vVBds"
+    "link": "https://music.youtube.com/watch?v=NAMKJVZnsiY&si=9Fnx9muEqV2vVBds",
+    "lyrics": "https://www.uta-net.com/song/391371/",
+    "videos": [
+      {
+        "type": "Dance Practice",
+        "url": "https://youtu.be/VvC3dyrkGzY?si=hsUIvM2EtMDwtBjG"
+      },
+      {
+        "type": "Fancam",
+        "url": "https://www.youtube.com/watch?v=SBUaer_Pv2g",
+        "tags": [
+          "ワールドポーターズ"
+        ]
+      }
+    ]
   },
   {
     "artist": "Laki",
