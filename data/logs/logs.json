@@ -282,6 +282,50 @@
     ]
   },
   {
+    "logid": "96a9ef781fc7",
+    "date": "20270105",
+    "time": "",
+    "contents": "CLOSE",
+    "title": "DAM CHANNEL DAM推し コメント放映終了",
+    "url": "https://girls2-fc.jp/page/familyNews/1255705288913190912",
+    "groups": [
+      "G2",
+      "YZH",
+      "MMK",
+      "MSK",
+      "YOK",
+      "KUR",
+      "MNM",
+      "KIR"
+    ],
+    "tags": [
+      "カラオケDAM",
+      "EASY"
+    ],
+    "sns": [
+      {
+        "type": "x",
+        "urls": [
+          {
+            "url": "https://x.com/Girls2_official/status/2127700247598305748?a=9Br5vieqpNt1_eJeTvY&s=19",
+            "member": [
+              "YZH",
+              "MMK",
+              "MSK",
+              "YOK",
+              "KUR",
+              "MNM",
+              "KIR"
+            ],
+            "tags": [
+              "出演情報"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
     "logid": "efa7cf75fc62",
     "date": "20261231",
     "time": "1700",
@@ -1927,6 +1971,50 @@
             "member": [],
             "tags": [
               "CL WEEKLY SCHEDULE"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "logid": "7d1c80d49a37",
+    "date": "20261201",
+    "time": "",
+    "contents": "MEDIA",
+    "title": "DAM CHANNEL DAM推し コメント放映開始",
+    "url": "https://girls2-fc.jp/page/familyNews/1255705288913190912",
+    "groups": [
+      "G2",
+      "YZH",
+      "MMK",
+      "MSK",
+      "YOK",
+      "KUR",
+      "MNM",
+      "KIR"
+    ],
+    "tags": [
+      "カラオケDAM",
+      "EASY"
+    ],
+    "sns": [
+      {
+        "type": "x",
+        "urls": [
+          {
+            "url": "https://x.com/Girls2_official/status/2127700247598305748?a=9Br5vieqpNt1_eJeTvY&s=19",
+            "member": [
+              "YZH",
+              "MMK",
+              "MSK",
+              "YOK",
+              "KUR",
+              "MNM",
+              "KIR"
+            ],
+            "tags": [
+              "出演情報"
             ]
           }
         ]
