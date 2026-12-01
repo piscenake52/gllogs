@@ -1,0 +1,18 @@
+{
+  "logid": "dc7c0ebd0f6f",
+  "sns": [
+    {
+      "type": "radiko",
+      "urls": [
+        {
+          "url": "https://radiko.jp/share/?t=20261202203000&sid=QRR",
+          "member": [],
+          "tags": [
+            "radiko"
+          ]
+        }
+      ]
+    }
+  ],
+  "_issue": "4114"
+}
