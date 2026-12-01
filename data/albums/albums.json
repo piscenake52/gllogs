@@ -984,7 +984,127 @@
       "TOA",
       "RAN"
     ],
-    "date": "20220427"
+    "date": "20220427",
+    "tracks": [
+      {
+        "no": 1,
+        "title": "C'mon Neo Zipang!!!"
+      },
+      {
+        "no": 2,
+        "title": "Juga Juga JUNGLE"
+      },
+      {
+        "no": 3,
+        "title": "Flutter"
+      }
+    ],
+    "editions": [
+      {
+        "name": "初回生産限定盤",
+        "format": "CD+BD",
+        "note": "AICL-4219～4220",
+        "price": 3000,
+        "extra": [
+          {
+            "no": "BD1",
+            "title": "C'mon Neo Zipang!!! – Music Video –"
+          },
+          {
+            "no": "BD2",
+            "title": "C'mon Neo Zipang!!! – Dance Performance Video –"
+          },
+          {
+            "no": "BD3",
+            "title": "C'mon Neo Zipang!!! – Music Video Making Movie –"
+          },
+          {
+            "no": "BD4",
+            "title": "Juga Juga JUNGLE – Music Video –"
+          },
+          {
+            "no": "BD5",
+            "title": "Juga Juga JUNGLE – Dance Performance Video –"
+          },
+          {
+            "no": "BD6",
+            "title": "Juga Juga JUNGLE – Music Video Making Movie –"
+          },
+          {
+            "no": "BD7",
+            "title": "Flutter – Photo Session Behind the Scenes –"
+          }
+        ]
+      },
+      {
+        "name": "初回生産限定盤",
+        "format": "CD+DVD",
+        "note": "AICL-4221～4222",
+        "price": 3000,
+        "extra": [
+          {
+            "no": "DVD1",
+            "title": "C'mon Neo Zipang!!! – Music Video –"
+          },
+          {
+            "no": "DVD2",
+            "title": "C'mon Neo Zipang!!! – Dance Performance Video –"
+          },
+          {
+            "no": "DVD3",
+            "title": "C'mon Neo Zipang!!! – Music Video Making Movie –"
+          },
+          {
+            "no": "DVD4",
+            "title": "Juga Juga JUNGLE – Music Video –"
+          },
+          {
+            "no": "DVD5",
+            "title": "Juga Juga JUNGLE – Dance Performance Video –"
+          },
+          {
+            "no": "DVD6",
+            "title": "Juga Juga JUNGLE – Music Video Making Movie –"
+          },
+          {
+            "no": "DVD7",
+            "title": "Flutter – Photo Session Behind the Scenes –"
+          }
+        ]
+      },
+      {
+        "name": "通常盤",
+        "format": "CD",
+        "note": "AICL-4223",
+        "price": 1650,
+        "tracks": [
+          {
+            "no": 1,
+            "title": "C'mon Neo Zipang!!!"
+          },
+          {
+            "no": 2,
+            "title": "Juga Juga JUNGLE"
+          },
+          {
+            "no": 3,
+            "title": "Flutter"
+          },
+          {
+            "no": 4,
+            "title": "C'mon Neo Zipang!!! (カラオケ)"
+          },
+          {
+            "no": 5,
+            "title": "Juga Juga JUNGLE (カラオケ)"
+          },
+          {
+            "no": 6,
+            "title": "Flutter (カラオケ)"
+          }
+        ]
+      }
+    ]
   },
   {
     "id": "82f0425de1d9",
@@ -1009,6 +1129,79 @@
         "no": 2,
         "title": "シュワシュワ",
         "artist": "リナ&ユウラ"
+      },
+      {
+        "no": 3,
+        "title": "LOVE MEETS GIRL",
+        "artist": "リナ&ユウラ"
+      },
+      {
+        "no": 4,
+        "title": "Poppin' pop party（ポピポパ）",
+        "artist": "ツバキ&ユウワ"
+      },
+      {
+        "no": 5,
+        "title": "ベストフレンド",
+        "artist": "ヒイロ&カンナ"
+      },
+      {
+        "no": 6,
+        "title": "キラキラなストーリー"
+      },
+      {
+        "no": 7,
+        "title": "3・2・1...BREAK！"
+      },
+      {
+        "no": 8,
+        "title": "ツナグツナグ"
+      }
+    ],
+    "editions": [
+      {
+        "name": "通常盤",
+        "format": "CD",
+        "note": "AICL-4211",
+        "price": 2420,
+        "tracks": [
+          {
+            "no": 1,
+            "title": "ichigo ～一期一会～"
+          },
+          {
+            "no": 2,
+            "title": "シュワシュワ",
+            "artist": "リナ&ユウラ"
+          },
+          {
+            "no": 3,
+            "title": "LOVE MEETS GIRL",
+            "artist": "リナ&ユウラ"
+          },
+          {
+            "no": 4,
+            "title": "Poppin' pop party（ポピポパ）",
+            "artist": "ツバキ&ユウワ"
+          },
+          {
+            "no": 5,
+            "title": "ベストフレンド",
+            "artist": "ヒイロ&カンナ"
+          },
+          {
+            "no": 6,
+            "title": "キラキラなストーリー"
+          },
+          {
+            "no": 7,
+            "title": "3・2・1...BREAK！"
+          },
+          {
+            "no": 8,
+            "title": "ツナグツナグ"
+          }
+        ]
       }
     ]
   },
