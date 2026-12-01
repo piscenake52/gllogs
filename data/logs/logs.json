@@ -17852,7 +17852,6 @@
       "G2",
       "KUR"
     ],
-    "relations": [],
     "tags": [
       "THEATER MILANO-Za"
     ],
@@ -18432,7 +18431,6 @@
       "G2",
       "KIR"
     ],
-    "relations": [],
     "tags": [
       "THEATER MILANO-Za"
     ],
@@ -18726,7 +18724,6 @@
       "G2",
       "MNM"
     ],
-    "relations": [],
     "tags": [
       "THEATER MILANO-Za"
     ],
@@ -23201,7 +23198,6 @@
       "MNM",
       "KIR"
     ],
-    "relations": [],
     "setlistid": "202611011830",
     "tags": [
       "新宿住友ビル三角広場"
@@ -23561,7 +23557,6 @@
       "MNM",
       "KIR"
     ],
-    "relations": [],
     "tags": [
       "新宿住友ビル三角広場"
     ],
@@ -25752,7 +25747,6 @@
       "MNM",
       "KIR"
     ],
-    "relations": [],
     "tags": [
       "atmoscon"
     ]
@@ -31253,7 +31247,6 @@
       "MNM",
       "KIR"
     ],
-    "relations": [],
     "tags": [
       "いきなり本読み"
     ]
@@ -33254,7 +33247,6 @@
       "MNM",
       "KIR"
     ],
-    "relations": [],
     "tags": [
       "いきなり本読み"
     ],
@@ -33926,8 +33918,7 @@
       "KUR",
       "MNM",
       "KIR"
-    ],
-    "relations": []
+    ]
   },
   {
     "logid": "088d832a7189",
@@ -35506,8 +35497,7 @@
       "KUR",
       "MNM",
       "KIR"
-    ],
-    "relations": []
+    ]
   },
   {
     "logid": "69de974233c4",
@@ -36559,8 +36549,7 @@
       "KUR",
       "MNM",
       "KIR"
-    ],
-    "relations": []
+    ]
   },
   {
     "logid": "93026f2b92d8",
@@ -37212,8 +37201,7 @@
       "KUR",
       "MNM",
       "KIR"
-    ],
-    "relations": []
+    ]
   },
   {
     "logid": "5818067f4716",
@@ -38036,8 +38024,7 @@
       "KUR",
       "MNM",
       "KIR"
-    ],
-    "relations": []
+    ]
   },
   {
     "logid": "894f70b4b6e9",
@@ -38365,7 +38352,6 @@
       "AKR",
       "KIK"
     ],
-    "relations": [],
     "setlistid": "202610121300",
     "tags": [
       "横浜ワールドポーターズ"
@@ -39963,8 +39949,7 @@
       "KUR",
       "MNM",
       "KIR"
-    ],
-    "relations": []
+    ]
   },
   {
     "logid": "6c73ad17b85b",
@@ -40668,8 +40653,7 @@
       "KUR",
       "MNM",
       "KIR"
-    ],
-    "relations": []
+    ]
   },
   {
     "logid": "04230edae7e9",
@@ -41341,8 +41325,7 @@
       "KUR",
       "MNM",
       "KIR"
-    ],
-    "relations": []
+    ]
   },
   {
     "logid": "a71cded0c473",
@@ -41611,8 +41594,7 @@
       "RRK",
       "AKR",
       "KIK"
-    ],
-    "relations": []
+    ]
   },
   {
     "logid": "08cc518ba573",
@@ -41833,7 +41815,6 @@
       "MNM",
       "KIR"
     ],
-    "relations": [],
     "sns": [
       {
         "type": "x",
@@ -42033,8 +42014,7 @@
       "KUR",
       "MNM",
       "KIR"
-    ],
-    "relations": []
+    ]
   },
   {
     "logid": "c88e0887572d",
@@ -42057,7 +42037,6 @@
       "MNM",
       "KIR"
     ],
-    "relations": [],
     "setlistid": "202610031455",
     "tags": [
       "お台場 a-nation特設会場"
@@ -42311,7 +42290,6 @@
       "MNM",
       "KIR"
     ],
-    "relations": [],
     "tags": [
       "お台場 a-nation特設会場"
     ]
@@ -42731,7 +42709,6 @@
       "MNM",
       "KIR"
     ],
-    "relations": [],
     "tags": [
       "EASY"
     ],
@@ -43342,8 +43319,7 @@
       "KUR",
       "MNM",
       "KIR"
-    ],
-    "relations": []
+    ]
   },
   {
     "logid": "412f91832d96",
@@ -43606,8 +43582,7 @@
       "KUR",
       "MNM",
       "KIR"
-    ],
-    "relations": []
+    ]
   },
   {
     "logid": "c472f08626f3",
@@ -44262,8 +44237,7 @@
     "groups": [
       "L2",
       "HIR"
-    ],
-    "relations": []
+    ]
   },
   {
     "logid": "cfd027f9fdc4",
@@ -44497,8 +44471,7 @@
       "KUR",
       "MNM",
       "KIR"
-    ],
-    "relations": []
+    ]
   },
   {
     "logid": "b8be96f89faf",
@@ -44517,8 +44490,7 @@
       "KUR",
       "MNM",
       "KIR"
-    ],
-    "relations": []
+    ]
   },
   {
     "logid": "95b8b28950ed",
@@ -44630,8 +44602,7 @@
       "RRK",
       "AKR",
       "KIK"
-    ],
-    "relations": []
+    ]
   },
   {
     "logid": "9946932ea886",
@@ -44660,8 +44631,7 @@
       "G2",
       "MSK",
       "YOK"
-    ],
-    "relations": []
+    ]
   },
   {
     "logid": "afbd6506595d",
@@ -44696,8 +44666,7 @@
     "groups": [
       "L2",
       "KAN"
-    ],
-    "relations": []
+    ]
   },
   {
     "logid": "7a050f05512a",
@@ -44766,8 +44735,7 @@
       "G2",
       "MSK",
       "YOK"
-    ],
-    "relations": []
+    ]
   },
   {
     "logid": "688b184e3f8c",
@@ -44816,8 +44784,7 @@
       "KUR",
       "MNM",
       "KIR"
-    ],
-    "relations": []
+    ]
   },
   {
     "logid": "1e40c9ee6565",
@@ -44890,8 +44857,7 @@
       "G2",
       "MSK",
       "YOK"
-    ],
-    "relations": []
+    ]
   },
   {
     "logid": "111d012498bb",
@@ -44960,7 +44926,6 @@
       "G2",
       "YOK"
     ],
-    "relations": [],
     "sns": [
       {
         "type": "instagram",
@@ -46401,7 +46366,6 @@
       "G2",
       "MMK"
     ],
-    "relations": [],
     "tags": [
       "GENERATIONS",
       "KAZ",
@@ -46648,7 +46612,6 @@
       "G2",
       "MSK"
     ],
-    "relations": [],
     "tags": [
       "f5ve",
       "iScream",
@@ -46789,7 +46752,6 @@
       "MNM",
       "KIR"
     ],
-    "relations": [],
     "tags": [
       "お台場 a-nation特設会場"
     ]
@@ -47776,7 +47738,6 @@
       "AKR",
       "KIK"
     ],
-    "relations": [],
     "sns": [
       {
         "type": "x",
@@ -47845,8 +47806,7 @@
       "KUR",
       "MNM",
       "KIR"
-    ],
-    "relations": []
+    ]
   },
   {
     "logid": "ca5f28dd53e6",
@@ -48359,8 +48319,7 @@
       "RRK",
       "AKR",
       "KIK"
-    ],
-    "relations": []
+    ]
   },
   {
     "logid": "21ff72b3fe49",
@@ -52216,8 +52175,7 @@
       "KUR",
       "MNM",
       "KIR"
-    ],
-    "relations": []
+    ]
   },
   {
     "logid": "94e9b439b3e7",
@@ -52232,7 +52190,6 @@
       "G2",
       "MMK"
     ],
-    "relations": [],
     "tags": [
       "GENERATIONS",
       "KAZ",
@@ -52668,8 +52625,7 @@
     "groups": [
       "G2",
       "YZH"
-    ],
-    "relations": []
+    ]
   },
   {
     "logid": "01e4b69acc59",
@@ -54710,8 +54666,7 @@
     "groups": [
       "G2",
       "YZH"
-    ],
-    "relations": []
+    ]
   },
   {
     "logid": "7fb7469b92d7",
@@ -57436,8 +57391,7 @@
     "groups": [
       "G2",
       "YZH"
-    ],
-    "relations": []
+    ]
   },
   {
     "logid": "ab8b9e572939",
@@ -59201,8 +59155,7 @@
     "groups": [
       "G2",
       "YZH"
-    ],
-    "relations": []
+    ]
   },
   {
     "logid": "1e356e8ece53",
@@ -60617,7 +60570,6 @@
       "AKR",
       "KIK"
     ],
-    "relations": [],
     "albumid": "338460cbed01"
   },
   {
@@ -60639,8 +60591,7 @@
       "RRK",
       "AKR",
       "KIK"
-    ],
-    "relations": []
+    ]
   },
   {
     "logid": "2c332dfe7071",
@@ -61301,8 +61252,7 @@
       "RRK",
       "AKR",
       "KIK"
-    ],
-    "relations": []
+    ]
   },
   {
     "logid": "d7f8a3906bd3",
@@ -61546,8 +61496,7 @@
     "groups": [
       "G2",
       "YZH"
-    ],
-    "relations": []
+    ]
   },
   {
     "logid": "132af5752cc5",
@@ -61746,8 +61695,7 @@
       "RRK",
       "AKR",
       "KIK"
-    ],
-    "relations": []
+    ]
   },
   {
     "logid": "ee1274f2c364",
@@ -62303,7 +62251,6 @@
       "MNM",
       "KIR"
     ],
-    "relations": [],
     "tags": [
       "Melty Love",
       "TIP TOP",
@@ -64009,8 +63956,7 @@
     "groups": [
       "G2",
       "YZH"
-    ],
-    "relations": []
+    ]
   },
   {
     "logid": "359c89b55416",
@@ -65938,8 +65884,7 @@
     "groups": [
       "G2",
       "YZH"
-    ],
-    "relations": []
+    ]
   },
   {
     "logid": "ebfc2292882f",
@@ -67938,8 +67883,7 @@
     "groups": [
       "G2",
       "YZH"
-    ],
-    "relations": []
+    ]
   },
   {
     "logid": "ba7afdf07ae4",
@@ -69620,7 +69564,6 @@
       "AKR",
       "KIK"
     ],
-    "relations": [],
     "albumid": "02b739344c18"
   },
   {
@@ -69642,7 +69585,6 @@
       "MNM",
       "KIR"
     ],
-    "relations": [],
     "tags": [
       "Snowflakes",
       "Unmelting Snow",
@@ -70493,8 +70435,7 @@
     "groups": [
       "G2",
       "YZH"
-    ],
-    "relations": []
+    ]
   },
   {
     "logid": "e6531da6dc32",
@@ -72541,8 +72482,7 @@
     "groups": [
       "G2",
       "YZH"
-    ],
-    "relations": []
+    ]
   },
   {
     "logid": "54e79a23d38f",
@@ -78687,8 +78627,7 @@
     "groups": [
       "G2",
       "YZH"
-    ],
-    "relations": []
+    ]
   },
   {
     "logid": "45e373bb8779",
@@ -80968,8 +80907,7 @@
       "RRK",
       "AKR",
       "KIK"
-    ],
-    "relations": []
+    ]
   },
   {
     "logid": "89f8ddccdad7",
@@ -81355,8 +81293,7 @@
     "groups": [
       "G2",
       "YZH"
-    ],
-    "relations": []
+    ]
   },
   {
     "logid": "65e2753d50d7",
@@ -82415,8 +82352,7 @@
     "groups": [
       "G2",
       "YZH"
-    ],
-    "relations": []
+    ]
   },
   {
     "logid": "a0b633e39936",
@@ -83418,8 +83354,7 @@
     "groups": [
       "G2",
       "YZH"
-    ],
-    "relations": []
+    ]
   },
   {
     "logid": "0263c3b4c507",
@@ -84405,8 +84340,7 @@
     "groups": [
       "G2",
       "YZH"
-    ],
-    "relations": []
+    ]
   },
   {
     "logid": "24f4d70afe55",
@@ -85309,8 +85243,7 @@
     "groups": [
       "G2",
       "YZH"
-    ],
-    "relations": []
+    ]
   },
   {
     "logid": "df74446c549d",
@@ -86850,8 +86783,7 @@
     "groups": [
       "G2",
       "YZH"
-    ],
-    "relations": []
+    ]
   },
   {
     "logid": "454549ca0cd0",
@@ -87845,8 +87777,7 @@
     "groups": [
       "G2",
       "YZH"
-    ],
-    "relations": []
+    ]
   },
   {
     "logid": "6b8c83ec433d",
@@ -88912,8 +88843,7 @@
     "groups": [
       "G2",
       "YZH"
-    ],
-    "relations": []
+    ]
   },
   {
     "logid": "bfbf6926f99a",
@@ -90014,8 +89944,7 @@
     "groups": [
       "G2",
       "YZH"
-    ],
-    "relations": []
+    ]
   },
   {
     "logid": "aed5caa83636",
@@ -91151,8 +91080,7 @@
     "groups": [
       "G2",
       "YZH"
-    ],
-    "relations": []
+    ]
   },
   {
     "logid": "564e0391266a",
@@ -92198,8 +92126,7 @@
     "groups": [
       "G2",
       "YZH"
-    ],
-    "relations": []
+    ]
   },
   {
     "logid": "909f4233e2b4",
@@ -93188,8 +93115,7 @@
     "groups": [
       "G2",
       "YZH"
-    ],
-    "relations": []
+    ]
   },
   {
     "logid": "0524f7c89cae",
@@ -94231,8 +94157,7 @@
     "groups": [
       "G2",
       "YZH"
-    ],
-    "relations": []
+    ]
   },
   {
     "logid": "57d3d8c7ef03",
@@ -95816,8 +95741,7 @@
     "groups": [
       "G2",
       "YZH"
-    ],
-    "relations": []
+    ]
   },
   {
     "logid": "f0817bfd489b",
@@ -96262,7 +96186,6 @@
       "AKR",
       "KIK"
     ],
-    "relations": [],
     "tags": [
       "CLOVER",
       "ずっとずっとずっと",
@@ -96847,8 +96770,7 @@
     "groups": [
       "G2",
       "YZH"
-    ],
-    "relations": []
+    ]
   },
   {
     "logid": "d3ebe642b96a",
@@ -97895,8 +97817,7 @@
     "groups": [
       "G2",
       "YZH"
-    ],
-    "relations": []
+    ]
   },
   {
     "logid": "3957b27476a5",
@@ -98906,8 +98827,7 @@
     "groups": [
       "G2",
       "YZH"
-    ],
-    "relations": []
+    ]
   },
   {
     "logid": "e6297d8c9e34",
@@ -99457,8 +99377,7 @@
     "groups": [
       "L2",
       "HIR"
-    ],
-    "relations": []
+    ]
   },
   {
     "logid": "e89b2257cc3b",
@@ -100605,8 +100524,7 @@
     "groups": [
       "G2",
       "YZH"
-    ],
-    "relations": []
+    ]
   },
   {
     "logid": "68ab9909a7dd",
@@ -101063,8 +100981,7 @@
     "groups": [
       "L2",
       "HIR"
-    ],
-    "relations": []
+    ]
   },
   {
     "logid": "b0b0edb3bf8c",
@@ -101813,8 +101730,7 @@
     "groups": [
       "G2",
       "YZH"
-    ],
-    "relations": []
+    ]
   },
   {
     "logid": "bb6279258069",
@@ -102077,8 +101993,7 @@
     "groups": [
       "L2",
       "HIR"
-    ],
-    "relations": []
+    ]
   },
   {
     "logid": "8276bb779cd6",
@@ -102852,8 +102767,7 @@
     "groups": [
       "G2",
       "YZH"
-    ],
-    "relations": []
+    ]
   },
   {
     "logid": "a34fce8595c9",
@@ -103304,8 +103218,7 @@
     "groups": [
       "L2",
       "HIR"
-    ],
-    "relations": []
+    ]
   },
   {
     "logid": "5e2ce1b100d0",
@@ -104065,8 +103978,7 @@
     "groups": [
       "G2",
       "YZH"
-    ],
-    "relations": []
+    ]
   },
   {
     "logid": "271329e47894",
@@ -104248,8 +104160,7 @@
     "groups": [
       "L2",
       "HIR"
-    ],
-    "relations": []
+    ]
   },
   {
     "logid": "7b237c4ff5a7",
@@ -104861,8 +104772,7 @@
     "groups": [
       "G2",
       "YZH"
-    ],
-    "relations": []
+    ]
   },
   {
     "logid": "46003da15897",
@@ -105233,8 +105143,7 @@
     "groups": [
       "L2",
       "HIR"
-    ],
-    "relations": []
+    ]
   },
   {
     "logid": "8fe8065401c0",
@@ -105907,8 +105816,7 @@
     "groups": [
       "G2",
       "YZH"
-    ],
-    "relations": []
+    ]
   },
   {
     "logid": "06b7764254c9",
@@ -107288,8 +107196,7 @@
     "groups": [
       "G2",
       "YZH"
-    ],
-    "relations": []
+    ]
   },
   {
     "logid": "ff268c7b681e",
@@ -108166,8 +108073,7 @@
     "groups": [
       "G2",
       "YZH"
-    ],
-    "relations": []
+    ]
   },
   {
     "logid": "929fbb1ad7b5",
@@ -108432,7 +108338,6 @@
       "AKR",
       "KIK"
     ],
-    "relations": [],
     "tags": [
       "こくご・さんすう・りか・恋愛！",
       "Dub♡Love!!",
@@ -109274,8 +109179,7 @@
     "groups": [
       "G2",
       "YZH"
-    ],
-    "relations": []
+    ]
   },
   {
     "logid": "d25a01bc5014",
@@ -110259,8 +110163,7 @@
     "groups": [
       "G2",
       "YZH"
-    ],
-    "relations": []
+    ]
   },
   {
     "logid": "b0eeefdaa054",
@@ -111155,8 +111058,7 @@
     "groups": [
       "G2",
       "YZH"
-    ],
-    "relations": []
+    ]
   },
   {
     "logid": "f3888cfa4aae",
@@ -112138,8 +112040,7 @@
     "groups": [
       "G2",
       "YZH"
-    ],
-    "relations": []
+    ]
   },
   {
     "logid": "5b8b08c81c6d",
@@ -113537,8 +113438,7 @@
     "groups": [
       "G2",
       "YZH"
-    ],
-    "relations": []
+    ]
   },
   {
     "logid": "e34efeb14017",
@@ -114265,8 +114165,7 @@
     "groups": [
       "G2",
       "YZH"
-    ],
-    "relations": []
+    ]
   },
   {
     "logid": "66e4b2df4bcd",
@@ -115160,8 +115059,7 @@
     "groups": [
       "G2",
       "YZH"
-    ],
-    "relations": []
+    ]
   },
   {
     "logid": "6dbb4faae55a",
@@ -116098,8 +115996,7 @@
     "groups": [
       "G2",
       "YZH"
-    ],
-    "relations": []
+    ]
   },
   {
     "logid": "f362ead9e9c2",
@@ -116875,7 +116772,6 @@
       "AKR",
       "KIK"
     ],
-    "relations": [],
     "tags": [
       "ずっとずっとずっと",
       "Dreams, Stand Up!",
@@ -117009,8 +116905,7 @@
     "groups": [
       "G2",
       "YZH"
-    ],
-    "relations": []
+    ]
   },
   {
     "logid": "acc0abb2585f",
@@ -118065,8 +117960,7 @@
     "groups": [
       "G2",
       "YZH"
-    ],
-    "relations": []
+    ]
   },
   {
     "logid": "4f4a4942e35c",
@@ -119357,8 +119251,7 @@
     "groups": [
       "G2",
       "YZH"
-    ],
-    "relations": []
+    ]
   },
   {
     "logid": "ba0558728674",
@@ -120208,8 +120101,7 @@
     "groups": [
       "G2",
       "YZH"
-    ],
-    "relations": []
+    ]
   },
   {
     "logid": "3a5814c24cd7",
@@ -121022,7 +120914,6 @@
       "G2",
       "YZH"
     ],
-    "relations": [],
     "tags": [
       "TOKYO HEADLINE"
     ]
@@ -121145,8 +121036,7 @@
     "groups": [
       "G2",
       "YZH"
-    ],
-    "relations": []
+    ]
   },
   {
     "logid": "73ff5783aa4b",
@@ -121989,7 +121879,6 @@
       "G2",
       "YZH"
     ],
-    "relations": [],
     "tags": [
       "TOKYO HEADLINE"
     ]
@@ -122112,8 +122001,7 @@
     "groups": [
       "G2",
       "YZH"
-    ],
-    "relations": []
+    ]
   },
   {
     "logid": "6b07138ad804",
@@ -122923,8 +122811,7 @@
     "groups": [
       "G2",
       "YZH"
-    ],
-    "relations": []
+    ]
   },
   {
     "logid": "91b5c14557c2",
@@ -123906,8 +123793,7 @@
     "groups": [
       "G2",
       "YZH"
-    ],
-    "relations": []
+    ]
   },
   {
     "logid": "1da3b3933cd6",
@@ -125499,7 +125385,6 @@
       "G2",
       "YZH"
     ],
-    "relations": [],
     "tags": [
       "TOKYO HEADLINE"
     ]
@@ -125574,8 +125459,7 @@
     "groups": [
       "G2",
       "YZH"
-    ],
-    "relations": []
+    ]
   },
   {
     "logid": "0954a8951e95",
@@ -126669,8 +126553,7 @@
     "groups": [
       "G2",
       "YZH"
-    ],
-    "relations": []
+    ]
   },
   {
     "logid": "69a97233668a",
@@ -126982,7 +126865,6 @@
       "AKR",
       "KIK"
     ],
-    "relations": [],
     "tags": [
       "夢空に羽",
       "夏の魔法",
@@ -127548,7 +127430,6 @@
       "G2",
       "YZH"
     ],
-    "relations": [],
     "tags": [
       "TOKYO HEADLINE"
     ]
@@ -127615,8 +127496,7 @@
     "groups": [
       "G2",
       "YZH"
-    ],
-    "relations": []
+    ]
   },
   {
     "logid": "2e2cb725b66f",
@@ -128530,8 +128410,7 @@
     "groups": [
       "G2",
       "YZH"
-    ],
-    "relations": []
+    ]
   },
   {
     "logid": "aa71500e2c35",
@@ -129433,8 +129312,7 @@
     "groups": [
       "G2",
       "YZH"
-    ],
-    "relations": []
+    ]
   },
   {
     "logid": "8ace31022a4c",
@@ -130317,8 +130195,7 @@
     "groups": [
       "G2",
       "YZH"
-    ],
-    "relations": []
+    ]
   },
   {
     "logid": "5c07e23ca0b8",
@@ -131775,8 +131652,7 @@
     "groups": [
       "G2",
       "YZH"
-    ],
-    "relations": []
+    ]
   },
   {
     "logid": "5f8d99f75af1",
@@ -132668,8 +132544,7 @@
     "groups": [
       "G2",
       "YZH"
-    ],
-    "relations": []
+    ]
   },
   {
     "logid": "a5375fde5e3d",
@@ -133577,8 +133452,7 @@
     "groups": [
       "G2",
       "YZH"
-    ],
-    "relations": []
+    ]
   },
   {
     "logid": "e0cf4c3dc266",
@@ -134397,8 +134271,7 @@
     "groups": [
       "G2",
       "YZH"
-    ],
-    "relations": []
+    ]
   },
   {
     "logid": "42bef9ecf9e1",
@@ -135674,8 +135547,7 @@
     "groups": [
       "G2",
       "YZH"
-    ],
-    "relations": []
+    ]
   },
   {
     "logid": "7dc99565c176",
@@ -136487,7 +136359,6 @@
       "G2",
       "YZH"
     ],
-    "relations": [],
     "tags": [
       "TOKYO HEADLINE"
     ]
@@ -136554,8 +136425,7 @@
     "groups": [
       "G2",
       "YZH"
-    ],
-    "relations": []
+    ]
   },
   {
     "logid": "279b2647871a",
@@ -137441,8 +137311,7 @@
     "groups": [
       "G2",
       "YZH"
-    ],
-    "relations": []
+    ]
   },
   {
     "logid": "a98e3b5fc501",
@@ -138325,8 +138194,7 @@
     "groups": [
       "G2",
       "YZH"
-    ],
-    "relations": []
+    ]
   },
   {
     "logid": "bdb4a673cb4b",
@@ -139168,7 +139036,6 @@
       "G2",
       "YZH"
     ],
-    "relations": [],
     "tags": [
       "TOKYO HEADLINE"
     ]
@@ -139277,8 +139144,7 @@
     "groups": [
       "G2",
       "YZH"
-    ],
-    "relations": []
+    ]
   },
   {
     "logid": "f52614503c02",
@@ -140213,8 +140079,7 @@
     "groups": [
       "G2",
       "YZH"
-    ],
-    "relations": []
+    ]
   },
   {
     "logid": "97958be24912",
@@ -141216,8 +141081,7 @@
     "groups": [
       "G2",
       "YZH"
-    ],
-    "relations": []
+    ]
   },
   {
     "logid": "2df25872e040",
@@ -141709,7 +141573,6 @@
       "AKR",
       "KIK"
     ],
-    "relations": [],
     "tags": [
       "ラキラキLOVE!",
       "Baby Steps!!",
@@ -142300,8 +142163,7 @@
     "groups": [
       "G2",
       "YZH"
-    ],
-    "relations": []
+    ]
   },
   {
     "logid": "00a430daffd5",
@@ -143895,8 +143757,7 @@
     "groups": [
       "G2",
       "YZH"
-    ],
-    "relations": []
+    ]
   },
   {
     "logid": "3ec4a9645b0f",
@@ -144798,8 +144659,7 @@
     "groups": [
       "G2",
       "YZH"
-    ],
-    "relations": []
+    ]
   },
   {
     "logid": "ff383b1ec3b1",
@@ -146201,7 +146061,6 @@
       "G2",
       "YZH"
     ],
-    "relations": [],
     "tags": [
       "TOKYO HEADLINE"
     ]
@@ -146282,8 +146141,7 @@
     "groups": [
       "G2",
       "YZH"
-    ],
-    "relations": []
+    ]
   },
   {
     "logid": "7806f6392e8c",
@@ -147233,8 +147091,7 @@
     "groups": [
       "G2",
       "YZH"
-    ],
-    "relations": []
+    ]
   },
   {
     "logid": "73bc69b903eb",
@@ -148807,8 +148664,7 @@
     "groups": [
       "G2",
       "YZH"
-    ],
-    "relations": []
+    ]
   },
   {
     "logid": "d797861e4b75",
@@ -149717,7 +149573,6 @@
       "G2",
       "YZH"
     ],
-    "relations": [],
     "tags": [
       "TOKYO HEADLINE"
     ]
@@ -149798,8 +149653,7 @@
     "groups": [
       "G2",
       "YZH"
-    ],
-    "relations": []
+    ]
   },
   {
     "logid": "10a5e9b5a275",
@@ -150861,7 +150715,6 @@
       "KIK",
       "YUR"
     ],
-    "relations": [],
     "albumid": "4d6bf5976d69",
     "tags": [
       "アイコトバ",
@@ -150976,8 +150829,7 @@
     "groups": [
       "G2",
       "YZH"
-    ],
-    "relations": []
+    ]
   },
   {
     "logid": "987dda699233",
@@ -151941,8 +151793,7 @@
     "groups": [
       "G2",
       "YZH"
-    ],
-    "relations": []
+    ]
   },
   {
     "logid": "195730813105",
@@ -153059,8 +152910,7 @@
     "groups": [
       "G2",
       "YZH"
-    ],
-    "relations": []
+    ]
   },
   {
     "logid": "641c8b7098be",
@@ -153868,7 +153718,6 @@
       "G2",
       "YZH"
     ],
-    "relations": [],
     "tags": [
       "TOKYO HEADLINE"
     ]
@@ -153963,8 +153812,7 @@
     "groups": [
       "G2",
       "YZH"
-    ],
-    "relations": []
+    ]
   },
   {
     "logid": "1b7a29a7c7c7",
@@ -155527,8 +155375,7 @@
     "groups": [
       "G2",
       "YZH"
-    ],
-    "relations": []
+    ]
   },
   {
     "logid": "912e08420664",
@@ -156587,8 +156434,7 @@
     "groups": [
       "G2",
       "YZH"
-    ],
-    "relations": []
+    ]
   },
   {
     "logid": "44a9dbca46fb",
@@ -157855,8 +157701,7 @@
     "groups": [
       "G2",
       "YZH"
-    ],
-    "relations": []
+    ]
   },
   {
     "logid": "24173cd459c0",
@@ -159304,8 +159149,7 @@
     "groups": [
       "G2",
       "YZH"
-    ],
-    "relations": []
+    ]
   },
   {
     "logid": "dfd047ce07ef",
@@ -160749,8 +160593,7 @@
     "groups": [
       "G2",
       "YZH"
-    ],
-    "relations": []
+    ]
   },
   {
     "logid": "d067c1fb42fe",
@@ -162386,8 +162229,7 @@
     "groups": [
       "G2",
       "YZH"
-    ],
-    "relations": []
+    ]
   },
   {
     "logid": "3f8a474586c5",
@@ -163833,7 +163675,6 @@
       "AKR",
       "KIK"
     ],
-    "relations": [],
     "tags": [
       "Brand New World!",
       "君はダーリン",
@@ -164470,7 +164311,6 @@
       "G2",
       "YZH"
     ],
-    "relations": [],
     "tags": [
       "TOKYO HEADLINE"
     ]
@@ -164575,8 +164415,7 @@
     "groups": [
       "G2",
       "YZH"
-    ],
-    "relations": []
+    ]
   },
   {
     "logid": "580a0de551f3",
@@ -165810,8 +165649,7 @@
     "groups": [
       "G2",
       "YZH"
-    ],
-    "relations": []
+    ]
   },
   {
     "logid": "8ac9a1ec8df5",
@@ -167031,8 +166869,7 @@
     "groups": [
       "G2",
       "YZH"
-    ],
-    "relations": []
+    ]
   },
   {
     "logid": "375db2ea9721",
@@ -168266,8 +168103,7 @@
     "groups": [
       "G2",
       "YZH"
-    ],
-    "relations": []
+    ]
   },
   {
     "logid": "5ae74a4878db",
@@ -170100,7 +169936,6 @@
       "YUW",
       "KAN"
     ],
-    "relations": [],
     "albumid": "82f0425de1d9"
   },
   {
@@ -170214,8 +170049,7 @@
     "groups": [
       "G2",
       "YZH"
-    ],
-    "relations": []
+    ]
   },
   {
     "logid": "5f036dd68ea5",
@@ -171400,7 +171234,6 @@
       "G2",
       "YZH"
     ],
-    "relations": [],
     "tags": [
       "TOKYO HEADLINE"
     ]
@@ -171509,8 +171342,7 @@
     "groups": [
       "G2",
       "YZH"
-    ],
-    "relations": []
+    ]
   },
   {
     "logid": "96886f52144c",
@@ -172671,7 +172503,6 @@
       "KAN",
       "YUR"
     ],
-    "relations": [],
     "tags": [
       "おはガール from Girls²",
       "走れ！月火水木金曜日！",
@@ -172798,8 +172629,7 @@
     "groups": [
       "G2",
       "YZH"
-    ],
-    "relations": []
+    ]
   },
   {
     "logid": "36ac9485bcfa",
@@ -174044,8 +173874,7 @@
     "groups": [
       "G2",
       "YZH"
-    ],
-    "relations": []
+    ]
   },
   {
     "logid": "fc4be57ff03f",
@@ -175197,8 +175026,7 @@
     "groups": [
       "G2",
       "YZH"
-    ],
-    "relations": []
+    ]
   },
   {
     "logid": "207c4a6b30ad",
@@ -176346,7 +176174,6 @@
       "G2",
       "YZH"
     ],
-    "relations": [],
     "tags": [
       "TOKYO HEADLINE"
     ]
@@ -176455,8 +176282,7 @@
     "groups": [
       "G2",
       "YZH"
-    ],
-    "relations": []
+    ]
   },
   {
     "logid": "8291b65ae3a0",
@@ -180834,7 +180660,6 @@
       "G2",
       "YZH"
     ],
-    "relations": [],
     "tags": [
       "TOKYO HEADLINE"
     ]
@@ -181567,7 +181392,6 @@
       "YUW",
       "KAN"
     ],
-    "relations": [],
     "albumid": "972bcce8160d",
     "tags": [
       "Lucky Time",
@@ -182225,7 +182049,6 @@
       "G2",
       "YZH"
     ],
-    "relations": [],
     "tags": [
       "TOKYO HEADLINE"
     ]
@@ -190914,7 +190737,6 @@
       "G2",
       "YZH"
     ],
-    "relations": [],
     "tags": [
       "TOKYO HEADLINE"
     ]
@@ -193445,7 +193267,6 @@
       "G2",
       "YZH"
     ],
-    "relations": [],
     "tags": [
       "TOKYO HEADLINE"
     ]
@@ -195285,7 +195106,6 @@
       "G2",
       "YZH"
     ],
-    "relations": [],
     "tags": [
       "TOKYO HEADLINE"
     ]
@@ -196942,7 +196762,6 @@
       "G2",
       "YZH"
     ],
-    "relations": [],
     "tags": [
       "TOKYO HEADLINE"
     ]
@@ -197770,7 +197589,6 @@
       "G2",
       "YZH"
     ],
-    "relations": [],
     "tags": [
       "TOKYO HEADLINE",
       "柚葉24じ"
@@ -228297,7 +228115,6 @@
       "TOA",
       "RAN"
     ],
-    "relations": [],
     "albumid": "4657fc4114ba",
     "tags": [
       "恋するカモ",
