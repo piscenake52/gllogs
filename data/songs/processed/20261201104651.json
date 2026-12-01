@@ -1,0 +1,58 @@
+{
+  "artist": "Girls²",
+  "title": "チュワパネ!",
+  "lyrics": "https://www.uta-net.com/song/285052/",
+  "videos": [
+    {
+      "type": "MV",
+      "url": "https://www.youtube.com/watch?v=QEIxhhJsirk"
+    },
+    {
+      "type": "Lyric",
+      "url": "https://www.youtube.com/watch?v=3YPCVdK_ULw"
+    },
+    {
+      "type": "Performance",
+      "url": "https://www.youtube.com/watch?v=rGYzPkWnjhk"
+    },
+    {
+      "type": "YouTube ver.",
+      "url": "https://www.youtube.com/watch?v=J53I8_DDcUs"
+    },
+    {
+      "type": "Other",
+      "url": "https://youtu.be/exJZ0oKK20I?si=dqi79V6VWr2A5Mdx&t=151",
+      "tags": [
+        "恋イタメドレー"
+      ]
+    },
+    {
+      "type": "Live",
+      "url": "https://www.youtube.com/watch?v=FY5pH14MIsc",
+      "tags": [
+        "360 Reality Audio"
+      ]
+    },
+    {
+      "type": "Other",
+      "url": "https://www.youtube.com/watch?v=LGIlmxa1g50",
+      "tags": [
+        "がるがるちゃんねる"
+      ]
+    },
+    {
+      "type": "Fancam",
+      "url": "https://www.youtube.com/watch?v=qzO9_BlXpUE",
+      "tags": [
+        "バンコク日本博"
+      ]
+    },
+    {
+      "type": "Other",
+      "url": "https://www.youtube.com/watch?v=qnQUKhlSvCI",
+      "tags": [
+        "KIDSTONE TV"
+      ]
+    }
+  ]
+}
