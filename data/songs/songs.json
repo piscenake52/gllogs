@@ -860,7 +860,13 @@
     "artist": "Laki",
     "title": "Best Friends",
     "link": "https://music.youtube.com/watch?v=gsyf_lnwIvY&si=Squu_ahLqTtIObLM",
-    "lyrics": "https://www.uta-net.com/song/399794/"
+    "lyrics": "https://www.uta-net.com/song/399794/",
+    "videos": [
+      {
+        "type": "Lyric",
+        "url": "https://youtu.be/R_n2OBCJLsI?si=wphFTTfZlEhHnaly"
+      }
+    ]
   },
   {
     "artist": "Girls²",
