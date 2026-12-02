@@ -373,6 +373,40 @@ class TestAnniversaryYears(ViewerCase):
         self.assertEqual([x for x in self.titles("20261120") if "記念日" in x], [])
 
 
+class TestStatDaysAnimation(ViewerCase):
+    """披露実績で絞り込みを切り替えて経過日数が変わるとき、FILTER の件数と同じように数え直す(最終値は正しい日数)。"""
+
+    def setup_modal(self):
+        import unittest.mock as um
+        sl = [{"setlistid": "202611180000", "title": "T1", "artist": "Girls\u00b2", "songs": [{"order": 1, "title": "A", "type": "song"}]},
+              {"setlistid": "202611010000", "title": "T2", "artist": "Girls\u00b2", "songs": [{"order": 1, "title": "A", "type": "song"}]}]
+        logs = [row(1, "1800", "LIVE", "T1", setlistid="202611180000"),
+                row(2, "1800", "RELEASEEVENT", "T2", setlistid="202611010000")]
+        with um.patch.object(sys.modules[__name__], "SETLISTS", sl):
+            pg = self.open(logs)
+        pg.evaluate("document.querySelector('.setlist-icon').click()")
+        pg.wait_for_selector(".setlist-song-stat", state="attached")
+        pg.evaluate("document.querySelector('.setlist-song-stat').click()")
+        pg.wait_for_selector(".stat-tile-sub", state="attached")
+        return pg
+
+    def test_counts_to_new_value(self):
+        pg = self.setup_modal()
+        self.assertEqual(pg.evaluate("document.querySelector('.stat-tile-sub').textContent"), "2\u65E5\u524D")
+        pg.evaluate("document.querySelector('[data-stat-filter=other]').click()")
+        pg.wait_for_timeout(120)
+        mid = pg.evaluate("document.querySelector('.stat-tile-sub').textContent")
+        self.assertNotEqual(mid, "19\u65E5\u524D", "\u9014\u4E2D\u306E\u5024\u3092\u7D4C\u3066\u3044\u306A\u3044\uff08\u6700\u521D\u304B\u3089\u6700\u7D42\u5024\uff09")
+        pg.wait_for_timeout(600)
+        self.assertEqual(pg.evaluate("document.querySelector('.stat-tile-sub').textContent"), "19\u65E5\u524D")
+
+    def test_no_motion_when_reduced(self):
+        pg = self.setup_modal()
+        pg.emulate_media(reduced_motion="reduce")
+        pg.evaluate("document.querySelector('[data-stat-filter=other]').click()")
+        self.assertEqual(pg.evaluate("document.querySelector('.stat-tile-sub').textContent"), "19\u65E5\u524D")
+
+
 class TestHeaderTooltips(ViewerCase):
     """PC(ホバーできる環境)では、ヘッダーのアイコンボタンに title のツールチップが付く。"""
 

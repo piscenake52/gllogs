@@ -4180,7 +4180,7 @@ button:not(:disabled):active, [role="button"]:active, .tag-chip:active, .checks 
     return map;
   }
   const STAT_SUBS = { live: [['tour', 'TOUR'], ['fan', 'FAN MEETING'], ['anniv', 'ANNIVERSARY'], ['liveetc', 'ETC']], other: [['rel', 'RELEASE EVENT'], ['etc', 'ETC']] };
-  let statCur = { title: '', filter: 'all', sub: '' };
+  let statCur = { title: '', filter: 'all', sub: '' }, statDaysTween = null;
   const renderStat = () => renderWithHeightAnim($('statModalBody'), statModalOverlay, renderStatBody);
   const renderStatBody = () => {
     const t = statCur.title;
@@ -4210,14 +4210,16 @@ button:not(:disabled):active, [role="button"]:active, .tag-chip:active, .checks 
     })();
     // artist名: 開いた曲のartist。無いときは、集計した公演のsetlistのartist(1種類のときだけ。複数あれば「 / 」でつなぐ)
     const artistName = statCur.artist || [...new Set(all.map(([, v]) => String(v.entry.artist || '').trim()).filter(Boolean))].join(' / ');
-    const tile = (label, val, sub) => `<div class="stat-tile"><div class="stat-tile-label">${label}</div><div class="stat-tile-value">${escapeHtml(val)}</div>${sub ? `<div class="stat-tile-sub">${escapeHtml(sub)}</div>` : ''}</div>`;
     // LATEST: 最終披露からの経過日数(今日=\u672C\u65E5 / N\u65E5\u524D)。未来日の公演は出さない
-    const daysAgo = id => {
-      if (!/^\d{8}/.test(id || '')) return '';
+    const daysAgoN = id => {
+      if (!/^\d{8}/.test(id || '')) return null;
       const n = new Date(), a = Date.UTC(n.getFullYear(), n.getMonth(), n.getDate()), b = Date.UTC(+id.slice(0, 4), +id.slice(4, 6) - 1, +id.slice(6, 8));
       const d = Math.round((a - b) / 86400000);
-      return d < 0 ? '' : d === 0 ? '\u672C\u65E5' : d + '\u65E5\u524D';
+      return d < 0 ? null : d;
     };
+    const daysText = d => d === null ? '' : d === 0 ? '\u672C\u65E5' : d + '\u65E5\u524D';
+    const daysNow = rows.length ? daysAgoN(rows[0][0]) : null;
+    const tile = (label, val, sub, days) => `<div class="stat-tile"><div class="stat-tile-label">${label}</div><div class="stat-tile-value">${escapeHtml(val)}</div>${sub ? `<div class="stat-tile-sub"${days != null ? ` data-days="${days}"` : ''}>${escapeHtml(sub)}</div>` : ''}</div>`;
     const chip = (key, label) => `<button type="button" class="stat-chip${f === key ? ' is-on' : ''}" data-stat-filter="${key}"${counts[key] === 0 && key !== 'all' ? ' disabled' : ''}>${label} ${counts[key]}</button>`;
     const subChip = ([key, label]) => `<button type="button" class="stat-chip${sub === key ? ' is-on' : ''}" data-stat-sub="${key}"${!subCounts[key] ? ' disabled' : ''}>${label} ${subCounts[key] || 0}</button>`;
     const listHtml = rows.map(([id, r]) => {
@@ -4232,8 +4234,22 @@ button:not(:disabled):active, [role="button"]:active, .tag-chip:active, .checks 
       (relDate ? `<div class="stat-rel">RELEASE ${escapeHtml(albYmd(relDate))}</div>` : '') +
       `<div class="stat-chips">${chip('all', 'ALL')}${chip('live', 'LIVE')}${chip('other', 'EVENT')}</div>` +
       (STAT_SUBS[f] ? `<div class="stat-chips stat-subchips">${STAT_SUBS[f].map(subChip).join('')}</div>` : '') +
-      `<div class="stat-tiles">${tile('COUNT', String(rows.length))}${tile('FIRST', rows.length ? ymd(rows[rows.length - 1][0]) : '-')}${tile('LATEST', rows.length ? ymd(rows[0][0]) : '-', rows.length ? daysAgo(rows[0][0]) : '')}</div>` +
+      `<div class="stat-tiles">${tile('COUNT', String(rows.length))}${tile('FIRST', rows.length ? ymd(rows[rows.length - 1][0]) : '-')}${tile('LATEST', rows.length ? ymd(rows[0][0]) : '-', daysText(daysNow), daysNow)}</div>` +
       (rows.length ? `<ul class="stat-list">${listHtml}</ul>` : '<div class="setlist-modal-empty">NO RECORDS</div>');
+    // \u7D5E\u308A\u8FBC\u307F\u3067\u65E5\u6570\u304C\u5909\u308F\u308B\u3068\u304D: FILTER\u306E\u4EF6\u6570\u3068\u540C\u3058\u3088\u3046\u306B\u3001\u524D\u306E\u65E5\u6570\u304B\u3089\u6570\u3048\u76F4\u3059
+    const dEl = $('statModalBody').querySelector('.stat-tile-sub[data-days]');
+    const dTo = dEl ? parseInt(dEl.dataset.days, 10) : null, dFrom = statCur.daysShown;
+    statCur.daysShown = dTo;
+    if (statDaysTween) { cancelAnimationFrame(statDaysTween); statDaysTween = null; }
+    if (dEl && dFrom != null && dFrom !== dTo && !reduceMotion()) {
+      const t0 = performance.now(), final = dEl.textContent;
+      const step = now => {
+        const k = Math.max(0, Math.min(1, (now - t0) / 360)), e = 1 - Math.pow(1 - k, 3);
+        dEl.textContent = k >= 1 ? final : Math.round(dFrom + (dTo - dFrom) * e) + '\u65E5\u524D';
+        statDaysTween = k >= 1 ? null : requestAnimationFrame(step);
+      };
+      statDaysTween = requestAnimationFrame(step);
+    }
   };
   const openStatModal = (title, artist) => {
     const t = String(title || '').trim();
