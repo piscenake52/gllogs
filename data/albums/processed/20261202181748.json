@@ -1,0 +1,81 @@
+{
+  "title": "Fun!Fun!Fun! ～夢∞～",
+  "type": "single",
+  "artist": "Laki",
+  "member": [
+    "RIN",
+    "YUR",
+    "TBK",
+    "HIR",
+    "YUW",
+    "KAN"
+  ],
+  "_logids": [
+    "a0c0104872cc"
+  ],
+  "date": "20210922",
+  "tracks": [
+    {
+      "no": 1,
+      "title": "Fun!Fun!Fun! ～夢∞～"
+    },
+    {
+      "no": 2,
+      "title": "Shake!Shake!Shake!"
+    }
+  ],
+  "editions": [
+    {
+      "name": "初回限定盤",
+      "format": "CD+DVD",
+      "note": "AICL-4113～4114",
+      "price": 2200,
+      "extra": [
+        {
+          "no": "DVD1",
+          "title": "Fun!Fun!Fun! ～夢∞～ - ミュージックビデオ -"
+        },
+        {
+          "no": "DVD2",
+          "title": "Fun!Fun!Fun! ～夢∞～ - ダンスパフォーマンスビデオ -"
+        },
+        {
+          "no": "DVD3",
+          "title": "Fun!Fun!Fun! ～夢∞～ - ドラマオープニングノンクレジットver. -"
+        },
+        {
+          "no": "DVD4",
+          "title": "キラパワ変身ダンス(キラリver.)"
+        },
+        {
+          "no": "DVD5",
+          "title": "ビッ友ダンス(キラリver.)"
+        }
+      ]
+    },
+    {
+      "name": "通常盤",
+      "format": "CD",
+      "note": "AICL-4115",
+      "price": 1320,
+      "tracks": [
+        {
+          "no": 1,
+          "title": "Fun!Fun!Fun! ～夢∞～"
+        },
+        {
+          "no": 2,
+          "title": "Shake!Shake!Shake!"
+        },
+        {
+          "no": 3,
+          "title": "Fun!Fun!Fun! ～夢∞～(カラオケ)"
+        },
+        {
+          "no": 4,
+          "title": "Shake!Shake!Shake!(カラオケ)"
+        }
+      ]
+    }
+  ]
+}
