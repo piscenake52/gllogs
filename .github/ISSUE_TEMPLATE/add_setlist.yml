@@ -113,7 +113,7 @@ body:
         書式: `[順番:] 曲名 {メンバー} | type | original | notes`
         ・順番を省略すると前の曲+1。順番が不明な曲は `-:`（番号を空欄にして `:` だけでも可）
         ・type は省略すると song。複数はカンマ区切り（例: allow,medley）、空にするときは `-`
-        ・type: arrange / medley / short / mc / dt / dj / towel / encore / allow / cover
+        ・type: arrange / medley / short / mc / dt / dj / tr / towel / encore / allow / cover
         ・歌唱メンバーは `{YZH,MMK}`（省略は全員）
         入力すると曲目全体が**置き換わります**（空欄なら維持）。
       placeholder: |
