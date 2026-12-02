@@ -4219,7 +4219,7 @@ button:not(:disabled):active, [role="button"]:active, .tag-chip:active, .checks 
     };
     const daysText = d => d === null ? '' : d === 0 ? '\u672C\u65E5' : d + '\u65E5\u524D';
     const daysNow = rows.length ? daysAgoN(rows[0][0]) : null;
-    const tile = (label, val, sub, days) => `<div class="stat-tile"><div class="stat-tile-label">${label}</div><div class="stat-tile-value">${escapeHtml(val)}</div>${sub ? `<div class="stat-tile-sub"${days != null ? ` data-days="${days}"` : ''}>${escapeHtml(sub)}</div>` : ''}</div>`;
+    const tile = (label, val, sub, days, num) => `<div class="stat-tile"><div class="stat-tile-label">${label}</div><div class="stat-tile-value"${num != null ? ` data-num="${num}"` : ''}>${escapeHtml(val)}</div>${sub ? `<div class="stat-tile-sub"${days != null ? ` data-days="${days}"` : ''}>${escapeHtml(sub)}</div>` : ''}</div>`;
     const chip = (key, label) => `<button type="button" class="stat-chip${f === key ? ' is-on' : ''}" data-stat-filter="${key}"${counts[key] === 0 && key !== 'all' ? ' disabled' : ''}>${label} ${counts[key]}</button>`;
     const subChip = ([key, label]) => `<button type="button" class="stat-chip${sub === key ? ' is-on' : ''}" data-stat-sub="${key}"${!subCounts[key] ? ' disabled' : ''}>${label} ${subCounts[key] || 0}</button>`;
     const listHtml = rows.map(([id, r]) => {
@@ -4234,18 +4234,21 @@ button:not(:disabled):active, [role="button"]:active, .tag-chip:active, .checks 
       (relDate ? `<div class="stat-rel">RELEASE ${escapeHtml(albYmd(relDate))}</div>` : '') +
       `<div class="stat-chips">${chip('all', 'ALL')}${chip('live', 'LIVE')}${chip('other', 'EVENT')}</div>` +
       (STAT_SUBS[f] ? `<div class="stat-chips stat-subchips">${STAT_SUBS[f].map(subChip).join('')}</div>` : '') +
-      `<div class="stat-tiles">${tile('COUNT', String(rows.length))}${tile('FIRST', rows.length ? ymd(rows[rows.length - 1][0]) : '-')}${tile('LATEST', rows.length ? ymd(rows[0][0]) : '-', daysText(daysNow), daysNow)}</div>` +
+      `<div class="stat-tiles">${tile('COUNT', String(rows.length), '', null, rows.length)}${tile('FIRST', rows.length ? ymd(rows[rows.length - 1][0]) : '-')}${tile('LATEST', rows.length ? ymd(rows[0][0]) : '-', daysText(daysNow), daysNow)}</div>` +
       (rows.length ? `<ul class="stat-list">${listHtml}</ul>` : '<div class="setlist-modal-empty">NO RECORDS</div>');
     // \u7D5E\u308A\u8FBC\u307F\u3067\u65E5\u6570\u304C\u5909\u308F\u308B\u3068\u304D: FILTER\u306E\u4EF6\u6570\u3068\u540C\u3058\u3088\u3046\u306B\u3001\u524D\u306E\u65E5\u6570\u304B\u3089\u6570\u3048\u76F4\u3059
-    const dEl = $('statModalBody').querySelector('.stat-tile-sub[data-days]');
+    const cEl = $('statModalBody').querySelector('.stat-tile-value[data-num]'), dEl = $('statModalBody').querySelector('.stat-tile-sub[data-days]');
+    const cTo = cEl ? parseInt(cEl.dataset.num, 10) : null, cFrom = statCur.countShown;
     const dTo = dEl ? parseInt(dEl.dataset.days, 10) : null, dFrom = statCur.daysShown;
-    statCur.daysShown = dTo;
+    statCur.countShown = cTo; statCur.daysShown = dTo;
     if (statDaysTween) { cancelAnimationFrame(statDaysTween); statDaysTween = null; }
-    if (dEl && dFrom != null && dFrom !== dTo && !reduceMotion()) {
-      const t0 = performance.now(), final = dEl.textContent;
+    const moveC = cEl && cFrom != null && cFrom !== cTo, moveD = dEl && dFrom != null && dFrom !== dTo;
+    if ((moveC || moveD) && !reduceMotion()) {
+      const t0 = performance.now(), cFinal = cEl ? cEl.textContent : '', dFinal = dEl ? dEl.textContent : '';
       const step = now => {
         const k = Math.max(0, Math.min(1, (now - t0) / 360)), e = 1 - Math.pow(1 - k, 3);
-        dEl.textContent = k >= 1 ? final : Math.round(dFrom + (dTo - dFrom) * e) + '\u65E5\u524D';
+        if (moveC) cEl.textContent = k >= 1 ? cFinal : String(Math.round(cFrom + (cTo - cFrom) * e));
+        if (moveD) dEl.textContent = k >= 1 ? dFinal : Math.round(dFrom + (dTo - dFrom) * e) + '\u65E5\u524D';
         statDaysTween = k >= 1 ? null : requestAnimationFrame(step);
       };
       statDaysTween = requestAnimationFrame(step);

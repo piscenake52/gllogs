@@ -400,6 +400,13 @@ class TestStatDaysAnimation(ViewerCase):
         pg.wait_for_timeout(600)
         self.assertEqual(pg.evaluate("document.querySelector('.stat-tile-sub').textContent"), "19\u65E5\u524D")
 
+    def test_count_tile_counts_too(self):
+        pg = self.setup_modal()
+        self.assertEqual(pg.evaluate("document.querySelector('.stat-tile-value').textContent"), "2")
+        pg.evaluate("document.querySelector('[data-stat-filter=other]').click()")
+        pg.wait_for_timeout(600)
+        self.assertEqual(pg.evaluate("document.querySelector('.stat-tile-value').textContent"), "1")
+
     def test_no_motion_when_reduced(self):
         pg = self.setup_modal()
         pg.emulate_media(reduced_motion="reduce")
