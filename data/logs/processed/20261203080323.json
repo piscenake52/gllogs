@@ -1,0 +1,39 @@
+{
+  "date": "20261207",
+  "time": "0500",
+  "contents": "RADIO",
+  "title": "FM香川「GENERATIONSのGENETALK」",
+  "url": "https://jfn-pods.com/program/11596",
+  "groups": [
+    "G2",
+    "MSK",
+    "YOK"
+  ],
+  "sns": [
+    {
+      "type": "radiko",
+      "urls": [
+        {
+          "url": "https://radiko.jp/share/?t=20261207050000&sid=FMKAGAWA",
+          "member": [],
+          "tags": [
+            "radiko"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "x",
+      "urls": [
+        {
+          "url": "https://x.com/jfngene/status/2121444987053523166?a=Cv50vFrZMYShZOxDw8Y&s=19",
+          "member": [],
+          "tags": [
+            "GENETALK"
+          ]
+        }
+      ]
+    }
+  ],
+  "_issue": "4156"
+}
