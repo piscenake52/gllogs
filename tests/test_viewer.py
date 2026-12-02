@@ -344,6 +344,34 @@ class TestRefRows(ViewerCase):
         self.assertIn("Girls2 Live", pg.inner_text("#daySlideArea"))
 
 
+class TestAnniversaryYears(ViewerCase):
+    """ANNIVERSARY の年別の行は、末尾の「記念日」を「N周年記念日」にして出す(N=表示年-元の登録年)。"""
+    TODAY_ON = {"gl_log_today_mode": "true"}
+
+    def titles(self, srcdate, **extra):
+        src = row(800, "1000", "LIVE", "テスト公演", date=srcdate)
+        ref = row(900, "", "ANNIVERSARY", None, date=srcdate, ref="id800", **extra)
+        ref.pop("title", None)
+        logs = [src, ref, row(901, "1100", "EVENT", "辞書用", date="20261119")]
+        pg = self.open(logs, ls=self.TODAY_ON)
+        return pg.evaluate("[...document.querySelectorAll('.item-title')].map(e => e.textContent)")
+
+    def test_years_inserted_before_kinenbi(self):
+        t = [x for x in self.titles("20231120") if "記念日" in x]
+        self.assertEqual(t, ["テスト公演 3周年記念日"])
+
+    def test_one_year(self):
+        t = [x for x in self.titles("20251120") if "記念日" in x]
+        self.assertEqual(t, ["テスト公演 1周年記念日"])
+
+    def test_suffix_keeps_its_word(self):
+        t = [x for x in self.titles("20231120", suffix="放送記念日") if "記念日" in x]
+        self.assertEqual(t, ["テスト公演 放送3周年記念日"])
+
+    def test_registered_year_itself_is_not_shown(self):
+        self.assertEqual([x for x in self.titles("20261120") if "記念日" in x], [])
+
+
 class TestLoadFailure(ViewerCase):
     LOGS = [row(1, "1000", "LIVE", "Girls2 Live", date="20261101")]
 

@@ -3142,7 +3142,7 @@ button:not(:disabled):active, [role="button"]:active, .tag-chip:active, .checks 
     // 表示テキストの優先順位:スマホはdisplay_sp→display_pc→title、PCはdisplay_pc→title
     const rawDisplayText = (isMobileState ? (item.display_sp || item.display_pc || item.title) : (item.display_pc || item.title)) || ''; // 全項目が空(titleなし)でも空文字にする(スマホ側で undefined のまま .trim() してしまい、一覧が全件表示されなくなっていた)
     // BIRTHDAYの年別複製アイテムは「名前 誕生日」を「名前 N歳の誕生日」に置換
-    t.textContent = spaceBrackets(applyBirthdayAgeText(item, rawDisplayText).trim());
+    t.textContent = spaceBrackets(applyAnniversaryYearText(item, applyBirthdayAgeText(item, rawDisplayText)).trim());
 
     const teamClass = getTeamClass(item);
     // MAPモードON+有効なmap URLがある行だけ📍をリンク化する
@@ -5743,6 +5743,15 @@ button:not(:disabled):active, [role="button"]:active, .tag-chip:active, .checks 
     const age = dispYear - birthYear;
     if (age < 0 || !text.includes('\u8A95\u751F\u65E5')) return text;
     return text.replace('\u8A95\u751F\u65E5', `${age}\u6B73\u306E\u8A95\u751F\u65E5`);
+  };
+
+  // ANNIVERSARYの年別複製アイテム(_registeredYearあり)は、末尾の「記念日」を「N周年記念日」に置換(Nは表示年-元の登録年。元の年そのものは複製されない)
+  const applyAnniversaryYearText = (item, text) => {
+    if (item.contents !== 'ANNIVERSARY' || !item._registeredYear || !text) return text;
+    const n = parseInt(String(item.date || '').slice(0, 4), 10) - parseInt(item._registeredYear, 10);
+    const i = text.lastIndexOf('\u8A18\u5FF5\u65E5');
+    if (!Number.isFinite(n) || n < 1 || i < 0) return text;
+    return text.slice(0, i) + n + '\u5468\u5E74' + text.slice(i);
   };
 
   // BIRTHDAY/ANNIVERSARY
