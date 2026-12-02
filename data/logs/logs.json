@@ -211186,7 +211186,7 @@
     "date": "20200930",
     "time": "",
     "contents": "CD",
-    "title": "lovely² 1st SINNGLE 「○✕△ ～まる・ばつ・さんかく～」 リリース",
+    "title": "lovely² 1st SINGLE 「○✕△ ～まる・ばつ・さんかく～」 リリース",
     "display_sp": "lovely² 1st SG 「○✕△ ～まる・ばつ・さんかく～」 リリース",
     "url": "https://www.sonymusic.co.jp/artist/lovely2/discography/AICL-3927",
     "groups": [
@@ -211194,7 +211194,11 @@
       "RIN",
       "YUR"
     ],
-    "albumid": "4071cc6f2b6c"
+    "albumid": "4071cc6f2b6c",
+    "tags": [
+      "まる・ばつ・さんかく",
+      "３２１！"
+    ]
   },
   {
     "logid": "d5cb2a129df0",
