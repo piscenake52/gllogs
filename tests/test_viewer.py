@@ -414,9 +414,11 @@ class TestDeadlineAlert(ViewerCase):
             const s = getComputedStyle(e); return [s.animationName, s.color]; })()""")
         self.assertEqual(css[0], "deadlineShift")
 
-    def test_src_has_reduced_motion_guard(self):
-        src = INDEX.read_text(encoding="utf-8")
-        self.assertRegex(src, r"prefers-reduced-motion: reduce\) \{ \.item-date\.is-deadline, \.item-time\.is-deadline \{ animation: none; \} \}")
+    def test_no_animation_when_reduced_motion(self):
+        res, pg = self.flags([row(1, "2359", "CLOSE", "先の締切")])
+        pg.emulate_media(reduced_motion="reduce")
+        name = pg.evaluate("getComputedStyle(document.querySelector('.item-time')).animationName")
+        self.assertEqual(name, "none")
 
 
 class TestLoadFailure(ViewerCase):
