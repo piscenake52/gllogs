@@ -1022,6 +1022,7 @@ html.stat-on .alb-stat { width: 1.6em; margin-left: 0; opacity: 1; pointer-event
 .stat-tile { border: 1px solid var(--input-border); border-radius: var(--r-m); padding: 8px 4px; text-align: center; min-width: 0; }
 .stat-tile-label { font-size: var(--fs-2xs); color: var(--sub); letter-spacing: .05em; }
 .stat-tile-value { font-size: var(--fs-xl); font-weight: bold; margin-top: 2px; white-space: nowrap; }
+.stat-tile-sub { font-size: var(--fs-2xs); color: var(--sub); margin-top: 1px; }
 .stat-list { list-style: none; margin: 0; padding: 0; }
 .stat-list li { display: flex; gap: 10px; align-items: flex-start; padding: 8px 0; border-top: 1px solid var(--border); font-size: calc(var(--data-font-scale) * var(--fs-s)); } /* 披露実績の一覧も、データ部の文字サイズ設定に合わせる */
 .stat-list-date { flex: 0 0 auto; color: var(--sub); white-space: nowrap; }
@@ -4177,7 +4178,14 @@ button:not(:disabled):active, [role="button"]:active, .tag-chip:active, .checks 
     })();
     // artist名: 開いた曲のartist。無いときは、集計した公演のsetlistのartist(1種類のときだけ。複数あれば「 / 」でつなぐ)
     const artistName = statCur.artist || [...new Set(all.map(([, v]) => String(v.entry.artist || '').trim()).filter(Boolean))].join(' / ');
-    const tile = (label, val) => `<div class="stat-tile"><div class="stat-tile-label">${label}</div><div class="stat-tile-value">${escapeHtml(val)}</div></div>`;
+    const tile = (label, val, sub) => `<div class="stat-tile"><div class="stat-tile-label">${label}</div><div class="stat-tile-value">${escapeHtml(val)}</div>${sub ? `<div class="stat-tile-sub">${escapeHtml(sub)}</div>` : ''}</div>`;
+    // LATEST: 最終披露からの経過日数(今日=\u672C\u65E5 / N\u65E5\u524D)。未来日の公演は出さない
+    const daysAgo = id => {
+      if (!/^\d{8}/.test(id || '')) return '';
+      const n = new Date(), a = Date.UTC(n.getFullYear(), n.getMonth(), n.getDate()), b = Date.UTC(+id.slice(0, 4), +id.slice(4, 6) - 1, +id.slice(6, 8));
+      const d = Math.round((a - b) / 86400000);
+      return d < 0 ? '' : d === 0 ? '\u672C\u65E5' : d + '\u65E5\u524D';
+    };
     const chip = (key, label) => `<button type="button" class="stat-chip${f === key ? ' is-on' : ''}" data-stat-filter="${key}"${counts[key] === 0 && key !== 'all' ? ' disabled' : ''}>${label} ${counts[key]}</button>`;
     const subChip = ([key, label]) => `<button type="button" class="stat-chip${sub === key ? ' is-on' : ''}" data-stat-sub="${key}"${!subCounts[key] ? ' disabled' : ''}>${label} ${subCounts[key] || 0}</button>`;
     const listHtml = rows.map(([id, r]) => {
@@ -4192,7 +4200,7 @@ button:not(:disabled):active, [role="button"]:active, .tag-chip:active, .checks 
       (relDate ? `<div class="stat-rel">RELEASE ${escapeHtml(albYmd(relDate))}</div>` : '') +
       `<div class="stat-chips">${chip('all', 'ALL')}${chip('live', 'LIVE')}${chip('other', 'EVENT')}</div>` +
       (STAT_SUBS[f] ? `<div class="stat-chips stat-subchips">${STAT_SUBS[f].map(subChip).join('')}</div>` : '') +
-      `<div class="stat-tiles">${tile('COUNT', String(rows.length))}${tile('FIRST', rows.length ? ymd(rows[rows.length - 1][0]) : '-')}${tile('LATEST', rows.length ? ymd(rows[0][0]) : '-')}</div>` +
+      `<div class="stat-tiles">${tile('COUNT', String(rows.length))}${tile('FIRST', rows.length ? ymd(rows[rows.length - 1][0]) : '-')}${tile('LATEST', rows.length ? ymd(rows[0][0]) : '-', rows.length ? daysAgo(rows[0][0]) : '')}</div>` +
       (rows.length ? `<ul class="stat-list">${listHtml}</ul>` : '<div class="setlist-modal-empty">NO RECORDS</div>');
   };
   const openStatModal = (title, artist) => {

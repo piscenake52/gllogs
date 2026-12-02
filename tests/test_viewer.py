@@ -10,6 +10,7 @@ Playwright か index.html が無い環境では全体を skip する(既存の C
 import json
 import os
 import re
+import sys
 import unittest
 from pathlib import Path
 
@@ -370,6 +371,34 @@ class TestAnniversaryYears(ViewerCase):
 
     def test_registered_year_itself_is_not_shown(self):
         self.assertEqual([x for x in self.titles("20261120") if "記念日" in x], [])
+
+
+class TestStatDaysAgo(ViewerCase):
+    """披露実績の LATEST に、最終披露からの経過日数(N日前 / 本日)を出す。未来日の公演のときは出さない。"""
+
+    def latest_sub(self, sid):
+        import unittest.mock as um
+        sl = [{"setlistid": sid, "title": "T", "artist": "Girls²", "songs": [{"order": 1, "title": "A", "type": "song"}]}]
+        with um.patch.object(sys.modules[__name__], "SETLISTS", sl):
+            pg = self.open([row(1, "1800", "LIVE", "公演", setlistid=sid)])
+        pg.evaluate("document.querySelector('.setlist-icon').click()")  # 📋は既定で非表示のため、クリックを直接送る
+        pg.wait_for_selector(".setlist-song-stat", state="attached")
+        pg.evaluate("document.querySelector('.setlist-song-stat').click()")
+        pg.wait_for_selector(".stat-tile", state="attached")
+        return pg.evaluate("""[...document.querySelectorAll('.stat-tile')].map(t => [
+            t.querySelector('.stat-tile-label').textContent,
+            (t.querySelector('.stat-tile-sub') || {}).textContent || ''])""")
+
+    def test_days_ago(self):
+        d = dict(self.latest_sub("202611180000"))
+        self.assertEqual(d["LATEST"], "2日前")
+        self.assertEqual(d["FIRST"], "")
+
+    def test_today(self):
+        self.assertEqual(dict(self.latest_sub("202611201800"))["LATEST"], "本日")
+
+    def test_future_has_no_days(self):
+        self.assertEqual(dict(self.latest_sub("202611251800"))["LATEST"], "")
 
 
 class TestDeadlineAlert(ViewerCase):
