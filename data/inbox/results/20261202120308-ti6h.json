@@ -1,0 +1,12 @@
+{
+ "id": "20261202120308-ti6h",
+ "status": "done",
+ "time": "2026-12-02 12:03:27 JST",
+ "template": "queue_logs",
+ "queue_files": [
+  "data/logs/queue/20261202120308-ti6h.json"
+ ],
+ "errors": [],
+ "notes": [],
+ "skipped": false
+}
