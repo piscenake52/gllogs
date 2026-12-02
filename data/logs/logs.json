@@ -1894,6 +1894,33 @@
     ]
   },
   {
+    "logid": "15880375a011",
+    "date": "20261202",
+    "time": "",
+    "contents": "SNS",
+    "title": "SNS　ワンダンス",
+    "groups": [
+      "G2",
+      "KIR"
+    ],
+    "sns": [
+      {
+        "type": "x",
+        "urls": [
+          {
+            "url": "https://x.com/wandance_movie/status/2127960955535650961?a=n53KD3dRzfzMsxeujhM&s=19",
+            "member": [
+              "KIR"
+            ],
+            "tags": [
+              "大ヒット上映中"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
     "logid": "fbb51344ef58",
     "date": "20261201",
     "time": "2100",
