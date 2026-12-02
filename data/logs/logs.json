@@ -1950,6 +1950,38 @@
     ]
   },
   {
+    "logid": "aba280bd3639",
+    "date": "20261202",
+    "time": "",
+    "contents": "SNS",
+    "title": "SNS　Laki",
+    "groups": [
+      "L2",
+      "RIN",
+      "TBK",
+      "HIR",
+      "YUW",
+      "KAN",
+      "RRK",
+      "AKR",
+      "KIK"
+    ],
+    "sns": [
+      {
+        "type": "x",
+        "urls": [
+          {
+            "url": "https://x.com/Laki922official/status/2128014074063773713?a=OyPT8gZYxxdtlicjs8w&s=19",
+            "member": [],
+            "tags": [
+              "今年最後の"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
     "logid": "fbb51344ef58",
     "date": "20261201",
     "time": "2100",
