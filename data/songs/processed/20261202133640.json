@@ -1,0 +1,35 @@
+{
+  "artist": "Laki",
+  "title": "夢空に羽",
+  "videos": [
+    {
+      "type": "MV",
+      "url": "https://www.youtube.com/watch?v=UhlCXue_H8I"
+    },
+    {
+      "type": "Performance",
+      "url": "https://www.youtube.com/watch?v=CYtf-nTUVGQ"
+    },
+    {
+      "type": "Fancam",
+      "url": "https://youtu.be/Efe9KjMDe6Q?si=j1r3LJXo8DCIYWTG",
+      "tags": [
+        "アリオ蘇我"
+      ]
+    },
+    {
+      "type": "Fancam",
+      "url": "https://youtu.be/sSmPUI40g98?si=X_V1betsMbHFKHGl",
+      "tags": [
+        "モラージュ菖蒲"
+      ]
+    },
+    {
+      "type": "Fancam",
+      "url": "https://youtu.be/ki_7VuMJrqo?si=dUVVNCNJclj7bb4v",
+      "tags": [
+        "ステラタウン大宮"
+      ]
+    }
+  ]
+}
