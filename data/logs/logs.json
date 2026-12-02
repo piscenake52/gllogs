@@ -1939,8 +1939,15 @@
     "time": "2030",
     "contents": "RADIO",
     "title": "文化放送 「Girls²のがるがるトーク！」",
+    "url": "https://www.joqr.co.jp/qr/program/girls/",
     "groups": [
-      "G2"
+      "G2",
+      "MSK",
+      "YOK"
+    ],
+    "tags": [
+      "パンサー尾形",
+      "がるがるトーク"
     ],
     "sns": [
       {
@@ -1951,6 +1958,32 @@
             "member": [],
             "tags": [
               "radiko"
+            ]
+          }
+        ]
+      },
+      {
+        "type": "x",
+        "urls": [
+          {
+            "url": "https://x.com/Girls2_official/status/2128064420282851354?a=fwunOC1DG1NuaevgUsc&s=19",
+            "member": [
+              "MSK",
+              "YOK"
+            ],
+            "tags": [
+              "ラジオ情報"
+            ]
+          },
+          {
+            "url": "https://x.com/joqrgirls/status/2128084180261355708?a=0v0-9TcOYkosLfNDUlk&s=19",
+            "member": [
+              "MSK",
+              "YOK"
+            ],
+            "tags": [
+              "3人でGirls²ポーズ",
+              "パンサー尾形"
             ]
           }
         ]
