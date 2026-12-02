@@ -372,6 +372,53 @@ class TestAnniversaryYears(ViewerCase):
         self.assertEqual([x for x in self.titles("20261120") if "記念日" in x], [])
 
 
+class TestDeadlineAlert(ViewerCase):
+    """今日の締切(CLOSE)は、時刻がまだ先(時刻なしは1日中)のとき、日付・時刻を警告色(is-deadline)にする。"""
+
+    def flags(self, logs, ls=None):
+        pg = self.open(logs, ls=ls)
+        return pg.evaluate("""[...document.querySelectorAll('.item')].map(w => [w.querySelector('.item-title').textContent,
+            w.querySelector('.item-date').classList.contains('is-deadline'),
+            w.querySelector('.item-time').classList.contains('is-deadline')])"""), pg
+
+    def logs(self):
+        return [row(1, "2359", "CLOSE", "先の締切"), row(2, "0900", "CLOSE", "過ぎた締切"),
+                row(3, "", "CLOSE", "時刻なしの締切"), row(4, "2359", "CLOSE", "締切日時未定"),
+                row(5, "2359", "CLOSE", "別の日の締切", date="20261121"), row(6, "2359", "GTUBE", "締切ではない行")]
+
+    def check(self, res):
+        d = {t: (a, b) for t, a, b in res}
+        self.assertEqual(d["先の締切"], (True, True))
+        self.assertEqual(d["時刻なしの締切"], (True, True))
+        self.assertEqual(d["過ぎた締切"], (False, False))
+        self.assertEqual(d["締切日時未定"], (False, False))
+        self.assertEqual(d["別の日の締切"], (False, False))
+        self.assertEqual(d["締切ではない行"], (False, False))
+
+    def test_normal_mode(self):
+        res, _ = self.flags(self.logs())
+        self.check(res)
+
+    def test_today_mode(self):
+        res, _ = self.flags(self.logs(), ls={"gl_log_today_mode": "true"})
+        d = {t: (a, b) for t, a, b in res}
+        self.assertNotIn("別の日の締切", d)
+        self.assertEqual(d["先の締切"], (True, True))
+        self.assertEqual(d["時刻なしの締切"], (True, True))
+        self.assertEqual(d["過ぎた締切"], (False, False))
+        self.assertEqual(d["締切日時未定"], (False, False))
+
+    def test_color_and_animation_defined(self):
+        res, pg = self.flags([row(1, "2359", "CLOSE", "先の締切")])
+        css = pg.evaluate("""(() => { const e = document.querySelector('.item-time');
+            const s = getComputedStyle(e); return [s.animationName, s.color]; })()""")
+        self.assertEqual(css[0], "deadlineShift")
+
+    def test_src_has_reduced_motion_guard(self):
+        src = INDEX.read_text(encoding="utf-8")
+        self.assertRegex(src, r"prefers-reduced-motion: reduce\) \{ \.item-date\.is-deadline, \.item-time\.is-deadline \{ animation: none; \} \}")
+
+
 class TestLoadFailure(ViewerCase):
     LOGS = [row(1, "1000", "LIVE", "Girls2 Live", date="20261101")]
 

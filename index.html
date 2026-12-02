@@ -117,6 +117,7 @@ window.uiIc = function (n) { return '<svg class="ui-ic" viewBox="0 0 24 24" aria
   --active-bg: #27272a; --active-color: #fff;
   --accent: #0ea5e9; --on-accent: #fff; --accent-ink: #042c53; /* 強調色(ON状態・選択・フォーカス)。ここだけ変えれば全体が変わる */
   --team-g2: #f472b6; --team-l2: #facc15; /* チーム色(G2/L2) */
+  --alert: #c2410c; /* 締切の警告色(文字用。白背景で読める濃さ) */
   --ok: #34d399; --warn: #f59e0b; --lamp-data: #fbbf24; /* 状態色(次/データあり/前) */
   --dur-s: .18s; --dur-m: .28s; --dur-l: .5s; /* 動きの時間: 小(色・フェード)/中(開閉・伸縮)/大(登場演出) */
   --ease-s: ease; --ease-m: cubic-bezier(0.16, 1, 0.3, 1); --ease-l: ease-out; --ease-move: cubic-bezier(0.4, 0, 0.2, 1); /* ease-move: 位置の入れ替え(折りたたみの移動)用 */
@@ -133,7 +134,7 @@ html.dark-mode, body.dark-mode {
   --bg: #121212; --text: #f4f4f5; --sub: #a1a1aa; --muted: #8b8b95;
   --border: #27272a; --input-border: #3f3f46; --btn-bg: #27272a;
   --btn-hover: #3f3f46; --input-bg: #18181b; --item-border: #1f1f23;
-  --active-bg: #f4f4f5; --active-color: #121212;
+  --active-bg: #f4f4f5; --active-color: #121212; --alert: #fb923c;
 }
 * { box-sizing: border-box; }
 /* テーマ切替の瞬間は、すべての色のtransitionを止める(場所によって切り替わる速さが違い、ずれて見えるのを防ぐ) */
@@ -676,6 +677,10 @@ body.wrap-mode .team-hearts { align-self: flex-start; margin-top: calc(var(--dat
 .item-date.is-upcoming-time, .item-time.is-upcoming-time {
   color: var(--accent);
 }
+/* 今日の締切(CLOSEで、締切の時刻がまだ先、または時刻なし)は、開いたときに水色から警告色へ変わって気付かせる(1回だけ。動きを減らす設定のときは最初から警告色) */
+.item-date.is-deadline, .item-time.is-deadline { color: var(--alert); animation: deadlineShift 1.4s ease-in-out .3s 1 both; }
+@keyframes deadlineShift { 0% { color: var(--accent); } 100% { color: var(--alert); } }
+@media (prefers-reduced-motion: reduce) { .item-date.is-deadline, .item-time.is-deadline { animation: none; } }
 
 /* PC版：最長サイズに合わせて幅を統一し、テキストを左寄せにする */
 .item-contents { 
@@ -3015,6 +3020,12 @@ button:not(:disabled):active, [role="button"]:active, .tag-chip:active, .checks 
       && parseInt(item.time.slice(0, 2), 10) >= new Date().getHours();
     if (isUpcomingTime) d.classList.add('is-upcoming-time');
 
+    // 今日の締切(CLOSE)は、時刻がまだ先(時刻なしは1日中)のとき警告色にする。日時未定の行は対象外
+    const isDeadline = item.contents === 'CLOSE' && item.date === getTargetDateStr(0)
+      && !/\u672A\u5B9A/.test([item.title, item.display_pc, item.display_sp].join(' '))
+      && (!item.time || item.time.slice(0, 4) >= (n => String(n.getHours()).padStart(2, '0') + String(n.getMinutes()).padStart(2, '0'))(new Date()));
+    if (isDeadline) d.classList.add('is-deadline');
+
     // 時刻は日付と別要素にして、未設定の行でも"00:00"と同じ幅を確保したまま見た目だけブランクにする
     // (常に作っておき、表示のON/OFFは#itemsのtime-modeクラスで切り替える)
     let tm = null;
@@ -3026,6 +3037,7 @@ button:not(:disabled):active, [role="button"]:active, .tag-chip:active, .checks 
       if (!t) tm.classList.add('is-blank');
       if (isTodayDate) tm.classList.add('is-today-date');
       if (isUpcomingTime) tm.classList.add('is-upcoming-time');
+      if (isDeadline) tm.classList.add('is-deadline');
     }
     
     const ct = document.createElement('span');
