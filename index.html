@@ -878,6 +878,11 @@ body .item-contents.is-content-open {
 .popup-title { font-size: var(--fs-xl); font-weight: bold; margin: 0 0 4px; line-height: 1.4; text-align: center; }
 .popup-body { font-size: var(--fs-xs); line-height: 1.6; color: var(--muted); text-align: center; padding: 10px 0; }
 
+.official-links-btn { margin: 4px 0 0; }
+.official-body { text-align: left; }
+.official-group { margin: 0 0 8px; }
+.official-name { font-weight: bold; color: var(--text); margin: 0 0 3px; }
+a.stat-chip { text-decoration: none; display: inline-block; }
 /* HELPポップアップ:1画面(スクロール無し)に収まるよう、キー(ボタン名)と説明を1行ずつ並べる */
 #helpModal { max-height: calc(92vh / var(--vz)); padding: 16px 14px 14px; }
 .help-body { text-align: left; color: var(--text); font-size: var(--fs-xs); line-height: 1.4; padding: 2px 0 0; }
@@ -1385,6 +1390,9 @@ button:not(:disabled):active, [role="button"]:active, .tag-chip:active, .checks 
       <div class="help-row"><span class="help-key">Uta-Net</span><span class="help-desc">曲の歌詞ページ(uta-net)を開く</span></div>
       <div class="help-row"><span class="help-key"><svg class="ui-ic" viewBox="0 0 24 24" aria-hidden="true"><rect x="1.5" y="1.5" width="21" height="21" rx="3" fill="#fff" stroke="#cfd5de" stroke-width="1"/><rect x="5" y="12" width="3.8" height="7" rx="1" fill="#3b82f6"/><rect x="10.1" y="5.5" width="3.8" height="13.5" rx="1" fill="#f59e0b"/><rect x="15.2" y="9" width="3.8" height="10" rx="1" fill="#22c55e"/></svg></span><span class="help-desc">その曲の披露実績(LIVE・EVENTなどで絞込)</span></div>
     </div>
+    <div class="help-sec">
+      <button type="button" class="stat-chip official-links-btn" id="officialLinksBtn">OFFICIAL LINKS</button>
+    </div>
   </div>
   </div>
 </div>
@@ -1394,6 +1402,21 @@ button:not(:disabled):active, [role="button"]:active, .tag-chip:active, .checks 
     <button type="button" class="popup-close" id="settingsModalCloseBtn" aria-label="Close">&#215;</button>
     <div class="popup-title">SETTING</div>
     <div class="popup-body settings-body" id="settingsModalBody"></div>
+  </div>
+</div>
+
+<div class="popup-overlay" id="officialLinksOverlay">
+  <div class="popup-box" id="officialLinksModal" role="dialog" aria-modal="true">
+    <button type="button" class="popup-close" id="officialLinksCloseBtn" aria-label="Close">&#215;</button>
+    <div class="popup-title">OFFICIAL LINKS</div>
+    <div class="popup-body official-body">
+      <div class="official-group"><div class="official-name">Girls&#178;</div><div class="stat-chips"><a class="stat-chip" href="https://girls2-fc.jp/page/girls2" target="_blank" rel="noopener noreferrer">GL&#178; family</a><a class="stat-chip" href="https://www.ldh.co.jp/management/girls2/" target="_blank" rel="noopener noreferrer">LDH</a><a class="stat-chip" href="https://avexnet.jp/contents/GIRLS-WORK-0001" target="_blank" rel="noopener noreferrer">avex</a><a class="stat-chip" href="https://www.sonymusic.co.jp/artist/girls2/" target="_blank" rel="noopener noreferrer">Sony Music</a></div></div>
+      <div class="official-group"><div class="official-name">Laki</div><div class="stat-chips"><a class="stat-chip" href="https://girls2-fc.jp/page/lucky2" target="_blank" rel="noopener noreferrer">GL&#178; family</a><a class="stat-chip" href="https://www.ldh.co.jp/management/laki/" target="_blank" rel="noopener noreferrer">LDH</a><a class="stat-chip" href="https://avexnet.jp/contents/LAKIX-WORK-0001" target="_blank" rel="noopener noreferrer">avex</a><a class="stat-chip" href="https://www.sonymusic.co.jp/artist/Lucky2/" target="_blank" rel="noopener noreferrer">Sony Music</a></div></div>
+      <div class="official-group"><div class="official-name">miracle&#178;</div><div class="stat-chips"><a class="stat-chip" href="https://www.sonymusic.co.jp/artist/miracle2/" target="_blank" rel="noopener noreferrer">Sony Music</a></div></div>
+      <div class="official-group"><div class="official-name">magical&#178;</div><div class="stat-chips"><a class="stat-chip" href="https://www.sonymusic.co.jp/artist/magical2/" target="_blank" rel="noopener noreferrer">Sony Music</a></div></div>
+      <div class="official-group"><div class="official-name">mirage&#178;</div><div class="stat-chips"><a class="stat-chip" href="https://www.sonymusic.co.jp/artist/mirage2/" target="_blank" rel="noopener noreferrer">Sony Music</a></div></div>
+      <div class="official-group"><div class="official-name">lovely&#178;</div><div class="stat-chips"><a class="stat-chip" href="https://www.sonymusic.co.jp/artist/lovely2/" target="_blank" rel="noopener noreferrer">Sony Music</a></div></div>
+    </div>
   </div>
 </div>
 
@@ -2613,6 +2636,7 @@ button:not(:disabled):active, [role="button"]:active, .tag-chip:active, .checks 
     return close;
   };
   bindSimplePopup('helpBtn', 'helpModalOverlay', 'helpModalCloseBtn');
+  bindSimplePopup('officialLinksBtn', 'officialLinksOverlay', 'officialLinksCloseBtn');
   // PC(ホバーできる環境)だけ、ヘッダーのアイコンボタンに短いツールチップ(title)を付ける。スマホでは何もしない(長押しの操作と衝突させない)
   try {
     if (window.matchMedia && matchMedia('(hover: hover) and (pointer: fine)').matches) {

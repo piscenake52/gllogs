@@ -414,6 +414,33 @@ class TestStatDaysAnimation(ViewerCase):
         self.assertEqual(pg.evaluate("document.querySelector('.stat-tile-sub').textContent"), "19\u65E5\u524D")
 
 
+class TestOfficialLinks(ViewerCase):
+    """HELP の OFFICIAL LINKS ボタンで、公式リンク一覧のポップアップが開く(他のポップアップと同じ表示アニメーション)。"""
+
+    def test_open_and_close(self):
+        pg = self.open([row(1, "1800", "LIVE", "公演")])
+        pg.evaluate("document.getElementById('helpBtn').click()")
+        pg.wait_for_selector("#helpModalOverlay.is-open")
+        pg.evaluate("document.getElementById('officialLinksBtn').click()")
+        pg.wait_for_selector("#officialLinksOverlay.is-open")
+        links = pg.evaluate("""[...document.querySelectorAll('#officialLinksModal a')].map(a => [a.textContent, a.href, a.target, a.rel])""")
+        self.assertEqual(len(links), 12)
+        for _, href, target, rel in links:
+            self.assertTrue(href.startswith("https://"))
+            self.assertEqual(target, "_blank")
+            self.assertIn("noopener", rel)
+        names = pg.evaluate("[...document.querySelectorAll('.official-name')].map(e => e.textContent)")
+        self.assertEqual(names, ["Girls\u00b2", "Laki", "miracle\u00b2", "magical\u00b2", "mirage\u00b2", "lovely\u00b2"])
+        # 表示アニメーション: 開いたあとは通常位置、閉じる前は少し下・小さい(共通の .popup-box と同じ)
+        self.assertEqual(pg.evaluate("getComputedStyle(document.querySelector('#officialLinksModal')).transition").count("transform"), 1)
+        # HELP より前面に出ている
+        self.assertEqual(pg.evaluate("""(() => { const r = document.getElementById('officialLinksModal').getBoundingClientRect();
+            const e = document.elementFromPoint(r.left + r.width / 2, r.top + 20); return !!e.closest('#officialLinksOverlay'); })()"""), True)
+        pg.keyboard.press("Escape")
+        pg.wait_for_selector("#officialLinksOverlay:not(.is-open)", state="attached")
+        self.assertTrue(pg.evaluate("document.getElementById('helpModalOverlay').classList.contains('is-open')"))
+
+
 class TestHeaderTooltips(ViewerCase):
     """PC(ホバーできる環境)では、ヘッダーのアイコンボタンに title のツールチップが付く。"""
 
