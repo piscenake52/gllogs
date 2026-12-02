@@ -1,0 +1,21 @@
+{
+  "artist": "Laki",
+  "title": "Fun!Fun!Fun! ～夢∞～",
+  "videos": [
+    {
+      "type": "MV",
+      "url": "https://www.youtube.com/watch?v=A23p5V3Dpnw"
+    },
+    {
+      "type": "YouTube ver.",
+      "url": "https://www.youtube.com/watch?v=vWfvDRsnKtI"
+    },
+    {
+      "type": "Fancam",
+      "url": "https://youtu.be/-_tIkCTU-MU?si=Br2cDY6mbqTV1WSQ",
+      "tags": [
+        "那須ハイランドパーク"
+      ]
+    }
+  ]
+}
