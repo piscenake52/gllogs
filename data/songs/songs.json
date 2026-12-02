@@ -667,7 +667,34 @@
     "artist": "Laki",
     "title": "Baby Steps!!",
     "link": "https://music.youtube.com/watch?v=LUHyg_Dvfvo&si=joXHG83xfHYNdqX4",
-    "lyrics": "https://www.uta-net.com/song/333272/"
+    "lyrics": "https://www.uta-net.com/song/333272/",
+    "videos": [
+      {
+        "type": "Fancam",
+        "url": "https://www.youtube.com/watch?v=qF6AKj42Jcg",
+        "tags": [
+          "アリオ柏"
+        ]
+      },
+      {
+        "type": "Call Lecture",
+        "url": "https://youtu.be/4uucj6XuTmU?si=qHIEG_D5AWFzBLvN"
+      },
+      {
+        "type": "Fancam",
+        "url": "https://youtu.be/JAuCAm5DPiY?si=RYAiCnkfvQ_4pa3z",
+        "tags": [
+          "なかめオータムフェスタ"
+        ]
+      },
+      {
+        "type": "Fancam",
+        "url": "https://youtu.be/PPQ6h_eS_MM?si=mt9jGtlHmhS13B36",
+        "tags": [
+          "アリオ柏"
+        ]
+      }
+    ]
   },
   {
     "artist": "Laki",
