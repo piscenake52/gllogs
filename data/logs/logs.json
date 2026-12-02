@@ -978,6 +978,78 @@
     ]
   },
   {
+    "logid": "d237ae5ad0a1",
+    "date": "20261219",
+    "time": "1300",
+    "contents": "EVENT",
+    "title": "Magic Xmasイベント",
+    "url": "https://girls2-fc.jp/page/news/1257997058485256192",
+    "venue": "ららぽーと横浜 セントラルガーデンKiLaLa",
+    "groups": [
+      "G2",
+      "YZH",
+      "MMK",
+      "MSK",
+      "YOK",
+      "KUR",
+      "MNM",
+      "KIR"
+    ],
+    "tags": [
+      "Magic Xmas"
+    ],
+    "sns": [
+      {
+        "type": "x",
+        "urls": [
+          {
+            "url": "https://x.com/Girls2_official/status/2128079718062891255?a=uFdSu-IeNCsuVu-7dA8&s=19",
+            "member": [],
+            "tags": [
+              "イベント情報"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "logid": "d16587b7dbce",
+    "date": "20261219",
+    "time": "1000",
+    "contents": "SALES",
+    "title": "Magic Xmasイベント 対象商品販売開始",
+    "url": "https://girls2-fc.jp/page/news/1257997058485256192",
+    "venue": "ららぽーと横浜 セントラルガーデンKiLaLa",
+    "groups": [
+      "G2",
+      "YZH",
+      "MMK",
+      "MSK",
+      "YOK",
+      "KUR",
+      "MNM",
+      "KIR"
+    ],
+    "tags": [
+      "Magic Xmas"
+    ],
+    "sns": [
+      {
+        "type": "x",
+        "urls": [
+          {
+            "url": "https://x.com/Girls2_official/status/2128079718062891255?a=uFdSu-IeNCsuVu-7dA8&s=19",
+            "member": [],
+            "tags": [
+              "イベント情報"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
     "logid": "ebc0db1c36e9",
     "date": "20261218",
     "time": "2000",
