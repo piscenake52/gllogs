@@ -373,6 +373,24 @@ class TestAnniversaryYears(ViewerCase):
         self.assertEqual([x for x in self.titles("20261120") if "記念日" in x], [])
 
 
+class TestHeaderTooltips(ViewerCase):
+    """PC(ホバーできる環境)では、ヘッダーのアイコンボタンに title のツールチップが付く。"""
+
+    IDS = ["dpClockBtn", "mapToggleBtn", "setlistIconToggleBtn", "tagToggleBtn", "statToggleBtn", "linkToggleBtn",
+           "songToggleBtn", "heartToggleBtn", "setlistToggleBtn", "searchClearBtn", "dateSearchBtn", "toolsMoreBtn",
+           "backBtn", "shareBtn", "textSizeBtn", "wrapToggleBtn", "themeToggleBtn", "lockToggleBtn", "helpBtn",
+           "settingsBtn", "toggleBtn", "filterSummaryToggleBtn", "prevDayBtn", "nextDayBtn"]
+
+    def test_titles_on_desktop(self):
+        pg = self.open([row(1, "1800", "LIVE", "公演")], viewport=(1280, 800))
+        res = pg.evaluate("ids => ids.map(id => [id, (document.getElementById(id) || {}).title])", self.IDS)
+        for id_, t in res:
+            self.assertTrue(t, id_ + " にツールチップが無い")
+        d = dict(res)
+        self.assertEqual(d["tagToggleBtn"], "タグ")
+        self.assertEqual(d["themeToggleBtn"], "ライト/ダーク切替")
+
+
 class TestStatDaysAgo(ViewerCase):
     """披露実績の LATEST に、最終披露からの経過日数(N日前 / 本日)を出す。未来日の公演のときは出さない。"""
 

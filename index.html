@@ -2613,6 +2613,38 @@ button:not(:disabled):active, [role="button"]:active, .tag-chip:active, .checks 
     return close;
   };
   bindSimplePopup('helpBtn', 'helpModalOverlay', 'helpModalCloseBtn');
+  // PC(ホバーできる環境)だけ、ヘッダーのアイコンボタンに短いツールチップ(title)を付ける。スマホでは何もしない(長押しの操作と衝突させない)
+  try {
+    if (window.matchMedia && matchMedia('(hover: hover) and (pointer: fine)').matches) {
+      const tips = {
+    dpClockBtn: '\u5E74\u6708\u65E5\u66DC\u6642\u306E\u8868\u793A',
+    mapToggleBtn: '\u30DE\u30C3\u30D7\u306E\u30D4\u30F3',
+    setlistIconToggleBtn: '\u30BB\u30C3\u30C8\u30EA\u30B9\u30C8\u306E\u30A2\u30A4\u30B3\u30F3',
+    tagToggleBtn: '\u30BF\u30B0',
+    statToggleBtn: '\u30A2\u30EB\u30D0\u30E0',
+    linkToggleBtn: '\u30EA\u30F3\u30AF',
+    songToggleBtn: '\u697D\u66F2\u30D0\u30FC',
+    heartToggleBtn: '\u30E1\u30F3\u30D0\u30FC(\u30CF\u30FC\u30C8)',
+    setlistToggleBtn: '\u30BB\u30C8\u30EA\u691C\u7D22',
+    searchClearBtn: '\u691C\u7D22\u30EF\u30FC\u30C9\u3092\u6D88\u3059',
+    dateSearchBtn: '\u65E5\u4ED8\u304B\u3089\u691C\u7D22',
+    toolsMoreBtn: '\u30C4\u30FC\u30EB\u306E\u958B\u9589',
+    backBtn: '\u76F4\u524D\u306E\u691C\u7D22\u306B\u623B\u308B',
+    shareBtn: '\u5171\u6709',
+    textSizeBtn: '\u6587\u5B57\u30B5\u30A4\u30BA',
+    wrapToggleBtn: '\u6298\u308A\u8FD4\u3057\u8868\u793A',
+    themeToggleBtn: '\u30E9\u30A4\u30C8/\u30C0\u30FC\u30AF\u5207\u66FF',
+    lockToggleBtn: '\u30D8\u30C3\u30C0\u30FC\u56FA\u5B9A',
+    helpBtn: '\u30D8\u30EB\u30D7',
+    settingsBtn: '\u8A2D\u5B9A',
+    toggleBtn: 'FILTER',
+    filterSummaryToggleBtn: '\u73FE\u5728\u306E\u30D5\u30A3\u30EB\u30BF\u30FC',
+    prevDayBtn: '\u524D\u306E\u65E5',
+    nextDayBtn: '\u6B21\u306E\u65E5'
+      };
+      Object.keys(tips).forEach(id => { const b = document.getElementById(id); if (b) b.title = tips[id]; });
+    }
+  } catch (e) {}
   const closeSettingsPopup = bindSimplePopup('settingsBtn', 'settingsModalOverlay', 'settingsModalCloseBtn');
 
   // ==================== SETTING:表示/非表示スイッチ ===============
