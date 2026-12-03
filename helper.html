@@ -500,6 +500,22 @@ html:has(#glih), body:has(#glih), :has(> #glih), :has(#glih):not(#glih) { backgr
   var REPO = 'piscenake52/gllogs', TPL_LOGS = 'add_logs.yml', TPL_SETLIST = 'add_setlist.yml', TPL_SONGS = 'add_songs.yml', TPL_ALBUMS = 'add_albums.yml';
   var root = document.getElementById('glih');
   var DASH = '\u2014'; // em dash
+  // tracking parameters of X / Instagram / YouTube / TikTok links are removed (a pasted or entered value, and everything that is sent). YouTube t (start time) and Instagram img_index stay
+  function stripTrack(text) {
+    return String(text).replace(/https?:\/\/[^\s"'<>\\]+/gi, function (u) {
+      var m = u.match(/^(https?:\/\/(?:www\.|m\.|music\.)?([^\/?#:]+)[^?#]*)\?([^#]*)(#.*)?$/i); if (!m) return u;
+      var h = m[2].toLowerCase(), drop = h === 'x.com' || h === 'twitter.com' ? /^(s|t|a)(=|$)/ : h === 'youtube.com' || h === 'youtu.be' ? /^si(=|$)/ : /(^|\.)tiktok\.com$/.test(h) ? /^(_r|_t)(=|$)/ : null;
+      if (!drop && h !== 'instagram.com') return u;
+      var all = m[3].split('&'), keep = all.filter(function (q) { return drop ? !drop.test(q) : /^img_index=/.test(q); });
+      return keep.length === all.length ? u : m[1] + (keep.length ? '?' + keep.join('&') : '') + (m[4] || '');
+    });
+  }
+  function stripField(e) {
+    var el = e.target; if (!el || !/^(INPUT|TEXTAREA)$/.test(el.tagName) || /^(password|checkbox|radio|file)$/.test(el.type)) return;
+    if (e.type === 'input' && !/^insertFrom/.test(e.inputType || '')) return; // while typing, the value is left as it is
+    var v = stripTrack(el.value); if (v !== el.value) el.value = v;
+  }
+  root.addEventListener('input', stripField, true); root.addEventListener('change', stripField, true);
   function $(id) { return document.getElementById('glih-' + id); }
   function digits(v) { return DG(v); }
   var FWD_RE = new RegExp('[' + String.fromCharCode(0xFF10) + '-' + String.fromCharCode(0xFF19) + ']', 'g');
@@ -508,6 +524,7 @@ html:has(#glih), body:has(#glih), :has(> #glih), :has(#glih):not(#glih) { backgr
   function okTime(v) { return /^\d{4}$/.test(v) && +v.slice(0, 2) < 24 && +v.slice(2) < 60; }
   function issueUrl(tpl, params) {
     var q = new URLSearchParams(Object.assign({ template: tpl }, params));
+    q.forEach(function (v, k) { var c = stripTrack(v); if (c !== v) q.set(k, c); });
     return 'https://github.com/' + REPO + '/issues/new?' + q.toString(); // the form field ids (date / time / setlistid) are used as the parameter names
   }
   function setLink(a, url) { if (url) { a.href = url; a.setAttribute('aria-disabled', 'false'); } else { a.removeAttribute('href'); a.setAttribute('aria-disabled', 'true'); } }
@@ -910,6 +927,7 @@ html:has(#glih), body:has(#glih), :has(> #glih), :has(#glih):not(#glih) { backgr
   function stampId() { var d = new Date(Date.now() + 9 * 3600000), p = function (n) { return ('0' + n).slice(-2); }; return '' + d.getUTCFullYear() + p(d.getUTCMonth() + 1) + p(d.getUTCDate()) + p(d.getUTCHours()) + p(d.getUTCMinutes()) + p(d.getUTCSeconds()) + '-' + Math.random().toString(36).slice(2, 6); }
   function putFile(path, text, msg, tries) { // retry on network errors / 409 / 429 / 5xx (the file name is unique, so a repeat is safe)
     tries = tries || 1;
+    text = stripTrack(text);
     return ghFetch('https://api.github.com/repos/' + REPO + '/contents/' + path, { method: 'PUT', body: JSON.stringify({ message: msg, content: btoa(unescape(encodeURIComponent(text))), branch: BRANCH }) }).then(function (r) {
       if (r.ok) return r;
       if ((r.status === 409 || r.status === 429 || r.status >= 500) && tries < 4) return new Promise(function (ok) { setTimeout(ok, 1500 * tries); }).then(function () { return putFile(path, text, msg, tries + 1); });

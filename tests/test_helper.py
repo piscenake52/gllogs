@@ -301,6 +301,31 @@ class TestPasteJson(HelperCase):
                          sorted(r["title"] for r in self.ITEMS))
         self.assertEqual(self.errors, [])
 
+    def test_tracking_parameters_are_removed(self):
+        """X / Instagram / YouTube / TikTok の追跡用パラメータは外す(再生開始 t と img_index は残す)"""
+        cases = {
+            "https://x.com/a/status/1?a=zz&s=19": "https://x.com/a/status/1",
+            "https://twitter.com/a/status/1?t=zz&s=19": "https://twitter.com/a/status/1",
+            "https://www.instagram.com/p/AbC/?img_index=3&rpxt=zz": "https://www.instagram.com/p/AbC/?img_index=3",
+            "https://www.instagram.com/reel/AbC/?igsh=zz==": "https://www.instagram.com/reel/AbC/",
+            "https://youtu.be/abc?si=zz&t=151": "https://youtu.be/abc?t=151",
+            "https://music.youtube.com/watch?v=abc&si=zz": "https://music.youtube.com/watch?v=abc",
+            "https://www.youtube.com/watch?v=abc&t=114s": "https://www.youtube.com/watch?v=abc&t=114s",
+            "https://www.tiktok.com/@a/video/1?_r=1&_t=zz": "https://www.tiktok.com/@a/video/1",
+            "https://example.com/?s=1&si=2": "https://example.com/?s=1&si=2",
+        }
+        pg = self.open()
+        for url, want in cases.items():
+            got = pg.evaluate("""u => { const e = document.querySelector('#glih-pjson'); e.value = u;
+                e.dispatchEvent(new Event('change', {bubbles: true})); return e.value; }""", url)
+            self.assertEqual(got, want, url)
+        # 送る内容からも外れる
+        item = dict(self.ITEMS[0], url="https://x.com/a/status/1?a=zz&s=19")
+        self.paste(pg, json.dumps([item], ensure_ascii=False))
+        sent = self.pj_send(pg)
+        self.assertEqual(sent["request"]["items"][0]["url"], "https://x.com/a/status/1")
+        self.assertEqual(self.errors, [])
+
     def test_accepted_shapes(self):
         pg = self.open()
         a, b = (json.dumps(x, ensure_ascii=False) for x in self.ITEMS)
@@ -596,7 +621,8 @@ class TestPasteSong(HelperCase):
         pg = self.open_songs(self.TEXT)
         pg.click("#glih-sggo")
         pg.wait_for_timeout(500)
-        self.assertEqual(self.values(pg), self.TEXT.strip().split("\n"))
+        # 追跡用の si は外れて入る
+        self.assertEqual(self.values(pg), self.TEXT.replace("&si=x", "").strip().split("\n"))
         q = parse_qs(urlsplit(pg.get_attribute("#glih-go-songs", "href")).query)
         self.assertEqual((q["artist_free"], q["item_title"]), (["Laki"], ["架空の新曲"]))
         self.assertIn("lyrics", q)
