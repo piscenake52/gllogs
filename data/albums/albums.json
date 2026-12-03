@@ -1847,13 +1847,53 @@
             "no": "DVD2",
             "title": "こくご・さんすう・りか・恋愛！ Music Video Behind"
           }
+        ],
+        "tracks": [
+          {
+            "no": 1,
+            "title": "こくご・さんすう・りか・恋愛！"
+          },
+          {
+            "no": 2,
+            "title": "Dub♡Love!!"
+          },
+          {
+            "no": 3,
+            "title": "バグって急接近！？"
+          }
         ]
       },
       {
         "name": "通常盤",
         "format": "CD",
         "note": "AICL-4599",
-        "price": 1800
+        "price": 1800,
+        "tracks": [
+          {
+            "no": 1,
+            "title": "こくご・さんすう・りか・恋愛！"
+          },
+          {
+            "no": 2,
+            "title": "Dub♡Love!!"
+          },
+          {
+            "no": 3,
+            "title": "バグって急接近！？"
+          },
+          {
+            "no": 4,
+            "title": "こくご・さんすう・りか・恋愛！ (Instrumental)"
+          },
+          {
+            "no": 5,
+            "title": "Dub♡Love!! (Instrumental)"
+          },
+          {
+            "no": 6,
+            "title": "バグって急接近！？ (Instrumental)"
+          }
+        ]
       }
     ]
   },
