@@ -1021,6 +1021,172 @@
     ]
   },
   {
+    "id": "1790a9cfc54f",
+    "title": "Snowflakes / Unmelting Snow",
+    "type": "single",
+    "artist": "Girls²",
+    "member": [
+      "YZH",
+      "MMK",
+      "MSK",
+      "YOK",
+      "KUR",
+      "MNM",
+      "KIR"
+    ],
+    "date": "20251224",
+    "tracks": [
+      {
+        "no": 1,
+        "title": "Snowflakes"
+      },
+      {
+        "no": 2,
+        "title": "Unmelting Snow"
+      }
+    ],
+    "editions": [
+      {
+        "name": "CD+DVD",
+        "format": "CD+DVD",
+        "note": "RZCD-67408/B",
+        "price": 3300,
+        "extra": [
+          {
+            "section": "a-nation 2025"
+          },
+          {
+            "no": "DVD1",
+            "title": "♡桃色片想い♡ feat. Gorie (Live Video)"
+          },
+          {
+            "no": "DVD2",
+            "title": "LET ME DANCE (Live Video)"
+          },
+          {
+            "no": "DVD3",
+            "title": "C'mon Neo Zipang!!! (Live Video)"
+          },
+          {
+            "no": "DVD4",
+            "title": "がるがるちゃんねる Christmas Special"
+          }
+        ],
+        "tracks": [
+          {
+            "no": 1,
+            "title": "Snowflakes"
+          },
+          {
+            "no": 2,
+            "title": "Unmelting Snow"
+          },
+          {
+            "no": 3,
+            "title": "Snowflakes (Instrumental)"
+          },
+          {
+            "no": 4,
+            "title": "Unmelting Snow (Instrumental)"
+          }
+        ]
+      },
+      {
+        "name": "CD+Blu-ray",
+        "format": "CD+BD",
+        "note": "RZCD-67409/B",
+        "price": 3300,
+        "extra": [
+          {
+            "section": "a-nation 2025"
+          },
+          {
+            "no": "BD1",
+            "title": "♡桃色片想い♡ feat. Gorie (Live Video)"
+          },
+          {
+            "no": "BD2",
+            "title": "LET ME DANCE (Live Video)"
+          },
+          {
+            "no": "BD3",
+            "title": "C'mon Neo Zipang!!! (Live Video)"
+          },
+          {
+            "no": "BD4",
+            "title": "がるがるちゃんねる Christmas Special"
+          }
+        ],
+        "tracks": [
+          {
+            "no": 1,
+            "title": "Snowflakes"
+          },
+          {
+            "no": 2,
+            "title": "Unmelting Snow"
+          },
+          {
+            "no": 3,
+            "title": "Snowflakes (Instrumental)"
+          },
+          {
+            "no": 4,
+            "title": "Unmelting Snow (Instrumental)"
+          }
+        ]
+      },
+      {
+        "name": "CD ONLY",
+        "format": "CD",
+        "note": "RZCD-67410",
+        "price": 1500,
+        "tracks": [
+          {
+            "no": 1,
+            "title": "Snowflakes"
+          },
+          {
+            "no": 2,
+            "title": "Unmelting Snow"
+          },
+          {
+            "no": 3,
+            "title": "Snowflakes (Instrumental)"
+          },
+          {
+            "no": 4,
+            "title": "Unmelting Snow (Instrumental)"
+          }
+        ]
+      },
+      {
+        "name": "CD ONLY＋GOODS",
+        "format": "CD",
+        "note": "RZZ1-67411",
+        "price": 4800,
+        "tracks": [
+          {
+            "no": 1,
+            "title": "Snowflakes"
+          },
+          {
+            "no": 2,
+            "title": "Unmelting Snow"
+          },
+          {
+            "no": 3,
+            "title": "Snowflakes (Instrumental)"
+          },
+          {
+            "no": 4,
+            "title": "Unmelting Snow (Instrumental)"
+          }
+        ]
+      }
+    ]
+  },
+  {
     "id": "6b39e2e654a4",
     "title": "New Era",
     "type": "ep",
@@ -3464,6 +3630,233 @@
             "title": "Seventeen's Summer (Instrumental)"
           }
         ]
+      }
+    ]
+  },
+  {
+    "id": "34635d211116",
+    "title": "Girls Warriors - ガールズ×戦士シリーズ ノンストップDJミックス by DJ和 -",
+    "type": "album",
+    "artist": "ヴァリアス",
+    "date": "20220629",
+    "tracks": [
+      {
+        "no": 1,
+        "title": "Catch Me! (DJ和MIX)",
+        "artist": "miracle²"
+      },
+      {
+        "no": 2,
+        "title": "Catch Me! - パワーアップバージョン - (DJ和MIX)",
+        "artist": "miracle²"
+      },
+      {
+        "no": 3,
+        "title": "恋するカモ (mirage2 ver. DJ和MIX)",
+        "artist": "mirage²"
+      },
+      {
+        "no": 4,
+        "title": "恋するカモ (DJ和MIX)",
+        "artist": "Girls²"
+      },
+      {
+        "no": 5,
+        "title": "ダイジョウブ (mirage2 ver. DJ和MIX)",
+        "artist": "mirage²"
+      },
+      {
+        "no": 6,
+        "title": "ダイジョウブ (DJ和MIX)",
+        "artist": "Girls²"
+      },
+      {
+        "no": 7,
+        "title": "ミルミル　～未来ミエル～ (DJ和MIX)",
+        "artist": "magical²"
+      },
+      {
+        "no": 8,
+        "title": "超ラッキー☆ (DJ和MIX)",
+        "artist": "magical²"
+      },
+      {
+        "no": 9,
+        "title": "〇×△　～まる・ばつ・さんかく～ (DJ和MIX)",
+        "artist": "lovely²"
+      },
+      {
+        "no": 10,
+        "title": "Brand New World! (DJ和MIX)",
+        "artist": "Laki"
+      },
+      {
+        "no": 11,
+        "title": "LOVE² (DJ和MIX)",
+        "artist": "lovely²"
+      },
+      {
+        "no": 12,
+        "title": "夢みたい伝えたい (DJ和MIX)",
+        "artist": "lovely²"
+      },
+      {
+        "no": 13,
+        "title": "神様Noでも僕らはYes (DJ和MIX)",
+        "artist": "Laki"
+      },
+      {
+        "no": 14,
+        "title": "STARRRT! (DJ和MIX)",
+        "artist": "Girls²"
+      },
+      {
+        "no": 15,
+        "title": "キミは最高Friends ! (DJ和MIX)",
+        "artist": "mirage²"
+      },
+      {
+        "no": 16,
+        "title": "咲いて² (DJ和MIX)",
+        "artist": "mirage²"
+      },
+      {
+        "no": 17,
+        "title": "ドキ☆ドキ (DJ和MIX)",
+        "artist": "mirage²"
+      },
+      {
+        "no": 18,
+        "title": "Girls Revolution (DJ和MIX)",
+        "artist": "Girls²"
+      },
+      {
+        "no": 19,
+        "title": "とぅわりんりんたんたん (DJ和MIX)",
+        "artist": "lovely²"
+      },
+      {
+        "no": 20,
+        "title": "Fun!Fun!Fun! ～夢∞～ (DJ和MIX)",
+        "artist": "Laki"
+      },
+      {
+        "no": 21,
+        "title": "ABCDEFガール (DJ和MIX)",
+        "artist": "Girls²"
+      },
+      {
+        "no": 22,
+        "title": "サンキュー (DJ和MIX)",
+        "artist": "magical²"
+      },
+      {
+        "no": 23,
+        "title": "愛について (DJ和MIX)",
+        "artist": "magical²"
+      },
+      {
+        "no": 24,
+        "title": "愛について - パワーアップバージョン - (DJ和MIX)",
+        "artist": "magical²"
+      },
+      {
+        "no": 25,
+        "title": "じゃん☆けん☆ぽん (DJ和MIX)",
+        "artist": "mirage²"
+      },
+      {
+        "no": 26,
+        "title": "キミすき (DJ和MIX)",
+        "artist": "Laki"
+      },
+      {
+        "no": 27,
+        "title": "週末ダンスフロア (DJ和MIX)",
+        "artist": "miracle²"
+      },
+      {
+        "no": 28,
+        "title": "絶対友情宣言！ (DJ和MIX)",
+        "artist": "magical²"
+      },
+      {
+        "no": 29,
+        "title": "君はダーリン (DJ和MIX)",
+        "artist": "Laki"
+      },
+      {
+        "no": 30,
+        "title": "TOY BOY (DJ和MIX)",
+        "artist": "magical²"
+      },
+      {
+        "no": 31,
+        "title": "天マデトドケ☆ (DJ和MIX)",
+        "artist": "miracle²"
+      },
+      {
+        "no": 32,
+        "title": "まわれ☆まわれ (DJ和MIX)",
+        "artist": "miracle²"
+      },
+      {
+        "no": 33,
+        "title": "Sweet Time (DJ和MIX)",
+        "artist": "mirage²"
+      },
+      {
+        "no": 34,
+        "title": "大事なモノ (DJ和MIX)",
+        "artist": "Girls²"
+      },
+      {
+        "no": 35,
+        "title": "歩きだそう (DJ和MIX)",
+        "artist": "mirage²"
+      },
+      {
+        "no": 36,
+        "title": "ハートのジュエル (DJ和MIX)",
+        "artist": "miracle²"
+      },
+      {
+        "no": 37,
+        "title": "晴れるさ (DJ和MIX)",
+        "artist": "magical²"
+      },
+      {
+        "no": 38,
+        "title": "OK (DJ和MIX)",
+        "artist": "magical²"
+      },
+      {
+        "no": 39,
+        "title": "キセキ (DJ和MIX)",
+        "artist": "mirage²"
+      },
+      {
+        "no": 40,
+        "title": "Happy (DJ和MIX)",
+        "artist": "miracle²"
+      },
+      {
+        "no": 41,
+        "title": "JUMP! (DJ和MIX)",
+        "artist": "miracle²"
+      },
+      {
+        "no": 42,
+        "title": "チュワパネ! (DJ和MIX)",
+        "artist": "Girls²"
+      }
+    ],
+    "editions": [
+      {
+        "name": "通常盤",
+        "format": "CD",
+        "note": "AICL-4256",
+        "price": 2640
       }
     ]
   },
@@ -6089,6 +6482,88 @@
     ]
   },
   {
+    "id": "3f15925811e8",
+    "title": "明日をつくろう",
+    "type": "single",
+    "artist": "おはスタALLSTARS",
+    "member": [
+      "YZH",
+      "MMK",
+      "MSK",
+      "YOK",
+      "KUR",
+      "MNM",
+      "KIR",
+      "TOA",
+      "RAN"
+    ],
+    "date": "20200923",
+    "tracks": [
+      {
+        "no": 1,
+        "title": "明日をつくろう"
+      },
+      {
+        "no": 2,
+        "title": "明日をつくろう (月曜日レギュラー ver.)"
+      },
+      {
+        "no": 3,
+        "title": "明日をつくろう (火曜日レギュラー ver.)"
+      },
+      {
+        "no": 4,
+        "title": "明日をつくろう (水曜日レギュラー ver.)"
+      },
+      {
+        "no": 5,
+        "title": "明日をつくろう (木曜日レギュラー ver.)"
+      },
+      {
+        "no": 6,
+        "title": "明日をつくろう (金曜日レギュラー ver.)"
+      }
+    ],
+    "editions": [
+      {
+        "name": "通常盤",
+        "format": "CD",
+        "note": "AICL-3929",
+        "price": 1320,
+        "tracks": [
+          {
+            "no": 1,
+            "title": "明日をつくろう"
+          },
+          {
+            "no": 2,
+            "title": "明日をつくろう (インスト)"
+          },
+          {
+            "no": 3,
+            "title": "明日をつくろう (月曜日レギュラー ver.)"
+          },
+          {
+            "no": 4,
+            "title": "明日をつくろう (火曜日レギュラー ver.)"
+          },
+          {
+            "no": 5,
+            "title": "明日をつくろう (水曜日レギュラー ver.)"
+          },
+          {
+            "no": 6,
+            "title": "明日をつくろう (木曜日レギュラー ver.)"
+          },
+          {
+            "no": 7,
+            "title": "明日をつくろう (金曜日レギュラー ver.)"
+          }
+        ]
+      }
+    ]
+  },
+  {
     "id": "dad84cbaf57c",
     "title": "私がモテてどうすんだ",
     "type": "ep",
@@ -6448,6 +6923,70 @@
           {
             "no": 10,
             "title": "ズッ友Heart Beats! (カラオケ)"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "fab1e99d2f67",
+    "title": "Girl meets Girl",
+    "type": "single",
+    "artist": "おはガール from Girls²",
+    "member": [
+      "YZH",
+      "MMK",
+      "MSK",
+      "YOK",
+      "KUR",
+      "MNM",
+      "KIR",
+      "TOA",
+      "RAN"
+    ],
+    "date": "20200219",
+    "tracks": [
+      {
+        "no": 1,
+        "title": "Girl meets Girl"
+      },
+      {
+        "no": 2,
+        "title": "SUPER☆OHA☆TIME!"
+      }
+    ],
+    "editions": [
+      {
+        "name": "初回生産限定盤",
+        "format": "CD+DVD",
+        "note": "AICL-3816～3817",
+        "price": 2200,
+        "extra": [
+          {
+            "no": "DVD1",
+            "title": "Girl meets Girl - ミュージックビデオ -"
+          },
+          {
+            "no": "DVD2",
+            "title": "Girl meets Girl - ダンスパフォーマンスビデオ -"
+          }
+        ],
+        "tracks": [
+          {
+            "no": 1,
+            "title": "Girl meets Girl"
+          },
+          {
+            "no": 2,
+            "title": "SUPER☆OHA☆TIME!"
+          },
+          {
+            "no": 3,
+            "title": "Girl meets Girl (カラオケ)"
+          },
+          {
+            "no": 4,
+            "title": "SUPER☆OHA☆TIME! (カラオケ)"
           }
         ]
       }
@@ -6849,6 +7388,29 @@
             "title": "学校行っちゃお（カラオケ）"
           }
         ]
+      }
+    ]
+  },
+  {
+    "id": "8e610c594563",
+    "title": "フレンドシップNo.1",
+    "type": "digital",
+    "artist": "ミサキクレア from Girls²",
+    "member": [
+      "MSK",
+      "KUR"
+    ],
+    "date": "20191007",
+    "tracks": [
+      {
+        "no": 1,
+        "title": "フレンドシップNo.1"
+      }
+    ],
+    "editions": [
+      {
+        "name": "配信",
+        "format": "DIGITAL"
       }
     ]
   },
