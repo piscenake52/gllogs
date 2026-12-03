@@ -1503,13 +1503,31 @@
     "artist": "Girls²",
     "title": "ジャパニーズSTAR",
     "link": "https://music.youtube.com/watch?v=lsfuxCxSoS0",
-    "lyrics": "https://www.uta-net.com/song/292622/"
+    "lyrics": "https://www.uta-net.com/song/292622/",
+    "videos": [
+      {
+        "type": "Other",
+        "url": "https://www.youtube.com/watch?v=zxHWE2wZb8A",
+        "tags": [
+          "ノンクレジットOP映像"
+        ]
+      }
+    ]
   },
   {
     "artist": "Girls²",
     "title": "ねこねこ日本史おぼえ歌～全時代丸分かり♪～",
     "link": "https://music.youtube.com/watch?v=fnQsgQ0Lkw4",
-    "lyrics": "https://www.uta-net.com/song/292621/"
+    "lyrics": "https://www.uta-net.com/song/292621/",
+    "videos": [
+      {
+        "type": "Other",
+        "url": "https://www.youtube.com/watch?v=QXZwxz2-K1E",
+        "tags": [
+          "ノンクレジットED映像"
+        ]
+      }
+    ]
   },
   {
     "artist": "Girls²",
@@ -2046,7 +2064,16 @@
     "artist": "Girls²",
     "title": "FIRE!!",
     "link": "https://music.youtube.com/watch?v=toF_M-XBEpw",
-    "lyrics": "https://www.uta-net.com/song/391041/"
+    "lyrics": "https://www.uta-net.com/song/391041/",
+    "videos": [
+      {
+        "type": "Other",
+        "url": "https://www.youtube.com/watch?v=VG6v0sFHVvs",
+        "tags": [
+          "Making Movie"
+        ]
+      }
+    ]
   },
   {
     "artist": "Girls²",
@@ -3249,7 +3276,16 @@
     "vocal": "リナ＆ユウラ",
     "title": "Lucky day☆",
     "link": "https://music.youtube.com/watch?v=rqcO3XEjU9I",
-    "lyrics": "https://www.uta-net.com/song/310098/"
+    "lyrics": "https://www.uta-net.com/song/310098/",
+    "videos": [
+      {
+        "type": "Other",
+        "url": "https://www.youtube.com/watch?v=RbPjj4bEAjw",
+        "tags": [
+          "short edit ver."
+        ]
+      }
+    ]
   },
   {
     "artist": "Laki",
