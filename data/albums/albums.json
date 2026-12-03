@@ -4859,6 +4859,10 @@
       {
         "no": 2,
         "title": "Good Days"
+      },
+      {
+        "no": 3,
+        "title": "Chu-Lu-Chu-Chu"
       }
     ],
     "editions": [
@@ -4870,15 +4874,41 @@
         "extra": [
           {
             "no": "BD1",
-            "title": "「Enjoy」ミュージックビデオ"
+            "title": "Enjoy / Girls² × スバにぃ - ミュージックビデオ -"
           },
           {
             "no": "BD2",
-            "title": "「Good Days」ミュージックビデオ"
+            "title": "Enjoy/ Girls² × スバにぃ - ドラマオープニングノンクレジット ver. -"
           },
           {
             "no": "BD3",
-            "title": "「Good Days」ダンスパフォーマンスビデオ"
+            "title": "Good Days- ミュージックビデオ -"
+          },
+          {
+            "no": "BD4",
+            "title": "Good Days - ダンスパフォーマンスビデオ -"
+          },
+          {
+            "no": "BD5",
+            "title": "Good Days - ドラマエンディングノンクレジット ver. -"
+          },
+          {
+            "no": "BD6",
+            "title": "Chu-Lu-Chu-Chu - ダンスプラクティスビデオ -"
+          }
+        ],
+        "tracks": [
+          {
+            "no": 1,
+            "title": "Enjoy"
+          },
+          {
+            "no": 2,
+            "title": "Good Days"
+          },
+          {
+            "no": 3,
+            "title": "Chu-Lu-Chu-Chu"
           }
         ]
       },
@@ -4890,15 +4920,41 @@
         "extra": [
           {
             "no": "DVD1",
-            "title": "「Enjoy」ミュージックビデオ"
+            "title": "Enjoy / Girls² × スバにぃ - ミュージックビデオ -"
           },
           {
             "no": "DVD2",
-            "title": "「Good Days」ミュージックビデオ"
+            "title": "Enjoy / Girls² × スバにぃ-ドラマオープニングノンクレジットVer-"
           },
           {
             "no": "DVD3",
-            "title": "「Good Days」ダンスパフォーマンスビデオ"
+            "title": "Good Days -ミュージックビデオ-"
+          },
+          {
+            "no": "DVD4",
+            "title": "Good Days -ダンスパフォーマンスビデオ-"
+          },
+          {
+            "no": "DVD5",
+            "title": "Good Days -ドラマエンディングノンクレジットver.-"
+          },
+          {
+            "no": "DVD6",
+            "title": "Chu-Lu-Chu-Chu -ダンスプラクティスビデオ-"
+          }
+        ],
+        "tracks": [
+          {
+            "no": 1,
+            "title": "Enjoy"
+          },
+          {
+            "no": 2,
+            "title": "Good Days"
+          },
+          {
+            "no": 3,
+            "title": "Chu-Lu-Chu-Chu"
           }
         ]
       },
@@ -4906,7 +4962,33 @@
         "name": "通常盤",
         "format": "CD",
         "note": "AICL-4104",
-        "price": 1650
+        "price": 1650,
+        "tracks": [
+          {
+            "no": 1,
+            "title": "Enjoy"
+          },
+          {
+            "no": 2,
+            "title": "Good Days"
+          },
+          {
+            "no": 3,
+            "title": "Chu-Lu-Chu-Chu"
+          },
+          {
+            "no": 4,
+            "title": "Enjoy (カラオケ)"
+          },
+          {
+            "no": 5,
+            "title": "Good Days (カラオケ)"
+          },
+          {
+            "no": 6,
+            "title": "Chu-Lu-Chu-Chu (カラオケ)"
+          }
+        ]
       }
     ]
   },
@@ -5861,6 +5943,10 @@
       {
         "no": 2,
         "title": "JEWEL GIRL"
+      },
+      {
+        "no": 3,
+        "title": "チョコモーモー"
       }
     ],
     "editions": [
@@ -5873,6 +5959,20 @@
           {
             "no": "DVD1",
             "title": "ドキュメンタリー「Girls² ～9人のキセキ～」完全版"
+          }
+        ],
+        "tracks": [
+          {
+            "no": 1,
+            "title": "私がモテてどうすんだ"
+          },
+          {
+            "no": 2,
+            "title": "JEWEL GIRL"
+          },
+          {
+            "no": 3,
+            "title": "チョコモーモー"
           }
         ]
       },
@@ -5892,11 +5992,19 @@
           },
           {
             "no": 3,
-            "title": "私がモテてどうすんだ (カラオケ)"
+            "title": "チョコモーモー"
           },
           {
             "no": 4,
+            "title": "私がモテてどうすんだ (カラオケ)"
+          },
+          {
+            "no": 5,
             "title": "JEWEL GIRL (カラオケ)"
+          },
+          {
+            "no": 6,
+            "title": "チョコモーモー (カラオケ)"
           }
         ]
       }
