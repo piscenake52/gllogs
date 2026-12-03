@@ -3776,15 +3776,15 @@
     "tracks": [
       {
         "no": 1,
-        "title": "ダイジョウブ"
+        "title": "80's Lover"
       },
       {
         "no": 2,
-        "title": "スキップ！"
+        "title": "Enjoy"
       },
       {
         "no": 3,
-        "title": "恋するカモ"
+        "title": "#キズナプラス"
       },
       {
         "no": 4,
@@ -3792,7 +3792,7 @@
       },
       {
         "no": 5,
-        "title": "私がモテてどうすんだ"
+        "title": "人人人生紹介ソング"
       },
       {
         "no": 6,
@@ -3800,23 +3800,23 @@
       },
       {
         "no": 7,
-        "title": "#キズナプラス"
+        "title": "私がモテてどうすんだ"
       },
       {
         "no": 8,
-        "title": "HERE WE GO"
+        "title": "Chu-Lu-Chu-Chu"
       },
       {
         "no": 9,
-        "title": "Girls Revolution"
+        "title": "恋するカモ"
       },
       {
         "no": 10,
-        "title": "Party Time!"
+        "title": "ダイジョウブ"
       },
       {
         "no": 11,
-        "title": "Enjoy"
+        "title": "スキップ！"
       },
       {
         "no": 12,
@@ -3824,11 +3824,15 @@
       },
       {
         "no": 13,
-        "title": "Chu-Lu-Chu-Chu"
+        "title": "HERE WE GO"
       },
       {
         "no": 14,
-        "title": "80's Lover"
+        "title": "Party Time!"
+      },
+      {
+        "no": 15,
+        "title": "Girls Revolution"
       }
     ],
     "editions": [
@@ -3836,7 +3840,183 @@
         "name": "初回限定ダンス盤",
         "format": "CD+BD",
         "note": "AICL-4169～4170",
-        "price": 5800
+        "price": 5800,
+        "extra": [
+          {
+            "no": "BD1",
+            "title": "80’s Lover – ミュージックビデオ -"
+          },
+          {
+            "no": "BD2",
+            "title": "80’s Lover – ダンスパフォーマンスビデオ -"
+          },
+          {
+            "no": "BD3",
+            "title": "80’s Lover – ミュージックビデオメイキング -"
+          },
+          {
+            "no": "BD4",
+            "title": "ダイジョウブ - ミュージックビデオ –"
+          },
+          {
+            "no": "BD5",
+            "title": "ダイジョウブ - ダンスパフォーマンスビデオ –"
+          },
+          {
+            "no": "BD6",
+            "title": "ダイジョウブ - ミュージックビデオメイキング –"
+          },
+          {
+            "no": "BD7",
+            "title": "恋するカモ - ミュージックビデオ -"
+          },
+          {
+            "no": "BD8",
+            "title": "恋するカモ - ダンスパフォーマンスビデオ -"
+          },
+          {
+            "no": "BD9",
+            "title": "恋するカモ – ミュージックビデオメイキング -"
+          },
+          {
+            "no": "BD10",
+            "title": "チュワパネ! - ミュージックビデオ -"
+          },
+          {
+            "no": "BD11",
+            "title": "チュワパネ! - ダンスパフォーマンスビデオ -"
+          },
+          {
+            "no": "BD12",
+            "title": "チュワパネ! – ミュージックビデオメイキング -"
+          },
+          {
+            "no": "BD13",
+            "title": "フレフレ 2020 - ダンスパフォーマンスビデオ -"
+          },
+          {
+            "no": "BD14",
+            "title": "大事なモノ - ミュージックビデオ -"
+          },
+          {
+            "no": "BD15",
+            "title": "大事なモノ -ダンスパフォーマンスビデオ -"
+          },
+          {
+            "no": "BD16",
+            "title": "大事なモノ – ミュージックビデオメイキング –"
+          },
+          {
+            "no": "BD17",
+            "title": "#キズナプラス - ミュージックビデオ -"
+          },
+          {
+            "no": "BD18",
+            "title": "HERE WE GO - ミュージックビデオ -"
+          },
+          {
+            "no": "BD19",
+            "title": "Girls Revolution - ミュージックビデオ –"
+          },
+          {
+            "no": "BD20",
+            "title": "Girls Revolution – ダンスパフォーマンスビデオ -"
+          },
+          {
+            "no": "BD21",
+            "title": "Girls Revolution – ミュージックビデオメイキング –"
+          },
+          {
+            "no": "BD22",
+            "title": "STARRRT! - ミュージックビデオ –"
+          },
+          {
+            "no": "BD23",
+            "title": "弾心　～ダンシン～　feat. 黒木啓司, EXILE NESMITH - ミュージックビデオ –"
+          },
+          {
+            "no": "BD24",
+            "title": "Party Time! - ミュージックビデオ -"
+          },
+          {
+            "no": "BD25",
+            "title": "Enjoy / Girls²×スバにぃ(木村昴) – ミュージックビデオ -"
+          },
+          {
+            "no": "BD26",
+            "title": "Enjoy / Girls²×スバにぃ(木村昴) - ミュージックビデオメイキング -"
+          },
+          {
+            "no": "BD27",
+            "title": "Good Days – ミュージックビデオ –"
+          },
+          {
+            "no": "BD28",
+            "title": "Good Days – ダンスパフォーマンスビデオ -"
+          }
+        ],
+        "tracks": [
+          {
+            "no": 1,
+            "title": "80's Lover"
+          },
+          {
+            "no": 2,
+            "title": "Enjoy"
+          },
+          {
+            "no": 3,
+            "title": "#キズナプラス"
+          },
+          {
+            "no": 4,
+            "title": "チュワパネ!"
+          },
+          {
+            "no": 5,
+            "title": "人人人生紹介ソング"
+          },
+          {
+            "no": 6,
+            "title": "大事なモノ"
+          },
+          {
+            "no": 7,
+            "title": "私がモテてどうすんだ"
+          },
+          {
+            "no": 8,
+            "title": "Chu-Lu-Chu-Chu"
+          },
+          {
+            "no": 9,
+            "title": "恋するカモ"
+          },
+          {
+            "no": 10,
+            "title": "ダイジョウブ"
+          },
+          {
+            "no": 11,
+            "title": "スキップ！"
+          },
+          {
+            "no": 12,
+            "title": "Good Days"
+          },
+          {
+            "no": 13,
+            "title": "HERE WE GO"
+          },
+          {
+            "no": 14,
+            "title": "Party Time!"
+          },
+          {
+            "no": 15,
+            "title": "Girls Revolution"
+          }
+        ]
       },
       {
         "name": "初回限定ライブ盤",
@@ -3845,8 +4025,161 @@
         "price": 5800,
         "extra": [
           {
+            "section": "Girls² First Live Tour – Enjoy The Good Days – 2021.10.31"
+          },
+          {
             "no": "BD1",
-            "title": "「Girls² First Live Tour -Enjoy The Good Days-」2021/10/31 東京公演 全編収録"
+            "title": "Good Days"
+          },
+          {
+            "no": "BD2",
+            "title": "Party Time!"
+          },
+          {
+            "no": "BD3",
+            "title": "Chu-Lu-Chu-Chu"
+          },
+          {
+            "no": "BD4",
+            "title": "ABCDEFガール"
+          },
+          {
+            "no": "BD5",
+            "title": "STARRRT!"
+          },
+          {
+            "no": "BD6",
+            "title": "Ring Ring♪"
+          },
+          {
+            "no": "BD7",
+            "title": "Dance Tracks"
+          },
+          {
+            "no": "BD8",
+            "title": "大事なモノ"
+          },
+          {
+            "no": "BD9",
+            "title": "JEWEL GIRL"
+          },
+          {
+            "no": "BD10",
+            "title": "スキップ！"
+          },
+          {
+            "no": "BD11",
+            "title": "#キズナプラス"
+          },
+          {
+            "no": "BD12",
+            "title": "ズッ友Heart Beats!"
+          },
+          {
+            "no": "BD13",
+            "title": "恋するカモ"
+          },
+          {
+            "no": "BD14",
+            "title": "チョコモーモー"
+          },
+          {
+            "no": "BD15",
+            "title": "メドレー : ジャパニーズSTAR　～　Give Me Love ～ ハッピーメリクリ！ ～ 学校行っちゃお"
+          },
+          {
+            "no": "BD16",
+            "title": "ダイジョウブ"
+          },
+          {
+            "no": "BD17",
+            "title": "Girls Revolution"
+          },
+          {
+            "no": "BD18",
+            "title": "センチメートル"
+          },
+          {
+            "no": "BD19",
+            "title": "80's Lover"
+          },
+          {
+            "no": "BD20",
+            "title": "Enjoy"
+          },
+          {
+            "no": "BD21",
+            "title": "HERE WE GO"
+          },
+          {
+            "no": "BD22",
+            "title": "チュワパネ!"
+          },
+          {
+            "no": "BD23",
+            "title": "Enjoy The Good Days 2021.10.31 - Behind the scenes -"
+          }
+        ],
+        "tracks": [
+          {
+            "no": 1,
+            "title": "80's Lover"
+          },
+          {
+            "no": 2,
+            "title": "Enjoy"
+          },
+          {
+            "no": 3,
+            "title": "#キズナプラス"
+          },
+          {
+            "no": 4,
+            "title": "チュワパネ!"
+          },
+          {
+            "no": 5,
+            "title": "人人人生紹介ソング"
+          },
+          {
+            "no": 6,
+            "title": "大事なモノ"
+          },
+          {
+            "no": 7,
+            "title": "私がモテてどうすんだ"
+          },
+          {
+            "no": 8,
+            "title": "Chu-Lu-Chu-Chu"
+          },
+          {
+            "no": 9,
+            "title": "恋するカモ"
+          },
+          {
+            "no": 10,
+            "title": "ダイジョウブ"
+          },
+          {
+            "no": 11,
+            "title": "スキップ！"
+          },
+          {
+            "no": 12,
+            "title": "Good Days"
+          },
+          {
+            "no": 13,
+            "title": "HERE WE GO"
+          },
+          {
+            "no": 14,
+            "title": "Party Time!"
+          },
+          {
+            "no": 15,
+            "title": "Girls Revolution"
           }
         ]
       },
@@ -3854,7 +4187,183 @@
         "name": "初回限定ダンス盤",
         "format": "CD+DVD",
         "note": "AICL-4173～4174",
-        "price": 5800
+        "price": 5800,
+        "extra": [
+          {
+            "no": "DVD1",
+            "title": "80’s Lover – ミュージックビデオ -"
+          },
+          {
+            "no": "DVD2",
+            "title": "80’s Lover – ダンスパフォーマンスビデオ -"
+          },
+          {
+            "no": "DVD3",
+            "title": "80’s Lover – ミュージックビデオメイキング -"
+          },
+          {
+            "no": "DVD4",
+            "title": "ダイジョウブ - ミュージックビデオ –"
+          },
+          {
+            "no": "DVD5",
+            "title": "ダイジョウブ - ダンスパフォーマンスビデオ –"
+          },
+          {
+            "no": "DVD6",
+            "title": "ダイジョウブ - ミュージックビデオメイキング –"
+          },
+          {
+            "no": "DVD7",
+            "title": "恋するカモ - ミュージックビデオ -"
+          },
+          {
+            "no": "DVD8",
+            "title": "恋するカモ - ダンスパフォーマンスビデオ -"
+          },
+          {
+            "no": "DVD9",
+            "title": "恋するカモ – ミュージックビデオメイキング -"
+          },
+          {
+            "no": "DVD10",
+            "title": "チュワパネ! - ミュージックビデオ -"
+          },
+          {
+            "no": "DVD11",
+            "title": "チュワパネ! - ダンスパフォーマンスビデオ -"
+          },
+          {
+            "no": "DVD12",
+            "title": "チュワパネ! – ミュージックビデオメイキング -"
+          },
+          {
+            "no": "DVD13",
+            "title": "フレフレ 2020 - ダンスパフォーマンスビデオ -"
+          },
+          {
+            "no": "DVD14",
+            "title": "大事なモノ - ミュージックビデオ -"
+          },
+          {
+            "no": "DVD15",
+            "title": "大事なモノ -ダンスパフォーマンスビデオ -"
+          },
+          {
+            "no": "DVD16",
+            "title": "大事なモノ – ミュージックビデオメイキング –"
+          },
+          {
+            "no": "DVD17",
+            "title": "#キズナプラス - ミュージックビデオ -"
+          },
+          {
+            "no": "DVD18",
+            "title": "HERE WE GO - ミュージックビデオ -"
+          },
+          {
+            "no": "DVD19",
+            "title": "Girls Revolution - ミュージックビデオ –"
+          },
+          {
+            "no": "DVD20",
+            "title": "Girls Revolution – ダンスパフォーマンスビデオ -"
+          },
+          {
+            "no": "DVD21",
+            "title": "Girls Revolution – ミュージックビデオメイキング –"
+          },
+          {
+            "no": "DVD22",
+            "title": "STARRRT! - ミュージックビデオ –"
+          },
+          {
+            "no": "DVD23",
+            "title": "弾心　～ダンシン～　feat. 黒木啓司, EXILE NESMITH - ミュージックビデオ –"
+          },
+          {
+            "no": "DVD24",
+            "title": "Party Time! - ミュージックビデオ -"
+          },
+          {
+            "no": "DVD25",
+            "title": "Enjoy / Girls²×スバにぃ(木村昴) – ミュージックビデオ -"
+          },
+          {
+            "no": "DVD26",
+            "title": "Enjoy / Girls²×スバにぃ(木村昴) - ミュージックビデオメイキング -"
+          },
+          {
+            "no": "DVD27",
+            "title": "Good Days – ミュージックビデオ –"
+          },
+          {
+            "no": "DVD28",
+            "title": "Good Days – ダンスパフォーマンスビデオ -"
+          }
+        ],
+        "tracks": [
+          {
+            "no": 1,
+            "title": "80's Lover"
+          },
+          {
+            "no": 2,
+            "title": "Enjoy"
+          },
+          {
+            "no": 3,
+            "title": "#キズナプラス"
+          },
+          {
+            "no": 4,
+            "title": "チュワパネ!"
+          },
+          {
+            "no": 5,
+            "title": "人人人生紹介ソング"
+          },
+          {
+            "no": 6,
+            "title": "大事なモノ"
+          },
+          {
+            "no": 7,
+            "title": "私がモテてどうすんだ"
+          },
+          {
+            "no": 8,
+            "title": "Chu-Lu-Chu-Chu"
+          },
+          {
+            "no": 9,
+            "title": "恋するカモ"
+          },
+          {
+            "no": 10,
+            "title": "ダイジョウブ"
+          },
+          {
+            "no": 11,
+            "title": "スキップ！"
+          },
+          {
+            "no": 12,
+            "title": "Good Days"
+          },
+          {
+            "no": 13,
+            "title": "HERE WE GO"
+          },
+          {
+            "no": 14,
+            "title": "Party Time!"
+          },
+          {
+            "no": 15,
+            "title": "Girls Revolution"
+          }
+        ]
       },
       {
         "name": "初回限定ライブ盤",
@@ -3863,8 +4372,161 @@
         "price": 5800,
         "extra": [
           {
+            "section": "Girls² First Live Tour – Enjoy The Good Days – 2021.10.31"
+          },
+          {
             "no": "DVD1",
-            "title": "「Girls² First Live Tour -Enjoy The Good Days-」2021/10/31 東京公演 全編収録"
+            "title": "Good Days"
+          },
+          {
+            "no": "DVD2",
+            "title": "Party Time!"
+          },
+          {
+            "no": "DVD3",
+            "title": "Chu-Lu-Chu-Chu"
+          },
+          {
+            "no": "DVD4",
+            "title": "ABCDEFガール"
+          },
+          {
+            "no": "DVD5",
+            "title": "STARRRT!"
+          },
+          {
+            "no": "DVD6",
+            "title": "Ring Ring♪"
+          },
+          {
+            "no": "DVD7",
+            "title": "Dance Tracks"
+          },
+          {
+            "no": "DVD8",
+            "title": "大事なモノ"
+          },
+          {
+            "no": "DVD9",
+            "title": "JEWEL GIRL"
+          },
+          {
+            "no": "DVD10",
+            "title": "スキップ！"
+          },
+          {
+            "no": "DVD11",
+            "title": "#キズナプラス"
+          },
+          {
+            "no": "DVD12",
+            "title": "ズッ友Heart Beats!"
+          },
+          {
+            "no": "DVD13",
+            "title": "恋するカモ"
+          },
+          {
+            "no": "DVD14",
+            "title": "チョコモーモー"
+          },
+          {
+            "no": "DVD15",
+            "title": "メドレー : ジャパニーズSTAR　～　Give Me Love ～ ハッピーメリクリ！ ～ 学校行っちゃお"
+          },
+          {
+            "no": "DVD16",
+            "title": "ダイジョウブ"
+          },
+          {
+            "no": "DVD17",
+            "title": "Girls Revolution"
+          },
+          {
+            "no": "DVD18",
+            "title": "センチメートル"
+          },
+          {
+            "no": "DVD19",
+            "title": "80's Lover"
+          },
+          {
+            "no": "DVD20",
+            "title": "Enjoy"
+          },
+          {
+            "no": "DVD21",
+            "title": "HERE WE GO"
+          },
+          {
+            "no": "DVD22",
+            "title": "チュワパネ!"
+          },
+          {
+            "no": "DVD23",
+            "title": "Enjoy The Good Days 2021.10.31 - Behind the scenes -"
+          }
+        ],
+        "tracks": [
+          {
+            "no": 1,
+            "title": "80's Lover"
+          },
+          {
+            "no": 2,
+            "title": "Enjoy"
+          },
+          {
+            "no": 3,
+            "title": "#キズナプラス"
+          },
+          {
+            "no": 4,
+            "title": "チュワパネ!"
+          },
+          {
+            "no": 5,
+            "title": "人人人生紹介ソング"
+          },
+          {
+            "no": 6,
+            "title": "大事なモノ"
+          },
+          {
+            "no": 7,
+            "title": "私がモテてどうすんだ"
+          },
+          {
+            "no": 8,
+            "title": "Chu-Lu-Chu-Chu"
+          },
+          {
+            "no": 9,
+            "title": "恋するカモ"
+          },
+          {
+            "no": 10,
+            "title": "ダイジョウブ"
+          },
+          {
+            "no": 11,
+            "title": "スキップ！"
+          },
+          {
+            "no": 12,
+            "title": "Good Days"
+          },
+          {
+            "no": 13,
+            "title": "HERE WE GO"
+          },
+          {
+            "no": 14,
+            "title": "Party Time!"
+          },
+          {
+            "no": 15,
+            "title": "Girls Revolution"
           }
         ]
       },
@@ -3876,15 +4538,15 @@
         "tracks": [
           {
             "no": 1,
-            "title": "ダイジョウブ"
+            "title": "80's Lover"
           },
           {
             "no": 2,
-            "title": "スキップ！"
+            "title": "Enjoy"
           },
           {
             "no": 3,
-            "title": "恋するカモ"
+            "title": "#キズナプラス"
           },
           {
             "no": 4,
@@ -3892,7 +4554,7 @@
           },
           {
             "no": 5,
-            "title": "私がモテてどうすんだ"
+            "title": "人人人生紹介ソング"
           },
           {
             "no": 6,
@@ -3900,23 +4562,23 @@
           },
           {
             "no": 7,
-            "title": "#キズナプラス"
+            "title": "私がモテてどうすんだ"
           },
           {
             "no": 8,
-            "title": "HERE WE GO"
+            "title": "Chu-Lu-Chu-Chu"
           },
           {
             "no": 9,
-            "title": "Girls Revolution"
+            "title": "恋するカモ"
           },
           {
             "no": 10,
-            "title": "Party Time!"
+            "title": "ダイジョウブ"
           },
           {
             "no": 11,
-            "title": "Enjoy"
+            "title": "スキップ！"
           },
           {
             "no": 12,
@@ -3924,11 +4586,15 @@
           },
           {
             "no": 13,
-            "title": "Chu-Lu-Chu-Chu"
+            "title": "HERE WE GO"
           },
           {
             "no": 14,
-            "title": "80's Lover"
+            "title": "Party Time!"
+          },
+          {
+            "no": 15,
+            "title": "Girls Revolution"
           }
         ]
       }
