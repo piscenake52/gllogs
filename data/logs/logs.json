@@ -1774,6 +1774,39 @@
     ]
   },
   {
+    "logid": "49b23abe2d3b",
+    "date": "20261203",
+    "time": "2000",
+    "contents": "CLOSE",
+    "title": "Girls²のがるがるトーク！メッセージ募集受付締切",
+    "display_sp": "がるがるトーク！メッセージ募集受付締切",
+    "url": "https://www.joqr.co.jp/qr/program/girls/",
+    "groups": [
+      "G2",
+      "MMK",
+      "YOK",
+      "KUR",
+      "KIR"
+    ],
+    "tags": [
+      "がるがるトーク"
+    ],
+    "sns": [
+      {
+        "type": "x",
+        "urls": [
+          {
+            "url": "https://x.com/joqrgirls/status/2128034078570291623?a=_1EjjEyQNerZOlnKVB4&s=19",
+            "member": [],
+            "tags": [
+              "急募"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
     "logid": "2e0a3f8f0be8",
     "date": "20261203",
     "time": "1800",
