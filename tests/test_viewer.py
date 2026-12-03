@@ -424,7 +424,7 @@ class TestOfficialLinks(ViewerCase):
         pg.evaluate("document.getElementById('officialLinksBtn').click()")
         pg.wait_for_selector("#officialLinksOverlay.is-open")
         links = pg.evaluate("""[...document.querySelectorAll('#officialLinksModal a')].map(a => [a.textContent, a.href, a.target, a.rel])""")
-        self.assertEqual(len(links), 12)
+        self.assertEqual(len(links), 32)
         for _, href, target, rel in links:
             self.assertTrue(href.startswith("https://"))
             self.assertEqual(target, "_blank")
