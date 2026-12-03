@@ -183,6 +183,34 @@
     "ref": "c75460db3279"
   },
   {
+    "logid": "10771eff5670",
+    "date": "20270128",
+    "time": "1830",
+    "contents": "STAGE",
+    "title": "朗読×ACT「アイディール・セミナー/Prologue session-Replay-」",
+    "display_sp": "朗読×ACT「アイディール・セミナー」",
+    "url": "https://ideal-seminar.replay0.otonapro.com/",
+    "venue": "シアター1010",
+    "groups": [
+      "G2",
+      "YZH"
+    ],
+    "sns": [
+      {
+        "type": "x",
+        "urls": [
+          {
+            "url": "https://x.com/Girls2_official/status/2128424046698299862",
+            "member": [],
+            "tags": [
+              "舞台出演情報"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
     "logid": "7dc7aea31797",
     "date": "20270123",
     "time": "1730",
@@ -504,34 +532,6 @@
     "groups": [
       "G2",
       "L2"
-    ]
-  },
-  {
-    "logid": "10771eff5670",
-    "date": "20261228",
-    "time": "1830",
-    "contents": "STAGE",
-    "title": "朗読×ACT「アイディール・セミナー/Prologue session-Replay-」",
-    "display_sp": "朗読×ACT「アイディール・セミナー」",
-    "url": "https://ideal-seminar.replay0.otonapro.com/",
-    "venue": "シアター1010",
-    "groups": [
-      "G2",
-      "YZH"
-    ],
-    "sns": [
-      {
-        "type": "x",
-        "urls": [
-          {
-            "url": "https://x.com/Girls2_official/status/2128424046698299862",
-            "member": [],
-            "tags": [
-              "舞台出演情報"
-            ]
-          }
-        ]
-      }
     ]
   },
   {
