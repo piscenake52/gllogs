@@ -6078,6 +6078,18 @@
       {
         "no": 1,
         "title": "ダイジョウブ"
+      },
+      {
+        "no": 2,
+        "title": "Ring Ring♪"
+      },
+      {
+        "no": 3,
+        "title": "スキップ！"
+      },
+      {
+        "no": 4,
+        "title": "ダイジョウブ (mirage² ver.)"
       }
     ],
     "editions": [
@@ -6085,7 +6097,90 @@
         "name": "期間生産限定盤",
         "format": "CD+DVD",
         "note": "AICL-3714～3715",
-        "price": 4400
+        "price": 4400,
+        "extra": [
+          {
+            "section": "magical² SPECIAL LIVE 2019.3.29 at 大阪国際交流センター"
+          },
+          {
+            "no": "DVD1",
+            "title": "晴れるさ☀ (ライブ)"
+          },
+          {
+            "no": "DVD2",
+            "title": "OK (ライブ)"
+          },
+          {
+            "no": "DVD3",
+            "title": "超ラッキー☆ (ライブ)"
+          },
+          {
+            "no": "DVD4",
+            "title": "TOY BOY (ライブ)"
+          },
+          {
+            "no": "DVD5",
+            "title": "アキラメストがやってきた - 絆 2019 - ロイヤルドリームピュアライズ！ (ライブ)"
+          },
+          {
+            "no": "DVD6",
+            "title": "愛について♡ (ライブ)"
+          },
+          {
+            "no": "DVD7",
+            "title": "magical dream - ミツキ & シオリ - (ライブ)"
+          },
+          {
+            "no": "DVD8",
+            "title": "最強友情girl - モモカ & リン - (ライブ)"
+          },
+          {
+            "no": "DVD9",
+            "title": "絶対友情宣言！ (ライブ)"
+          },
+          {
+            "no": "DVD10",
+            "title": "サンキュー (ライブ)"
+          },
+          {
+            "no": "DVD11",
+            "title": "じゃん☆けん☆ぽん - mirage² - (ライブ)"
+          },
+          {
+            "no": "DVD12",
+            "title": "ダイジョウブ - Girls² - (ライブ)"
+          },
+          {
+            "no": "DVD13",
+            "title": "Catch Me ! - Girls² - (ライブ)"
+          },
+          {
+            "no": "DVD14",
+            "title": "ミルミル ～未来ミエル～ (ライブ)"
+          },
+          {
+            "no": "DVD15",
+            "title": "愛について♡ (ライブ)"
+          }
+        ],
+        "tracks": [
+          {
+            "no": 1,
+            "title": "ダイジョウブ"
+          },
+          {
+            "no": 2,
+            "title": "Ring Ring♪"
+          },
+          {
+            "no": 3,
+            "title": "スキップ！"
+          },
+          {
+            "no": 4,
+            "title": "ダイジョウブ (mirage² ver.)"
+          }
+        ]
       }
     ]
   },
