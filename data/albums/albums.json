@@ -2611,13 +2611,143 @@
         "name": "初回生産限定盤",
         "format": "CD+DVD",
         "note": "AICL-4403～4404",
-        "price": 5280
+        "price": 5280,
+        "extra": [
+          {
+            "no": "DVD1",
+            "title": "夢空に羽 (ミュージックビデオ)"
+          },
+          {
+            "no": "DVD2",
+            "title": "夢空に羽 (ダンスパフォーマンスビデオ)"
+          },
+          {
+            "no": "DVD3",
+            "title": "Brand New World! (LIVE)"
+          },
+          {
+            "no": "DVD4",
+            "title": "ichigo ～一期一会～ (LIVE)"
+          },
+          {
+            "no": "DVD5",
+            "title": "Shake!Shake!Shake! (LIVE)"
+          },
+          {
+            "no": "DVD6",
+            "title": "Lucky day☆ (LIVE)"
+          },
+          {
+            "no": "DVD7",
+            "title": "パリララ！ (LIVE)"
+          },
+          {
+            "no": "DVD8",
+            "title": "Smily Moon (LIVE)"
+          },
+          {
+            "no": "DVD9",
+            "title": "Lucky Time (LIVE)"
+          },
+          {
+            "no": "DVD10",
+            "title": "シュワシュワ (LIVE)"
+          },
+          {
+            "no": "DVD11",
+            "title": "Poppin’ pop party (ポピポパ) (LIVE)"
+          },
+          {
+            "no": "DVD12",
+            "title": "ベストフレンド (LIVE)"
+          },
+          {
+            "no": "DVD13",
+            "title": "LOVE MEETS GIRL (LIVE)"
+          },
+          {
+            "no": "DVD14",
+            "title": "キラキラなストーリー (LIVE)"
+          },
+          {
+            "no": "DVD15",
+            "title": "3・2・1...Break! (LIVE)"
+          },
+          {
+            "no": "DVD16",
+            "title": "キミすき (Live Version)"
+          },
+          {
+            "no": "DVD17",
+            "title": "神様Noでも僕らはYes (Live Version)"
+          },
+          {
+            "no": "DVD18",
+            "title": "君はダーリン (Live Version)"
+          },
+          {
+            "no": "DVD19",
+            "title": "DISCO TIME (Live Version)"
+          },
+          {
+            "no": "DVD20",
+            "title": "アイコトバ (Live Version)"
+          },
+          {
+            "no": "DVD21",
+            "title": "ツナグツナグ (Live Version)"
+          },
+          {
+            "no": "DVD22",
+            "title": "Fun!Fun!Fun! ～夢∞～ (Live Version)"
+          }
+        ],
+        "tracks": [
+          {
+            "no": 1,
+            "title": "夢空に羽"
+          },
+          {
+            "no": 2,
+            "title": "夏の魔法"
+          },
+          {
+            "no": 3,
+            "title": "Shooting Star"
+          }
+        ]
       },
       {
         "name": "通常盤",
         "format": "CD",
         "note": "AICL-4405",
-        "price": 1650
+        "price": 1650,
+        "tracks": [
+          {
+            "no": 1,
+            "title": "夢空に羽"
+          },
+          {
+            "no": 2,
+            "title": "夏の魔法"
+          },
+          {
+            "no": 3,
+            "title": "Shooting Star"
+          },
+          {
+            "no": 4,
+            "title": "夢空に羽 (Instrumental)"
+          },
+          {
+            "no": 5,
+            "title": "夏の魔法 (Instrumental)"
+          },
+          {
+            "no": 6,
+            "title": "Shooting Star (Instrumental)"
+          }
+        ]
       }
     ]
   },
