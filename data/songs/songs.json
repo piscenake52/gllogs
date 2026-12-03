@@ -155,7 +155,16 @@
     "artist": "mirage²",
     "title": "Sweet Time",
     "link": "https://music.youtube.com/watch?v=HOi_v54bXJ4",
-    "lyrics": "https://www.uta-net.com/song/279506/"
+    "lyrics": "https://www.uta-net.com/song/279506/",
+    "videos": [
+      {
+        "type": "Other",
+        "url": "https://www.youtube.com/watch?v=6XcPthr_rTM",
+        "tags": [
+          "Dance Lesson"
+        ]
+      }
+    ]
   },
   {
     "artist": "mirage² ココミ＆ヨツバ",
@@ -2788,7 +2797,16 @@
     "artist": "lovely²",
     "title": "銀河とクジラの船",
     "link": "https://music.youtube.com/watch?v=iZzQMcUC__o",
-    "lyrics": "https://www.uta-net.com/song/297593/"
+    "lyrics": "https://www.uta-net.com/song/297593/",
+    "videos": [
+      {
+        "type": "Other",
+        "url": "https://www.youtube.com/watch?v=Eag_HsBiURE",
+        "tags": [
+          "ダンスレクチャー"
+        ]
+      }
+    ]
   },
   {
     "artist": "lovely²",
