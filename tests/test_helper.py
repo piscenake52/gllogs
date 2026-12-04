@@ -190,6 +190,23 @@ class TestStartup(HelperCase):
 
 
 class TestLogs(HelperCase):
+    def test_schedule_row_can_be_added_and_removed(self):
+        pg = self.open()
+        self.new_log(pg, contents="LIVE", title="テスト公演")
+        pg.click("#glih-rpmd [data-m=schedule]")
+        add = pg.locator("#glih-rpsc button", has_text="+ schedule")
+        add.click()
+        add.click()
+        rows = pg.locator("#glih-rpsc .rpsrow")
+        self.assertEqual(rows.count(), 6)
+        rows.nth(4).locator(".rpd").fill("20261210")
+        rows.nth(4).locator(".rpf").fill("追加日程")
+        self.assertIn("20261210 - | テスト公演 追加日程 | LIVE", self.issue(pg)["repeat"])
+        rows.nth(4).locator(".rpxb").click()
+        self.assertEqual(rows.count(), 5)
+        self.assertNotIn("20261210", self.issue(pg)["repeat"])
+        self.assertEqual(self.errors, [])
+
     def test_new_log_is_sent_and_registered(self):
         pg = self.open()
         self.new_log(pg, contents="LIVE", title="テスト公演", venue="テスト会場", groups="G2")

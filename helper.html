@@ -2925,7 +2925,7 @@ html:has(#glih), body:has(#glih), :has(> #glih), :has(#glih):not(#glih) { backgr
         row.appendChild(chr);
         r.sf2.addEventListener('input', function () { [].forEach.call(chr.children, function (b2) { b2.classList.toggle('on', b2.textContent === r.sf2.value.trim()); }); });
         [].forEach.call(chr.children, function (b2) { b2.classList.toggle('on', b2.textContent === r.sf2.value.trim()); });
-        if (removable) { r.x = document.createElement('button'); r.x.type = 'button'; r.x.className = 'small rpxb'; r.x.textContent = '\u00d7'; r.x.title = 'remove'; r.x.style.cssText = 'margin:0'; col.insertBefore(r.x, r.sf2.nextSibling); } // the remove button: right end of the free input (label) line
+        if (removable) { r.x = document.createElement('button'); r.x.type = 'button'; r.x.className = 'small rpxb'; r.x.textContent = '\u00d7'; r.x.title = 'remove'; r.x.style.cssText = 'margin:0'; col.insertBefore(r.x, chr); } // the remove button: right end of the free input (label) line
         [].forEach.call(row0.querySelectorAll('input'), function (e) { e.addEventListener('input', changed); e.addEventListener('change', changed); });
         return row0;
       }
