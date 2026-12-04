@@ -6428,12 +6428,29 @@
     "time": "2000",
     "contents": "SNS",
     "title": "ききの踊ってみたチャレンジ　#128",
+    "url": "https://www.instagram.com/reel/DgKX8vQpS9m/",
     "groups": [
       "L2",
       "KIK"
     ],
+    "relations": [
+      "TBK"
+    ],
     "tags": [
+      "Rising Sun",
+      "EXILE",
       "ききの踊ってみたチャレンジ"
+    ],
+    "sns": [
+      {
+        "type": "instagram",
+        "urls": [
+          {
+            "url": "https://www.instagram.com/reel/DgKX8vQpS9m/",
+            "member": []
+          }
+        ]
+      }
     ]
   },
   {
