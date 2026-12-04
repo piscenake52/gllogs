@@ -1087,7 +1087,7 @@ html:has(#glih), body:has(#glih), :has(> #glih), :has(#glih):not(#glih) { backgr
         pjS.busy = false; box.readOnly = false; $('pjclr').disabled = false;
         // reflected, or possibly reflected (no result in time): the same text cannot be sent twice
         if (status === 'done' || status === 'timeout') pjS.done = text;
-        if (status === 'done') { delete ix.logs; pjLoad(); } else pjRender();
+        if (status === 'done') { $('pjsend').disabled = true; delete ix.logs; pjLoad(); } else pjRender(); // done: the button is disabled at once, not after the logs are loaded again
       });
     };
     $('fkind').addEventListener('change', pjShow);
