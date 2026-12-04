@@ -1883,6 +1883,34 @@
     ]
   },
   {
+    "logid": "17803b8d3212",
+    "date": "20261204",
+    "time": "1830",
+    "contents": "CL",
+    "title": "LDH NEWS CAST　増田來亜",
+    "groups": [
+      "G2",
+      "KUR"
+    ],
+    "tags": [
+      "LDH NEWS CAST"
+    ],
+    "sns": [
+      {
+        "type": "x",
+        "urls": [
+          {
+            "url": "https://x.com/CL_OFFICIAL_ACC/status/2128655111476125837",
+            "member": [],
+            "tags": [
+              "CL"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
     "logid": "3dc99d56bc73",
     "date": "20261204",
     "time": "1800",
@@ -1978,34 +2006,6 @@
             "member": [],
             "tags": [
               "配信決定"
-            ]
-          }
-        ]
-      }
-    ]
-  },
-  {
-    "logid": "17803b8d3212",
-    "date": "20261204",
-    "time": "",
-    "contents": "CL",
-    "title": "LDH NEWS CAST　増田來亜",
-    "groups": [
-      "G2",
-      "KUR"
-    ],
-    "tags": [
-      "LDH NEWS CAST"
-    ],
-    "sns": [
-      {
-        "type": "x",
-        "urls": [
-          {
-            "url": "https://x.com/CL_OFFICIAL_ACC/status/2128655111476125837",
-            "member": [],
-            "tags": [
-              "CL"
             ]
           }
         ]
