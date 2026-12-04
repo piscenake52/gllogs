@@ -1883,12 +1883,28 @@
     "time": "2000",
     "contents": "SNS",
     "title": "あかりんごの元気モリモリール　#130",
+    "url": "https://www.instagram.com/reel/DghjAjYJn-S/",
     "groups": [
       "L2",
       "AKR"
     ],
     "tags": [
+      "VIBE",
+      "GENERATIONS",
       "ダンスは遊びじゃない！"
+    ],
+    "sns": [
+      {
+        "type": "instagram",
+        "urls": [
+          {
+            "url": "https://www.instagram.com/reel/DghjAjYJn-S/",
+            "member": [
+              "AKR"
+            ]
+          }
+        ]
+      }
     ]
   },
   {
