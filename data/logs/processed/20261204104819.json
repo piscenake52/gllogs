@@ -1,0 +1,16 @@
+{
+  "_bulk": {
+    "op": "add",
+    "ids": [
+      "5245ca3f0cca",
+      "ef662c61e972",
+      "b73aa1de5963",
+      "9a48c31ab511",
+      "acfae4a04c8e",
+      "850c20108eee",
+      "9c34864b5933"
+    ],
+    "target": "tags",
+    "value": "Gtube"
+  }
+}
