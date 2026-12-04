@@ -1,0 +1,39 @@
+{
+  "logid": "53567898e5db",
+  "groups": [
+    "L2",
+    "RIN",
+    "HIR",
+    "KAN"
+  ],
+  "sns": [
+    {
+      "type": "tiktok",
+      "urls": [
+        {
+          "url": "https://vt.tiktok.com/ZSsGcdC5q/",
+          "member": [
+            "RIN",
+            "KAN"
+          ],
+          "tags": [
+            "ボブなの組体操"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "x",
+      "urls": [
+        {
+          "url": "https://x.com/Laki922official/status/2128850338962964731",
+          "member": [],
+          "tags": [
+            "TikTok更新"
+          ]
+        }
+      ]
+    }
+  ],
+  "_issue": "4248"
+}

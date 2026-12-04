@@ -2353,7 +2353,9 @@
     "title": "SNS　Laki",
     "groups": [
       "L2",
-      "HIR"
+      "RIN",
+      "HIR",
+      "KAN"
     ],
     "sns": [
       {
@@ -2376,6 +2378,33 @@
             ],
             "tags": [
               "幸せいっぱいの11月"
+            ]
+          }
+        ]
+      },
+      {
+        "type": "tiktok",
+        "urls": [
+          {
+            "url": "https://vt.tiktok.com/ZSsGcdC5q/",
+            "member": [
+              "RIN",
+              "KAN"
+            ],
+            "tags": [
+              "ボブなの組体操"
+            ]
+          }
+        ]
+      },
+      {
+        "type": "x",
+        "urls": [
+          {
+            "url": "https://x.com/Laki922official/status/2128850338962964731",
+            "member": [],
+            "tags": [
+              "TikTok更新"
             ]
           }
         ]
