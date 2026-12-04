@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>埋め込み再生テスト(一時)</title>
+<style>
+body{margin:0;padding:16px;font:14px/1.6 sans-serif;max-width:560px}
+input{width:100%;box-sizing:border-box;padding:8px;font-size:16px}
+section{margin:20px 0}
+button{padding:8px 16px;font-size:14px}
+iframe{display:block;width:100%;aspect-ratio:16/9;border:0;margin-top:8px}
+</style>
+</head>
+<body>
+<h1 style="font-size:16px">埋め込み再生テスト(一時)</h1>
+<p>動画の ID(11文字)。ア・イ・ウを1つずつ押して、再生できるか確認します。</p>
+<input id="vid" value="j-JtKEHXmR4" aria-label="動画ID">
+<section><button type="button" data-k="a">ア: youtube-nocookie.com・自動再生(今と同じ)</button><div></div></section>
+<section><button type="button" data-k="i">イ: youtube.com・自動再生</button><div></div></section>
+<section><button type="button" data-k="u">ウ: youtube-nocookie.com・自動再生なし(動画の再生ボタンを押す)</button><div></div></section>
+<p><a id="yt" target="_blank" rel="noopener noreferrer">YouTube で開く</a></p>
+<script>
+(function () {
+  var inp = document.getElementById('vid'), yt = document.getElementById('yt');
+  function id() { var v = inp.value.trim(); return /^[\w-]{11}$/.test(v) ? v : ''; }
+  function link() { yt.href = 'https://www.youtube.com/watch?v=' + id(); }
+  function clear() { [].forEach.call(document.querySelectorAll('section div'), function (d) { d.innerHTML = ''; }); }
+  inp.addEventListener('input', function () { clear(); link(); });
+  [].forEach.call(document.querySelectorAll('button[data-k]'), function (b) {
+    b.onclick = function () {
+      if (!id()) return;
+      clear(); // 同時に出すのは1つだけ
+      var k = b.getAttribute('data-k'), f = document.createElement('iframe');
+      f.title = b.textContent;
+      f.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen';
+      f.allowFullscreen = true;
+      f.referrerPolicy = 'strict-origin-when-cross-origin';
+      f.src = 'https://www.' + (k === 'i' ? 'youtube.com' : 'youtube-nocookie.com') + '/embed/' + id() + '?playsinline=1&rel=0' + (k === 'u' ? '' : '&autoplay=1');
+      b.nextElementSibling.appendChild(f);
+    };
+  });
+  link();
+})();
+</script>
+</body>
+</html>
