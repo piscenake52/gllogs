@@ -4893,12 +4893,26 @@
     "time": "2000",
     "contents": "SNS",
     "title": "あかりんごの元気モリモリール　#129",
+    "url": "https://www.instagram.com/reel/DgPrbKQJOTs/",
     "groups": [
       "L2",
       "AKR"
     ],
     "tags": [
+      "Heads or Tails",
+      "EXILE",
       "ダンスは遊びじゃない！"
+    ],
+    "sns": [
+      {
+        "type": "instagram",
+        "urls": [
+          {
+            "url": "https://www.instagram.com/reel/DgPrbKQJOTs/",
+            "member": []
+          }
+        ]
+      }
     ]
   },
   {
