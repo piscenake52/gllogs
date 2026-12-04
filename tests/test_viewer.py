@@ -424,13 +424,13 @@ class TestOfficialLinks(ViewerCase):
         pg.evaluate("document.getElementById('officialLinksBtn').click()")
         pg.wait_for_selector("#officialLinksOverlay.is-open")
         links = pg.evaluate("""[...document.querySelectorAll('#officialLinksModal a')].map(a => [a.textContent, a.href, a.target, a.rel])""")
-        self.assertEqual(len(links), 42)
+        self.assertEqual(len(links), 47)
         for _, href, target, rel in links:
             self.assertTrue(href.startswith("https://"))
             self.assertEqual(target, "_blank")
             self.assertIn("noopener", rel)
         names = pg.evaluate("[...document.querySelectorAll('.official-name')].map(e => e.textContent)")
-        self.assertEqual(names, ["Girls\u00b2", "Laki", "CL \u756a\u7d44", "miracle\u00b2", "magical\u00b2", "mirage\u00b2", "lovely\u00b2"])
+        self.assertEqual(names, ["Girls\u00b2", "Laki", "CL", "miracle\u00b2", "magical\u00b2", "mirage\u00b2", "lovely\u00b2"])
         # 表示アニメーション: 開いたあとは通常位置、閉じる前は少し下・小さい(共通の .popup-box と同じ)
         self.assertEqual(pg.evaluate("getComputedStyle(document.querySelector('#officialLinksModal')).transition").count("transform"), 1)
         # HELP より前面に出ている
