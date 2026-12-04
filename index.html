@@ -3990,8 +3990,9 @@ button:not(:disabled):active, [role="button"]:active, .tag-chip:active, .checks 
   const videosByTitle = (title, artist) => {
     const key = (title || '').trim().toLowerCase();
     if (!key) return [];
-    const hits = (songIndex().lower.get(key) || []).filter(s => Array.isArray(s.videos) && s.videos.some(v => v && /^https?:\/\//.test(v.url || '')));
-    const f = pickSong(hits, artist);
+    // artistが一致する同名曲があればその曲だけを見る(映像が無ければ無し)。一致する曲が無いとき(カバーなど)は曲名だけで引く
+    const all = songIndex().lower.get(key) || [], own = artist ? all.filter(s => artistHit(artist, s.artist)) : [];
+    const f = (own.length ? own : all).find(s => Array.isArray(s.videos) && s.videos.some(v => v && /^https?:\/\//.test(v.url || '')));
     return f ? sortVideos(f.videos.filter(v => v && /^https?:\/\//.test(v.url || ''))) : [];
   };
   // 表示順: MV, Dance Practice, Performance, Lyric, Live, Reaction, Call Lecture の順。それ以外(Otherや自由入力)はその後ろに登録順のまま、Fancam は常に一番下

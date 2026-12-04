@@ -99,6 +99,8 @@ class ViewerCase(unittest.TestCase):
                 body = "{not json" if m == "badjson" else payload
                 return r.fulfill(status=200, content_type="application/json", body=body)
             body = json.dumps(SETLISTS) if "setlist" in u else "[]"
+            if "songs.json" in u and "songs" in st:
+                body = json.dumps(st["songs"], ensure_ascii=False)
             return r.fulfill(status=200, content_type="application/json", body=body)
 
         pg.route("**/*", handle)
@@ -439,6 +441,26 @@ class TestOfficialLinks(ViewerCase):
         pg.keyboard.press("Escape")
         pg.wait_for_selector("#officialLinksOverlay:not(.is-open)", state="attached")
         self.assertTrue(pg.evaluate("document.getElementById('helpModalOverlay').classList.contains('is-open')"))
+
+
+class TestVideoLookup(ViewerCase):
+    """映像アイコン: artist が一致する同名曲があればその曲の映像だけ。無いとき(カバーなど)は曲名だけで引く。"""
+
+    def test_other_artists_video_is_not_used_for_own_song(self):
+        import unittest.mock as um
+        vids = [{"type": "MV", "url": "https://youtu.be/abcdefghijk"}]
+        songs = [{"artist": "Girls²", "title": "A", "videos": vids}, {"artist": "Laki", "title": "A"},
+                 {"artist": "Girls²", "title": "B", "videos": vids}]
+        sl = [{"setlistid": "S1", "title": "T", "artist": "Laki",
+               "songs": [{"order": 1, "title": "A"}, {"order": 2, "title": "B"}]}]
+        with um.patch.object(sys.modules[__name__], "SETLISTS", sl):
+            pg = self.open([row(1, "1800", "LIVE", "公演", setlistid="S1")], route_state={"songs": songs})
+            pg.evaluate("document.querySelector('.setlist-icon').click()")
+            pg.wait_for_selector(".setlist-song-order", state="attached")
+        shown = pg.evaluate("[...document.querySelectorAll('.setlist-song-order')]"
+                            ".map(e => !!e.parentNode.querySelector('.song-vid[data-song]'))")
+        self.assertEqual(shown, [False, True])
+        self.assertEqual(self.errors, [])
 
 
 class TestVideoThumbnails(ViewerCase):
