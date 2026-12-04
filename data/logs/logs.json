@@ -2373,6 +2373,37 @@
     ]
   },
   {
+    "logid": "6a24b06117b2",
+    "date": "20261203",
+    "time": "",
+    "contents": "SNS",
+    "title": "SNS　Laki",
+    "groups": [
+      "L2",
+      "RIN"
+    ],
+    "sns": [
+      {
+        "type": "instagram",
+        "urls": [
+          {
+            "url": "https://www.instagram.com/p/Dge3VObD6pn/",
+            "member": [
+              "RIN"
+            ],
+            "with": [
+              "AKR",
+              "KIK"
+            ],
+            "tags": [
+              "ありがとうございました"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
     "logid": "5642a436d58a",
     "date": "20261202",
     "time": "2359",
