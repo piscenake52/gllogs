@@ -441,6 +441,44 @@ class TestOfficialLinks(ViewerCase):
         self.assertTrue(pg.evaluate("document.getElementById('helpModalOverlay').classList.contains('is-open')"))
 
 
+class TestVideoThumbnails(ViewerCase):
+    """動画ポップアップの THUMBNAIL スイッチ: 最初は OFF(番号表示・画像は読まない)。ON でサムネイルと埋め込み再生。"""
+
+    def setup_popup(self):
+        pg = self.open([row(1, "1800", "LIVE", "公演")])
+        self.requests = []
+        pg.on("request", lambda r: self.requests.append(r.url) if "ytimg" in r.url or "youtube" in r.url else None)
+        pg.route("https://i.ytimg.com/**", lambda r: r.fulfill(status=200, content_type="image/svg+xml",
+                                                             body='<svg xmlns="http://www.w3.org/2000/svg"/>'))
+        pg.route("https://www.youtube-nocookie.com/**", lambda r: r.fulfill(status=200, content_type="text/html", body="player"))
+        pg.evaluate("""() => {
+            const links = document.getElementById('vidModalBody');
+            document.getElementById('vidModalOverlay').classList.add('is-open');
+            links.innerHTML = '<div class="sns-modal-type-row"><span class="sns-modal-links"><span class="sns-modal-item">'
+              + '<a class="sns-modal-link" href="https://youtu.be/abcdefghijk?t=1m5s" data-yt="abcdefghijk" data-start="65"><span class="vid-num">1</span></a>'
+              + '</span></span></div>';
+        }""")
+        return pg
+
+    def test_off_by_default_then_play(self):
+        pg = self.setup_popup()
+        state = "document.getElementById('vidThumbSwitch').getAttribute('aria-checked')"
+        self.assertEqual(pg.evaluate(state), "false")
+        self.assertEqual(self.requests, [])
+        pg.click("#vidThumbSwitch")
+        self.assertEqual(pg.evaluate(state), "true")
+        self.assertEqual(pg.evaluate("localStorage.getItem('vidThumbMode')"), "1")
+        pg.wait_for_selector("#vidModal .vid-thumb", state="attached")
+        pg.click("#vidModal .sns-modal-link")
+        frame = pg.locator("#vidModal iframe")
+        self.assertIn("/embed/abcdefghijk?", frame.get_attribute("src"))
+        self.assertIn("start=65", frame.get_attribute("src"))
+        self.assertGreaterEqual(frame.evaluate("e => e.offsetHeight"), 200)
+        pg.click("#vidModalCloseBtn")
+        pg.wait_for_selector("#vidModal iframe", state="detached")
+        self.assertEqual(self.errors, [])
+
+
 class TestHeaderTooltips(ViewerCase):
     """PC(ホバーできる環境)では、ヘッダーのアイコンボタンに title のツールチップが付く。"""
 

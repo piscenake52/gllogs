@@ -1211,6 +1211,28 @@ button:not(:disabled):active, [role="button"]:active, .tag-chip:active, .checks 
 .fold-btn, .fold-btn .fold-tx, .set-chip.is-fold { font-weight: 700 !important; } /* 折りたたみボタン(ALL/YEAR…)は、ON/OFFとも太字 */
 /* ヘッダーなどの文字ボタンは、折りたたみボタン(ALL/YEAR/…)と同じ文字サイズ・字間にそろえる。ON/OFFで幅が変わらないよう、状態に関係なく常に適用する(アイコンだけのボタンは対象外) */
 .date-part-btn:not(:has(svg)), #iconToggleBtn, #filterSummaryToggleBtn, #todayToggleBtn, #songToggleBtn, #textSizeBtn, .sort-arrow-btn { font-size: var(--fs-xs); letter-spacing: 0.3px; }
+/* 動画ポップアップのサムネイル表示(THUMBNAIL スイッチ。最初は OFF) */
+.vid-modal .sns-modal-foot { gap: 18px; }
+.vid-cap, .vid-thumb, .vid-player { display: none; }
+#vidModal.is-thumbs .sns-modal-body { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); grid-auto-flow: row dense; gap: 10px 8px; align-items: start; }
+#vidModal.is-thumbs .sns-modal-title { grid-column: 1 / -1; margin-bottom: 0; }
+#vidModal.is-thumbs .sns-modal-type-row, #vidModal.is-thumbs .sns-modal-links { display: contents; }
+#vidModal.is-thumbs .sns-modal-type-label { display: none; }
+#vidModal.is-thumbs .sns-modal-item { display: flex; flex-direction: column; align-items: stretch; gap: 3px; width: auto; }
+#vidModal.is-thumbs .sns-modal-link { position: relative; display: block; width: 100%; height: auto; min-width: 0; aspect-ratio: 16 / 9; padding: 0; overflow: hidden; border-radius: var(--r-s, 8px); }
+#vidModal.is-thumbs .vid-num { display: none; }
+#vidModal.is-thumbs .vid-thumb { display: block; position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; opacity: 0; transition: opacity var(--dur-m); }
+#vidModal.is-thumbs .vid-thumb.is-loaded { opacity: 1; }
+#vidModal.is-thumbs .sns-modal-link.has-thumb::before { content: ""; position: absolute; z-index: 1; left: 50%; top: 50%; margin: -6px 0 0 -4px; border-left: 11px solid #fff; border-top: 6px solid transparent; border-bottom: 6px solid transparent; }
+#vidModal.is-thumbs .sns-modal-link.has-thumb::after { content: ""; position: absolute; left: 50%; top: 50%; width: 34px; height: 24px; margin: -12px 0 0 -17px; border-radius: 6px; background: rgba(0,0,0,.65); }
+#vidModal.is-thumbs .vid-cap { display: flex; align-items: center; gap: 5px; min-width: 0; font-size: calc(var(--data-font-scale) * var(--fs-s)); font-weight: 600; }
+#vidModal.is-thumbs .sns-modal-item.is-playing { grid-column: 1 / -1; }
+#vidModal.is-thumbs .sns-modal-item.is-playing .sns-modal-link { display: none; }
+#vidModal.is-thumbs .vid-player { display: block; }
+.vid-player iframe { display: block; width: 100%; aspect-ratio: 16 / 9; height: auto; min-height: 200px; border: 0; border-radius: var(--r-s, 8px); background: #000; }
+.vid-player a { display: block; text-align: right; margin-top: 3px; color: var(--text); font-size: var(--fs-xs); }
+#vidModal.is-thumbs { width: min(360px, 100%); }
+@media (hover: hover) and (pointer: fine) { #vidModal.is-thumbs { resize: horizontal; min-width: 280px; max-width: calc(100vw - 40px); } }
 </style>
 </head>
 <body>
@@ -1444,6 +1466,7 @@ button:not(:disabled):active, [role="button"]:active, .tag-chip:active, .checks 
     <button type="button" class="sns-modal-close" id="vidModalCloseBtn" aria-label="Close">&#215;</button>
     <div class="sns-modal-body" id="vidModalBody"></div>
     <div class="sns-modal-foot">
+      <button type="button" class="sns-tag-switch" id="vidThumbSwitch" role="switch" aria-label="THUMBNAIL" aria-checked="false"><span class="sns-tag-track"><span class="sns-tag-knob"></span></span><span class="sns-tag-emoji" aria-hidden="true"><svg class="vid-thumb-ic" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="2.5"/><circle cx="8.5" cy="9.5" r="1.7"/><path d="M4 18l5-5 4 4 3-3 4 4"/></svg></span></button>
       <button type="button" class="sns-tag-switch" id="vidTagSwitch" role="switch" aria-label="TAG" aria-checked="false"><span class="sns-tag-track"><span class="sns-tag-knob"></span></span><span class="sns-tag-emoji" aria-hidden="true"><svg class="ui-ic" viewBox="0 0 24 24" aria-hidden="true"><g transform="translate(12 12) scale(1.12) translate(-12 -12)"><path d="M3 3.5A.5.5 0 0 1 3.5 3H11.7a1 1 0 0 1 .7.3l8.3 8.3a1.6 1.6 0 0 1 0 2.2l-6.9 6.9a1.6 1.6 0 0 1-2.2 0L2.3 12.4A1 1 0 0 1 2 11.7z" fill="#fcd29a" stroke="#e39a3d" stroke-width="1.3" stroke-linejoin="round"/><circle cx="7.6" cy="7.6" r="1.7" fill="#fff" stroke="#e39a3d" stroke-width="1"/></g></svg></span></button>
     </div>
   </div>
@@ -4743,7 +4766,7 @@ button:not(:disabled):active, [role="button"]:active, .tag-chip:active, .checks 
   registerOverlay(snsModalOverlay, closeSnsModal);
 
   // 動画リンクのポップアップ(snsポップアップと同じ見た目・動き)。種類ごとに行を作り、動画は番号チップ。TAGスイッチでタグを出す(状態は保存)
-  const vidModalOverlay = $('vidModalOverlay'), vidModalBody = $('vidModalBody'), vidModalBox = $('vidModal'), vidTagSwitch = $('vidTagSwitch');
+  const vidModalOverlay = $('vidModalOverlay'), vidModalBody = $('vidModalBody'), vidModalBox = $('vidModal'), vidTagSwitch = $('vidTagSwitch'), vidThumbSwitch = $('vidThumbSwitch');
   const VIDEO_ICON_PATHS = {
     'mv': '<path d="M4 11l1.3-5.2L20 9v2"/><rect x="4" y="11" width="16" height="9" rx="1.4"/><path d="M8.3 6.8l1.7 3.2M13 7.7l1.7 3.1"/>',
     'dance practice': '<circle cx="13" cy="4.8" r="2"/><path d="M12.5 8l-3.5 5 3.3 2.2L10.5 21M12.5 8l4 3.2 3-1M12.3 15.2l4.2 2.3"/>',
@@ -4765,6 +4788,87 @@ button:not(:disabled):active, [role="button"]:active, .tag-chip:active, .checks 
     setVidTagMode(on, true);
     store.set('vidTagMode', on ? '1' : '0');
   };
+  // サムネイル表示: YouTube の URL から ID と再生開始位置(t / start)を取り出す。OFF の間は画像を読み込まない
+  const ytOfUrl = url => {
+    const m = String(url || '').match(/^https?:\/\/(?:www\.|m\.|music\.)?(?:youtu\.be\/|youtube\.com\/(?:watch\?(?:[^#]*&)?v=|shorts\/|live\/|embed\/))([\w-]{11})(?![\w-])/);
+    if (!m) return null;
+    const t = String(url).match(/[?&#](?:t|start)=(?:(\d+)h)?(?:(\d+)m)?(\d+)?s?(?=&|#|$)/);
+    return { id: m[1], start: t ? (+t[1] || 0) * 3600 + (+t[2] || 0) * 60 + (+t[3] || 0) : 0 };
+  };
+  const stopVidPlayer = () => vidModalBody.querySelectorAll('.sns-modal-item.is-playing').forEach(it => {
+    it.classList.remove('is-playing');
+    const pl = it.querySelector('.vid-player'); if (pl) pl.remove();
+  });
+  const playVid = link => {
+    stopVidPlayer();
+    const item = link.parentNode, box = document.createElement('span'), f = document.createElement('iframe'), a = document.createElement('a');
+    box.className = 'vid-player';
+    f.title = link.getAttribute('aria-label') || 'Video';
+    f.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen';
+    f.allowFullscreen = true;
+    f.referrerPolicy = 'strict-origin-when-cross-origin';
+    f.src = `https://www.youtube-nocookie.com/embed/${link.dataset.yt}?autoplay=1&playsinline=1&rel=0&start=${Number(link.dataset.start) || 0}`;
+    a.href = link.href; a.target = '_blank'; a.rel = 'noopener noreferrer';
+    a.textContent = 'YouTube \u3067\u958b\u304f';
+    box.append(f, a);
+    item.insertBefore(box, link);
+    item.classList.add('is-playing');
+    box.scrollIntoView({ block: 'nearest', behavior: reduceMotion() ? 'auto' : 'smooth' });
+  };
+  const loadVidThumbs = () => vidModalBody.querySelectorAll('.sns-modal-link[data-yt]:not(.has-thumb)').forEach(link => {
+    const img = document.createElement('img');
+    img.className = 'vid-thumb'; img.alt = ''; img.loading = 'lazy';
+    img.onload = () => img.classList.add('is-loaded');
+    img.src = `https://i.ytimg.com/vi/${link.dataset.yt}/mqdefault.jpg`;
+    link.classList.add('has-thumb');
+    link.appendChild(img);
+  });
+  let vidWidth = ''; // PCでドラッグして変えた幅(サムネイル表示のときだけ使う)
+  const setVidThumbMode = (on, animate) => {
+    const move = animate && !reduceMotion();
+    const items = move ? [...vidModalBody.querySelectorAll('.sns-modal-item')] : [];
+    const first = items.map(el => el.getBoundingClientRect());
+    const size0 = { h: vidModalBox.offsetHeight, w: vidModalBox.offsetWidth };
+    if (!on) { stopVidPlayer(); if (vidModalBox.classList.contains('is-thumbs') && vidModalBox.style.width) vidWidth = vidModalBox.style.width; }
+    vidThumbSwitch.setAttribute('aria-checked', on ? 'true' : 'false');
+    vidModalBox.classList.toggle('is-thumbs', on);
+    vidModalBox.style.width = on ? vidWidth : '';
+    if (on) loadVidThumbs();
+    if (!move) return;
+    const opt = { duration: MOTION.m, easing: MOTION.easeM };
+    items.forEach((el, i) => {
+      const r = el.getBoundingClientRect();
+      el.animate([{ transform: `translate(${first[i].left - r.left}px, ${first[i].top - r.top}px)`, opacity: .2 }, { transform: 'none', opacity: 1 }], opt);
+    });
+    const size1 = { h: vidModalBox.offsetHeight, w: vidModalBox.offsetWidth };
+    if (Math.abs(size1.h - size0.h) > 1 || Math.abs(size1.w - size0.w) > 1) {
+      vidModalBox.style.overflow = 'hidden';
+      const restore = () => { vidModalBox.style.overflow = ''; };
+      const an = vidModalBox.animate([{ height: size0.h + 'px', width: size0.w + 'px' }, { height: size1.h + 'px', width: size1.w + 'px' }], opt);
+      an.addEventListener('finish', restore);
+      an.addEventListener('cancel', restore);
+    }
+  };
+  vidThumbSwitch.onclick = () => {
+    const on = vidThumbSwitch.getAttribute('aria-checked') !== 'true';
+    setVidThumbMode(on, true);
+    store.set('vidThumbMode', on ? '1' : '0');
+  };
+  vidModalBody.addEventListener('click', e => {
+    const link = e.target.closest('.sns-modal-link[data-yt]');
+    if (!link || !vidModalBox.classList.contains('is-thumbs') || e.button || e.ctrlKey || e.metaKey || e.shiftKey) return;
+    e.preventDefault();
+    playVid(link);
+  });
+  // 閉じたら再生を止める。幅のドラッグをポップアップの外で離しても、背景のクリックとみなして閉じない
+  new MutationObserver(() => { if (!vidModalOverlay.classList.contains('is-open')) stopVidPlayer(); }).observe(vidModalOverlay, { attributes: true, attributeFilter: ['class'] });
+  let vidDrag = false;
+  vidModalBox.addEventListener('mousedown', () => { vidDrag = true; });
+  document.addEventListener('mouseup', () => {
+    if (vidDrag && vidModalBox.classList.contains('is-thumbs') && vidModalBox.style.width) vidWidth = vidModalBox.style.width;
+    setTimeout(() => { vidDrag = false; }, 0);
+  });
+  vidModalOverlay.addEventListener('click', e => { if (vidDrag && e.target === vidModalOverlay) e.stopImmediatePropagation(); }, true);
   const openVideoModal = (vids, title, artist) => {
     try {
       // 同じ種類(大文字小文字は区別しない)をまとめる。種類の並びと、その中の登録順は videosByTitle の並びのまま
@@ -4779,7 +4883,9 @@ button:not(:disabled):active, [role="button"]:active, .tag-chip:active, .checks 
         const itemsHtml = g.list.map((v, i) => {
           const tags = Array.isArray(v.tags) ? v.tags.filter(Boolean) : [];
           const tagHtml = tags.length ? `<span class="sns-modal-tagtext">${tags.map(t => `<button type="button" class="tag-chip" data-tag="${escapeHtml(t)}">${escapeHtml(t)}</button>`).join('')}</span>` : '';
-          return `<span class="sns-modal-item"><a class="sns-modal-link" href="${escapeHtml(v.url)}" target="_blank" rel="noopener noreferrer">${i + 1}</a>${tagHtml}</span>`;
+          const yt = ytOfUrl(v.url);
+          const cap = `<span class="vid-cap">${videoIconHtml(g.key)}<span>${escapeHtml(g.label)}${g.list.length > 1 ? ' ' + (i + 1) : ''}</span></span>`;
+          return `<span class="sns-modal-item"><a class="sns-modal-link" href="${escapeHtml(v.url)}" target="_blank" rel="noopener noreferrer" aria-label="${escapeHtml(g.label)} ${i + 1}"${yt ? ` data-yt="${yt.id}" data-start="${yt.start}"` : ''}><span class="vid-num">${i + 1}</span></a>${cap}${tagHtml}</span>`;
         }).join('');
         return `<div class="sns-modal-type-row"><span class="sns-modal-type-label">${videoIconHtml(g.key)}<span>${escapeHtml(g.label)}</span></span><span class="sns-modal-links" style="--cols:${Math.min(g.list.length, 5)}">${itemsHtml}</span></div>`;
       }).join('');
@@ -4789,6 +4895,7 @@ button:not(:disabled):active, [role="button"]:active, .tag-chip:active, .checks 
       console.error('Failed to render video modal:', err);
       vidModalBody.innerHTML = '<div class="sns-modal-empty">LOAD ERROR</div>';
     }
+    setVidThumbMode(store.get('vidThumbMode', '0') === '1', false);
     setVidTagMode(store.get('vidTagMode', '0') === '1', false); // TAGスイッチの前回の状態で開く
     vidModalOverlay.classList.add('is-open');
   };
