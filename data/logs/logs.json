@@ -2102,6 +2102,43 @@
     ]
   },
   {
+    "logid": "53567898e5db",
+    "date": "20261204",
+    "time": "",
+    "contents": "SNS",
+    "title": "SNS　Laki",
+    "groups": [
+      "L2",
+      "HIR"
+    ],
+    "sns": [
+      {
+        "type": "instagram",
+        "urls": [
+          {
+            "url": "https://www.instagram.com/p/DghjNkzGOXh/",
+            "member": [
+              "HIR"
+            ],
+            "with": [
+              "RIN",
+              "TBK",
+              "HIR",
+              "YUW",
+              "KAN",
+              "RRK",
+              "AKR",
+              "KIK"
+            ],
+            "tags": [
+              "幸せいっぱいの11月"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
     "logid": "49b23abe2d3b",
     "date": "20261203",
     "time": "2000",
