@@ -2097,8 +2097,11 @@
     "title": "SNS　Girls²",
     "groups": [
       "G2",
+      "YZH",
+      "MMK",
       "MSK",
-      "YOK"
+      "YOK",
+      "KIR"
     ],
     "sns": [
       {
@@ -2112,6 +2115,19 @@
             ],
             "tags": [
               "推し旅"
+            ]
+          },
+          {
+            "url": "https://x.com/Girls2_official/status/2128828369278222416",
+            "member": [
+              "YZH",
+              "MMK",
+              "MSK",
+              "KIR"
+            ],
+            "tags": [
+              "SPÉTI TOKYO",
+              "ELLY"
             ]
           }
         ]
