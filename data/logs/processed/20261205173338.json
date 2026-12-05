@@ -1,0 +1,37 @@
+{
+  "logid": "2dd706948ae0",
+  "sns": [
+    {
+      "type": "x",
+      "urls": [
+        {
+          "url": "https://x.com/Laki922official/status/2129129389644562806",
+          "member": [
+            "KAN",
+            "KIK"
+          ],
+          "tags": [
+            "TikTok更新",
+            "LDHの佐藤さん"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "tiktok",
+      "urls": [
+        {
+          "url": "https://vt.tiktok.com/ZSsnYfStL/",
+          "member": [
+            "KAN",
+            "KIK"
+          ],
+          "tags": [
+            "LDHの佐藤さん"
+          ]
+        }
+      ]
+    }
+  ],
+  "_issue": "4287"
+}
