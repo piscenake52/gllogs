@@ -501,7 +501,7 @@ html:has(#glih), body:has(#glih), :has(> #glih), :has(#glih):not(#glih) { backgr
   var root = document.getElementById('glih');
   var DASH = '\u2014'; // em dash
   // tracking / display parameters are removed from links (a pasted or entered value, and everything that is sent):
-  // every site: utm_* / g_st / lang=ja. X: s t a, /photo/N /video/N, twitter.com -> x.com. Instagram: the whole query. YouTube: si (t stays). TikTok: _r _t. CL: lang and the view parameters
+  // every site: utm_* / g_st / lang=ja. X: s t a, /photo/N /video/N, twitter.com -> x.com. Instagram: the whole query. YouTube: si (t stays). TikTok: _r _t. LDH: lang=jpn. CL: lang and the view parameters
   function stripTrack(text) {
     return String(text).replace(/https?:\/\/[^\s"'<>\\|｜]+/gi, function (u) {
       var m = u.match(/^(https?:\/\/)([^\/?#]+)([^?#]*)(\?[^#]*)?(#.*)?$/i); if (!m) return u;
@@ -512,6 +512,7 @@ html:has(#glih), body:has(#glih), :has(> #glih), :has(#glih):not(#glih) { backgr
       } else if (h === 'instagram.com') own = /^/;
       else if (h === 'youtube.com' || h === 'youtu.be') own = /^si(=|$)/;
       else if (/(^|\.)tiktok\.com$/.test(h)) own = /^(_r|_t)(=|$)/;
+      else if (h === 'ldh.co.jp') own = /^lang=jpn$/;
       else if (/(^|\.)cl-live\.com$/.test(h)) own = /^(lang|app|nolayout|theme|replyFilter|replyOrder)(=|$)/;
       var all = m[4] ? m[4].slice(1).split('&') : [];
       var keep = all.filter(function (q) { return !(/^(utm_[^=]*|g_st)(=|$)/.test(q) || q === 'lang=ja' || (own && own.test(q))); });

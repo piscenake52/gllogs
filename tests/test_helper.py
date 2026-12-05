@@ -334,6 +334,7 @@ class TestPasteJson(HelperCase):
             "https://maps.app.goo.gl/AbC?g_st=ac": "https://maps.app.goo.gl/AbC",
             "https://example.com/?lang=ja": "https://example.com/",
             "https://example.com/d.php?lang=jpn&id=1": "https://example.com/d.php?lang=jpn&id=1",
+            "https://www.ldh.co.jp/news/detail.php?lang=jpn&site=Egirls&newsid=1": "https://www.ldh.co.jp/news/detail.php?site=Egirls&newsid=1",
             "https://www.cl-live.com/p/AbC?lang=ja&app=1&theme=0&utm_campaign=z": "https://www.cl-live.com/p/AbC",
             "https://mobile.twitter.com/a/status/1/photo/13?s=20": "https://x.com/a/status/1",
             "https://x.com/a/status/1/video/1": "https://x.com/a/status/1",
