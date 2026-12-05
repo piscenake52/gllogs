@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-03T19:37:05Z",
- "total": 11905,
- "checked": 10246,
+ "updated": "2026-12-05T00:56:07Z",
+ "total": 11908,
+ "checked": 10496,
  "ng": 5,
  "items": [
   {
@@ -30,7 +30,10 @@
   {
    "url": "https://girls2-fc.jp/page/gtube",
    "logids": [
-    "7d50b81c12f4"
+    "5245ca3f0cca",
+    "9a48c31ab511",
+    "850c20108eee",
+    "9c34864b5933"
    ],
    "fields": [
     "url"
