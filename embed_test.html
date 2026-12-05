@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>埋め込み確認(一時)</title>
+<style>
+body { font-family: sans-serif; margin: 0 auto; padding: 16px; max-width: 420px; line-height: 1.6; }
+h2 { font-size: 16px; margin: 28px 0 8px; }
+button { font-size: 15px; padding: 8px 16px; }
+iframe { display: block; width: 100%; border: 1px solid #ccc; margin-top: 8px; }
+.ig { height: 620px; }
+.tt { height: 640px; }
+pre { white-space: pre-wrap; overflow-wrap: anywhere; font-size: 12px; background: #f2f2f2; padding: 8px; }
+</style>
+</head>
+<body>
+<p>確認すること: それぞれ「表示」を押して、<b>表示されるか</b>、<b>画面内で再生できるか</b>(「Instagramで見る」などになるか)。</p>
+
+<h2>1. Instagram 投稿(写真)</h2>
+<button data-src="https://www.instagram.com/p/DghfhK7oLDI/embed/" data-cls="ig">表示</button>
+
+<h2>2. Instagram リール(簡単な埋め込み)</h2>
+<button data-src="https://www.instagram.com/reel/DgjzQUpJOVi/embed/" data-cls="ig">表示</button>
+
+<h2>3. Instagram リール(公式の埋め込みコード)</h2>
+<button id="official">表示</button>
+<div id="officialBox"></div>
+
+<h2>4. TikTok(短縮URLから)</h2>
+<button class="tiktok" data-url="https://vt.tiktok.com/ZSsnYfStL/">表示</button>
+<h2>5. TikTok(短縮URLから・別の投稿)</h2>
+<button class="tiktok" data-url="https://vt.tiktok.com/ZSsGcpR66/">表示</button>
+
+<script>
+function frame(src, cls) {
+  var f = document.createElement('iframe');
+  f.src = src; f.className = cls;
+  f.allow = 'autoplay; encrypted-media; fullscreen; picture-in-picture';
+  f.allowFullscreen = true;
+  return f;
+}
+document.querySelectorAll('button[data-src]').forEach(function (b) {
+  b.onclick = function () { b.after(frame(b.dataset.src, b.dataset.cls)); b.disabled = true; };
+});
+document.getElementById('official').onclick = function () {
+  this.disabled = true;
+  document.getElementById('officialBox').innerHTML = '<blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/reel/DgjzQUpJOVi/" data-instgrm-version="14" style="width:100%;min-width:300px;margin:8px 0"><a href="https://www.instagram.com/reel/DgjzQUpJOVi/">Instagram</a></blockquote>';
+  var s = document.createElement('script');
+  s.src = 'https://www.instagram.com/embed.js';
+  document.body.appendChild(s);
+};
+document.querySelectorAll('button.tiktok').forEach(function (b) {
+  b.onclick = function () {
+    b.disabled = true;
+    var out = document.createElement('pre');
+    out.textContent = '取得中...';
+    b.after(out);
+    fetch('https://www.tiktok.com/oembed?url=' + encodeURIComponent(b.dataset.url))
+      .then(function (r) { return r.json(); })
+      .then(function (j) {
+        out.textContent = '投稿ID: ' + (j.embed_product_id || 'なし') + '\nサムネイル: ' + (j.thumbnail_url ? 'あり' : 'なし') + '\n返ってきた項目: ' + Object.keys(j).join(', ');
+        if (j.thumbnail_url) { var i = document.createElement('img'); i.src = j.thumbnail_url; i.style.width = '50%'; out.after(i); }
+        if (j.embed_product_id) out.after(frame('https://www.tiktok.com/player/v1/' + encodeURIComponent(j.embed_product_id), 'tt'));
+      })
+      .catch(function (e) { out.textContent = '取得できません: ' + e; });
+  };
+});
+</script>
+</body>
+</html>
