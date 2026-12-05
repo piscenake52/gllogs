@@ -33,7 +33,7 @@ try {
     __h.split('&').forEach(function (p) { var k = p.indexOf('='); if (k > 0) { try { __S[p.slice(0, k)] = decodeURIComponent(p.slice(k + 1).replace(/\+/g, ' ')); } catch (e) {} } });
     window.__share = __S;
     var __I = __S.i || '', __D = __S.d || '', __ov = {}, __b = function (c) { return __I.indexOf(c) >= 0 ? 'true' : 'false'; };
-    __ov.gl_log_map_mode = __b('m'); __ov.gl_log_setlist_icon_mode = __b('s'); __ov.gl_log_link_mode = __b('l'); __ov.gl_alb_mode = __b('a');
+    __ov.gl_log_map_mode = __b('m'); __ov.gl_log_setlist_icon_mode = __b('s'); __ov.gl_log_link_mode = __b('l'); __ov.gl_alb_mode = __b('a'); __ov.gl_vid_mode = __b('v');
     __ov.gl_log_tag_mode = __b('g'); __ov.gl_log_song_mode = __b('n'); __ov.gl_log_icon_mode = __b('c');
     __ov.gl_log_date_parts = JSON.stringify({ year: __D.indexOf('y') >= 0, month: __D.indexOf('m') >= 0, day: __D.indexOf('d') >= 0, weekday: __D.indexOf('w') >= 0, time: __D.indexOf('t') >= 0 });
     __ov.gl_log_today_mode = 'false';
@@ -233,7 +233,7 @@ h1 { font-size: 20px; margin: 0; line-height: 1; flex: 0 0 auto; } /* 右側の�
 .toggle-btn:hover { color: var(--text); background-color: var(--btn-bg); }
 .header-btn-group { display: flex; align-items: center; gap: 4px; overflow-x: auto; -webkit-overflow-scrolling: touch; min-width: 0; }
 /* スマホ幅でリンクボタン分のはみ出しを減らすため、ボタン間の間隔だけ少し詰める(タップ領域自体は変わらないので操作性への影響は小さい) */
-#headerBtnGroup { gap: 6px; position: relative; top: 2px; } /* タイトル「GL log」(下端そろえ・高さ20px)の縦中心に、24pxのアイコン列の中心をそろえる */
+#headerBtnGroup { gap: clamp(3px, calc(3px + (100vw - 360px) / 12), 6px); position: relative; top: 2px; } /* タイトル「GL log」(下端そろえ・高さ20px)の縦中心に、24pxのアイコン列の中心をそろえる */
 /* スマホでブラウザのズームが100%より大きいときだけ(html.zoom-wrap): 1段のまま、ボタンを「<」で畳む。
    ヘッダー: ICON・TODAY はそのまま表示。 検索行: 検索窓を広げ、📅の右の「<」で A・🌙・🔓 が右に展開。 */
 .more-btn { display: none; }
@@ -991,6 +991,10 @@ html.stat-on .setlist-song-stat { width: 1.6em; margin-left: 0; opacity: 1; poin
 .alb-icon { transition: transform var(--dur-m) var(--ease-m), opacity var(--dur-s) var(--ease-s), visibility 0s, width 0s, margin 0s; }
 html.alb-off .alb-icon { width: 0; margin: 0; opacity: 0; visibility: hidden; pointer-events: none; transform: translateX(0.9em); overflow: hidden; transition: transform var(--dur-m) var(--ease-m), opacity var(--dur-s) var(--ease-s), visibility 0s linear var(--dur-m), width 0s linear var(--dur-m), margin 0s linear var(--dur-m); }
 @media (prefers-reduced-motion: reduce) { .alb-icon, html.alb-off .alb-icon { transition: none; } }
+/* 映像アイコン(GARUGARUCH / YOUTUBE の動画URLがある行): 💽の左。ヘッダーの映像ボタンがOFFのときは💽と同じ動きで消える */
+.vid-icon { display: inline-block; flex: 0 0 auto; width: 1.6em; margin: 0 0 0 4px; text-align: center; font-size: calc(var(--data-font-scale) * var(--fs-s)); line-height: 1.4; vertical-align: middle; cursor: pointer; user-select: none; transition: transform var(--dur-m) var(--ease-m), opacity var(--dur-s) var(--ease-s), visibility 0s, width 0s, margin 0s; }
+html.vid-off .vid-icon { width: 0; margin: 0; opacity: 0; visibility: hidden; pointer-events: none; transform: translateX(0.9em); overflow: hidden; transition: transform var(--dur-m) var(--ease-m), opacity var(--dur-s) var(--ease-s), visibility 0s var(--dur-m), width 0s var(--dur-m), margin 0s var(--dur-m); }
+@media (prefers-reduced-motion: reduce) { .vid-icon, html.vid-off .vid-icon { transition: none; } }
 .album-modal-overlay { z-index: var(--z-modal-2); }
 .alb-chips { display: flex; flex-wrap: wrap; gap: 6px; margin: 0 0 12px; }
 .alb-chip { border: 1px solid var(--input-border); background: none; color: var(--text); border-radius: 999px; padding: 3px 10px; font-size: var(--fs-s); cursor: pointer; }
@@ -1135,7 +1139,7 @@ html.dark-mode .sns-modal-lamps > i, body.dark-mode .sns-modal-lamps > i { box-s
 .sns-tag-emoji { font-size: var(--fs-2xl); line-height: 1; display: inline-flex; } /* TAGスイッチのラベル(ヘッダのタグボタンと同じ🏷️)。文字(11px)より大きめにして見やすくする */
 .sns-tag-emoji .ui-ic { width: 1.15em; height: 1.15em; vertical-align: 0; }
 .ui-ic { width: 1.25em; height: 1.25em; display: inline-block; vertical-align: -0.22em; fill: none; stroke: none; pointer-events: none; }
-.setlist-icon .ui-ic, .link-icon .ui-ic, .stat-icon .ui-ic, .alb-icon .ui-ic, .map-pin .ui-ic { width: 1.55em; height: 1.55em; margin: -3px 0; vertical-align: middle; position: relative; top: -0.06em; } /* データ行の右端・左端のアイコンは、少し大きめ */
+.setlist-icon .ui-ic, .link-icon .ui-ic, .stat-icon .ui-ic, .alb-icon .ui-ic, .vid-icon .ui-ic, .map-pin .ui-ic { width: 1.55em; height: 1.55em; margin: -3px 0; vertical-align: middle; position: relative; top: -0.06em; } /* データ行の右端・左端のアイコンは、少し大きめ */
 .items.map-mode .map-pin, .items.setlist-icon-mode .setlist-icon:not(.is-always) { width: 1.6em; }
 .help-key .ui-ic { width: 15px; height: 15px; margin-right: 2px; vertical-align: -3px; }
 .song-stat-btn .ui-ic, .song-vid-btn .ui-ic { width: 1.2em; height: 1.2em; }
@@ -1204,7 +1208,7 @@ button.sns-modal-link.is-less { min-width: 28px; padding: 0 8px; }
 *, *::before, *::after { -webkit-tap-highlight-color: transparent; }
 button { font-family: inherit; } /* ボタンも本文と同じ書体にする(ブラウザ標準のArialだと、英数字と漢字で見た目が分かれるため) */
 /* 押した瞬間のフィードバック: ボタン・チップ・リンクは、押している間だけ少し暗くする(スマホはホバーが効かないため。位置や大きさは変えない) */
-button:not(:disabled):active, [role="button"]:active, .tag-chip:active, .checks label:active, .alb-chip:active, .set-chip:active, .stat-chip:active, .sns-modal-link:active, .song-vid:active, .song-lyrics:active, .setlist-icon:active, .map-pin:active, .link-icon:active, .alb-icon:active { filter: brightness(0.9); }
+button:not(:disabled):active, [role="button"]:active, .tag-chip:active, .checks label:active, .alb-chip:active, .set-chip:active, .stat-chip:active, .sns-modal-link:active, .song-vid:active, .song-lyrics:active, .setlist-icon:active, .vid-icon:active, .map-pin:active, .link-icon:active, .alb-icon:active { filter: brightness(0.9); }
 @media (prefers-reduced-motion: reduce) { button:not(:disabled):active, [role="button"]:active { filter: none; } }
 /* 青背景(ON状態)の白文字を見やすくする: 太字にはせず通常の太さで、文字の下に濃い青の薄い影を付ける(青そのものは変えない) */
 .date-part-btn.is-active, #iconToggleBtn.is-active, #filterSummaryToggleBtn.is-active, #todayToggleBtn.is-active, #songToggleBtn.is-active, #heartToggleBtn.is-active, #setlistToggleBtn.is-active, #textSizeBtn.is-active, .lock-toggle-btn.is-active, .text-size-wrap-btn.is-on, .set-chip.set-hdr.is-on, .set-chip.is-fold, .fold-btn:not(.is-folded):not(.fold-all-mixed), .fold-btn:not(.is-folded):not(.fold-all-mixed) .fold-tx, .alb-chip.is-on, .stat-chip.is-on, .setlist-source-chip.is-official, .cal-grid button.is-sel, .cal-mgrid button.is-sel, .sort-arrow-btn.is-real-today { font-weight: 400; text-shadow: 0 1px 1px rgba(0, 60, 100, .55); }
@@ -1254,6 +1258,7 @@ button:not(:disabled):active, [role="button"]:active, .tag-chip:active, .checks 
         <button class="toggle-btn date-part-btn" id="mapToggleBtn" aria-label="&#12510;&#12483;&#12503;&#12398;&#12500;&#12531;"><svg class="ui-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 12.5V22" stroke="#9ca3af" stroke-width="1.8" stroke-linecap="round"/><circle cx="12" cy="8.2" r="6.6" fill="#ef4444"/><circle cx="9.7" cy="5.9" r="1.9" fill="#fff" fill-opacity=".55"/></svg></button>
         <button class="toggle-btn date-part-btn" id="setlistIconToggleBtn" aria-label="&#12475;&#12483;&#12488;&#12522;&#12473;&#12488;&#12398;&#12450;&#12452;&#12467;&#12531;"><svg class="ui-ic" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="20" rx="2.4" fill="#c98a4b"/><rect x="5.8" y="6.5" width="12.4" height="14.5" rx="1.2" fill="#fff"/><path d="M8.6 11h6.8M8.6 14.5h6.8M8.6 18h4" stroke="#b8bec9" stroke-width="1.6" stroke-linecap="round"/><rect x="8" y="1" width="8" height="5" rx="1.5" fill="#9aa3b0"/><rect x="10.2" y="2.3" width="3.6" height="1.4" rx=".7" fill="#e5e7eb"/></svg></button>
         <button class="toggle-btn date-part-btn" id="tagToggleBtn" aria-label="Tags"><svg class="ui-ic" viewBox="0 0 24 24" aria-hidden="true"><g transform="translate(12 12) scale(1.12) translate(-12 -12)"><path d="M3 3.5A.5.5 0 0 1 3.5 3H11.7a1 1 0 0 1 .7.3l8.3 8.3a1.6 1.6 0 0 1 0 2.2l-6.9 6.9a1.6 1.6 0 0 1-2.2 0L2.3 12.4A1 1 0 0 1 2 11.7z" fill="#fcd29a" stroke="#e39a3d" stroke-width="1.3" stroke-linejoin="round"/><circle cx="7.6" cy="7.6" r="1.7" fill="#fff" stroke="#e39a3d" stroke-width="1"/></g></svg></button>
+        <button class="toggle-btn date-part-btn" id="vidToggleBtn" aria-label="Video" aria-pressed="false"><svg class="ui-ic" viewBox="0 0 24 24" aria-hidden="true"><rect x="1.2" y="3.5" width="21.6" height="17" rx="2.2" fill="#4b4f58"/><rect x="6.8" y="5.5" width="10.4" height="13" rx="1.2" fill="#b9c0cc"/><g fill="#fff"><rect x="2.6" y="5.6" width="2.4" height="2" rx=".5"/><rect x="2.6" y="11" width="2.4" height="2" rx=".5"/><rect x="2.6" y="16.4" width="2.4" height="2" rx=".5"/><rect x="19" y="5.6" width="2.4" height="2" rx=".5"/><rect x="19" y="11" width="2.4" height="2" rx=".5"/><rect x="19" y="16.4" width="2.4" height="2" rx=".5"/></g></svg></button>
         <button class="toggle-btn date-part-btn" id="statToggleBtn" aria-label="Albums" aria-pressed="true"><svg class="ui-ic" viewBox="0 0 24 24" aria-hidden="true"><rect x="1.8" y="2" width="20.4" height="20" rx="2.6" fill="#5b6068"/><circle cx="11.4" cy="12" r="8.2" fill="#e5e7eb"/><path d="M11.4 12L17.5 6.5A8.2 8.2 0 0 1 19.6 12z" fill="#a5b4fc" fill-opacity=".65"/><path d="M11.4 12L6 6.8A8.2 8.2 0 0 1 11.4 3.8z" fill="#fbcfe8" fill-opacity=".8"/><circle cx="11.4" cy="12" r="5" fill="none" stroke="#cbd5e1" stroke-width=".8"/><circle cx="11.4" cy="12" r="1.7" fill="#5b6068"/><rect x="17.6" y="9" width="4.6" height="6" rx="1" fill="#f3f4f6"/></svg></button>
         <button class="toggle-btn date-part-btn" id="linkToggleBtn" aria-label="&#12522;&#12531;&#12463;"><svg class="ui-ic" viewBox="0 0 24 24" aria-hidden="true"><g transform="translate(12 12) scale(1.18) translate(-12 -12)" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1" stroke="#7b8594" stroke-width="2.8"/><path d="M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1" stroke="#c3cad5" stroke-width="1"/></g></svg></button>
       </div>
@@ -2674,6 +2679,7 @@ button:not(:disabled):active, [role="button"]:active, .tag-chip:active, .checks 
     mapToggleBtn: '\u30DE\u30C3\u30D7\u306E\u30D4\u30F3',
     setlistIconToggleBtn: '\u30BB\u30C3\u30C8\u30EA\u30B9\u30C8\u306E\u30A2\u30A4\u30B3\u30F3',
     tagToggleBtn: '\u30BF\u30B0',
+    vidToggleBtn: '\u6620\u50CF',
     statToggleBtn: '\u30A2\u30EB\u30D0\u30E0',
     linkToggleBtn: '\u30EA\u30F3\u30AF',
     songToggleBtn: '\u697D\u66F2\u30D0\u30FC',
@@ -3032,7 +3038,7 @@ button:not(:disabled):active, [role="button"]:active, .tag-chip:active, .checks 
     // (アイコンは出入りのときtransformで動くので、位置ではなく幅の合計から求める)
     const sc = w.querySelector(':scope > .item-scroll-container');
     let iconsW = 0;
-    w.querySelectorAll(':scope > .item-scroll-container > .link-icon, :scope > .item-scroll-container > .stat-icon, :scope > .item-scroll-container > .alb-icon').forEach(ic => {
+    w.querySelectorAll(':scope > .item-scroll-container > .link-icon, :scope > .item-scroll-container > .stat-icon, :scope > .item-scroll-container > .alb-icon, :scope > .item-scroll-container > .vid-icon').forEach(ic => {
       const wd = ic.getBoundingClientRect().width;
       if (wd > 0) iconsW += wd + (parseFloat(getComputedStyle(ic).marginLeft) || 0);
     });
@@ -3042,6 +3048,7 @@ button:not(:disabled):active, [role="button"]:active, .tag-chip:active, .checks 
   let instantRender = false; // trueの間に作る行は、フェードインなしで出す(ICON切替のちらつき防止)
   // データ部のチップに出さないタグ(小文字で書く。増やすときはここに足す)。タグ検索・サジェストなど他の場所には影響しない
   const HIDDEN_CHIP_TAGS = new Set(['tiktok\u66f4\u65b0']);
+  const VIDEO_ICON_CONTENTS = new Set(['GARUGARUCH', 'YOUTUBE']); // 映像アイコンを出すcontents
   const ALBUM_ICON_CONTENTS = new Set(['CD', 'DVD', 'BD', 'MUSICCARD', 'RELEASE', 'EP', 'DIGITAL']); // 💽を出すcontents(albumidを持つ行は、contentsにかかわらず出す)
   // 抽出タグ(仮の表示。TODAYモードのときだけ): 行にtags・venue・snsのタグが1つもないとき、既存のタグ(他の行のtags)のうち、タイトル・データ文に含まれるものを1つだけ出す。データは変えない
   // 照合は「小文字にしただけの文字列に、そのまま含まれる」ときだけ(全角半角などはそろえない)。押したときの検索は小文字化の部分一致なので、必ず元の行がヒットする
@@ -3403,7 +3410,19 @@ button:not(:disabled):active, [role="button"]:active, .tag-chip:active, .checks 
       alb.onclick = e => { e.stopPropagation(); const m = albumMatches(item, alb._text); if (m.length) openAlbumModal(m); };
       applyAlbumIcon(alb);
     }
-    children.push(t, ...(alb ? [alb] : []), lk, ...(st ? [st] : [])); // 🔗はタイトルの後ろ(行の右端)
+    // 映像: GARUGARUCH / YOUTUBE の行で、URLが動画1本のものだけ。右端の並びは 映像・💽・🔗
+    let vd = null;
+    if (VIDEO_ICON_CONTENTS.has(String(item.contents || '').trim().toUpperCase()) && ytOfUrl(item.url)) {
+      vd = document.createElement('span');
+      vd.className = 'vid-icon';
+      vd.tabIndex = -1;
+      vd.innerHTML = uiIc('film');
+      vd.setAttribute('role', 'button');
+      vd.setAttribute('aria-label', 'Video');
+      const vdTitle = t.textContent || '';
+      vd.onclick = e => { e.stopPropagation(); openVideoModal([{ type: 'YouTube', url: item.url }], vdTitle, '', true); };
+    }
+    children.push(t, ...(vd ? [vd] : []), ...(alb ? [alb] : []), lk, ...(st ? [st] : [])); // 🔗はタイトルの後ろ(行の右端)
 
     sc.append(...children);
     w.append(sc);
@@ -3448,7 +3467,7 @@ button:not(:disabled):active, [role="button"]:active, .tag-chip:active, .checks 
       tr.appendChild(tin);
       w.append(tr);
       w._tagTitle = t;
-      tagIndentRO.observe(t); tagIndentRO.observe(lk); if (st) tagIndentRO.observe(st); if (w.querySelector('.alb-icon')) tagIndentRO.observe(w.querySelector('.alb-icon')); // 🔗・📊の出入り(幅の変化)にも追従させる // タイトルの左端が動いたら(日付・アイコンの出入りなど)、チップの左端も追従させる
+      tagIndentRO.observe(t); tagIndentRO.observe(lk); if (st) tagIndentRO.observe(st); if (w.querySelector('.alb-icon')) tagIndentRO.observe(w.querySelector('.alb-icon')); w.querySelectorAll('.vid-icon').forEach(v => tagIndentRO.observe(v)); // 🔗・📊の出入り(幅の変化)にも追従させる // タイトルの左端が動いたら(日付・アイコンの出入りなど)、チップの左端も追従させる
       tagIndent(t);
     }
     return w;
@@ -3596,7 +3615,7 @@ button:not(:disabled):active, [role="button"]:active, .tag-chip:active, .checks 
     // 上の全部(日付の各項目・📍・📋・💕・🏷・💿・🔗)がONのとき、データ部の日付/時刻の3回タップは、📋セトリ検索がOFFならlogidで#logs、ONならsetlistidで#setlistを、helperで別タブに開く(♪は条件に含めない)。IDのない行は何もしない。
     // さらに♪がONのとき、楽曲バーの3回タップは、その曲を#songsで開く
     const isEnabled = () =>
-      dateParts.year && dateParts.month && dateParts.day && dateParts.weekday && dateParts.time && mapMode && setlistIconMode && heartModeOn && tagMode && albMode && linkMode;
+      dateParts.year && dateParts.month && dateParts.day && dateParts.weekday && dateParts.time && mapMode && setlistIconMode && heartModeOn && tagMode && vidMode && albMode && linkMode;
     const openHelper = row => {
       if (!isEnabled()) return;
       const toSetlist = setlistMode;
@@ -4881,7 +4900,7 @@ button:not(:disabled):active, [role="button"]:active, .tag-chip:active, .checks 
     setTimeout(() => { vidDrag = false; }, 0);
   });
   vidModalOverlay.addEventListener('click', e => { if (vidDrag && e.target === vidModalOverlay) e.stopImmediatePropagation(); }, true);
-  const openVideoModal = (vids, title, artist) => {
+  const openVideoModal = (vids, title, artist, noVocal) => {
     try {
       // 同じ種類(大文字小文字は区別しない)をまとめる。種類の並びと、その中の登録順は videosByTitle の並びのまま
       const groups = [];
@@ -4901,7 +4920,7 @@ button:not(:disabled):active, [role="button"]:active, .tag-chip:active, .checks 
         }).join('');
         return `<div class="sns-modal-type-row"><span class="sns-modal-type-label">${videoIconHtml(g.key)}<span>${escapeHtml(g.label)}</span></span><span class="sns-modal-links" style="--cols:${Math.min(g.list.length, 5)}">${itemsHtml}</span></div>`;
       }).join('');
-      vidModalBody.innerHTML = (title ? `<div class="sns-modal-title"><span class="vid-yt" aria-hidden="true"></span><span class="vid-ttl">${escapeHtml(title)}${vocalSpan(findVocalByTitle(title, artist))}</span></div>` : '') + (rowsHtml || '<div class="sns-modal-empty">NO LINKS</div>');
+      vidModalBody.innerHTML = (title ? `<div class="sns-modal-title"><span class="vid-yt" aria-hidden="true"></span><span class="vid-ttl">${escapeHtml(title)}${noVocal ? '' : vocalSpan(findVocalByTitle(title, artist))}</span></div>` : '') + (rowsHtml || '<div class="sns-modal-empty">NO LINKS</div>');
       staggerSnsRows(vidModalBody);
     } catch (err) {
       console.error('Failed to render video modal:', err);
@@ -5463,6 +5482,7 @@ button:not(:disabled):active, [role="button"]:active, .tag-chip:active, .checks 
     $('items').classList.toggle('setlist-icon-mode', setlistIconMode); // 行の再描画はせず、クラス切替だけで左からスライドして出入りする
   };
   // 🔗ボタン(SNSリンク表示モード):ONの間、データ行の右端にSNSリンクアイコンを表示する
+  let vidMode = false;
   const LINK_MODE_KEY = 'gl_log_link_mode';
   let linkMode = store.get(LINK_MODE_KEY) === 'true';
   $('linkToggleBtn').classList.toggle('is-active', linkMode);
@@ -5476,11 +5496,10 @@ button:not(:disabled):active, [role="button"]:active, .tag-chip:active, .checks 
   };
   // 🔗の幅の分だけ💽の位置がずれるので、元の位置から新しい位置へ🔗と同じ動きでスライドさせる。
   // ON: 🔗の幅がすぐ広がり💽が左へずれる → 右にずれた位置から元へ。OFF: 🔗が出ていく動き(0.28s)のあとに幅が0になり💽が右へずれる → 同じ0.28sで、右へ動いたところで幅の変化と重なって終わる(終わりの位置はずれ幅と一致するので飛ばない)
-  function slideAlbIcons(on) {
+  function slideAlbIcons(on, icons = [...document.querySelectorAll('#items .alb-icon:not(.is-off)'), ...(vidMode ? document.querySelectorAll('#items .vid-icon') : [])]) {
     if (reduceMotion()) return;
-    const icons = [...document.querySelectorAll('#items .alb-icon:not(.is-off)')];
     if (!icons.length || !icons[0].animate) return;
-    const d = parseFloat(getComputedStyle(icons[0]).fontSize) * 1.6 + 4; // 🔗の幅(1.6em)+左の余白4px
+    const d = parseFloat(getComputedStyle(icons[0]).fontSize) * 1.6 + 4; // 右のアイコン1つの幅(1.6em)+左の余白4px
     const opt = { duration: MOTION.m, easing: MOTION.easeM };
     icons.forEach(a => a.animate(on ? [{ transform: `translateX(${d}px)` }, { transform: 'translateX(0)' }] : [{ transform: 'translateX(0)' }, { transform: `translateX(${d}px)` }], opt));
   }
@@ -5493,8 +5512,23 @@ button:not(:disabled):active, [role="button"]:active, .tag-chip:active, .checks 
     document.documentElement.classList.toggle('alb-off', !albMode);
     store.set(ALB_MODE_KEY, albMode);
   };
-  $('statToggleBtn').onclick = () => { albMode = !albMode; applyAlbMode(); };
+  $('statToggleBtn').onclick = () => {
+    albMode = !albMode; applyAlbMode();
+    // 💽の幅の分だけ、左の映像アイコンも同じ動きでずらす(💽がある行だけ)
+    if (vidMode) slideAlbIcons(albMode, [...document.querySelectorAll('#items .alb-icon:not(.is-off)')].map(a => a.parentNode.querySelector('.vid-icon')).filter(Boolean));
+  };
   applyAlbMode();
+  // ヘッダーの映像ボタン: 一覧の行の映像アイコンの表示/非表示。この端末に記憶(初期はOFF)
+  const VID_MODE_KEY = 'gl_vid_mode';
+  vidMode = store.get(VID_MODE_KEY) === 'true';
+  const applyVidMode = () => {
+    $('vidToggleBtn').classList.toggle('is-active', vidMode);
+    $('vidToggleBtn').setAttribute('aria-pressed', vidMode ? 'true' : 'false');
+    document.documentElement.classList.toggle('vid-off', !vidMode);
+    store.set(VID_MODE_KEY, vidMode);
+  };
+  $('vidToggleBtn').onclick = () => { vidMode = !vidMode; applyVidMode(); };
+  applyVidMode();
   // 曲の行の📊・歌詞(Uta-Net)・開閉チップの表示は、SETTINGのDISPLAYで切り替える(applyDisplayPrefs)
   applyDisplayPrefs();
   // マップのポップアップ: 📍(data-embedつき)を押すと、埋め込み地図を出す
@@ -7002,7 +7036,7 @@ button:not(:disabled):active, [role="button"]:active, .tag-chip:active, .checks 
   };
 
   // ---- 共有(share): 今の表示条件をURLにして渡す。開いた側は同じ結果になる(データが同じなら) ----
-  const SHARE_ICONS = [['m', () => mapMode], ['s', () => setlistIconMode], ['l', () => linkMode], ['a', () => albMode], ['g', () => tagMode], ['n', () => songMode], ['c', () => iconMode]];
+  const SHARE_ICONS = [['m', () => mapMode], ['s', () => setlistIconMode], ['l', () => linkMode], ['a', () => albMode], ['v', () => vidMode], ['g', () => tagMode], ['n', () => songMode], ['c', () => iconMode]];
   const ymdOf = dt => dt.getFullYear() + String(dt.getMonth() + 1).padStart(2, '0') + String(dt.getDate()).padStart(2, '0');
   const buildShareUrl = () => {
     const P = ['v=1'], enc = encodeURIComponent;

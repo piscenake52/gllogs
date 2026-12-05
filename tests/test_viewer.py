@@ -501,10 +501,35 @@ class TestVideoThumbnails(ViewerCase):
         self.assertEqual(self.errors, [])
 
 
+class TestRowVideoIcon(ViewerCase):
+    """GARUGARUCH / YOUTUBE の動画URLの行に映像アイコン。ヘッダーのボタン(初期OFF)で表示し、押すと映像ポップアップ。"""
+
+    def test_icon_toggle_and_popup(self):
+        rows = [row(1, "1800", "GARUGARUCH", "ちゃんねる", url="https://youtu.be/abcdefghijk"),
+                row(2, "1700", "YOUTUBE", "チャンネル", url="https://youtube.com/@girls2.official"),
+                row(3, "1600", "LIVE", "公演", url="https://youtu.be/abcdefghijk"),
+                row(4, "1500", "YOUTUBE", "動画", url="https://www.youtube.com/watch?v=abcdefghijk&t=30")]
+        pg = self.open(rows)
+        pg.wait_for_selector(".vid-icon", state="attached")
+        titles = pg.evaluate("[...document.querySelectorAll('.vid-icon')].map(i => i.parentNode.querySelector('.item-title').textContent)")
+        self.assertEqual(sorted(titles), sorted(["ちゃんねる", "動画"]))
+        self.assertFalse(pg.is_visible(".vid-icon"))
+        pg.click("#vidToggleBtn")
+        pg.wait_for_selector(".vid-icon", state="visible")
+        pg.click(".vid-icon >> nth=0")
+        pg.wait_for_selector("#vidModalOverlay.is-open")
+        self.assertEqual(pg.get_attribute("#vidModal .sns-modal-link", "data-yt"), "abcdefghijk")
+        self.assertEqual(pg.get_attribute("#vidThumbSwitch", "aria-checked"), "false")
+        pg.click("#vidThumbSwitch")
+        pg.click("#vidModal .sns-modal-link")
+        pg.wait_for_selector("#vidModal iframe", state="attached")
+        self.assertEqual(self.errors, [])
+
+
 class TestHeaderTooltips(ViewerCase):
     """PC(ホバーできる環境)では、ヘッダーのアイコンボタンに title のツールチップが付く。"""
 
-    IDS = ["dpClockBtn", "mapToggleBtn", "setlistIconToggleBtn", "tagToggleBtn", "statToggleBtn", "linkToggleBtn",
+    IDS = ["dpClockBtn", "mapToggleBtn", "setlistIconToggleBtn", "tagToggleBtn", "vidToggleBtn", "statToggleBtn", "linkToggleBtn",
            "songToggleBtn", "heartToggleBtn", "setlistToggleBtn", "searchClearBtn", "dateSearchBtn", "toolsMoreBtn",
            "backBtn", "shareBtn", "textSizeBtn", "wrapToggleBtn", "themeToggleBtn", "lockToggleBtn", "helpBtn",
            "settingsBtn", "toggleBtn", "filterSummaryToggleBtn", "prevDayBtn", "nextDayBtn"]
