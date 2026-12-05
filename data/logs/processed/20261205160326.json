@@ -1,0 +1,16 @@
+{
+  "_bulk": {
+    "op": "contents",
+    "ids": [
+      "efa7cf75fc62",
+      "f8f8015b71ae",
+      "c8ff92b051f0",
+      "8a0877838b68",
+      "4f9e54384b36",
+      "1704fc86d230",
+      "3a3f7b194c24",
+      "6c77d9feff07"
+    ],
+    "value": "GARUGARUCH"
+  }
+}
