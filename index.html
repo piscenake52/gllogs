@@ -1235,7 +1235,7 @@ button:not(:disabled):active, [role="button"]:active, .tag-chip:active, .checks 
 #vidModal.is-thumbs .vid-player { display: block; }
 .vid-player iframe { display: block; width: 100%; aspect-ratio: 16 / 9; height: auto; min-height: 200px; border: 0; border-radius: var(--r-s, 8px); background: #000; }
 .vid-player a { display: block; text-align: right; margin-top: 3px; color: var(--text); font-size: var(--fs-xs); }
-#vidModal.is-thumbs { width: min(360px, 100%); }
+#vidModal.is-thumbs { width: min(394px, 100%); } /* 左右の余白を残して、映像を幅356px(16:9で高さ200px)にできる幅 */
 @media (hover: hover) and (pointer: fine) {
   #vidModal.is-thumbs { display: flex; flex-direction: column; resize: both; min-width: 280px; max-width: calc(100vw - 40px); min-height: 300px; max-height: calc(92vh / var(--vz)); }
   #vidModal.is-thumbs .sns-modal-body { flex: 0 0 auto; }
@@ -1244,10 +1244,10 @@ button:not(:disabled):active, [role="button"]:active, .tag-chip:active, .checks 
 /* 映像が1本だけのとき。データ行のポップアップ(one-wide): サムネイルを再生と同じ大きさにする。曲のポップアップ(is-idle-one = 再生していない間): サムネイルの大きさはそのままで、幅をサムネイル1つ分にする */
 #vidModal.is-thumbs.one-wide .sns-modal-body, #vidModal.is-thumbs.is-idle-one .sns-modal-body { grid-template-columns: minmax(0, 1fr); }
 /* 再生中のプレイヤーと、大きく出すサムネイルはポップアップの端まで広げる(16:9のまま高さ200px以上になり、上下の黒い帯が出ない) */
-#vidModal.is-thumbs .vid-player iframe, #vidModal.is-thumbs.one-wide .sns-modal-link { width: calc(100% + 36px); margin: 0 -18px; border-radius: 0; border-left: 0; border-right: 0; }
+#vidModal.is-thumbs .vid-player iframe, #vidModal.is-thumbs.one-wide .sns-modal-link { width: max(100%, min(356px, 100% + 36px)); margin: 0 calc((100% - max(100%, min(356px, 100% + 36px))) / 2); }
 #vidModal.is-thumbs.one-wide .sns-modal-link { min-height: 200px; }
 @media (max-width: 420px) { #vidModalOverlay { padding-left: 4px; padding-right: 4px; } } /* スマホは左右の余白を詰めて、16:9で高さ200px前後を確保する */
-#vidModal.is-thumbs.is-idle-one { width: calc((min(360px, 100%) + 28px) / 2); min-width: 0; min-height: 0; resize: none; }
+#vidModal.is-thumbs.is-idle-one { width: calc((min(394px, 100%) + 28px) / 2); min-width: 0; min-height: 0; resize: none; }
 </style>
 </head>
 <body>

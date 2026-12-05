@@ -533,6 +533,8 @@ class TestSingleVideoPopup(ViewerCase):
             self.assertAlmostEqual(fh, fw * 9 / 16, delta=2)
             self.assertAlmostEqual(fw, tw, delta=2)
             self.assertGreaterEqual(fh, 200)
+            # 広い画面では左右の余白を残す
+            self.assertLessEqual(fw, pg.eval_on_selector("#vidModal", width) - 36)
             # タイトルは折り返して全部見える
             self.assertTrue(pg.eval_on_selector("#vidModal .vid-ttl", "e => e.scrollWidth <= e.clientWidth + 1"))
             pg.click("#vidModalCloseBtn")
