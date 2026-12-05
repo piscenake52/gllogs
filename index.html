@@ -1243,7 +1243,10 @@ button:not(:disabled):active, [role="button"]:active, .tag-chip:active, .checks 
 }
 /* 映像が1本だけのとき。データ行のポップアップ(one-wide): サムネイルを再生と同じ大きさにする。曲のポップアップ(is-idle-one = 再生していない間): サムネイルの大きさはそのままで、幅をサムネイル1つ分にする */
 #vidModal.is-thumbs.one-wide .sns-modal-body, #vidModal.is-thumbs.is-idle-one .sns-modal-body { grid-template-columns: minmax(0, 1fr); }
+/* 再生中のプレイヤーと、大きく出すサムネイルはポップアップの端まで広げる(16:9のまま高さ200px以上になり、上下の黒い帯が出ない) */
+#vidModal.is-thumbs .vid-player iframe, #vidModal.is-thumbs.one-wide .sns-modal-link { width: calc(100% + 36px); margin: 0 -18px; border-radius: 0; border-left: 0; border-right: 0; }
 #vidModal.is-thumbs.one-wide .sns-modal-link { min-height: 200px; }
+@media (max-width: 420px) { #vidModalOverlay { padding-left: 4px; padding-right: 4px; } } /* スマホは左右の余白を詰めて、16:9で高さ200px前後を確保する */
 #vidModal.is-thumbs.is-idle-one { width: calc((min(360px, 100%) + 28px) / 2); min-width: 0; min-height: 0; resize: none; }
 </style>
 </head>
@@ -4867,8 +4870,13 @@ button:not(:disabled):active, [role="button"]:active, .tag-chip:active, .checks 
   const loadVidThumbs = () => vidModalBody.querySelectorAll('.sns-modal-link[data-yt]:not(.has-thumb)').forEach(link => {
     const img = document.createElement('img');
     img.className = 'vid-thumb'; img.alt = ''; img.loading = 'lazy';
-    img.onload = () => img.classList.add('is-loaded');
-    img.src = `https://i.ytimg.com/vi/${link.dataset.yt}/${vidModalBox.classList.contains('one-wide') ? 'hqdefault' : 'mqdefault'}.jpg`; // 大きく出すときは解像度の高い方
+    // どちらも16:9(上下に帯がない)。大きく出すときは解像度の高い maxresdefault を使い、無い動画(120x90の代わりの画像か読込失敗)は mqdefault にする
+    const src = name => `https://i.ytimg.com/vi/${link.dataset.yt}/${name}.jpg`;
+    let big = vidModalBox.classList.contains('one-wide');
+    const small = () => { big = false; img.src = src('mqdefault'); };
+    img.onload = () => { if (big && img.naturalWidth <= 120) small(); else img.classList.add('is-loaded'); };
+    img.onerror = () => { if (big) small(); };
+    img.src = src(big ? 'maxresdefault' : 'mqdefault');
     link.classList.add('has-thumb');
     link.appendChild(img);
   });

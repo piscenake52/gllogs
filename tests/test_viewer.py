@@ -524,6 +524,15 @@ class TestSingleVideoPopup(ViewerCase):
             pg.wait_for_timeout(500)
             body = pg.eval_on_selector("#vidModalBody", width)
             self.assertGreaterEqual(pg.eval_on_selector("#vidModal .sns-modal-link", width), body - 2)
+            # サムネイルと再生は同じ大きさで 16:9(上下に黒い帯が出ない)
+            size = "e => [e.offsetWidth, e.offsetHeight]"
+            tw, th = pg.eval_on_selector("#vidModal .sns-modal-link", size)
+            self.assertAlmostEqual(th, tw * 9 / 16, delta=2)
+            pg.click("#vidModal .sns-modal-link")
+            fw, fh = pg.eval_on_selector("#vidModal iframe", size)
+            self.assertAlmostEqual(fh, fw * 9 / 16, delta=2)
+            self.assertAlmostEqual(fw, tw, delta=2)
+            self.assertGreaterEqual(fh, 200)
             # タイトルは折り返して全部見える
             self.assertTrue(pg.eval_on_selector("#vidModal .vid-ttl", "e => e.scrollWidth <= e.clientWidth + 1"))
             pg.click("#vidModalCloseBtn")
