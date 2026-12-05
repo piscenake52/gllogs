@@ -500,14 +500,23 @@ html:has(#glih), body:has(#glih), :has(> #glih), :has(#glih):not(#glih) { backgr
   var REPO = 'piscenake52/gllogs', TPL_LOGS = 'add_logs.yml', TPL_SETLIST = 'add_setlist.yml', TPL_SONGS = 'add_songs.yml', TPL_ALBUMS = 'add_albums.yml';
   var root = document.getElementById('glih');
   var DASH = '\u2014'; // em dash
-  // tracking parameters of X / Instagram / YouTube / TikTok links are removed (a pasted or entered value, and everything that is sent). YouTube t (start time) and Instagram img_index stay
+  // tracking / display parameters are removed from links (a pasted or entered value, and everything that is sent):
+  // every site: utm_* / g_st / lang=ja. X: s t a, /photo/N /video/N, twitter.com -> x.com. Instagram: the whole query. YouTube: si (t stays). TikTok: _r _t. CL: lang and the view parameters
   function stripTrack(text) {
-    return String(text).replace(/https?:\/\/[^\s"'<>\\]+/gi, function (u) {
-      var m = u.match(/^(https?:\/\/(?:www\.|m\.|music\.)?([^\/?#:]+)[^?#]*)\?([^#]*)(#.*)?$/i); if (!m) return u;
-      var h = m[2].toLowerCase(), drop = h === 'x.com' || h === 'twitter.com' ? /^(s|t|a)(=|$)/ : h === 'youtube.com' || h === 'youtu.be' ? /^si(=|$)/ : /(^|\.)tiktok\.com$/.test(h) ? /^(_r|_t)(=|$)/ : null;
-      if (!drop && h !== 'instagram.com') return u;
-      var all = m[3].split('&'), keep = all.filter(function (q) { return drop ? !drop.test(q) : /^img_index=/.test(q); });
-      return keep.length === all.length ? u : m[1] + (keep.length ? '?' + keep.join('&') : '') + (m[4] || '');
+    return String(text).replace(/https?:\/\/[^\s"'<>\\|｜]+/gi, function (u) {
+      var m = u.match(/^(https?:\/\/)([^\/?#]+)([^?#]*)(\?[^#]*)?(#.*)?$/i); if (!m) return u;
+      var host = m[2], path = m[3], h = host.toLowerCase().replace(/:\d+$/, '').replace(/^(www|m|mobile|music)\./, ''), own = null;
+      if (h === 'x.com' || h === 'twitter.com') {
+        if (h === 'twitter.com') host = 'x.com';
+        path = path.replace(/(\/status\/\d+)\/(?:photo|video)\/\d+\/?$/i, '$1'); own = /^(s|t|a)(=|$)/;
+      } else if (h === 'instagram.com') own = /^/;
+      else if (h === 'youtube.com' || h === 'youtu.be') own = /^si(=|$)/;
+      else if (/(^|\.)tiktok\.com$/.test(h)) own = /^(_r|_t)(=|$)/;
+      else if (/(^|\.)cl-live\.com$/.test(h)) own = /^(lang|app|nolayout|theme|replyFilter|replyOrder)(=|$)/;
+      var all = m[4] ? m[4].slice(1).split('&') : [];
+      var keep = all.filter(function (q) { return !(/^(utm_[^=]*|g_st)(=|$)/.test(q) || q === 'lang=ja' || (own && own.test(q))); });
+      if (host === m[2] && path === m[3] && keep.length === all.length) return u;
+      return m[1] + host + path + (keep.length ? '?' + keep.join('&') : '') + (m[5] || '');
     });
   }
   function stripField(e) {

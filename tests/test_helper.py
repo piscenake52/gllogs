@@ -319,17 +319,25 @@ class TestPasteJson(HelperCase):
         self.assertEqual(self.errors, [])
 
     def test_tracking_parameters_are_removed(self):
-        """X / Instagram / YouTube / TikTok の追跡用パラメータは外す(再生開始 t と img_index は残す)"""
+        """追跡・表示用のパラメータは外す(YouTube の再生開始 t は残す)。X は /photo /video を外し x.com にそろえる"""
         cases = {
             "https://x.com/a/status/1?a=zz&s=19": "https://x.com/a/status/1",
-            "https://twitter.com/a/status/1?t=zz&s=19": "https://twitter.com/a/status/1",
-            "https://www.instagram.com/p/AbC/?img_index=3&rpxt=zz": "https://www.instagram.com/p/AbC/?img_index=3",
+            "https://twitter.com/a/status/1?t=zz&s=19": "https://x.com/a/status/1",
+            "https://www.instagram.com/p/AbC/?img_index=3&rpxt=zz": "https://www.instagram.com/p/AbC/",
             "https://www.instagram.com/reel/AbC/?igsh=zz==": "https://www.instagram.com/reel/AbC/",
             "https://youtu.be/abc?si=zz&t=151": "https://youtu.be/abc?t=151",
             "https://music.youtube.com/watch?v=abc&si=zz": "https://music.youtube.com/watch?v=abc",
             "https://www.youtube.com/watch?v=abc&t=114s": "https://www.youtube.com/watch?v=abc&t=114s",
             "https://www.tiktok.com/@a/video/1?_r=1&_t=zz": "https://www.tiktok.com/@a/video/1",
             "https://example.com/?s=1&si=2": "https://example.com/?s=1&si=2",
+            "https://example.com/a?utm_source=x&page=2&utm_medium=y#h": "https://example.com/a?page=2#h",
+            "https://maps.app.goo.gl/AbC?g_st=ac": "https://maps.app.goo.gl/AbC",
+            "https://example.com/?lang=ja": "https://example.com/",
+            "https://example.com/d.php?lang=jpn&id=1": "https://example.com/d.php?lang=jpn&id=1",
+            "https://www.cl-live.com/p/AbC?lang=ja&app=1&theme=0&utm_campaign=z": "https://www.cl-live.com/p/AbC",
+            "https://mobile.twitter.com/a/status/1/photo/13?s=20": "https://x.com/a/status/1",
+            "https://x.com/a/status/1/video/1": "https://x.com/a/status/1",
+            "https://x.com/a/status/1?s=20|YZH": "https://x.com/a/status/1|YZH",
         }
         pg = self.open()
         for url, want in cases.items():
