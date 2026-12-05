@@ -8,63 +8,75 @@
 <style>
 body { font-family: sans-serif; margin: 0 auto; padding: 16px; max-width: 420px; line-height: 1.6; }
 h2 { font-size: 16px; margin: 28px 0 8px; }
-button { font-size: 15px; padding: 8px 16px; }
-iframe { display: block; width: 100%; border: 1px solid #ccc; margin-top: 8px; }
-.ig { height: 620px; }
-.tt { height: 640px; }
-pre { white-space: pre-wrap; overflow-wrap: anywhere; font-size: 12px; background: #f2f2f2; padding: 8px; }
+button { font-size: 14px; padding: 6px 10px; margin: 0 4px 4px 0; }
+button[aria-pressed="true"] { background: #09f; color: #fff; border: 1px solid #09f; border-radius: 4px; }
+.bar { position: sticky; top: 0; z-index: 1; background: #fff; padding: 6px 0; border-bottom: 1px solid #ccc; }
+.box { overflow: hidden; margin: 8px auto 0; border: 1px solid #ccc; }
+iframe { display: block; border: 0; transform-origin: 0 0; }
+.info { font-size: 12px; color: #555; }
 </style>
 </head>
 <body>
-<p>確認すること: それぞれ「表示」を押して、<b>表示されるか</b>、<b>画面内で再生できるか</b>(「Instagramで見る」などになるか)。</p>
+<div class="bar">
+  <div>方法:<button data-mode="narrow" aria-pressed="true">A 幅を狭くする</button><button data-mode="scale" aria-pressed="false">B 全体を縮小する</button></div>
+  <div>幅:<button data-w="360" aria-pressed="true">360</button><button data-w="300" aria-pressed="false">300</button><button data-w="260" aria-pressed="false">260</button><button data-w="220" aria-pressed="false">220</button></div>
+</div>
+<p>各項目の「表示」を押してから、上のボタンで切り替えてください。<br>見る点: 切れたり崩れたりしないか、文字が読めるか、再生できるか。</p>
 
 <h2>1. Instagram 投稿(写真)</h2>
-<button data-src="https://www.instagram.com/p/DghfhK7oLDI/embed/" data-cls="ig">表示</button>
+<button class="show" data-kind="ig" data-src="https://www.instagram.com/p/DghfhK7oLDI/embed/">表示</button>
 
-<h2>2. Instagram リール(簡単な埋め込み)</h2>
-<button data-src="https://www.instagram.com/reel/DgjzQUpJOVi/embed/" data-cls="ig">表示</button>
+<h2>2. Instagram リール</h2>
+<button class="show" data-kind="ig" data-src="https://www.instagram.com/reel/DgjzQUpJOVi/embed/">表示</button>
 
-<h2>3. Instagram リール(公式の埋め込みコード)</h2>
-<button id="official">表示</button>
-<div id="officialBox"></div>
-
-<h2>4. TikTok(短縮URLから)</h2>
-<button class="tiktok" data-url="https://vt.tiktok.com/ZSsnYfStL/">表示</button>
-<h2>5. TikTok(短縮URLから・別の投稿)</h2>
-<button class="tiktok" data-url="https://vt.tiktok.com/ZSsGcpR66/">表示</button>
+<h2>3. TikTok</h2>
+<button class="show" data-kind="tt" data-src="https://www.tiktok.com/player/v1/7714999128110927125">表示</button>
 
 <script>
-function frame(src, cls) {
-  var f = document.createElement('iframe');
-  f.src = src; f.className = cls;
-  f.allow = 'autoplay; encrypted-media; fullscreen; picture-in-picture';
-  f.allowFullscreen = true;
-  return f;
+var mode = 'narrow', width = 360, items = [];
+function layout() {
+  items.forEach(function (it) {
+    var f = it.frame, base = mode === 'scale' ? 360 : width, s = mode === 'scale' ? width / 360 : 1;
+    var h = it.kind === 'tt' ? Math.round(base * 16 / 9) : (it.heights[base] || 640);
+    f.style.width = base + 'px';
+    f.style.height = h + 'px';
+    f.style.transform = s === 1 ? '' : 'scale(' + s + ')';
+    it.box.style.width = width + 'px';
+    it.box.style.height = Math.round(h * s) + 'px';
+    it.info.textContent = '表示の大きさ: 横 ' + width + ' × 縦 ' + Math.round(h * s);
+  });
 }
-document.querySelectorAll('button[data-src]').forEach(function (b) {
-  b.onclick = function () { b.after(frame(b.dataset.src, b.dataset.cls)); b.disabled = true; };
-});
-document.getElementById('official').onclick = function () {
-  this.disabled = true;
-  document.getElementById('officialBox').innerHTML = '<blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/reel/DgjzQUpJOVi/" data-instgrm-version="14" style="width:100%;min-width:300px;margin:8px 0"><a href="https://www.instagram.com/reel/DgjzQUpJOVi/">Instagram</a></blockquote>';
-  var s = document.createElement('script');
-  s.src = 'https://www.instagram.com/embed.js';
-  document.body.appendChild(s);
-};
-document.querySelectorAll('button.tiktok').forEach(function (b) {
+document.querySelectorAll('.show').forEach(function (b) {
   b.onclick = function () {
     b.disabled = true;
-    var out = document.createElement('pre');
-    out.textContent = '取得中...';
-    b.after(out);
-    fetch('https://www.tiktok.com/oembed?url=' + encodeURIComponent(b.dataset.url))
-      .then(function (r) { return r.json(); })
-      .then(function (j) {
-        out.textContent = '投稿ID: ' + (j.embed_product_id || 'なし') + '\nサムネイル: ' + (j.thumbnail_url ? 'あり' : 'なし') + '\n返ってきた項目: ' + Object.keys(j).join(', ');
-        if (j.thumbnail_url) { var i = document.createElement('img'); i.src = j.thumbnail_url; i.style.width = '50%'; out.after(i); }
-        if (j.embed_product_id) out.after(frame('https://www.tiktok.com/player/v1/' + encodeURIComponent(j.embed_product_id), 'tt'));
-      })
-      .catch(function (e) { out.textContent = '取得できません: ' + e; });
+    var box = document.createElement('div'), f = document.createElement('iframe'), info = document.createElement('div');
+    box.className = 'box'; info.className = 'info';
+    f.src = b.dataset.src;
+    f.allow = 'autoplay; encrypted-media; fullscreen; picture-in-picture';
+    f.allowFullscreen = true;
+    box.appendChild(f);
+    b.after(box); box.after(info);
+    items.push({ kind: b.dataset.kind, frame: f, box: box, info: info, heights: {} });
+    layout();
+  };
+});
+// Instagram の埋め込みは、中身の高さを親ページに知らせてくる
+window.addEventListener('message', function (e) {
+  if (e.origin !== 'https://www.instagram.com') return;
+  var d;
+  try { d = typeof e.data === 'string' ? JSON.parse(e.data) : e.data; } catch (x) { return; }
+  var h = d && d.type === 'MEASURE' && d.details && Number(d.details.height);
+  if (!h) return;
+  items.forEach(function (it) {
+    if (it.frame.contentWindow === e.source) it.heights[parseInt(it.frame.style.width, 10)] = h;
+  });
+  layout();
+});
+document.querySelectorAll('.bar button').forEach(function (b) {
+  b.onclick = function () {
+    if (b.dataset.mode) mode = b.dataset.mode; else width = Number(b.dataset.w);
+    b.parentNode.querySelectorAll('button').forEach(function (x) { x.setAttribute('aria-pressed', String(x === b)); });
+    layout();
   };
 });
 </script>
