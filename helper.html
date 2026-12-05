@@ -2452,13 +2452,13 @@ html:has(#glih), body:has(#glih), :has(> #glih), :has(#glih):not(#glih) { backgr
     else fstat('Found: ' + found.id);
     warnRun();
   }
-  // contents SNS: only when contents is chosen as SNS while groups is already chosen, the title gets `SNS` + a full-width space (+ Girls(superscript 2) when groups is G2 only, + Laki when groups is L2 only). It never fills when groups is chosen later and never follows later groups changes (the title candidates are offered instead). It is cleared when contents leaves SNS while the title is still the value written here.
+  // contents SNS: only when contents is chosen as SNS while groups is already chosen, the title gets `SNS` + a full-width space (+ Girls(superscript 2) when groups is G2 only, + Laki when groups is L2 only, both joined with ` / ` when both). It never fills when groups is chosen later and never follows later groups changes (the title candidates are offered instead). It is cleared when contents leaves SNS while the title is still the value written here.
   function snsAutoTitle() {
     var ge = $('f-groups'), gs = ge ? ge.value.split(/[,\n]/).map(function (x) { return x.trim(); }) : [], g2 = gs.indexOf('G2') >= 0, l2 = gs.indexOf('L2') >= 0;
-    return 'SNS\u3000' + (g2 && !l2 ? G2_NAME : l2 && !g2 ? 'Laki' : '');
+    return 'SNS\u3000' + (g2 && l2 ? G2_NAME + ' / Laki' : g2 ? G2_NAME : l2 ? 'Laki' : '');
   }
   var G2_NAME = 'Girls' + String.fromCharCode(0xb2); // Girls + superscript 2
-  function isSnsAuto(v) { return v === 'SNS\u3000' || v === 'SNS\u3000Girls2' || v === 'SNS\u3000' + G2_NAME || v === 'SNS\u3000Laki'; } // the old plain-digit value is still treated as an auto value
+  function isSnsAuto(v) { return v === 'SNS\u3000' || v === 'SNS\u3000Girls2' || v === 'SNS\u3000' + G2_NAME || v === 'SNS\u3000Laki' || v === 'SNS\u3000' + G2_NAME + ' / Laki'; } // the old plain-digit value is still treated as an auto value
   function autoSnsTitle(ev) {
     var ce = $('f-contents'), te = $('f-title'), ge = $('f-groups'); if (!ce || !te || !found || found.kind !== 'logs') return;
     var c = ce.value.trim().toUpperCase(), ch = false, cur = te.value, prev = found._cPrev; found._cPrev = c;

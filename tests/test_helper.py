@@ -190,6 +190,16 @@ class TestStartup(HelperCase):
 
 
 class TestLogs(HelperCase):
+    def test_sns_title_by_groups(self):
+        for groups, name in (("G2", "Girls²"), ("L2", "Laki"), ("G2,L2", "Girls² / Laki")):
+            with self.subTest(groups=groups):
+                pg = self.open()
+                self.new_log(pg)
+                # groups 欄は非表示(チップで選ぶ)なので、値を直接入れる
+                pg.evaluate("v => { const e = document.getElementById('glih-f-groups'); e.value = v; "
+                            "e.dispatchEvent(new Event('input', { bubbles: true })); }", groups)
+                pg.fill("#glih-f-contents", "SNS")
+                self.assertEqual(pg.input_value("#glih-f-title"), "SNS\u3000" + name)
     def test_schedule_row_can_be_added_and_removed(self):
         pg = self.open()
         self.new_log(pg, contents="LIVE", title="テスト公演")
