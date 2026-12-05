@@ -1161,7 +1161,7 @@ html.dark-mode .sns-modal-lamps > i, body.dark-mode .sns-modal-lamps > i { box-s
 .vid-modal .vid-yt { flex: 0 0 auto; width: 20px; height: 14px; border-radius: var(--r-xs); background: var(--yt-red); display: flex; align-items: center; justify-content: center; }
 .vid-modal .vid-yt::after { content: ""; border-left: 6px solid var(--knob); border-top: 3.5px solid transparent; border-bottom: 3.5px solid transparent; margin-left: 1px; }
 .song-vocal { font-size: 0.85em; color: var(--sub); } /* 曲名のうしろのvocal */
-.vid-modal .vid-ttl { min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.vid-modal .vid-ttl { min-width: 0; overflow-wrap: anywhere; } /* 長いタイトルは折り返して全部見せる */
 .sns-modal.is-tags .sns-modal-links { flex-direction: column; flex-wrap: nowrap; align-items: flex-start; }
 .sns-modal.is-tags .sns-modal-item { width: 100%; }
 /* Fancamの行: TAGスイッチをONにしても、番号チップはそのまま横に並べる(タグは出さない) */
@@ -1241,6 +1241,10 @@ button:not(:disabled):active, [role="button"]:active, .tag-chip:active, .checks 
   #vidModal.is-thumbs .sns-modal-body { flex: 0 0 auto; }
   #vidModal.is-thumbs .sns-modal-foot { flex: 0 0 auto; margin-top: auto; }
 }
+/* 映像が1本だけのとき。データ行のポップアップ(one-wide): サムネイルを再生と同じ大きさにする。曲のポップアップ(is-idle-one = 再生していない間): サムネイルの大きさはそのままで、幅をサムネイル1つ分にする */
+#vidModal.is-thumbs.one-wide .sns-modal-body, #vidModal.is-thumbs.is-idle-one .sns-modal-body { grid-template-columns: minmax(0, 1fr); }
+#vidModal.is-thumbs.one-wide .sns-modal-link { min-height: 200px; }
+#vidModal.is-thumbs.is-idle-one { width: calc((min(360px, 100%) + 28px) / 2); min-width: 0; min-height: 0; resize: none; }
 </style>
 </head>
 <body>
@@ -4824,7 +4828,25 @@ button:not(:disabled):active, [role="button"]:active, .tag-chip:active, .checks 
     it.classList.remove('is-playing');
     const pl = it.querySelector('.vid-player'); if (pl) pl.remove();
   });
+  // 曲の映像が1本だけのポップアップは、再生していない間だけ幅を狭くする。それ以外は、ドラッグで変えた大きさを使う
+  const syncVidSize = () => {
+    const thumbs = vidModalBox.classList.contains('is-thumbs');
+    const idle = thumbs && vidModalBox.classList.contains('one-narrow') && !vidModalBody.querySelector('.sns-modal-item.is-playing');
+    vidModalBox.classList.toggle('is-idle-one', idle);
+    vidModalBox.style.width = thumbs && !idle ? vidWidth : '';
+    vidModalBox.style.height = thumbs && !idle ? vidHeight : '';
+  };
+  const animateVidSize = size0 => {
+    const size1 = { h: vidModalBox.offsetHeight, w: vidModalBox.offsetWidth };
+    if (reduceMotion() || (Math.abs(size1.h - size0.h) <= 1 && Math.abs(size1.w - size0.w) <= 1)) return;
+    vidModalBox.style.overflow = 'hidden';
+    const restore = () => { vidModalBox.style.overflow = ''; };
+    const an = vidModalBox.animate([{ height: size0.h + 'px', width: size0.w + 'px' }, { height: size1.h + 'px', width: size1.w + 'px' }], { duration: MOTION.m, easing: MOTION.easeM });
+    an.addEventListener('finish', restore);
+    an.addEventListener('cancel', restore);
+  };
   const playVid = link => {
+    const grow = vidModalBox.classList.contains('is-idle-one') ? { h: vidModalBox.offsetHeight, w: vidModalBox.offsetWidth } : null;
     stopVidPlayer();
     const item = link.parentNode, box = document.createElement('span'), f = document.createElement('iframe'), a = document.createElement('a');
     box.className = 'vid-player';
@@ -4838,13 +4860,15 @@ button:not(:disabled):active, [role="button"]:active, .tag-chip:active, .checks 
     box.append(f, a);
     item.insertBefore(box, link);
     item.classList.add('is-playing');
+    syncVidSize();
+    if (grow) animateVidSize(grow);
     box.scrollIntoView({ block: 'nearest', behavior: reduceMotion() ? 'auto' : 'smooth' });
   };
   const loadVidThumbs = () => vidModalBody.querySelectorAll('.sns-modal-link[data-yt]:not(.has-thumb)').forEach(link => {
     const img = document.createElement('img');
     img.className = 'vid-thumb'; img.alt = ''; img.loading = 'lazy';
     img.onload = () => img.classList.add('is-loaded');
-    img.src = `https://i.ytimg.com/vi/${link.dataset.yt}/mqdefault.jpg`;
+    img.src = `https://i.ytimg.com/vi/${link.dataset.yt}/${vidModalBox.classList.contains('one-wide') ? 'hqdefault' : 'mqdefault'}.jpg`; // 大きく出すときは解像度の高い方
     link.classList.add('has-thumb');
     link.appendChild(img);
   });
@@ -4862,8 +4886,7 @@ button:not(:disabled):active, [role="button"]:active, .tag-chip:active, .checks 
     if (!on) { stopVidPlayer(); keepVidSize(); }
     vidThumbSwitch.setAttribute('aria-checked', on ? 'true' : 'false');
     vidModalBox.classList.toggle('is-thumbs', on);
-    vidModalBox.style.width = on ? vidWidth : '';
-    vidModalBox.style.height = on ? vidHeight : '';
+    syncVidSize();
     if (on) loadVidThumbs();
     if (!move) return;
     const opt = { duration: MOTION.m, easing: MOTION.easeM };
@@ -4871,14 +4894,7 @@ button:not(:disabled):active, [role="button"]:active, .tag-chip:active, .checks 
       const r = el.getBoundingClientRect();
       el.animate([{ transform: `translate(${first[i].left - r.left}px, ${first[i].top - r.top}px)`, opacity: .2 }, { transform: 'none', opacity: 1 }], opt);
     });
-    const size1 = { h: vidModalBox.offsetHeight, w: vidModalBox.offsetWidth };
-    if (Math.abs(size1.h - size0.h) > 1 || Math.abs(size1.w - size0.w) > 1) {
-      vidModalBox.style.overflow = 'hidden';
-      const restore = () => { vidModalBox.style.overflow = ''; };
-      const an = vidModalBox.animate([{ height: size0.h + 'px', width: size0.w + 'px' }, { height: size1.h + 'px', width: size1.w + 'px' }], opt);
-      an.addEventListener('finish', restore);
-      an.addEventListener('cancel', restore);
-    }
+    animateVidSize(size0);
   };
   vidThumbSwitch.onclick = () => {
     const on = vidThumbSwitch.getAttribute('aria-checked') !== 'true';
@@ -4926,6 +4942,9 @@ button:not(:disabled):active, [role="button"]:active, .tag-chip:active, .checks 
       console.error('Failed to render video modal:', err);
       vidModalBody.innerHTML = '<div class="sns-modal-empty">LOAD ERROR</div>';
     }
+    const one = vids.length === 1 && !!ytOfUrl(vids[0].url); // 1本だけ: データ行(noVocal)は大きく、曲は狭く
+    vidModalBox.classList.toggle('one-wide', one && !!noVocal);
+    vidModalBox.classList.toggle('one-narrow', one && !noVocal);
     setVidThumbMode(store.get('vidThumbMode', '0') === '1', false);
     setVidTagMode(store.get('vidTagMode', '0') === '1', false); // TAGスイッチの前回の状態で開く
     vidModalOverlay.classList.add('is-open');

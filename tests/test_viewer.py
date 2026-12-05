@@ -501,6 +501,48 @@ class TestVideoThumbnails(ViewerCase):
         self.assertEqual(self.errors, [])
 
 
+class TestSingleVideoPopup(ViewerCase):
+    """映像が1本だけ: データ行のポップアップはサムネイルを大きく、曲のポップアップは狭くして再生で広げる。"""
+
+    def test_wide_for_log_and_narrow_for_song(self):
+        import unittest.mock as um
+        url = "https://youtu.be/abcdefghijk"
+        songs = [{"artist": "Girls²", "title": "A", "videos": [{"type": "MV", "url": url}]}]
+        sl = [{"setlistid": "S1", "title": "T", "artist": "Girls²", "songs": [{"order": 1, "title": "A"}]}]
+        long_title = "とても長いタイトル" * 8
+        width = "e => e.offsetWidth"
+        with um.patch.object(sys.modules[__name__], "SETLISTS", sl):
+            pg = self.open([row(1, "1800", "LIVE", "公演", setlistid="S1"),
+                            row(2, "1700", "GARUGARUCH", long_title, url=url)],
+                           viewport=(1280, 800), route_state={"songs": songs})
+            for u in ("https://i.ytimg.com/**", "https://www.youtube-nocookie.com/**"):
+                pg.route(u, lambda r: r.fulfill(status=200, content_type="text/html", body="x"))
+            pg.evaluate("localStorage.setItem('vidThumbMode', '1')")
+            pg.click("#vidToggleBtn")
+            pg.click(".vid-icon")
+            pg.wait_for_selector("#vidModalOverlay.is-open #vidModal.one-wide .vid-thumb", state="attached")
+            pg.wait_for_timeout(500)
+            body = pg.eval_on_selector("#vidModalBody", width)
+            self.assertGreaterEqual(pg.eval_on_selector("#vidModal .sns-modal-link", width), body - 2)
+            # タイトルは折り返して全部見える
+            self.assertTrue(pg.eval_on_selector("#vidModal .vid-ttl", "e => e.scrollWidth <= e.clientWidth + 1"))
+            pg.click("#vidModalCloseBtn")
+            pg.evaluate("document.querySelector('.setlist-icon').click()")
+            pg.wait_for_selector(".song-vid[data-song]", state="attached")
+            pg.evaluate("document.querySelector('.setlist-song-order').parentNode.querySelector('.song-vid').click()")
+            pg.wait_for_selector("#vidModalOverlay.is-open #vidModal.is-idle-one")
+            pg.wait_for_timeout(500)
+            narrow = pg.eval_on_selector("#vidModal", width)
+            thumb = pg.eval_on_selector("#vidModal .sns-modal-link", width)
+            self.assertLess(narrow, 220)
+            pg.click("#vidModal .sns-modal-link")
+            pg.wait_for_selector("#vidModal iframe", state="attached")
+            pg.wait_for_timeout(500)
+            self.assertGreater(pg.eval_on_selector("#vidModal", width), narrow + 100)
+            self.assertGreater(thumb, 140)
+        self.assertEqual(self.errors, [])
+
+
 class TestRowVideoIcon(ViewerCase):
     """GARUGARUCH / YOUTUBE の動画URLの行に映像アイコン。ヘッダーのボタン(初期OFF)で表示し、押すと映像ポップアップ。"""
 
