@@ -2454,6 +2454,35 @@
     ]
   },
   {
+    "logid": "8d93dbdf46a1",
+    "date": "20261205",
+    "time": "",
+    "contents": "SNS",
+    "title": "SNS　Girls²",
+    "groups": [
+      "G2",
+      "YZH",
+      "MNM"
+    ],
+    "sns": [
+      {
+        "type": "x",
+        "urls": [
+          {
+            "url": "https://x.com/Girls2_official/status/2129146100624052452",
+            "member": [
+              "YZH",
+              "MNM"
+            ],
+            "tags": [
+              "中務裕太"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
     "logid": "6018a00e1c7a",
     "date": "20261204",
     "time": "2359",
