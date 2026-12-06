@@ -122,7 +122,7 @@ html:has(#glih), body:has(#glih), :has(> #glih), :has(#glih):not(#glih) { backgr
 #glih .snse { border:1px solid var(--line); border-radius:10px; padding:8px; margin:0 0 4px; }
 #glih .tchips { gap:5px; }
 #glih .tchips .chip { padding:5px 8px; }
-#glih .tchips .chip[data-v="mc"], #glih .tchips .chip[data-v="dt"], #glih .tchips .chip[data-v="tr"] { box-sizing:border-box; width:40px; padding-left:0; padding-right:0; } /* mc / dt: 40px wide */
+#glih .tchips .chip[data-v="mc"], #glih .tchips .chip[data-v="dt"] { box-sizing:border-box; width:40px; padding-left:0; padding-right:0; } /* mc / dt: 40px wide */
 #glih .chipr .chip.rm { text-decoration:line-through; opacity:.55; border-color:#d33; }
 #glih .fwarn { font-size:12px; line-height:1.6; border:1px solid #d9a400; background:rgba(217,164,0,.12); border-radius:8px; padding:6px 9px; margin:0 0 8px; word-break:break-all; }
 #glih .fwarn button.small { padding:3px 8px; font-size:11px; margin:2px 4px 2px 0; }
@@ -2014,7 +2014,7 @@ html:has(#glih), body:has(#glih), :has(> #glih), :has(#glih):not(#glih) { backgr
         var onr = document.createElement('div'); onr.className = 'slon'; det.appendChild(onr);
         var ol = document.createElement('label'); ol.appendChild(document.createTextNode('original')); var oi = alInput(''); oi.value = r.original; ol.appendChild(oi); onr.appendChild(ol);
         function showOrig() { ol.hidden = typesOf(r).indexOf('cover') < 0; } // original: only while the type cover is selected (the value is kept)
-        SL_TYPES.forEach(function (t) { var b = document.createElement('button'); b.type = 'button'; b.className = 'chip' + (typesOf(r).indexOf(t) >= 0 ? ' on' : ''); b.setAttribute('data-v', t); b.textContent = t; b.onclick = function () { var a = typesOf(r), k = a.indexOf(t); if (k >= 0) a.splice(k, 1); else a.push(t); setTypes(r, a); [].forEach.call(tc.children, function (c) { c.classList.toggle('on', typesOf(r).indexOf(c.getAttribute('data-v')) >= 0); }); showOrig(); summary(); }; tc.appendChild(b); });
+        SL_TYPES.forEach(function (t) { var b = document.createElement('button'); b.type = 'button'; b.className = 'chip' + (typesOf(r).indexOf(t) >= 0 ? ' on' : ''); b.setAttribute('data-v', t); b.textContent = t === 'tr' ? 'cart' : t; b.onclick = function () { var a = typesOf(r), k = a.indexOf(t); if (k >= 0) a.splice(k, 1); else a.push(t); setTypes(r, a); [].forEach.call(tc.children, function (c) { c.classList.toggle('on', typesOf(r).indexOf(c.getAttribute('data-v')) >= 0); }); showOrig(); summary(); }; tc.appendChild(b); });
         showOrig(); oi.addEventListener('input', function () { r.original = oi.value; });
         lab('member'); memberChips(r, det);
         var nr = document.createElement('div'); nr.className = 'slon'; // note: under the member chips
