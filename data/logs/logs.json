@@ -2131,6 +2131,49 @@
     ]
   },
   {
+    "logid": "5af995e3a4be",
+    "date": "20261206",
+    "time": "",
+    "contents": "SNS",
+    "title": "SNS　Girls²",
+    "groups": [
+      "G2",
+      "MSK"
+    ],
+    "sns": [
+      {
+        "type": "x",
+        "urls": [
+          {
+            "url": "https://x.com/EXILE_Staff/status/2129416850962571728",
+            "member": [
+              "MSK"
+            ],
+            "tags": [
+              "EXILE",
+              "TikTok更新"
+            ]
+          }
+        ]
+      },
+      {
+        "type": "tiktok",
+        "urls": [
+          {
+            "url": "https://vt.tiktok.com/ZSs74dxvP/",
+            "member": [
+              "MSK"
+            ],
+            "tags": [
+              "Gorgeous",
+              "EXILE"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
     "logid": "a7eaf663ff75",
     "date": "20261205",
     "time": "2359",
