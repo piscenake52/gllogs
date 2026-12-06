@@ -563,6 +563,14 @@ class TestSnsEmbed(ViewerCase):
         self.assertEqual(src(), ["https://www.youtube-nocookie.com/embed/abcdefghijk?autoplay=1&playsinline=1&rel=0&start=30"])
         links[1].click()
         self.assertIn("/embed/ZYXWVUTSRQP?", src()[0])
+        pg.wait_for_timeout(300)
+        w, h = pg.eval_on_selector("#snsModal .sns-embed iframe", "e=>[e.offsetWidth,e.offsetHeight]")
+        self.assertLess(abs(h - w * 16 / 9), 3)  # Shorts は縦長
+        links[0].click()
+        pg.wait_for_timeout(300)
+        w, h = pg.eval_on_selector("#snsModal .sns-embed iframe", "e=>[e.offsetWidth,e.offsetHeight]")
+        self.assertLess(abs(h - w * 9 / 16), 3)  # 通常の動画は横長
+        links[1].click()
         self.assertEqual(pg.inner_text("#snsModal .sns-embed > a"), "Open in YouTube")
         with pg.context.expect_page():
             links[2].click()  # チャンネルのページは別タブ

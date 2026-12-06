@@ -4657,7 +4657,7 @@ button:not(:disabled):active, [role="button"]:active, .tag-chip:active, .checks 
   const embedOfUrl = url => {
     const u = String(url || '').trim();
     const yt = ytOfUrl(u); // 通常・短縮・Shorts・live・embed の動画URL
-    if (yt) return { site: 'YouTube', src: `https://www.youtube-nocookie.com/embed/${yt.id}?autoplay=1&playsinline=1&rel=0&start=${yt.start}` };
+    if (yt) return { site: 'YouTube', short: /\/shorts\//.test(u), src: `https://www.youtube-nocookie.com/embed/${yt.id}?autoplay=1&playsinline=1&rel=0&start=${yt.start}` };
     const x = u.match(/^https?:\/\/(?:www\.|mobile\.)?(?:x|twitter)\.com\/\w+\/status(?:es)?\/(\d+)/);
     if (x) return { site: 'X', tweet: x[1] };
     let m = u.match(/^https?:\/\/(?:www\.)?instagram\.com\/(?:[\w.]+\/)?(p|reels?|tv)\/([\w-]+)/);
@@ -4696,7 +4696,8 @@ button:not(:disabled):active, [role="button"]:active, .tag-chip:active, .checks 
   const sizeSnsEmbed = () => {
     const f = snsModalBody.querySelector('.sns-embed > iframe'); // X の枠は widgets.js が大きさを決める
     if (!f || !f.offsetWidth) return;
-    const h = f.dataset.site === 'YouTube' ? f.offsetWidth * 9 / 16 : f.dataset.site === 'TikTok' ? f.offsetWidth * 16 / 9 : (Number(f.dataset.measured) || f.offsetWidth * 1.25 + 200);
+    if (f.dataset.short) { f.style.width = 'min(260px, 100%)'; f.style.margin = '0 auto'; } // Shorts は縦長(9:16)の枠
+    const h = f.dataset.short ? f.offsetWidth * 16 / 9 : f.dataset.site === 'YouTube' ? f.offsetWidth * 9 / 16 : f.dataset.site === 'TikTok' ? f.offsetWidth * 16 / 9 : (Number(f.dataset.measured) || f.offsetWidth * 1.25 + 200);
     f.style.height = Math.round(h) + 'px';
   };
   window.addEventListener('message', e => {
@@ -4731,6 +4732,7 @@ button:not(:disabled):active, [role="button"]:active, .tag-chip:active, .checks 
       const f = document.createElement('iframe');
       f.title = info.site;
       f.dataset.site = info.site;
+      if (info.short) f.dataset.short = '1';
       f.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen';
       f.allowFullscreen = true;
       f.referrerPolicy = 'strict-origin-when-cross-origin';
