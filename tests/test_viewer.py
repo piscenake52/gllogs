@@ -547,6 +547,21 @@ class TestSnsEmbed(ViewerCase):
             pg.click(".link-icon")
             self.assertEqual(pg.get_attribute("#snsEmbedSwitch", "aria-checked"), "true")
 
+    def test_close_button_stays_when_popup_scrolls(self):
+        sns = [{"type": "instagram", "urls": [{"url": "https://www.instagram.com/p/a%d/" % i} for i in range(80)]}]
+        pg = self.open([row(2, "1700", "SNS", "post", sns=sns)], viewport=(390, 600))
+        pg.click("#linkToggleBtn")
+        pg.click(".link-icon")
+        pg.wait_for_selector("#snsModalOverlay.is-open")
+        pg.wait_for_timeout(600)
+        pos = lambda: pg.evaluate("(()=>{const b=document.querySelector('#snsModalCloseBtn').getBoundingClientRect(),m=document.querySelector('#snsModal').getBoundingClientRect();return [Math.round(b.top-m.top),Math.round(m.right-b.right)]})()")
+        before = pos()
+        self.assertTrue(pg.evaluate("(()=>{const m=document.querySelector('#snsModal');return m.scrollHeight>m.clientHeight})()"))
+        pg.evaluate("document.querySelector('#snsModal').scrollTop = 250")
+        pg.wait_for_timeout(200)
+        self.assertEqual(pos(), before)
+        self.assertEqual(before, [10, 10])
+
     def test_youtube_and_shorts_open_inside_popup(self):
         urls = ["https://www.youtube.com/watch?v=abcdefghijk&t=30", "https://youtube.com/shorts/ZYXWVUTSRQP", "https://www.youtube.com/@channel"]
         sns = [{"type": "youtube", "urls": [{"url": u} for u in urls]}]

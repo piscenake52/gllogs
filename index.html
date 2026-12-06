@@ -1105,6 +1105,8 @@ html.stat-on .alb-stat { width: 1.6em; margin-left: 0; opacity: 1; pointer-event
 .sns-modal-overlay.is-open .sns-modal { transform: translateY(0) scale(1); }
 .sns-modal-close { position: absolute; top: 10px; right: 10px; width: 24px; height: 24px; border-radius: 50%; border: 1px solid var(--input-border); background: var(--btn-bg); color: var(--text); font-size: var(--fs-l); cursor: pointer; display: flex; align-items: center; justify-content: center; padding: 0; }
 .sns-modal-close:hover { background-color: var(--btn-hover); }
+/* ✕ボタン: 中身をスクロールしても右上に残す(先頭の要素として置き、場所は取らない。ポップアップの上端から10px・右端から10px) */
+.popup-close, .setlist-modal-close, .sns-modal-close { position: sticky; top: -10px; right: auto; z-index: 5; flex: none; margin: -10px -8px -14px auto; }
 .sns-modal-title { font-size: var(--fs-xl); font-weight: bold; margin: 0 26px 8px 0; line-height: 1.4; }
 .sns-modal-type-row { display: flex; align-items: flex-start; gap: 8px; padding: 8px 0; border-bottom: 1px solid var(--border); }
 .sns-modal-type-row:last-child { border-bottom: none; }
