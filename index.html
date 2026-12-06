@@ -1166,6 +1166,11 @@ html.dark-mode .sns-modal-lamps > i, body.dark-mode .sns-modal-lamps > i { box-s
 .map-modal { max-width: min(560px, 100%); padding: 20px 18px 18px; }
 .map-open { display: block; width: fit-content; margin: 8px 0 0 auto; font-size: var(--fs-s); color: var(--text); }
 .map-modal-wait { background: var(--btn-bg); }
+.map-modal .map-modal-title { font-size: var(--fs-m); margin: 0 28px 4px 0; display: flex; align-items: center; gap: 7px; }
+.map-modal .map-ttl-pin { flex: 0 0 auto; display: inline-flex; }
+.map-modal .map-ttl-pin .ui-ic { width: 1.5em; height: 1.5em; }
+.map-modal .map-ttl { min-width: 0; overflow-wrap: anywhere; }
+.map-modal .map-modal-title + .map-modal-frame { margin-top: 8px; }
 .map-modal-frame { display: block; width: 100%; height: min(460px, calc(62vh / var(--vz))); border: 0; border-radius: var(--r-s); background: var(--btn-bg); margin-top: 24px; }
 .vid-modal-overlay { z-index: var(--z-modal-top); } /* 動画リンク: snsポップアップと同じ見た目(セトリ・アルバム・披露実績の上に重ねる) */
 .vid-modal .sns-modal-type-label { flex-basis: 9.6em; }
@@ -1230,7 +1235,7 @@ button:not(:disabled):active, [role="button"]:active, .tag-chip:active, .checks 
 .date-part-btn:not(:has(svg)), #iconToggleBtn, #filterSummaryToggleBtn, #todayToggleBtn, #songToggleBtn, #textSizeBtn, .sort-arrow-btn { font-size: var(--fs-xs); letter-spacing: 0.3px; }
 /* 動画ポップアップのサムネイル表示(THUMBNAIL スイッチ。最初は OFF) */
 .vid-modal .sns-modal-foot { justify-content: space-between; } /* サムネイルは左端、TAG は右端 */
-.vid-cap, .vid-thumb, .vid-player { display: none; }
+.vid-cap, .vid-thumb, .vid-player, .vid-open { display: none; }
 #vidModal.is-thumbs .sns-modal-body { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); grid-auto-flow: row dense; gap: 10px 8px; align-items: start; }
 #vidModal.is-thumbs .sns-modal-title { grid-column: 1 / -1; margin-bottom: 0; }
 #vidModal.is-thumbs .sns-modal-type-row, #vidModal.is-thumbs .sns-modal-links { display: contents; }
@@ -1245,6 +1250,9 @@ button:not(:disabled):active, [role="button"]:active, .tag-chip:active, .checks 
 #vidModal.is-thumbs .vid-cap { display: flex; align-items: center; gap: 5px; min-width: 0; font-size: calc(var(--data-font-scale) * var(--fs-s)); font-weight: 600; }
 #vidModal.is-thumbs .sns-modal-item.is-playing { grid-column: 1 / -1; }
 #vidModal.is-thumbs .sns-modal-item.is-playing .sns-modal-link { display: none; }
+/* サムネイルの右下の「Open in YouTube」: 権利の都合で再生できない映像も、再生ボタンを押さずに YouTube へ移れる(再生中は、プレイヤーの下のリンクを使う)。サムネイルの下端から4px上に重ねる(場所は取らない) */
+#vidModal.is-thumbs .vid-open { display: block; position: relative; z-index: 2; align-self: flex-end; height: 18px; line-height: 18px; margin: -25px 4px 7px 0; padding: 0 7px; border-radius: var(--r-pill); background: rgba(0,0,0,.7); color: #fff; font-size: var(--fs-2xs); white-space: nowrap; text-decoration: none; }
+#vidModal.is-thumbs .sns-modal-item.is-playing .vid-open { display: none; }
 #vidModal.is-thumbs .vid-player { display: block; }
 .vid-player iframe { display: block; width: 100%; aspect-ratio: 16 / 9; height: auto; min-height: 200px; border: 0; border-radius: var(--r-s, 8px); background: #000; }
 .vid-player a { display: block; text-align: right; margin-top: 3px; color: var(--text); font-size: var(--fs-xs); }
@@ -3289,6 +3297,7 @@ button:not(:disabled):active, [role="button"]:active, .tag-chip:active, .checks 
       mp.innerHTML = uiIc('pin'); // map値の有無にかかわらず同じ幅を確保するため、常にアイコン文字を入れておく
       if (hasMap) {
         mp.href = emb ? mapViewUrl(emb) : item.map;
+        if (venueQ) mp.dataset.place = venueQ; // 地図ポップアップの左上に出す場所名
         if (emb) mp.dataset.embed = emb;
         else if (/^https:\/\/maps\.app\.goo\.gl\//i.test(item.map.trim())) mp.dataset.short = item.map.trim(); // 短縮URL: 対応表(data/maps/maps.json)に座標があれば、地図ポップアップで表示する
         mp.target = '_blank';
@@ -5109,7 +5118,7 @@ button:not(:disabled):active, [role="button"]:active, .tag-chip:active, .checks 
           const tagHtml = tags.length ? `<span class="sns-modal-tagtext">${tags.map(t => `<button type="button" class="tag-chip" data-tag="${escapeHtml(t)}">${escapeHtml(t)}</button>`).join('')}</span>` : '';
           const yt = ytOfUrl(v.url);
           const cap = `<span class="vid-cap">${videoIconHtml(g.key)}<span>${escapeHtml(g.label)}${g.list.length > 1 ? ' ' + (i + 1) : ''}</span></span>`;
-          return `<span class="sns-modal-item"><a class="sns-modal-link" href="${escapeHtml(v.url)}" target="_blank" rel="noopener noreferrer" aria-label="${escapeHtml(g.label)} ${i + 1}"${yt ? ` data-yt="${yt.id}" data-start="${yt.start}"` : ''}><span class="vid-num">${i + 1}</span></a>${cap}${tagHtml}</span>`;
+          return `<span class="sns-modal-item"><a class="sns-modal-link" href="${escapeHtml(v.url)}" target="_blank" rel="noopener noreferrer" aria-label="${escapeHtml(g.label)} ${i + 1}"${yt ? ` data-yt="${yt.id}" data-start="${yt.start}"` : ''}><span class="vid-num">${i + 1}</span></a>${yt ? `<a class="vid-open" href="${escapeHtml(v.url)}" target="_blank" rel="noopener noreferrer">Open in YouTube</a>` : ''}${cap}${tagHtml}</span>`;
         }).join('');
         return `<div class="sns-modal-type-row"><span class="sns-modal-type-label">${videoIconHtml(g.key)}<span>${escapeHtml(g.label)}</span></span><span class="sns-modal-links" style="--cols:${Math.min(g.list.length, 5)}">${itemsHtml}</span></div>`;
       }).join('');
@@ -5738,6 +5747,8 @@ button:not(:disabled):active, [role="button"]:active, .tag-chip:active, .checks 
   const loadMapTable = () => mapTableP || (mapTableP = fetch('https://raw.githubusercontent.com/piscenake52/gllogs/main/data/maps/maps.json', { cache: 'no-cache' })
     .then(res => { if (!res.ok) throw new Error('maps ' + res.status); return res.json(); })
     .catch(() => { mapTableP = null; return {}; }));
+  // 左上のタイトル(映像ポップアップのタイトルと同じ位置): 📍 + 場所名。場所名がなければ出さない
+  const mapTitleHtml = name => name ? `<div class="sns-modal-title map-modal-title"><span class="map-ttl-pin" aria-hidden="true">${uiIc('pin')}</span><span class="map-ttl">${escapeHtml(name)}</span></div>` : '';
   const mapEmbedOfPlace = pl => {
     if (!pl) return '';
     const q = pl.lat && pl.lng ? pl.lat + ',' + pl.lng : pl.name || '';
@@ -5749,12 +5760,16 @@ button:not(:disabled):active, [role="button"]:active, .tag-chip:active, .checks 
       e.preventDefault();
       clearTimeout(mapCloseT);
       const url = sh.dataset.short;
-      mapModalBody.innerHTML = '<div class="map-modal-frame map-modal-wait"></div><a class="map-open" target="_blank" rel="noopener noreferrer">Open in Google Maps</a>';
+      mapModalBody.innerHTML = mapTitleHtml(sh.dataset.place || '') + '<div class="map-modal-frame map-modal-wait"></div><a class="map-open" target="_blank" rel="noopener noreferrer">Open in Google Maps</a>';
       mapModalBody.querySelector('a.map-open').href = url;
       mapModalOverlay.classList.add('is-open');
       loadMapTable().then(t => {
         const src = mapEmbedOfPlace(t[url]), ph = mapModalBody.querySelector('.map-modal-wait');
         if (!ph || !mapModalOverlay.classList.contains('is-open')) return; // 読み込み中に閉じた
+        if (!sh.dataset.place && t[url] && t[url].name) { // 行に会場名がないときは、対応表の場所名を出す
+          const tt = mapModalBody.querySelector('.map-modal-title');
+          if (tt) tt.outerHTML = mapTitleHtml(t[url].name); else mapModalBody.insertAdjacentHTML('afterbegin', mapTitleHtml(t[url].name));
+        }
         if (!src) { ph.remove(); return; } // 対応表にない: リンクだけ
         const f = document.createElement('iframe');
         f.className = 'map-modal-frame'; f.title = 'Map'; f.allowFullscreen = true;
@@ -5767,7 +5782,7 @@ button:not(:disabled):active, [role="button"]:active, .tag-chip:active, .checks 
     const a = e.target.closest('a.map-pin[data-embed]'); if (!a) return;
     e.preventDefault();
     clearTimeout(mapCloseT);
-    mapModalBody.innerHTML = '<iframe class="map-modal-frame" title="Map" loading="lazy" allowfullscreen referrerpolicy="no-referrer-when-downgrade"></iframe>';
+    mapModalBody.innerHTML = mapTitleHtml(a.dataset.place || '') + '<iframe class="map-modal-frame" title="Map" loading="lazy" allowfullscreen referrerpolicy="no-referrer-when-downgrade"></iframe>';
     mapModalBody.querySelector('iframe').src = a.dataset.embed;
     mapModalOverlay.classList.add('is-open');
   });

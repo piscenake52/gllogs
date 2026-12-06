@@ -478,6 +478,7 @@ class TestVideoThumbnails(ViewerCase):
             document.getElementById('vidModalOverlay').classList.add('is-open');
             links.innerHTML = '<div class="sns-modal-type-row"><span class="sns-modal-links"><span class="sns-modal-item">'
               + '<a class="sns-modal-link" href="https://youtu.be/abcdefghijk?t=1m5s" data-yt="abcdefghijk" data-start="65"><span class="vid-num">1</span></a>'
+              + '<a class="vid-open" href="https://youtu.be/abcdefghijk?t=1m5s" target="_blank" rel="noopener noreferrer">Open in YouTube</a>'
               + '</span></span></div>';
         }""")
         return pg
@@ -491,7 +492,15 @@ class TestVideoThumbnails(ViewerCase):
         self.assertEqual(pg.evaluate(state), "true")
         self.assertEqual(pg.evaluate("localStorage.getItem('vidThumbMode')"), "1")
         pg.wait_for_selector("#vidModal .vid-thumb", state="attached")
+        # サムネイルの右下に「Open in YouTube」(再生ボタンを押さずに遷移できる)
+        self.assertTrue(pg.is_visible("#vidModal .vid-open"))
+        self.assertEqual(pg.inner_text("#vidModal .vid-open"), "Open in YouTube")
+        self.assertEqual(pg.get_attribute("#vidModal .vid-open", "target"), "_blank")
+        tb, ob = pg.eval_on_selector("#vidModal .vid-thumb", "e=>{const r=e.getBoundingClientRect();return [r.right,r.bottom]}"), pg.eval_on_selector("#vidModal .vid-open", "e=>{const r=e.getBoundingClientRect();return [r.right,r.bottom]}")
+        self.assertLessEqual(ob[0], tb[0]); self.assertLessEqual(ob[1], tb[1])
+        self.assertGreater(ob[0], tb[0] - 30); self.assertGreater(ob[1], tb[1] - 30)
         pg.click("#vidModal .sns-modal-link")
+        self.assertFalse(pg.is_visible("#vidModal .vid-open"))
         frame = pg.locator("#vidModal iframe")
         self.assertIn("/embed/abcdefghijk?", frame.get_attribute("src"))
         self.assertIn("start=65", frame.get_attribute("src"))
@@ -609,7 +618,7 @@ class TestSnsEmbed(ViewerCase):
 
     def test_short_map_url_opens_map_popup(self):
         known, unknown = "https://maps.app.goo.gl/known1", "https://maps.app.goo.gl/unknown2"
-        rows = [row(2, "1700", "TOUR", "known", map=known), row(3, "1600", "TOUR", "unknown", map=unknown)]
+        rows = [row(2, "1700", "TOUR", "known", map=known, venue="Venue X"), row(3, "1600", "TOUR", "unknown", map=unknown)]
         pg = self.open(rows)
         pg.route("https://raw.githubusercontent.com/piscenake52/gllogs/main/data/maps/maps.json", lambda r: r.fulfill(
             status=200, content_type="application/json", body='{"%s":{"name":"Hall","lat":"35.1","lng":"139.2"}}' % known))
@@ -619,6 +628,8 @@ class TestSnsEmbed(ViewerCase):
         pg.wait_for_selector("#mapModal iframe", state="attached")
         self.assertEqual(pg.eval_on_selector("#mapModal iframe", "e=>e.src"), "https://www.google.com/maps?q=35.1%2C139.2&z=16&hl=ja&output=embed")
         self.assertEqual(pg.get_attribute("#mapModal a.map-open", "href"), known)
+        self.assertEqual(pg.inner_text("#mapModal .map-modal-title"), "Venue X")  # 左上に📍と場所名
+        self.assertTrue(pg.is_visible("#mapModal .map-modal-title svg"))
         pg.click("#mapModalCloseBtn")
         pg.wait_for_function("!document.querySelector('#mapModal iframe')")
         pg.click(".item:has-text('unknown') a.map-pin")  # 対応表にない短縮URLは、リンクだけ
@@ -626,6 +637,7 @@ class TestSnsEmbed(ViewerCase):
         pg.wait_for_timeout(300)
         self.assertEqual(pg.query_selector_all("#mapModal iframe"), [])
         self.assertEqual(pg.get_attribute("#mapModal a.map-open", "href"), unknown)
+        self.assertEqual(pg.query_selector_all("#mapModal .map-modal-title"), [])  # 場所名がなければ出さない
 
     def test_x_post_opens_inside_popup(self):
         urls = ["https://x.com/Girls2_official/status/111", "https://twitter.com/a/status/222/photo/1",
