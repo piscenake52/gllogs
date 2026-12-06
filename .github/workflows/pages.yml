@@ -10,6 +10,7 @@ on:
     branches: [main]
     paths:
       - 'helper.html'
+      - 'embed_test.html'
       - 'index.html'
       - 'scripts/build_viewer.py'
       - 'tests/test_helper.py'
@@ -83,6 +84,12 @@ jobs:
             cat helper.html
             printf '%s\n' '</body>' '</html>'
           } > site/index.html
+
+      # 一時的な確認用ページ(X / CL の埋め込み)。確認が終わったら削除する
+      - name: Embed test page (temporary)
+        run: |
+          mkdir -p site/embed-test
+          cp embed_test.html site/embed-test/index.html
 
       - name: Build the viewer
         env:
