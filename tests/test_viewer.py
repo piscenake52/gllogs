@@ -496,7 +496,7 @@ class TestVideoThumbnails(ViewerCase):
         self.assertTrue(pg.is_visible("#vidModal .vid-open"))
         self.assertEqual(pg.inner_text("#vidModal .vid-open"), "Open in YouTube")
         self.assertEqual(pg.get_attribute("#vidModal .vid-open", "target"), "_blank")
-        tb, ob = pg.eval_on_selector("#vidModal .vid-thumb", "e=>{const r=e.getBoundingClientRect();return [r.right,r.bottom]}"), pg.eval_on_selector("#vidModal .vid-open", "e=>{const r=e.getBoundingClientRect();return [r.right,r.bottom]}")
+        tb, ob = pg.eval_on_selector("#vidModal .sns-modal-link", "e=>{const r=e.getBoundingClientRect();return [r.right,r.bottom]}"), pg.eval_on_selector("#vidModal .vid-open", "e=>{const r=e.getBoundingClientRect();return [r.right,r.bottom]}")
         self.assertLessEqual(ob[0], tb[0]); self.assertLessEqual(ob[1], tb[1])
         self.assertGreater(ob[0], tb[0] - 30); self.assertGreater(ob[1], tb[1] - 30)
         pg.click("#vidModal .sns-modal-link")
