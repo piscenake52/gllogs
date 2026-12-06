@@ -2327,7 +2327,12 @@
     "groups": [
       "G2",
       "YZH",
-      "MSK"
+      "MMK",
+      "MSK",
+      "YOK",
+      "KUR",
+      "MNM",
+      "KIR"
     ],
     "sns": [
       {
@@ -2341,6 +2346,22 @@
             "tags": [
               "EXILE",
               "TikTok更新"
+            ]
+          },
+          {
+            "url": "https://x.com/ABEMA/status/2129526262050021460",
+            "member": [
+              "YZH",
+              "MMK",
+              "MSK",
+              "YOK",
+              "KUR",
+              "MNM",
+              "KIR"
+            ],
+            "tags": [
+              "ABEMA",
+              "冒頭無料配信決定"
             ]
           }
         ]
