@@ -1,0 +1,39 @@
+{
+  "logid": "d631a527f243",
+  "sns": [
+    {
+      "type": "x",
+      "urls": [
+        {
+          "url": "https://x.com/Laki922official/status/2129473187197157870",
+          "member": [
+            "RRK",
+            "AKR",
+            "KIK"
+          ],
+          "tags": [
+            "TikTok更新"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "tiktok",
+      "urls": [
+        {
+          "url": "https://vt.tiktok.com/ZSs7EkEpC/",
+          "member": [
+            "RRK",
+            "AKR",
+            "KIK"
+          ],
+          "tags": [
+            "New Jack Swing",
+            "リズスタ"
+          ]
+        }
+      ]
+    }
+  ],
+  "_issue": "4317"
+}
