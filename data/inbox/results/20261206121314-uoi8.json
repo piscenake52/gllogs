@@ -1,0 +1,12 @@
+{
+ "id": "20261206121314-uoi8",
+ "status": "done",
+ "time": "2026-12-06 12:13:29 JST",
+ "template": "queue_logs",
+ "queue_files": [
+  "data/logs/queue/20261206121314-uoi8.json"
+ ],
+ "errors": [],
+ "notes": [],
+ "skipped": false
+}
