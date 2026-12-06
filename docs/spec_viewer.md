@@ -841,3 +841,8 @@ TODAY/セトリ検索モードのどちらでもないとき、年/月/グルー
 - 動画リンクのポップアップ(曲の動画のFancam)は対象外で、従来どおり。
 
 ---
+
+### 地図(map)の短縮URL(2026-12-06)
+- `map` が `https://maps.app.goo.gl/…`(短縮URL)のとき、📍を押すと地図ポップアップで表示する。短縮URL自体は枠内に表示できないため、対応表 `data/maps/maps.json`(`{短縮URL: {name, lat, lng}}`)の座標で `https://www.google.com/maps?q=緯度,経度&z=16&hl=ja&output=embed` を出す。座標がなければ `name` で検索する。下に元の短縮URLで「Open in Google Maps」を出す。
+- 対応表はポップアップを開いたときに1回だけ読む。表にない短縮URLは、地図は出さずリンクだけを出す。表はログの `map` を書き換えず、新しい短縮URLを登録したときは表への追加が要る(GitHub Actions で短縮URLを解決して作った。一覧は Project の `claude/maps_candidates_20261206.md`)。
+- 埋め込み用URL(`google.com/maps/embed…`)の `map` は従来どおり。

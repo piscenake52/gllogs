@@ -1164,6 +1164,8 @@ html.dark-mode .sns-modal-lamps > i, body.dark-mode .sns-modal-lamps > i { box-s
 /* マップのポップアップ: 埋め込み地図(Googleの埋め込み用URL)を出す(幅は最大560px・高さは画面の6割まで) */
 .map-modal-overlay { z-index: var(--z-modal-top); }
 .map-modal { max-width: min(560px, 100%); padding: 20px 18px 18px; }
+.map-open { display: block; width: fit-content; margin: 8px 0 0 auto; font-size: var(--fs-s); color: var(--text); }
+.map-modal-wait { background: var(--btn-bg); }
 .map-modal-frame { display: block; width: 100%; height: min(460px, calc(62vh / var(--vz))); border: 0; border-radius: var(--r-s); background: var(--btn-bg); margin-top: 24px; }
 .vid-modal-overlay { z-index: var(--z-modal-top); } /* 動画リンク: snsポップアップと同じ見た目(セトリ・アルバム・披露実績の上に重ねる) */
 .vid-modal .sns-modal-type-label { flex-basis: 9.6em; }
@@ -3288,6 +3290,7 @@ button:not(:disabled):active, [role="button"]:active, .tag-chip:active, .checks 
       if (hasMap) {
         mp.href = emb ? mapViewUrl(emb) : item.map;
         if (emb) mp.dataset.embed = emb;
+        else if (/^https:\/\/maps\.app\.goo\.gl\//i.test(item.map.trim())) mp.dataset.short = item.map.trim(); // 短縮URL: 対応表(data/maps/maps.json)に座標があれば、地図ポップアップで表示する
         mp.target = '_blank';
         mp.rel = 'noopener noreferrer';
         mp.setAttribute('aria-label', 'Map');
@@ -5730,7 +5733,37 @@ button:not(:disabled):active, [role="button"]:active, .tag-chip:active, .checks 
   const closeMapModal = () => { mapModalOverlay.classList.remove('is-open'); clearTimeout(mapCloseT); mapCloseT = setTimeout(() => { if (!mapModalOverlay.classList.contains('is-open')) mapModalBody.innerHTML = ''; }, MOTION.m + 60); };
   $('mapModalCloseBtn').onclick = closeMapModal;
   registerOverlay(mapModalOverlay, closeMapModal);
+  // 短縮URL(maps.app.goo.gl)→場所の対応表。地図のポップアップを開いたときに1回だけ読む(登録のない短縮URLは、リンクだけを出す)
+  let mapTableP = null;
+  const loadMapTable = () => mapTableP || (mapTableP = fetch('https://raw.githubusercontent.com/piscenake52/gllogs/main/data/maps/maps.json', { cache: 'no-cache' })
+    .then(res => { if (!res.ok) throw new Error('maps ' + res.status); return res.json(); })
+    .catch(() => { mapTableP = null; return {}; }));
+  const mapEmbedOfPlace = pl => {
+    if (!pl) return '';
+    const q = pl.lat && pl.lng ? pl.lat + ',' + pl.lng : pl.name || '';
+    return q ? 'https://www.google.com/maps?q=' + encodeURIComponent(q) + '&z=16&hl=ja&output=embed' : '';
+  };
   $('items').addEventListener('click', e => {
+    const sh = e.target.closest('a.map-pin[data-short]');
+    if (sh && !e.defaultPrevented && !e.button && !e.ctrlKey && !e.metaKey && !e.shiftKey) {
+      e.preventDefault();
+      clearTimeout(mapCloseT);
+      const url = sh.dataset.short;
+      mapModalBody.innerHTML = '<div class="map-modal-frame map-modal-wait"></div><a class="map-open" target="_blank" rel="noopener noreferrer">Open in Google Maps</a>';
+      mapModalBody.querySelector('a.map-open').href = url;
+      mapModalOverlay.classList.add('is-open');
+      loadMapTable().then(t => {
+        const src = mapEmbedOfPlace(t[url]), ph = mapModalBody.querySelector('.map-modal-wait');
+        if (!ph || !mapModalOverlay.classList.contains('is-open')) return; // 読み込み中に閉じた
+        if (!src) { ph.remove(); return; } // 対応表にない: リンクだけ
+        const f = document.createElement('iframe');
+        f.className = 'map-modal-frame'; f.title = 'Map'; f.allowFullscreen = true;
+        f.referrerPolicy = 'no-referrer-when-downgrade';
+        f.src = src;
+        ph.replaceWith(f);
+      });
+      return;
+    }
     const a = e.target.closest('a.map-pin[data-embed]'); if (!a) return;
     e.preventDefault();
     clearTimeout(mapCloseT);

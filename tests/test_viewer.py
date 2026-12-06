@@ -607,6 +607,26 @@ class TestSnsEmbed(ViewerCase):
             pg.click("a.item-title:has-text('profile')")
         self.assertFalse(pg.eval_on_selector("#postModalOverlay", "e=>e.classList.contains('is-open')"))
 
+    def test_short_map_url_opens_map_popup(self):
+        known, unknown = "https://maps.app.goo.gl/known1", "https://maps.app.goo.gl/unknown2"
+        rows = [row(2, "1700", "TOUR", "known", map=known), row(3, "1600", "TOUR", "unknown", map=unknown)]
+        pg = self.open(rows)
+        pg.route("https://raw.githubusercontent.com/piscenake52/gllogs/main/data/maps/maps.json", lambda r: r.fulfill(
+            status=200, content_type="application/json", body='{"%s":{"name":"Hall","lat":"35.1","lng":"139.2"}}' % known))
+        pg.route("https://www.google.com/**", lambda r: r.fulfill(status=200, content_type="text/html", body="x"))
+        pg.click("#mapToggleBtn")
+        pg.click(".item:has-text('known') >> nth=0 >> a.map-pin")
+        pg.wait_for_selector("#mapModal iframe", state="attached")
+        self.assertEqual(pg.eval_on_selector("#mapModal iframe", "e=>e.src"), "https://www.google.com/maps?q=35.1%2C139.2&z=16&hl=ja&output=embed")
+        self.assertEqual(pg.get_attribute("#mapModal a.map-open", "href"), known)
+        pg.click("#mapModalCloseBtn")
+        pg.wait_for_function("!document.querySelector('#mapModal iframe')")
+        pg.click(".item:has-text('unknown') a.map-pin")  # 対応表にない短縮URLは、リンクだけ
+        pg.wait_for_selector("#mapModal a.map-open")
+        pg.wait_for_timeout(300)
+        self.assertEqual(pg.query_selector_all("#mapModal iframe"), [])
+        self.assertEqual(pg.get_attribute("#mapModal a.map-open", "href"), unknown)
+
     def test_x_post_opens_inside_popup(self):
         urls = ["https://x.com/Girls2_official/status/111", "https://twitter.com/a/status/222/photo/1",
                 "https://x.com/Girls2_official"]
