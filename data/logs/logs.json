@@ -39970,6 +39970,7 @@
     "title": "NATSLIVE 「Lakiガチャクッキング」　#014　ラッキーカツ丼",
     "display_sp": "Lakiガチャクッキング　#014",
     "url": "https://natslive.jp/episodes/18161",
+    "venue": "NATSLIVE CAFE 表参道",
     "map": "https://maps.app.goo.gl/Y6db33ndDKLsmErs6",
     "groups": [
       "L2",
@@ -39977,6 +39978,9 @@
       "RRK",
       "AKR",
       "KIK"
+    ],
+    "tags": [
+      "ラッキーカツ丼"
     ],
     "sns": [
       {
