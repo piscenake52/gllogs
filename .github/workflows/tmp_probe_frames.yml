@@ -1,0 +1,24 @@
+name: tmp probe frames
+
+# 一時的な調査用(枠内表示の可否)。確認したら削除する
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Probe
+        run: |
+          while read -r u; do
+            [ -z "$u" ] && continue
+            echo "== $u"
+            curl -s -L -m 20 --max-redirs 6 -A 'Mozilla/5.0' -D h.txt -o b.html -w 'final=%{url_effective} code=%{http_code}\n' "$u" || echo curl-failed
+            grep -iE '^x-frame-options' h.txt | tail -1 | tr -d '\r' || true
+            grep -iE '^content-security-policy' h.txt | grep -oiE 'frame-ancestors[^;]*' | tr -d '\r' | sort -u || true
+            grep -qiE '^x-frame-options|^content-security-policy.*frame-ancestors' h.txt || echo "no frame restriction header"
+          done < tmp_frame_urls.txt
