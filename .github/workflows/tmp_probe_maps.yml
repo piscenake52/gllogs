@@ -1,0 +1,122 @@
+name: tmp probe maps
+
+# 一時的な調査用。確認したら削除する
+on:
+  workflow_dispatch:
+
+permissions: {}
+
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Resolve
+        run: |
+          cat > urls.txt <<'EOF'
+          https://maps.app.goo.gl/1Yvbbb91WL5yRkpv5
+          https://maps.app.goo.gl/3hLEzHeL7kkAHrh86
+          https://maps.app.goo.gl/4HwNtVk2qMp5sJBK6
+          https://maps.app.goo.gl/5CC6VwoEM9Vf3R3Q6
+          https://maps.app.goo.gl/6Z5gyaDtNX5PYwyG8
+          https://maps.app.goo.gl/6eokZKfs6Gy8p9Un7
+          https://maps.app.goo.gl/6iwLGMh8qn9bU5dy6
+          https://maps.app.goo.gl/6zttAQUa9XGVZqcTA
+          https://maps.app.goo.gl/71YW9EpQZtU1VppdA
+          https://maps.app.goo.gl/7ZNVo9PdGqJEmiSA8
+          https://maps.app.goo.gl/89mMoimGAdqWrdhe6
+          https://maps.app.goo.gl/AaXfgn4ha8ce8xmE7
+          https://maps.app.goo.gl/Bmzoq9dRgbMV1idi7
+          https://maps.app.goo.gl/BniLuT1VuUxFtS578
+          https://maps.app.goo.gl/CAeWzyYoWSmnwseD6
+          https://maps.app.goo.gl/CE7U1obCPRa76Zah7
+          https://maps.app.goo.gl/CGzNYH9tnsoqyMhk9
+          https://maps.app.goo.gl/Cmn8iSVHu6Wis1PJA
+          https://maps.app.goo.gl/D123P3HmeTDGZeTFA
+          https://maps.app.goo.gl/D63G3hVNuBT5H1hm6
+          https://maps.app.goo.gl/DLtk5VmeMcshj8EL9
+          https://maps.app.goo.gl/DMQ7VbLWNixXeUPV8
+          https://maps.app.goo.gl/DtvFjztqNFBPwfqG6
+          https://maps.app.goo.gl/DvdzT4ffNHwL8X7W9
+          https://maps.app.goo.gl/EAhMokniZdEX1Axn8
+          https://maps.app.goo.gl/EPFDfSC4oxftfvS76
+          https://maps.app.goo.gl/Ec6vSnqYDwkUFKz69
+          https://maps.app.goo.gl/FE8eMB5BrjAcZK3x7
+          https://maps.app.goo.gl/FXJEBZtx5Si7Cfud7
+          https://maps.app.goo.gl/HSbUs6MaXhSpxc2M8
+          https://maps.app.goo.gl/Ku6KZX7MuSakAPDH8
+          https://maps.app.goo.gl/LLJEg4YxuBLdDZvb9
+          https://maps.app.goo.gl/Lpt15VpeXmjWA5FL9
+          https://maps.app.goo.gl/LzrtnNhhGkjgicHK8
+          https://maps.app.goo.gl/MBZtjMJmkAGrREi46
+          https://maps.app.goo.gl/MndQGwT7ZLAHeKvv8
+          https://maps.app.goo.gl/NRsPqVVme33MY2p78
+          https://maps.app.goo.gl/PMKBtLYjmfXQ7Wbm7
+          https://maps.app.goo.gl/QDdLpRLskVivEGar6
+          https://maps.app.goo.gl/QdNCAxDgWbNm4SqQ9
+          https://maps.app.goo.gl/QdgR9g4Zu8ZgFvNa6
+          https://maps.app.goo.gl/Rb361DnzercZ4YCE9
+          https://maps.app.goo.gl/RzynMqKfndUZHdv47
+          https://maps.app.goo.gl/TwqAPmA6ph6A4F5f9
+          https://maps.app.goo.gl/V97JEyNQ5HnazrD4A
+          https://maps.app.goo.gl/VHXSh44Sb649AQfQ6
+          https://maps.app.goo.gl/WBx9dofX7wVpvgEA8
+          https://maps.app.goo.gl/WSdc9TKvhAHc1CMH6
+          https://maps.app.goo.gl/XMDZCFkypNpBLFey9
+          https://maps.app.goo.gl/Y6db33ndDKLsmErs6
+          https://maps.app.goo.gl/YW1B3HgA6CUjcsEk8
+          https://maps.app.goo.gl/YwrnkjkwsRMmGBga9
+          https://maps.app.goo.gl/ZfCJbYCvacrqFANp6
+          https://maps.app.goo.gl/Zw8iFXmW7ZRDhrZZ8
+          https://maps.app.goo.gl/aWH6acVqwCfGzURa6
+          https://maps.app.goo.gl/b2mC6cZjA84NTcHF7
+          https://maps.app.goo.gl/b4kEwCvaKgyb9Mua6
+          https://maps.app.goo.gl/bRY3vi5tsZixvxjn7
+          https://maps.app.goo.gl/bdFbh92Je7oDr5y78
+          https://maps.app.goo.gl/chZNWXGgcuVfLs3q7
+          https://maps.app.goo.gl/ckQH7znr8aPur8jr6
+          https://maps.app.goo.gl/dCtWkJfXQq7xf1N66
+          https://maps.app.goo.gl/dDvfcP9fJWXGbsGT6
+          https://maps.app.goo.gl/dGYW3nPHm1krjotv8
+          https://maps.app.goo.gl/e7dSNVV8eRoxQbDh7
+          https://maps.app.goo.gl/eDuGrvA9ycxcBGnbA
+          https://maps.app.goo.gl/f3gsyJz8WkQ2aHJf6
+          https://maps.app.goo.gl/fDQb5eMQQ67sfXzR7
+          https://maps.app.goo.gl/g2rTEASAVmRRKQb36
+          https://maps.app.goo.gl/gKkYPruf1DnQMdcn9
+          https://maps.app.goo.gl/hgZY6c6KhL9B8C3a6
+          https://maps.app.goo.gl/hpKAFqNkc8NUy9i46
+          https://maps.app.goo.gl/ifpdYUdmmhx8VzpM9
+          https://maps.app.goo.gl/mUR6MFL9FrAZ3bjo8
+          https://maps.app.goo.gl/nmzQB9wvQUt1UywbA
+          https://maps.app.goo.gl/ogfLNwUH35s9RNKS7
+          https://maps.app.goo.gl/p4znajDfZp6HHYL87
+          https://maps.app.goo.gl/p8ypUEK7j27qbcbS7
+          https://maps.app.goo.gl/pByrDqfDPub8QBJ67
+          https://maps.app.goo.gl/pSPfvRTFJKSTmY226
+          https://maps.app.goo.gl/pbx3YTVwQpvR2yLT6
+          https://maps.app.goo.gl/rhhR3wqT6B54NFxY6
+          https://maps.app.goo.gl/ryJqF1ZGPWVTpzWY6
+          https://maps.app.goo.gl/sYfGXktKuTpoVErf9
+          https://maps.app.goo.gl/t3onLPTvUFdnwfsWA
+          https://maps.app.goo.gl/tkU68FH59B3Ec3K57
+          https://maps.app.goo.gl/u2hHigQS8wrjY7WS8
+          https://maps.app.goo.gl/u6Bgjk16hFmvuz1o7
+          https://maps.app.goo.gl/uJsPpmcLTBhnKsyB6
+          https://maps.app.goo.gl/uk6oPNxmULSwzokRA
+          https://maps.app.goo.gl/vErxKKXe9aVUSn6BA
+          https://maps.app.goo.gl/wbCf77WuemcAtYi88
+          https://maps.app.goo.gl/wsA2QtafDX8hKiMA9
+          https://maps.app.goo.gl/x96a7idiRjB2WQxHA
+          https://maps.app.goo.gl/xmADJGhYqxxeXK1H6
+          https://maps.app.goo.gl/yJ9kU1RwX9GwwZ9n6
+          https://maps.app.goo.gl/yubHHtKrZcLHUMgb6
+          EOF
+          while read -r u; do
+            f=$(curl -s -L -o /dev/null -A 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/130 Safari/537.36' -H 'Accept-Language: ja' --max-time 20 -w '%{url_effective}' "$u")
+            echo "RES|$u|$f"
+          done < urls.txt
+          echo "== embed test"
+          for q in "ダイアモンドホール"; do
+            curl -s -D h.txt -o b.html -A 'Mozilla/5.0 Chrome/130' "https://www.google.com/maps?q=$(python3 -c 'import urllib.parse,sys;print(urllib.parse.quote(sys.argv[1]))' "$q")&output=embed"
+            grep -iE '^HTTP|x-frame|content-security' h.txt | cut -c1-300; wc -c b.html
+          done
