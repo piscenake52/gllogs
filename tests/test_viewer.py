@@ -547,6 +547,26 @@ class TestSnsEmbed(ViewerCase):
             pg.click(".link-icon")
             self.assertEqual(pg.get_attribute("#snsEmbedSwitch", "aria-checked"), "true")
 
+    def test_youtube_and_shorts_open_inside_popup(self):
+        urls = ["https://www.youtube.com/watch?v=abcdefghijk&t=30", "https://youtube.com/shorts/ZYXWVUTSRQP", "https://www.youtube.com/@channel"]
+        sns = [{"type": "youtube", "urls": [{"url": u} for u in urls]}]
+        pg = self.open([row(2, "1700", "SNS", "post", sns=sns)])
+        pg.route("https://www.youtube-nocookie.com/**", lambda r: r.fulfill(status=200, content_type="text/html", body="x"))
+        pg.click("#linkToggleBtn")
+        pg.click(".link-icon")
+        pg.wait_for_selector("#snsModalOverlay.is-open")
+        pg.click("#snsEmbedSwitch")
+        links = pg.query_selector_all("#snsModal a.sns-modal-link")
+        src = lambda: pg.eval_on_selector_all("#snsModal .sns-embed iframe", "a=>a.map(e=>e.src)")
+        links[0].click()
+        pg.wait_for_selector("#snsModal .sns-embed iframe", state="attached")
+        self.assertEqual(src(), ["https://www.youtube-nocookie.com/embed/abcdefghijk?autoplay=1&playsinline=1&rel=0&start=30"])
+        links[1].click()
+        self.assertIn("/embed/ZYXWVUTSRQP?", src()[0])
+        self.assertEqual(pg.inner_text("#snsModal .sns-embed > a"), "Open in YouTube")
+        with pg.context.expect_page():
+            links[2].click()  # チャンネルのページは別タブ
+
     def test_x_post_opens_inside_popup(self):
         urls = ["https://x.com/Girls2_official/status/111", "https://twitter.com/a/status/222/photo/1",
                 "https://x.com/Girls2_official"]

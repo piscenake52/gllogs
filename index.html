@@ -4656,6 +4656,8 @@ button:not(:disabled):active, [role="button"]:active, .tag-chip:active, .checks 
   const snsEmbedSwitch = $('snsEmbedSwitch');
   const embedOfUrl = url => {
     const u = String(url || '').trim();
+    const yt = ytOfUrl(u); // 通常・短縮・Shorts・live・embed の動画URL
+    if (yt) return { site: 'YouTube', src: `https://www.youtube-nocookie.com/embed/${yt.id}?autoplay=1&playsinline=1&rel=0&start=${yt.start}` };
     const x = u.match(/^https?:\/\/(?:www\.|mobile\.)?(?:x|twitter)\.com\/\w+\/status(?:es)?\/(\d+)/);
     if (x) return { site: 'X', tweet: x[1] };
     let m = u.match(/^https?:\/\/(?:www\.)?instagram\.com\/(?:[\w.]+\/)?(p|reels?|tv)\/([\w-]+)/);
@@ -4694,7 +4696,7 @@ button:not(:disabled):active, [role="button"]:active, .tag-chip:active, .checks 
   const sizeSnsEmbed = () => {
     const f = snsModalBody.querySelector('.sns-embed > iframe'); // X の枠は widgets.js が大きさを決める
     if (!f || !f.offsetWidth) return;
-    const h = f.dataset.site === 'TikTok' ? f.offsetWidth * 16 / 9 : (Number(f.dataset.measured) || f.offsetWidth * 1.25 + 200);
+    const h = f.dataset.site === 'YouTube' ? f.offsetWidth * 9 / 16 : f.dataset.site === 'TikTok' ? f.offsetWidth * 16 / 9 : (Number(f.dataset.measured) || f.offsetWidth * 1.25 + 200);
     f.style.height = Math.round(h) + 'px';
   };
   window.addEventListener('message', e => {
