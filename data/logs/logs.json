@@ -1403,6 +1403,36 @@
     ]
   },
   {
+    "logid": "cf15c25d6bd9",
+    "date": "20261213",
+    "time": "1159",
+    "contents": "CLOSE",
+    "title": "TVer「種から植えるTV」 配信終了",
+    "url": "https://tver.jp/episodes/epywn45xgt",
+    "groups": [
+      "G2",
+      "YZH",
+      "MMK"
+    ],
+    "tags": [
+      "種から植えるTV"
+    ],
+    "sns": [
+      {
+        "type": "x",
+        "urls": [
+          {
+            "url": "https://x.com/TVer_info/status/2129413644362621319",
+            "member": [],
+            "tags": [
+              "TVer"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
     "logid": "02ee7082fbfc",
     "date": "20261212",
     "time": "2300",
@@ -1914,6 +1944,36 @@
     "groups": [
       "G2",
       "KIR"
+    ]
+  },
+  {
+    "logid": "ec3e10dc163c",
+    "date": "20261206",
+    "time": "1200",
+    "contents": "STREAMING",
+    "title": "TVer「種から植えるTV」 配信開始",
+    "url": "https://tver.jp/episodes/epywn45xgt",
+    "groups": [
+      "G2",
+      "YZH",
+      "MMK"
+    ],
+    "tags": [
+      "種から植えるTV"
+    ],
+    "sns": [
+      {
+        "type": "x",
+        "urls": [
+          {
+            "url": "https://x.com/TVer_info/status/2129413644362621319",
+            "member": [],
+            "tags": [
+              "TVer"
+            ]
+          }
+        ]
+      }
     ]
   },
   {
