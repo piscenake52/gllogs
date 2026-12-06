@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Webサイトの枠内表示の確認(一時)</title>
+<style>
+body { font-family: sans-serif; margin: 0 auto; padding: 16px; max-width: 460px; line-height: 1.6; }
+h2 { font-size: 15px; margin: 22px 0 6px; }
+.row { border-top: 1px solid #ddd; padding: 8px 0; }
+.row b { display: block; font-size: 14px; }
+.row small { color: #666; word-break: break-all; }
+button, a.o { font-size: 14px; padding: 5px 10px; margin: 4px 6px 4px 0; }
+iframe { display: block; width: 100%; height: 420px; border: 1px solid #ccc; margin-top: 6px; }
+</style>
+</head>
+<body>
+<h2>Webサイトの枠内表示の確認</h2>
+<p>各行の「表示」を押して、枠の中にページが出るかを見てください。<br>
+見る点: <b>出る</b> / <b>空白・エラー</b> / <b>ログイン画面</b>(ファンクラブは、会員でログインしたブラウザでも試してください)。<br>
+出ても、文字や画像がちゃんと読めるか・スクロールできるかも見てください。</p>
+<div id="list"></div>
+<script>
+var items = [["ファンクラブ ブログ(ログイン要)", "https://girls2-fc.jp/page/lucky2blogs/1258781108657455104"], ["ファンクラブ ニュース", "https://girls2-fc.jp/page/news/1257997058485256192"], ["ファンクラブ GTUBE", "https://girls2-fc.jp/page/gtube"], ["ファンクラブ イベント", "https://girls2-fc.jp/page/events/SevenBloomsBeyond"], ["ファンクラブ ラジオ", "https://girls2-fc.jp/page/lucky2radio/"], ["ファンクラブ ファミリーニュース", "https://girls2-fc.jp/page/familyNews/1075903340228902912"], ["東京ヘッドライン", "https://www.tokyoheadline.com/880392/"], ["ストア(slsllp)", "https://girls2.slsllp.store/store/lottery/girls2-2026-1"], ["テレビ東京", "https://www.tv-tokyo.co.jp/anime/punirunes/"], ["文化放送", "https://www.joqr.co.jp/qr/program/girls/"], ["TBS", "https://www.tbs.co.jp/ookami_tbs/"], ["e-ticketbook", "https://e-ticketbook.com/girls2-seven-blooms-beyond-xmas/2607-tb/"], ["ハピネット", "https://happinet-phantom.com/wandance/"], ["mu-mo shop", "https://shop.mu-mo.net/st/special/girls2_2611/"], ["TVer", "https://tver.jp/episodes/epywn45xgt"], ["ABEMA", "https://abema.tv/live-event/3a321cc9-54ca-4152-9881-1f4a439e81ce?open_browser=true"], ["HMV", "https://www.hmv.co.jp/news/article/241115143/"], ["リズムゾーン(lnk.to)", "https://rhythmzone.lnk.to/easy1111"], ["エンタメクリップ", "https://entameclip.com/news/492766/"], ["リアルサウンド", "https://realsound.jp/2026/09/post-2531995.html"], ["ガールズニュース", "https://girlsnews.tv/unit/506621"], ["FM沖縄", "https://www.fmokinawa.co.jp/program/info-music/"], ["カンスタープレス", "https://kanstarpress.com/?p=208218"], ["映画ニュース", "https://amg.cinemanews.jp/deathkillgame/post-674/"], ["(対照)Sony Music ※禁止のはず", "https://www.sonymusic.co.jp/artist/Lucky2/info/575431"]];
+var list = document.getElementById('list');
+items.forEach(function (it) {
+  var row = document.createElement('div'); row.className = 'row';
+  var t = document.createElement('b'); t.textContent = it[0];
+  var s = document.createElement('small'); s.textContent = it[1];
+  var b = document.createElement('button'); b.type = 'button'; b.textContent = '表示';
+  var o = document.createElement('a'); o.className = 'o'; o.href = it[1]; o.target = '_blank'; o.rel = 'noopener noreferrer'; o.textContent = '別タブで開く';
+  var box = document.createElement('div');
+  b.onclick = function () {
+    if (box.firstChild) { box.textContent = ''; b.textContent = '表示'; return; }
+    var f = document.createElement('iframe'); f.src = it[1]; f.setAttribute('referrerpolicy', 'no-referrer-when-downgrade'); box.appendChild(f); b.textContent = '閉じる';
+  };
+  row.appendChild(t); row.appendChild(s); row.appendChild(document.createElement('br')); row.appendChild(b); row.appendChild(o); row.appendChild(box);
+  list.appendChild(row);
+});
+</script>
+</body>
+</html>
