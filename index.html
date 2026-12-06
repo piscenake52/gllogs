@@ -1150,6 +1150,7 @@ html.dark-mode .sns-modal-lamps > i, body.dark-mode .sns-modal-lamps > i { box-s
 #snsModal.has-embed, #postModal { width: min(394px, 100%); max-width: min(394px, 100%); }
 #postModal .sns-modal-body { margin-top: 25px; }
 #postModal .sns-embed { border-bottom: 0; padding-top: 0; }
+#postModal .sns-embed-web > iframe { display: block; width: 100%; margin: 0; height: min(72vh, 640px); border: 0; border-radius: var(--r-s, 8px); background: #fff; }
 @media (max-width: 420px) { #snsModalOverlay:has(.has-embed), #postModalOverlay { padding-left: 4px; padding-right: 4px; } }
 .sns-embed { display: flex; flex-direction: column; gap: 4px; padding: 8px 0; border-bottom: 1px solid var(--border); }
 .sns-embed > iframe { display: block; width: max(100%, min(326px, 100% + 36px)); margin: 0 calc((100% - max(100%, min(326px, 100% + 36px))) / 2); border: 0; background: var(--btn-bg); }
@@ -4720,7 +4721,7 @@ button:not(:disabled):active, [role="button"]:active, .tag-chip:active, .checks 
   // Instagram の埋め込みは中身の高さを知らせてくる。届かないときは幅からの目安(枠内でスクロールできる)
   const sizeSnsEmbed = () => {
     const f = document.querySelector('#snsModalBody .sns-embed > iframe, #postModalBody .sns-embed > iframe'); // X の枠は widgets.js が大きさを決める
-    if (!f || !f.offsetWidth) return;
+    if (!f || !f.offsetWidth || f.dataset.web) return; // Webサイトの枠の高さはCSSで決める
     if (f.dataset.short) { f.style.width = 'min(260px, 100%)'; f.style.margin = '0 auto'; } // Shorts は縦長(9:16)の枠
     const h = f.dataset.short ? f.offsetWidth * 16 / 9 : f.dataset.site === 'YouTube' ? f.offsetWidth * 9 / 16 : f.dataset.site === 'TikTok' ? f.offsetWidth * 16 / 9 : (Number(f.dataset.measured) || f.offsetWidth * 1.25 + 200);
     f.style.height = Math.round(h) + 'px';
@@ -4816,12 +4817,24 @@ button:not(:disabled):active, [role="button"]:active, .tag-chip:active, .checks 
   const closePostModal = () => { postModalOverlay.classList.remove('is-open'); postModalBody.textContent = ''; };
   $('postModalCloseBtn').onclick = closePostModal;
   registerOverlay(postModalOverlay, closePostModal);
+  // データ行のリンクのうち、枠内に表示できると確認したWebサイト(ほかは従来どおり別タブ)。禁止されているサイト(TBS・ABEMA・Sony Music・CL・LDH公式など)は含めない
+  const WEB_EMBED_HOSTS = ['tokyoheadline.com', 'slsllp.store', 'tv-tokyo.co.jp', 'joqr.co.jp', 'e-ticketbook.com', 'happinet-phantom.com', 'mu-mo.net', 'tver.jp', 'hmv.co.jp', 'lnk.to', 'entameclip.com', 'realsound.jp', 'girlsnews.tv', 'fmokinawa.co.jp', 'kanstarpress.com', 'cinemanews.jp'];
+  const FC_MEMBER_ONLY = /blog|diary|radio|gtube/i; // ファンクラブ(girls2-fc.jp)の会員限定ページ(ブログ・日記・GTUBE・ラジオ)は、ログインしても枠内では見られない
+  const webEmbedOfUrl = url => {
+    let u;
+    try { u = new URL(String(url || '').trim()); } catch (err) { return null; }
+    if (u.protocol !== 'https:') return null; // httpのページはhttpsのviewerの枠内に出せない
+    const h = u.hostname.toLowerCase();
+    if (h === 'girls2-fc.jp') return FC_MEMBER_ONLY.test(u.pathname.split('/')[2] || '') || !/^\/page\//.test(u.pathname) ? null : { site: h, src: u.href, web: true };
+    return WEB_EMBED_HOSTS.some(d => h === d || h.endsWith('.' + d)) ? { site: h.replace(/^www\./, ''), src: u.href, web: true } : null;
+  };
   const openPostModal = (url, info) => {
     const box = document.createElement('div'), a = document.createElement('a'), f = document.createElement('iframe');
-    box.className = 'sns-embed';
+    box.className = 'sns-embed' + (info.web ? ' sns-embed-web' : '');
+    if (info.web) f.dataset.web = '1';
     f.title = info.site; f.dataset.site = info.site;
-    f.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen';
-    f.allowFullscreen = true;
+    if (info.web) f.setAttribute('sandbox', 'allow-scripts allow-same-origin allow-forms allow-popups allow-popups-to-escape-sandbox'); // ページが viewer 自体を別のページへ移すこと(top への移動)は許さない
+    else { f.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen'; f.allowFullscreen = true; }
     f.referrerPolicy = 'strict-origin-when-cross-origin';
     f.src = info.src;
     a.href = url; a.target = '_blank'; a.rel = 'noopener noreferrer';
@@ -4836,9 +4849,10 @@ button:not(:disabled):active, [role="button"]:active, .tag-chip:active, .checks 
     const t = e.target.closest('a.item-title[href]');
     if (!t || e.defaultPrevented || e.button || e.ctrlKey || e.metaKey || e.shiftKey) return;
     const info = embedOfUrl(t.getAttribute('href'));
-    if (!info || info.site !== 'Instagram') return; // 行のリンクは Instagram の投稿だけ(ほかは従来どおり別タブ)
+    const shown = info && info.site === 'Instagram' ? info : info ? null : webEmbedOfUrl(t.getAttribute('href')); // Instagram の投稿か、枠内表示を確認済みのWebサイトだけ(ほかは従来どおり別タブ)
+    if (!shown) return;
     e.preventDefault();
-    openPostModal(t.getAttribute('href'), info);
+    openPostModal(t.getAttribute('href'), shown);
   });
   const openSnsModal = sns => {
     try {

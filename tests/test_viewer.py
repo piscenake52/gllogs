@@ -622,6 +622,34 @@ class TestSnsEmbed(ViewerCase):
             pg.click("a.item-title:has-text('profile')")
         self.assertFalse(pg.eval_on_selector("#postModalOverlay", "e=>e.classList.contains('is-open')"))
 
+    def test_web_site_row_link_opens_in_popup_only_for_confirmed_sites(self):
+        ok = ["https://girls2-fc.jp/page/news/1257997058485256192", "https://www.tokyoheadline.com/880392/", "https://mu-mo.net/x" ]
+        rows = [row(2, "1700", "ETC", "fcnews", url=ok[0]), row(3, "1600", "ETC", "headline", url=ok[1]),
+                row(4, "1500", "ETC", "tbs", url="https://www.tbs.co.jp/ookami_tbs/"),
+                row(5, "1400", "DIARY", "fcblog", url="https://girls2-fc.jp/page/lucky2blogs/1258781108657455104"),
+                row(6, "1300", "ETC", "gtube", url="https://girls2-fc.jp/page/gtube"),
+                row(7, "1200", "ETC", "plain", url="http://www.tokyoheadline.com/880392/")]
+        pg = self.open(rows)
+        pg.route("https://girls2-fc.jp/**", lambda r: r.fulfill(status=200, content_type="text/html", body="x"))
+        pg.route("https://www.tokyoheadline.com/**", lambda r: r.fulfill(status=200, content_type="text/html", body="x"))
+        pg.click("a.item-title:has-text('fcnews')")
+        pg.wait_for_selector("#postModal iframe", state="attached")
+        self.assertEqual(pg.eval_on_selector("#postModal iframe", "e=>e.src"), ok[0])
+        self.assertIn("allow-same-origin", pg.get_attribute("#postModal iframe", "sandbox"))
+        self.assertNotIn("allow-top-navigation", pg.get_attribute("#postModal iframe", "sandbox"))
+        self.assertEqual(pg.inner_text("#postModal .sns-embed > a"), "Open in girls2-fc.jp")
+        self.assertGreaterEqual(pg.eval_on_selector("#postModal iframe", "e=>e.offsetHeight"), 300)
+        pg.click("#postModalCloseBtn")
+        pg.wait_for_function("!document.querySelector('#postModal iframe')")
+        pg.click("a.item-title:has-text('headline')")
+        pg.wait_for_selector("#postModal iframe", state="attached")
+        self.assertEqual(pg.inner_text("#postModal .sns-embed > a"), "Open in tokyoheadline.com")
+        pg.click("#postModalCloseBtn")
+        for name in ("tbs", "fcblog", "gtube", "plain"):  # 禁止されているサイト・会員限定ページ・httpは、従来どおり別タブ
+            with pg.context.expect_page():
+                pg.click("a.item-title:has-text('%s')" % name)
+            self.assertFalse(pg.eval_on_selector("#postModalOverlay", "e=>e.classList.contains('is-open')"))
+
     def test_short_map_url_opens_map_popup(self):
         known, unknown = "https://maps.app.goo.gl/known1", "https://maps.app.goo.gl/unknown2"
         rows = [row(2, "1700", "TOUR", "known", map=known, venue="Venue X"), row(3, "1600", "TOUR", "unknown", map=unknown)]
