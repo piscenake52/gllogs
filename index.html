@@ -1145,8 +1145,10 @@ html.dark-mode .sns-modal-lamps > i, body.dark-mode .sns-modal-lamps > i { box-s
 .help-key .ui-ic { width: 15px; height: 15px; margin-right: 2px; vertical-align: -3px; }
 .song-stat-btn .ui-ic, .song-vid-btn .ui-ic { width: 1.2em; height: 1.2em; }
 /* ポップアップ内の埋め込み(Instagram / TikTok)。表示中は幅を少し広げ、狭い画面では左右の余白を縮めて幅326px(Instagramの下限)を確保する */
-#snsModal.has-embed { width: min(394px, 100%); max-width: min(394px, 100%); }
-@media (max-width: 420px) { #snsModalOverlay:has(.has-embed) { padding-left: 4px; padding-right: 4px; } }
+#snsModal.has-embed, #postModal { width: min(394px, 100%); max-width: min(394px, 100%); }
+#postModal .sns-modal-body { margin-top: 25px; }
+#postModal .sns-embed { border-bottom: 0; padding-top: 0; }
+@media (max-width: 420px) { #snsModalOverlay:has(.has-embed), #postModalOverlay { padding-left: 4px; padding-right: 4px; } }
 .sns-embed { display: flex; flex-direction: column; gap: 4px; padding: 8px 0; border-bottom: 1px solid var(--border); }
 .sns-embed > iframe { display: block; width: max(100%, min(326px, 100% + 36px)); margin: 0 calc((100% - max(100%, min(326px, 100% + 36px))) / 2); border: 0; background: var(--btn-bg); }
 .sns-embed > a { align-self: flex-end; color: var(--text); font-size: var(--fs-s); }
@@ -1477,6 +1479,13 @@ button:not(:disabled):active, [role="button"]:active, .tag-chip:active, .checks 
       <button type="button" class="sns-tag-switch" id="snsEmbedSwitch" role="switch" aria-label="EMBED" aria-checked="false"><span class="sns-tag-track"><span class="sns-tag-knob"></span></span><span class="sns-tag-emoji" aria-hidden="true"><svg class="vid-thumb-ic" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="2.5"/><path d="M10 9l5 3-5 3z"/></svg></span></button>
       <button type="button" class="sns-tag-switch" id="snsTagSwitch" role="switch" aria-label="TAG" aria-checked="false"><span class="sns-tag-track"><span class="sns-tag-knob"></span></span><span class="sns-tag-emoji" aria-hidden="true"><svg class="ui-ic" viewBox="0 0 24 24" aria-hidden="true"><g transform="translate(12 12) scale(1.12) translate(-12 -12)"><path d="M3 3.5A.5.5 0 0 1 3.5 3H11.7a1 1 0 0 1 .7.3l8.3 8.3a1.6 1.6 0 0 1 0 2.2l-6.9 6.9a1.6 1.6 0 0 1-2.2 0L2.3 12.4A1 1 0 0 1 2 11.7z" fill="#fcd29a" stroke="#e39a3d" stroke-width="1.3" stroke-linejoin="round"/><circle cx="7.6" cy="7.6" r="1.7" fill="#fff" stroke="#e39a3d" stroke-width="1"/></g></svg></span></button>
     </div>
+  </div>
+</div>
+
+<div class="sns-modal-overlay" id="postModalOverlay">
+  <div class="sns-modal" id="postModal" role="dialog" aria-modal="true">
+    <button type="button" class="sns-modal-close" id="postModalCloseBtn" aria-label="Close">&#215;</button>
+    <div class="sns-modal-body" id="postModalBody"></div>
   </div>
 </div>
 
@@ -4696,7 +4705,7 @@ button:not(:disabled):active, [role="button"]:active, .tag-chip:active, .checks 
   };
   // Instagram の埋め込みは中身の高さを知らせてくる。届かないときは幅からの目安(枠内でスクロールできる)
   const sizeSnsEmbed = () => {
-    const f = snsModalBody.querySelector('.sns-embed > iframe'); // X の枠は widgets.js が大きさを決める
+    const f = document.querySelector('#snsModalBody .sns-embed > iframe, #postModalBody .sns-embed > iframe'); // X の枠は widgets.js が大きさを決める
     if (!f || !f.offsetWidth) return;
     if (f.dataset.short) { f.style.width = 'min(260px, 100%)'; f.style.margin = '0 auto'; } // Shorts は縦長(9:16)の枠
     const h = f.dataset.short ? f.offsetWidth * 16 / 9 : f.dataset.site === 'YouTube' ? f.offsetWidth * 9 / 16 : f.dataset.site === 'TikTok' ? f.offsetWidth * 16 / 9 : (Number(f.dataset.measured) || f.offsetWidth * 1.25 + 200);
@@ -4704,7 +4713,7 @@ button:not(:disabled):active, [role="button"]:active, .tag-chip:active, .checks 
   };
   window.addEventListener('message', e => {
     if (e.origin !== 'https://www.instagram.com') return;
-    const f = snsModalBody.querySelector('.sns-embed > iframe'); // X の枠は widgets.js が大きさを決める
+    const f = document.querySelector('#snsModalBody .sns-embed > iframe, #postModalBody .sns-embed > iframe'); // X の枠は widgets.js が大きさを決める
     if (!f || e.source !== f.contentWindow) return;
     let d;
     try { d = typeof e.data === 'string' ? JSON.parse(e.data) : e.data; } catch (x) { return; }
@@ -4788,6 +4797,35 @@ button:not(:disabled):active, [role="button"]:active, .tag-chip:active, .checks 
   });
   // 閉じたら埋め込みを消す(再生を止める)
   new MutationObserver(() => { if (!snsModalOverlay.classList.contains('is-open')) closeSnsEmbed(); }).observe(snsModalOverlay, { attributes: true, attributeFilter: ['class'] });
+  // データ行の Instagram の投稿: タイトル(リンク)を押すと、単独のポップアップに埋め込みを表示する(Ctrl/Cmd/Shift+クリックは従来どおり別タブ)
+  const postModalOverlay = $('postModalOverlay'), postModalBody = $('postModalBody');
+  const closePostModal = () => { postModalOverlay.classList.remove('is-open'); postModalBody.textContent = ''; };
+  $('postModalCloseBtn').onclick = closePostModal;
+  registerOverlay(postModalOverlay, closePostModal);
+  const openPostModal = (url, info) => {
+    const box = document.createElement('div'), a = document.createElement('a'), f = document.createElement('iframe');
+    box.className = 'sns-embed';
+    f.title = info.site; f.dataset.site = info.site;
+    f.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen';
+    f.allowFullscreen = true;
+    f.referrerPolicy = 'strict-origin-when-cross-origin';
+    f.src = info.src;
+    a.href = url; a.target = '_blank'; a.rel = 'noopener noreferrer';
+    a.textContent = 'Open in ' + info.site;
+    box.append(f, a);
+    postModalBody.textContent = '';
+    postModalBody.appendChild(box);
+    postModalOverlay.classList.add('is-open');
+    sizeSnsEmbed();
+  };
+  $('items').addEventListener('click', e => {
+    const t = e.target.closest('a.item-title[href]');
+    if (!t || e.defaultPrevented || e.button || e.ctrlKey || e.metaKey || e.shiftKey) return;
+    const info = embedOfUrl(t.getAttribute('href'));
+    if (!info || info.site !== 'Instagram') return; // 行のリンクは Instagram の投稿だけ(ほかは従来どおり別タブ)
+    e.preventDefault();
+    openPostModal(t.getAttribute('href'), info);
+  });
   const openSnsModal = sns => {
     try {
       // 表示順はデータの入力順ではなく、SNS_TYPE_DISPLAY_NAMESに定義した順番に固定する

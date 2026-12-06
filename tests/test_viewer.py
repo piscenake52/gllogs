@@ -590,6 +590,23 @@ class TestSnsEmbed(ViewerCase):
         with pg.context.expect_page():
             links[2].click()  # チャンネルのページは別タブ
 
+    def test_instagram_row_link_opens_single_popup(self):
+        rows = [row(2, "1700", "SNS", "post", url="https://www.instagram.com/reel/AbC_d-1/"),
+                row(3, "1600", "SNS", "profile", url="https://www.instagram.com/someone/")]
+        pg = self.open(rows)
+        pg.route("https://www.instagram.com/**", lambda r: r.fulfill(status=200, content_type="text/html", body="x"))
+        pg.click("a.item-title:has-text('post')")
+        pg.wait_for_selector("#postModalOverlay.is-open")
+        self.assertEqual(pg.eval_on_selector_all("#postModal iframe", "a=>a.map(e=>e.src)"), ["https://www.instagram.com/reel/AbC_d-1/embed/"])
+        self.assertEqual(pg.inner_text("#postModal .sns-embed > a"), "Open in Instagram")
+        pg.wait_for_timeout(300)
+        self.assertGreaterEqual(pg.eval_on_selector("#postModal iframe", "e=>e.offsetHeight"), 300)
+        pg.click("#postModalCloseBtn")
+        pg.wait_for_function("!document.querySelector('#postModal iframe')")
+        with pg.context.expect_page():  # アカウントのページは別タブ
+            pg.click("a.item-title:has-text('profile')")
+        self.assertFalse(pg.eval_on_selector("#postModalOverlay", "e=>e.classList.contains('is-open')"))
+
     def test_x_post_opens_inside_popup(self):
         urls = ["https://x.com/Girls2_official/status/111", "https://twitter.com/a/status/222/photo/1",
                 "https://x.com/Girls2_official"]
