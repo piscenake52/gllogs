@@ -2326,6 +2326,7 @@
     "title": "SNS　Girls²",
     "groups": [
       "G2",
+      "YZH",
       "MSK"
     ],
     "sns": [
@@ -2355,6 +2356,20 @@
             "tags": [
               "Gorgeous",
               "EXILE"
+            ]
+          }
+        ]
+      },
+      {
+        "type": "instagram",
+        "urls": [
+          {
+            "url": "https://www.instagram.com/p/DgmtdGzEiYY/",
+            "member": [
+              "YZH"
+            ],
+            "tags": [
+              "ガーリーだったひ"
             ]
           }
         ]
