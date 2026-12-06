@@ -15,8 +15,9 @@ jobs:
           for id in 3Qbt4rRmcYTxALSCxUVsDn rgsFeRxVH8Pas3EiLW8bHQ eZ4VR4zEGe1KzqYwcPxnMy; do
             u="https://www.cl-live.com/posts/$id"
             echo "== $u"
-            curl -s -L -D h.txt -o b.html -A 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130 Safari/537.36' -H 'Accept-Language: ja' "$u" -w 'final: %{http_code} %{url_effective} size=%{size_download}\n'
-            grep -iE '^HTTP|x-frame-options|content-security-policy|set-cookie' h.txt | sed -E 's/(set-cookie: *[^=]+)=.*/\1=.../I' || true
+            rm -f jar; curl -s -L -c jar -b jar --max-redirs 8 -D h.txt -o b.html -A 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130 Safari/537.36' -H 'Accept-Language: ja' "$u" -w 'final: %{http_code} %{url_effective} size=%{size_download}\n' || true
+            grep -iE '^location' h.txt | sed -E 's/(\?|&)[^ ]*/?.../' || true
+            grep -iE '^HTTP|^server|x-cache|x-frame-options|content-security-policy|set-cookie' h.txt | sed -E 's/(set-cookie: *[^=]+)=.*/\1=.../I' || true
             echo "-- meta"
             grep -oE '<meta[^>]+(og:|twitter:|robots)[^>]*>' b.html | head -20 || true
             echo "-- oembed link"
