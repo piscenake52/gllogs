@@ -564,7 +564,7 @@ class TestSnsEmbed(ViewerCase):
         links = pg.query_selector_all("#snsModal a.sns-modal-link")
         links[0].click()
         pg.wait_for_selector("#snsModal .sns-embed-x iframe[data-id='111'][data-dnt='true']", state="attached")
-        self.assertEqual(pg.inner_text("#snsModal .sns-embed > a"), "X \u3067\u958b\u304f")
+        self.assertEqual(pg.inner_text("#snsModal .sns-embed > a"), "Open in X")
         links[1].click()  # 表示できない投稿(削除・非公開など)
         pg.wait_for_function("document.querySelector('#snsModal .sns-embed-msg').textContent.includes('\\u8868\\u793a\\u3067\\u304d\\u307e\\u305b\\u3093')")
         self.assertEqual(pg.query_selector_all("#snsModal .sns-embed iframe"), [])

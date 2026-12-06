@@ -4718,7 +4718,7 @@ button:not(:disabled):active, [role="button"]:active, .tag-chip:active, .checks 
     msg.className = 'sns-embed-msg';
     msg.textContent = '\u8aad\u307f\u8fbc\u307f\u4e2d...';
     a.href = link.href; a.target = '_blank'; a.rel = 'noopener noreferrer';
-    a.textContent = info.site + ' \u3067\u958b\u304f';
+    a.textContent = 'Open in ' + info.site;
     box.append(msg, a);
     link.classList.add('is-shown');
     snsModalBox.classList.add('has-embed');
@@ -4981,7 +4981,7 @@ button:not(:disabled):active, [role="button"]:active, .tag-chip:active, .checks 
     f.referrerPolicy = 'strict-origin-when-cross-origin';
     f.src = `https://www.youtube-nocookie.com/embed/${link.dataset.yt}?autoplay=1&playsinline=1&rel=0&start=${Number(link.dataset.start) || 0}`;
     a.href = link.href; a.target = '_blank'; a.rel = 'noopener noreferrer';
-    a.textContent = 'YouTube \u3067\u958b\u304f';
+    a.textContent = 'Open in YouTube';
     box.append(f, a);
     item.insertBefore(box, link);
     item.classList.add('is-playing');
