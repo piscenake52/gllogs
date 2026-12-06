@@ -186,8 +186,8 @@ body {
   position: fixed;
   top: 0;
   bottom: 0;
-  width: 14px;
-  margin-left: -7px; /* コンテナの端を中心にハンドルの当たり判定を広げる */
+  width: 20px;
+  margin-left: -10px; /* コンテナの端を中心にハンドルの当たり判定を広げる(線は端から外側へ離して描く: 下の .left / .right の ::before) */
   cursor: ew-resize;
   z-index: 90;
   touch-action: none;
@@ -210,6 +210,8 @@ body {
   opacity: 1;
   background: var(--accent);
 }
+.width-resize-handle.left::before { left: calc(50% - 8px); } /* 線をコンテナの端から外側へ8px離す(枠や文字に接しないよう余白をとる) */
+.width-resize-handle.right::before { left: calc(50% + 8px); }
 .width-resize-handle.is-dragging { background: rgba(14,165,233,0.08); }
 body.is-resizing-container { cursor: ew-resize; user-select: none; }
 @media (min-width: 760px) {

@@ -189,6 +189,42 @@ class TestStartup(HelperCase):
         self.assertEqual(self.errors, [])
 
 
+class TestBulkUrlTitle(HelperCase):
+    def test_url_op_and_title_fields(self):
+        log = dict(LOG, display_pc="既存の公演 pc")
+        pg = self.open("#bulk", logs=(log,))
+        pg.fill("#glih-bktitle", "既存")
+        pg.click("#glih-bkgo")
+        pg.wait_for_function("/1/.test(document.getElementById('glih-bkinfo').textContent)")
+        # url: 部分置換
+        pg.click("#glih-bkops [data-op=url]")
+        pg.fill("#glih-bkfrom", "example.com")
+        pg.fill("#glih-bkto", "example.org")
+        pg.click("#glih-bkpv")
+        self.assertIn("url: example.com > example.org", pg.inner_text("#glih-bklist"))
+        href = pg.get_attribute("#glih-go-bulk", "href")
+        q = parse_qs(urlsplit(href).query)
+        self.assertEqual((q["bulk_op"], q["bulk_from"], q["bulk_to"]), (["url"], ["example.com"], ["example.org"]))
+        self.assertNotIn("bulk_target", q)
+        # title: titleを外して display_pc だけ
+        pg.click("#glih-bkops [data-op=title]")
+        pg.fill("#glih-bkfrom", "既存")
+        pg.fill("#glih-bkto", "新規")
+        self.assertEqual(pg.get_attribute("#glih-bkti [data-ti=title]", "aria-pressed"), "true")
+        pg.click("#glih-bkti [data-ti=title]")
+        pg.click("#glih-bkti [data-ti=pc]")
+        pg.click("#glih-bkpv")
+        txt = pg.inner_text("#glih-bklist")
+        self.assertIn("display_pc: 既存", txt)
+        self.assertNotIn("title: 既存", txt)
+        q = parse_qs(urlsplit(pg.get_attribute("#glih-go-bulk", "href")).query)
+        self.assertEqual(q["bulk_target"], ["pc"])
+        pg.click("#glih-bkti [data-ti=pc]")  # 全部外すと送れない
+        self.assertIn(pg.get_attribute("#glih-go-bulk", "aria-disabled"), ("true", None))
+        self.assertFalse(pg.get_attribute("#glih-go-bulk", "href"))
+        self.assertEqual(self.errors, [])
+
+
 class TestLogs(HelperCase):
     def test_sns_title_by_groups(self):
         for groups, name in (("G2", "Girls²"), ("L2", "Laki"), ("G2,L2", "Girls² / Laki")):
@@ -200,6 +236,19 @@ class TestLogs(HelperCase):
                             "e.dispatchEvent(new Event('input', { bubbles: true })); }", groups)
                 pg.fill("#glih-f-contents", "SNS")
                 self.assertEqual(pg.input_value("#glih-f-title"), "SNS\u3000" + name)
+    def test_diary_sns_add_gets_tag_and_member(self):
+        pg = self.open()
+        self.new_log(pg, contents="DIARY", title="テスト日記")
+        pg.evaluate("v => { const e = document.getElementById('glih-f-groups'); e.value = v; "
+                    "e.dispatchEvent(new Event('input', { bubbles: true })); }", "L2,RIN")
+        pg.fill(".snsh textarea", "https://x.com/Laki922official/status/1")
+        pg.locator(".snsh button.small", has_text=re.compile("^add$")).click()
+        self.assertEqual(pg.input_value("#glih-f-sns"), "https://x.com/Laki922official/status/1 | RIN | \u65e5\u8a18\u66f4\u65b0")
+        pg.evaluate("v => { const e = document.getElementById('glih-f-contents'); e.value = v; e.dispatchEvent(new Event('input', { bubbles: true })); }", "ETC")
+        pg.fill(".snsh textarea", "https://x.com/Laki922official/status/2")
+        pg.locator(".snsh button.small", has_text=re.compile("^add$")).click()
+        self.assertEqual(pg.input_value("#glih-f-sns").split("\n")[1], "https://x.com/Laki922official/status/2")  # DIARY以外は付けない
+
     def test_schedule_row_can_be_added_and_removed(self):
         pg = self.open()
         self.new_log(pg, contents="LIVE", title="テスト公演")

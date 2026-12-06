@@ -356,10 +356,10 @@ html:has(#glih), body:has(#glih), :has(> #glih), :has(#glih):not(#glih) { backgr
   <div class="field"><label for="glih-bktitle">title</label><input type="text" id="glih-bktitle" class="fin" autocomplete="off"></div>
   <div class="field"><label for="glih-bktag">tags</label><input type="text" id="glih-bktag" class="fin" autocomplete="off"></div>
   <button type="button" class="go" id="glih-bkgo">search</button>
-  <div class="field bkgap"><label>do</label><div class="chipr" id="glih-bkops"><button type="button" class="chip" data-op="groups" aria-pressed="false">groups</button><button type="button" class="chip" data-op="contents" aria-pressed="false">contents</button><button type="button" class="chip" data-op="title" aria-pressed="false">title</button><button type="button" class="chip" data-op="tags" aria-pressed="false">tags</button></div></div>
+  <div class="field bkgap"><label>do</label><div class="chipr" id="glih-bkops"><button type="button" class="chip" data-op="groups" aria-pressed="false">groups</button><button type="button" class="chip" data-op="contents" aria-pressed="false">contents</button><button type="button" class="chip" data-op="title" aria-pressed="false">title</button><button type="button" class="chip" data-op="url" aria-pressed="false">url</button><button type="button" class="chip" data-op="tags" aria-pressed="false">tags</button></div></div>
   <div class="field" id="glih-bktgrow"><label>target</label><div class="chipr" id="glih-bktg"><button type="button" class="chip on" data-tg="tags" aria-pressed="true">tags</button><button type="button" class="chip" data-tg="sns" aria-pressed="false">sns tags</button><button type="button" class="chip" data-tg="both" aria-pressed="false">both</button></div></div>
   <div class="field" id="glih-bkmoderow" hidden><label>mode</label><div class="chipr" id="glih-bkmode"><button type="button" class="chip" data-mode="replace" aria-pressed="false">replace</button><button type="button" class="chip" data-mode="add" aria-pressed="false">add</button><button type="button" class="chip" data-mode="remove" aria-pressed="false">remove</button></div></div>
-  <div class="field" id="glih-bktirow" hidden><label>also change</label><div class="chipr" id="glih-bkti"><button type="button" class="chip" data-ti="pc" aria-pressed="false">display_pc</button><button type="button" class="chip" data-ti="sp" aria-pressed="false">display_sp</button></div></div>
+  <div class="field" id="glih-bktirow" hidden><label>fields</label><div class="chipr" id="glih-bkti"><button type="button" class="chip" data-ti="title" aria-pressed="false">title</button><button type="button" class="chip" data-ti="pc" aria-pressed="false">display_pc</button><button type="button" class="chip" data-ti="sp" aria-pressed="false">display_sp</button></div></div>
   <div class="field" id="glih-bkfromrow"><label for="glih-bkfrom" id="glih-bkfromlb">before</label><input type="text" id="glih-bkfrom" class="fin" autocomplete="off"><div class="chips" id="glih-bkcf" hidden></div></div>
   <div class="field" id="glih-bktorow"><label for="glih-bkto" id="glih-bktolb">after</label><input type="text" id="glih-bkto" class="fin" autocomplete="off"><div class="chips" id="glih-bkct" hidden></div></div>
   <button type="button" class="go" id="glih-bkpv">preview</button>
@@ -1663,6 +1663,10 @@ html:has(#glih), body:has(#glih), :has(> #glih), :has(#glih):not(#glih) { backgr
       var tgv = tagList(tg.value).join(',');
       if (hit >= 0) { var ops = lines[hit].split('|').map(function (x) { return x.trim(); }), oui = -1; ops.forEach(function (x, i) { if (oui < 0 && /^https?:\/\//i.test(x)) oui = i; }); if (!tgv && oui >= 0 && ops[oui + 2]) tgv = ops[oui + 2]; } // a replaced line keeps its tags unless new ones are typed
       if (hit >= 0 && !withArr.length) { var owp = parseLine(lines[hit]); withArr = owp.wth; } // a replaced line keeps its with unless new ones are picked
+      if ((((($('f-contents') || {}).value) || '').trim().toUpperCase()) === 'DIARY') { // a DIARY row: the link is the diary update notice -> tag 日記更新, and the member lamp = the members of the row's groups (only when nothing was typed / picked)
+        if (!tgv) tgv = '\u65E5\u8A18\u66F4\u65B0';
+        if (hit < 0 && !memArr.length && !withArr.length) memArr = ((($('f-groups') || {}).value) || '').split(/[,\u3001\s]+/).map(function (x) { return x.toUpperCase(); }).filter(function (c, i, a) { return (FOLD_G2.indexOf(c) >= 0 || FOLD_L2.indexOf(c) >= 0) && a.indexOf(c) === i; });
+      }
       var mem = memCol(memArr, withArr, false);
       var parts = []; if (t) parts.push(t); parts.push(u); if (mem || tgv) parts.push(mem); if (tgv) parts.push(tgv);
       var line = parts.join(' | ');
@@ -4435,7 +4439,7 @@ html:has(#glih), body:has(#glih), :has(> #glih), :has(#glih):not(#glih) { backgr
   var CIRC_RE = new RegExp('[' + String.fromCharCode(0x2460) + '-' + String.fromCharCode(0x2473) + ']', 'g'), KS_RE = new RegExp('^(' + String.fromCharCode(0x203b) + '|mc\\b)', 'i'), ENC_RE = new RegExp('^(encore|' + String.fromCharCode(0x30a2, 0x30f3, 0x30b3, 0x30fc, 0x30eb) + ')\\s*$', 'i'), SL_RE = new RegExp('set\\s*list|' + String.fromCharCode(0x30bb, 0x30c3, 0x30c8, 0x30ea, 0x30b9, 0x30c8), 'i'), EN_RE = new RegExp('^(?:encore|en|' + String.fromCharCode(0x30a2, 0x30f3, 0x30b3, 0x30fc, 0x30eb) + ')\\s*(\\d+)\\s*[.):\\-]?\\s*', 'i'), STAR_RE = new RegExp('\\s*[' + String.fromCharCode(0x2605, 0x2606) + ']\\s*(.*)$');
   function extraUI() {} // (the paste block was removed: the songs box takes numbered lines directly)
   // ---- bulk tab (logs only): filter -> choose rows -> one operation (tag replace / add / remove, contents) -> one Issue (add_bulk.yml). Up to 100 rows. Rows that are already in the target state are skipped. ----
-  var TPL_BULK = 'add_bulk.yml', BK_MAX = 100, BK_SHOW = 300, bk = { rows: [], sel: {}, op: '', tg: 'tags', total: 0, msg: '', show: false, ti: [], mode: '', kind: '' }; // show: the list of step 3 is drawn only after the preview button
+  var TPL_BULK = 'add_bulk.yml', BK_MAX = 100, BK_SHOW = 300, bk = { rows: [], sel: {}, op: '', tg: 'tags', total: 0, msg: '', show: false, ti: ['title'], mode: '', kind: '' }; // show: the list of step 3 is drawn only after the preview button
   function bkTags(r) { return Array.isArray(r.tags) ? r.tags : []; }
   function bkVals() { return { a: $('bkfrom').value.trim(), b: $('bkto').value.trim() }; }
   function bkSnsUrls(r) { var o = []; (Array.isArray(r.sns) ? r.sns : []).forEach(function (e) { (e && Array.isArray(e.urls) ? e.urls : []).forEach(function (u) { if (u && typeof u === 'object') o.push(u); }); }); return o; }
@@ -4450,16 +4454,17 @@ html:has(#glih), body:has(#glih), :has(> #glih), :has(#glih):not(#glih) { backgr
     bkSnsUrls(r).forEach(function (u) { bkSnsTags(u).filter(ok).forEach(function (x) { if (!seen[x]) { seen[x] = 1; sn.push('#' + x); } }); });
     return (t + (sn.length ? (t ? '  ' : '') + 'sns: ' + sn.join(' ') : '')).trim();
   }
-  function bkReady() { return !!bk.kind && (bk.kind === 'contents' || bk.kind === 'title' || !!bk.mode); } // a kind and (for groups / tags) a mode are chosen
+  function bkReady() { return !!bk.kind && (bk.kind === 'contents' || bk.kind === 'title' || bk.kind === 'url' || !!bk.mode); } // a kind and (for groups / tags) a mode are chosen
   function bkResult(r) { // what the row will actually show after the change (the last line of a preview row)
     var v = bkVals(), op = bk.op, tg = bk.tg; if (!bkReady()) return '';
     if (bkIsGm()) { var g2 = bkGroups(r); return g2 && g2.length ? 'groups: ' + g2.join(' ') : ''; }
     if (op === 'contents') return 'contents: ' + v.b.toUpperCase();
     if (op === 'title') {
       var o = [];
-      [['title', 'title'], ['pc', 'display_pc'], ['sp', 'display_sp']].forEach(function (f) { if (f[0] !== 'title' && bk.ti.indexOf(f[0]) < 0) return; var cur = String(r[f[1]] || ''); if (cur.indexOf(v.a) >= 0) o.push(f[1] + ': ' + cur.split(v.a).join(v.b)); });
+      [['title', 'title'], ['pc', 'display_pc'], ['sp', 'display_sp']].forEach(function (f) { if (bk.ti.indexOf(f[0]) < 0) return; var cur = String(r[f[1]] || ''); if (cur.indexOf(v.a) >= 0) o.push(f[1] + ': ' + cur.split(v.a).join(v.b)); });
       return o.join(' / ');
     }
+    if (op === 'url') { var cu = String(r.url || ''); return cu.indexOf(v.a) >= 0 ? 'url: ' + cu.split(v.a).join(v.b) : ''; }
     function nt(t) { if (op === 'replace') return t.indexOf(v.a) >= 0 ? t.map(function (x) { return x === v.a ? v.b : x; }).filter(function (x, i, a) { return a.indexOf(x) === i; }) : t; if (op === 'add') return t.indexOf(v.b) < 0 ? t.concat(v.b) : t; return t.filter(function (x) { return x !== v.a; }); }
     var out = [], tl = function (a) { return a.length ? a.map(function (x) { return '#' + x; }).join(' ') : '(none)'; };
     if (tg !== 'sns') out.push('tags: ' + tl(nt(bkTags(r))));
@@ -4506,9 +4511,10 @@ html:has(#glih), body:has(#glih), :has(> #glih), :has(#glih):not(#glih) { backgr
     }
     if (op === 'title') {
       if (!v.a || v.a === v.b) return '';
-      var fl = [['title', 'title']].concat(bk.ti.indexOf('pc') >= 0 ? [['display_pc', 'display_pc']] : [], bk.ti.indexOf('sp') >= 0 ? [['display_sp', 'display_sp']] : []).filter(function (f) { return String(r[f[0]] || '').indexOf(v.a) >= 0; }).map(function (f) { return f[1]; });
+      var fl = [['title', 'title'], ['pc', 'display_pc'], ['sp', 'display_sp']].filter(function (f) { return bk.ti.indexOf(f[0]) >= 0; }).map(function (f) { return [f[1], f[1]]; }).filter(function (f) { return String(r[f[0]] || '').indexOf(v.a) >= 0; }).map(function (f) { return f[1]; });
       return fl.length ? fl.join(', ') + ': ' + v.a + ' > ' + (v.b || '(delete)') : '';
     }
+    if (op === 'url') { var cu = String(r.url || ''), nu = cu.split(v.a).join(v.b); return v.a && v.a !== v.b && cu.indexOf(v.a) >= 0 && nu.trim() ? 'url: ' + v.a + ' > ' + (v.b || '(delete)') : ''; }
     if (op === 'contents') { var c = v.b.toUpperCase(); return c && c !== 'ANNIVERSARY' && c !== 'BIRTHDAY' && (r.contents || 'ETC') !== c ? 'contents: ' + (r.contents || 'ETC') + ' > ' + c : ''; }
     function hit(t) { return op === 'replace' ? v.a && v.b && v.a !== v.b && t.indexOf(v.a) >= 0 : op === 'add' ? v.b && t.indexOf(v.b) < 0 : v.a && t.indexOf(v.a) >= 0; }
     var lb = op === 'replace' ? v.a + ' > ' + v.b : op === 'add' ? '+ ' + v.b : '- ' + v.a, out = [];
@@ -4548,13 +4554,13 @@ html:has(#glih), body:has(#glih), :has(> #glih), :has(#glih):not(#glih) { backgr
     bkChipRow($('bkcf'), $('bkfrom'), bkDraw, true); bkChipRow($('bkct'), $('bkto'), bkDraw, true);
   }
   function bkSync() { // op-dependent inputs + the Issue link
-    var op = bk.op, gm = bkIsGm(), eo = gm ? bk.mode : op, lbA = (eo === 'replace' || eo === 'title') ? 'before' : eo === 'remove' ? (gm ? 'code' : 'tag') : '', lbB = eo === 'replace' ? 'after' : eo === 'add' ? (gm ? 'code' : 'tag') : op === 'contents' ? 'contents' : op === 'title' ? 'after' : '';
+    var op = bk.op, gm = bkIsGm(), eo = gm ? bk.mode : op, lbA = (eo === 'replace' || eo === 'title' || eo === 'url') ? 'before' : eo === 'remove' ? (gm ? 'code' : 'tag') : '', lbB = eo === 'replace' ? 'after' : eo === 'add' ? (gm ? 'code' : 'tag') : op === 'contents' ? 'contents' : (op === 'title' || op === 'url') ? 'after' : '';
     $('bktgrow').hidden = bk.kind !== 'tags'; $('bkmoderow').hidden = !(gm || bk.kind === 'tags'); [].forEach.call(root.querySelectorAll('#glih-bkmode .chip'), function (b) { var on = b.getAttribute('data-mode') === bk.mode; b.classList.toggle('on', on); b.setAttribute('aria-pressed', on ? 'true' : 'false'); }); bkCodeRows(gm); $('bktirow').hidden = op !== 'title'; [].forEach.call(root.querySelectorAll('#glih-bkti .chip'), function (b) { var on = bk.ti.indexOf(b.getAttribute('data-ti')) >= 0; b.classList.toggle('on', on); b.setAttribute('aria-pressed', on ? 'true' : 'false'); }); [].forEach.call(root.querySelectorAll('#glih-bktg .chip'), function (b) { var on = b.getAttribute('data-tg') === bk.tg; b.classList.toggle('on', on); b.setAttribute('aria-pressed', on ? 'true' : 'false'); });
     $('bkfromrow').hidden = !lbA; $('bktorow').hidden = !lbB; if (lbA) $('bkfromlb').textContent = lbA; if (lbB) $('bktolb').textContent = lbB;
     [].forEach.call(root.querySelectorAll('#glih-bkops .chip'), function (b) { var on = b.getAttribute('data-op') === bk.kind; b.classList.toggle('on', on); b.setAttribute('aria-pressed', on ? 'true' : 'false'); });
     var ids = [], v = bkVals();
     bk.rows.forEach(function (r) { if (bk.sel[r.logid] && bkChange(r)) ids.push(r.logid); });
-    var need = !bkReady() ? false : eo === 'replace' ? v.a && v.b && v.a !== v.b : eo === 'title' ? v.a && v.a !== v.b : eo === 'remove' ? !!v.a : !!v.b, info = '';
+    var need = !bkReady() ? false : eo === 'replace' ? v.a && v.b && v.a !== v.b : (eo === 'title' || eo === 'url') ? v.a && v.a !== v.b && (eo !== 'title' || bk.ti.length > 0) : eo === 'remove' ? !!v.a : !!v.b, info = '';
     if (!bk.rows.length) info = bk.msg || (bk.total ? '' : 'no rows');
     else if (bk.total > BK_SHOW) info = bk.total + ' rows match; narrow the filter (shows ' + BK_SHOW + ')';
     else if (!bk.show) info = bk.total + ' rows match. Set the operation, then press preview.';
@@ -4564,10 +4570,10 @@ html:has(#glih), body:has(#glih), :has(> #glih), :has(#glih):not(#glih) { backgr
     else info = ids.length + ' rows will change.';
     $('bkinfo').textContent = info; 
     var ok = bk.show && need && !$('bkcon').classList.contains('asbad') && ids.length >= 1 && ids.length <= BK_MAX && bk.total <= BK_SHOW, p = { bulk_ids: ids.join('\n'), bulk_op: op };
-    if (eo === 'replace' || eo === 'title') { p.bulk_from = v.a; p.bulk_to = v.b; } else if (eo === 'remove') p.bulk_from = v.a; else p.bulk_to = v.b;
+    if (eo === 'replace' || eo === 'title' || eo === 'url') { p.bulk_from = v.a; p.bulk_to = v.b; } else if (eo === 'remove') p.bulk_from = v.a; else p.bulk_to = v.b;
     if (gm) { p.bulk_op = 'groups_' + bk.mode; if (p.bulk_from) p.bulk_from = bkList(p.bulk_from).join(','); if (p.bulk_to) p.bulk_to = bkList(p.bulk_to).join(','); p.bulk_target = 'groups'; }
-    else if (op !== 'contents' && op !== 'title') p.bulk_target = bk.tg;
-    if (op === 'title') p.bulk_target = ['title'].concat(bk.ti).join(',');
+    else if (op !== 'contents' && op !== 'title' && op !== 'url') p.bulk_target = bk.tg;
+    if (op === 'title') p.bulk_target = ['title', 'pc', 'sp'].filter(function (t) { return bk.ti.indexOf(t) >= 0; }).join(',');
     var url = ok ? issueUrl(TPL_BULK, p) : '';
     if (url.length > 7000) { url = ''; $('bkinfo').textContent = 'the URL is too long; uncheck some rows'; }
     setLink($('go-bulk'), url); $('go-bulk').textContent = ids.length ? 'Issue (' + ids.length + ')' : 'Issue';
@@ -4607,11 +4613,11 @@ html:has(#glih), body:has(#glih), :has(> #glih), :has(#glih):not(#glih) { backgr
   $('bknew').onclick = function () { // new: clear every input and go back to the first state
     ['bktag', 'bkd1', 'bkd2', 'bkcon', 'bktitle', 'bkfrom', 'bkto', 'bkgrp'].forEach(function (id) { var e = $(id); e.value = ''; e.classList.remove('asbad', 'bad'); if (e._ah) e._ah.hidden = true; e.dispatchEvent(new Event('input', { bubbles: true })); });
     bkChipRow($('bkgc'), $('bkgrp'), null, true); bkChipRow($('bkcf'), $('bkfrom'), bkDraw, true); bkChipRow($('bkct'), $('bkto'), bkDraw, true);
-    bk.rows = []; bk.sel = {}; bk.kind = ''; bk.mode = ''; bkSetOp(); bk.tg = 'tags'; bk.ti = []; bk.total = 0; bk.msg = ''; bk.show = false; bkDraw();
+    bk.rows = []; bk.sel = {}; bk.kind = ''; bk.mode = ''; bkSetOp(); bk.tg = 'tags'; bk.ti = ['title']; bk.total = 0; bk.msg = ''; bk.show = false; bkDraw();
   };
   addSuggest($('bktag'), tagOptsFor('logs'), $('bktag').closest('.field'), true);
-  addSuggest($('bkfrom'), function () { return bk.op === 'title' ? [] : tagOptsFor('logs')(); }, $('bkfrom').closest('.field'), true);
-  addSuggest($('bkto'), function () { return bk.op === 'contents' ? lxContents() : bk.op === 'title' ? [] : tagOptsFor('logs')(); }, $('bkto').closest('.field'), true);
+  addSuggest($('bkfrom'), function () { return bk.op === 'title' || bk.op === 'url' ? [] : tagOptsFor('logs')(); }, $('bkfrom').closest('.field'), true);
+  addSuggest($('bkto'), function () { return bk.op === 'contents' ? lxContents() : bk.op === 'title' || bk.op === 'url' ? [] : tagOptsFor('logs')(); }, $('bkto').closest('.field'), true);
   addSuggest($('bkcon'), lxContents, $('bkcon').closest('.field'), true, true);
   bkSync();
   // ---- ASCII-only fields: id / contents / groups / relations / member / url / map / setlistid / songs link ----

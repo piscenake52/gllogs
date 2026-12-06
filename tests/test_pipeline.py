@@ -208,5 +208,42 @@ class Inbox(Repo):
         self.assertEqual(len(self.read("data/logs/logs.json")), 2)
 
 
+class BulkUrlAndTitle(Repo):
+    """bulk: url の部分置換、title / display_pc / display_sp の対象選び(titleを外せる)"""
+
+    def setUp(self):
+        super().setUp()
+        self.rows = []
+        for i in range(2):
+            self.submit(logs_body(date="2026110%d" % (i + 1), title="AAA %d" % i, url="https://old.example/p/%d" % i,
+                                  display_pc="AAA pc %d" % i, display_sp="AAA sp %d" % i), number=str(i + 1))
+        self.ids = [r["logid"] for r in self.read("data/logs/logs.json")]
+
+    def bulk(self, number, **f):
+        self.submit(body(**{"bulk ids": "\n".join(self.ids), **f}), number=str(number))
+        return {r["logid"]: r for r in self.read("data/logs/logs.json")}
+
+    def test_url_replace(self):
+        rows = self.bulk(10, **{"bulk op": "url", "bulk from": "old.example", "bulk to": "new.example"})
+        self.assertEqual(sorted(r["url"] for r in rows.values()), ["https://new.example/p/0", "https://new.example/p/1"])
+
+    def test_url_not_emptied(self):
+        rows = self.bulk(11, **{"bulk op": "url", "bulk from": "https://old.example/p/0", "bulk to": ""})  # 1行目の url は全部が消える
+        self.assertTrue(all(r["url"] for r in rows.values()))  # 全部消える置換は、その行を変えない
+        self.assertEqual(sorted(r["url"] for r in rows.values())[1], "https://old.example/p/1")
+
+    def test_title_without_title(self):
+        rows = self.bulk(12, **{"bulk op": "title", "bulk from": "AAA", "bulk to": "BBB", "bulk target": "pc"})
+        for r in rows.values():
+            self.assertTrue(r["title"].startswith("AAA"))
+            self.assertTrue(r["display_pc"].startswith("BBB"))
+            self.assertTrue(r["display_sp"].startswith("AAA"))
+
+    def test_title_default_and_all(self):
+        rows = self.bulk(13, **{"bulk op": "title", "bulk from": "AAA", "bulk to": "CCC", "bulk target": "title,pc,sp"})
+        for r in rows.values():
+            self.assertTrue(r["title"].startswith("CCC") and r["display_pc"].startswith("CCC") and r["display_sp"].startswith("CCC"))
+
+
 if __name__ == "__main__":
     unittest.main()

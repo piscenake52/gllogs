@@ -774,7 +774,7 @@ def creation_stamp():
 
 
 BULK_MAX = 100
-BULK_OPS = ("replace", "add", "remove", "contents", "title", "groups_add", "groups_remove", "groups_replace")
+BULK_OPS = ("replace", "add", "remove", "contents", "title", "url", "groups_add", "groups_remove", "groups_replace")
 BULK_GROUP_TARGETS = ("groups", "relations", "both")  # groups_* の変更先: 行の groups / relations / 両方
 BULK_TARGETS = ("tags", "sns", "both")  # タグの場所: 行のtags / 各snsリンクのtags / 両方
 
@@ -790,7 +790,7 @@ def build_bulk(body):
         target = "title" if op == "title" else "groups" if op.startswith("groups_") else "tags"
     errors = []
     title_fields = []
-    if op == "title":  # 対象: title は常に。pc / sp を足すと display_pc / display_sp も置換する(例: title,pc,sp)
+    if op == "title":  # 対象: title / pc / sp のうち選んだもの(pc = display_pc、sp = display_sp。例: pc だけなら display_pc のみ置換)
         title_fields = [t for t in re.split(r"[\s,]+", target) if t]
         if title_fields and all(t in BULK_TARGETS for t in title_fields):  # 古い helper が送る tags / sns / both は、title では使わない値なので title のみ扱いにする
             title_fields = ["title"]
@@ -810,7 +810,7 @@ def build_bulk(body):
     if len(ids) > BULK_MAX:
         errors.append(f"- **bulk ids**: {BULK_MAX}件を超えているため処理しません（{len(ids)}件）")
     if op not in BULK_OPS:
-        errors.append("- **bulk op**: replace / add / remove / contents / title のどれかを入力してください")
+        errors.append("- **bulk op**: replace / add / remove / contents / title / url のどれかを入力してください")
     if op.startswith("groups_"):
         if target not in BULK_GROUP_TARGETS:
             errors.append("- **bulk target**: groups / relations / both のどれかを入力してください")
@@ -838,9 +838,9 @@ def build_bulk(body):
             errors.append("- **bulk from / to**: replace では from と to の両方が必要です")
         elif v_from == v_to:
             errors.append("- **bulk from / to**: from と to が同じです")
-    elif op == "title":
+    elif op in ("title", "url"):
         if not v_from:
-            errors.append("- **bulk from**: title の置換前の文字列を入力してください")
+            errors.append("- **bulk from**: " + op + " の置換前の文字列を入力してください")
         elif v_from == v_to:
             errors.append("- **bulk from / to**: from と to が同じです")
     elif op in ("add", "contents"):
@@ -860,11 +860,11 @@ def build_bulk(body):
     if op.startswith("groups_"):
         return {"_bulk": {"op": "groups", "action": op[len("groups_"):], "ids": ids, "target": target_g, "from": g_from, "to": g_to}}, []
     bulk = {"op": op, "ids": ids}
-    if op not in ("contents", "title"):
+    if op not in ("contents", "title", "url"):
         bulk["target"] = target
     if op == "title":
-        bulk["fields"] = ["title"] + [t for t in ("pc", "sp") if t in title_fields]
-    if op in ("replace", "title"):
+        bulk["fields"] = [t for t in ("title", "pc", "sp") if t in title_fields]
+    if op in ("replace", "title", "url"):
         bulk["from"], bulk["to"] = v_from, v_to
     else:
         bulk["value"] = value

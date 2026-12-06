@@ -1098,7 +1098,7 @@ def apply_bulk_groups(target, main_data, bulk):
 
 
 def apply_bulk(target, main_data, bulk):
-    """bulk変更(logsのみ): tags の置換 / 追加 / 削除、contents の変更、title(任意で display_pc / display_sp)の文字列置換。戻り値: 実際に変わった行数。
+    """bulk変更(logsのみ): tags の置換 / 追加 / 削除、contents の変更、title / display_pc / display_sp(選んだ欄)の文字列置換、url の一部置換。戻り値: 実際に変わった行数。
     すでに同じ状態の行（同じタグがある・無い、同じ contents）は黙って飛ばす。見つからない logid は通知する"""
     if target["name"] != "logs" or not isinstance(bulk, dict):
         return 0
@@ -1135,7 +1135,8 @@ def apply_bulk(target, main_data, bulk):
             old, new = bulk.get("from"), bulk.get("to") or ""
             if not old or old == new:
                 continue
-            keys = ["title"] + (["display_pc"] if "pc" in (bulk.get("fields") or []) else []) + (["display_sp"] if "sp" in (bulk.get("fields") or []) else [])
+            fl = bulk.get("fields") if isinstance(bulk.get("fields"), list) and bulk.get("fields") else ["title"]  # 対象の欄(title を外して display_pc だけ、なども可)
+            keys = [k for k, f in (("title", "title"), ("display_pc", "pc"), ("display_sp", "sp")) if f in fl]
             did = False
             for k in keys:
                 t = row.get(k)
@@ -1144,6 +1145,12 @@ def apply_bulk(target, main_data, bulk):
                     did = True
             if not did:
                 continue
+        elif op == "url":  # url欄の一部を置換(snsの中のURLは触らない)。置換後が空になるなら変えない
+            old, new = bulk.get("from"), bulk.get("to") or ""
+            u = row.get("url")
+            if not old or old == new or not isinstance(u, str) or old not in u or not u.replace(old, new).strip():
+                continue
+            row["url"] = u.replace(old, new)
         elif op == "contents":
             v = bulk.get("value")
             if not v or row.get("contents") == v:
