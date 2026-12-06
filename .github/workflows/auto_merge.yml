@@ -55,6 +55,11 @@ jobs:
         continue-on-error: true  # 読めないファイルがあっても、処理できた分は保存する
         run: python scripts/merge_json.py
 
+      - name: Resolve new map short URLs (best effort)
+        # ログの map に新しい Google マップの短縮URLがあれば、場所の対応表(data/maps/maps.json)に足す。失敗しても続ける
+        continue-on-error: true
+        run: python scripts/resolve_maps.py
+
       - name: Comment error details on the issue
         # 詳細なエラー原因（どのファイル・何件目・なぜ）をIssueにコメントする
         if: ${{ hashFiles('queue_report.md') != '' }}
@@ -92,6 +97,7 @@ jobs:
             git reset --hard "origin/${GITHUB_REF_NAME}"
             cp -r /tmp/qsnap/data/. data/
             python scripts/merge_json.py || true
+            python scripts/resolve_maps.py || true
           done
           echo "::error::5回試しても push できませんでした。Run workflow で再実行してください"
           exit 1

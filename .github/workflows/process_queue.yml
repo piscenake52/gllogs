@@ -41,6 +41,7 @@ jobs:
           run_all() {
             python scripts/inbox_to_json.py || true          # helperからの依頼 → キュー
             python scripts/merge_json.py || MERGE_STATUS=$?  # キュー → メインJSON（読めないファイルがあると 1）
+            python scripts/resolve_maps.py || true           # 新しい地図の短縮URLを対応表に足す(失敗しても続ける)
             python scripts/inbox_to_json.py --finish || true # 依頼ごとの結果を書き足す
           }
           run_all
