@@ -547,6 +547,31 @@ class TestSnsEmbed(ViewerCase):
             pg.click(".link-icon")
             self.assertEqual(pg.get_attribute("#snsEmbedSwitch", "aria-checked"), "true")
 
+    def test_x_post_opens_inside_popup(self):
+        urls = ["https://x.com/Girls2_official/status/111", "https://twitter.com/a/status/222/photo/1",
+                "https://x.com/Girls2_official"]
+        sns = [{"type": "x", "urls": [{"url": u} for u in urls]}]
+        stub = ("window.__loads=(window.__loads||0)+1;window.twttr={ready:f=>f(window.twttr),widgets:{createTweet:(id,el,o)=>{"
+                "if(id==='222')return Promise.resolve(undefined);const f=document.createElement('iframe');f.dataset.id=id;"
+                "f.dataset.dnt=o.dnt;el.appendChild(f);return Promise.resolve(f)}}};")
+        pg = self.open([row(2, "1700", "SNS", "post", sns=sns)])
+        pg.route("https://platform.twitter.com/**", lambda r: r.fulfill(status=200, content_type="application/javascript", body=stub))
+        pg.click("#linkToggleBtn")
+        pg.click(".link-icon")
+        pg.wait_for_selector("#snsModalOverlay.is-open")
+        pg.click("#snsEmbedSwitch")
+        self.assertIsNone(pg.evaluate("window.__loads || null"))  # 押すまで読み込まない
+        links = pg.query_selector_all("#snsModal a.sns-modal-link")
+        links[0].click()
+        pg.wait_for_selector("#snsModal .sns-embed-x iframe[data-id='111'][data-dnt='true']", state="attached")
+        self.assertEqual(pg.inner_text("#snsModal .sns-embed > a"), "X \u3067\u958b\u304f")
+        links[1].click()  # 表示できない投稿(削除・非公開など)
+        pg.wait_for_function("document.querySelector('#snsModal .sns-embed-msg').textContent.includes('\\u8868\\u793a\\u3067\\u304d\\u307e\\u305b\\u3093')")
+        self.assertEqual(pg.query_selector_all("#snsModal .sns-embed iframe"), [])
+        self.assertEqual(pg.evaluate("window.__loads"), 1)
+        with pg.context.expect_page():
+            links[2].click()  # アカウントのページは別タブ
+
 
 class TestSingleVideoPopup(ViewerCase):
     """映像が1本だけ: データ行のポップアップはサムネイルを大きく、曲のポップアップは狭くして再生で広げる。"""

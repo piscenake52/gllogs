@@ -1146,7 +1146,7 @@ html.dark-mode .sns-modal-lamps > i, body.dark-mode .sns-modal-lamps > i { box-s
 #snsModal.has-embed { width: min(394px, 100%); max-width: min(394px, 100%); }
 @media (max-width: 420px) { #snsModalOverlay:has(.has-embed) { padding-left: 4px; padding-right: 4px; } }
 .sns-embed { display: flex; flex-direction: column; gap: 4px; padding: 8px 0; border-bottom: 1px solid var(--border); }
-.sns-embed iframe { display: block; width: max(100%, min(326px, 100% + 36px)); margin: 0 calc((100% - max(100%, min(326px, 100% + 36px))) / 2); border: 0; background: var(--btn-bg); }
+.sns-embed > iframe { display: block; width: max(100%, min(326px, 100% + 36px)); margin: 0 calc((100% - max(100%, min(326px, 100% + 36px))) / 2); border: 0; background: var(--btn-bg); }
 .sns-embed > a { align-self: flex-end; color: var(--text); font-size: var(--fs-s); }
 .sns-embed-msg { font-size: var(--fs-s); text-align: center; padding: 16px 0; }
 .sns-modal-link.is-shown { border-color: var(--accent); box-shadow: 0 0 0 1px var(--accent); }
@@ -4652,10 +4652,12 @@ button:not(:disabled):active, [role="button"]:active, .tag-chip:active, .checks 
     setSnsTagMode(on, true);
     store.set('snsTagMode', on ? '1' : '0');
   };
-  // Instagram / TikTok の投稿を、ポップアップ内に公式の埋め込みで表示する(スイッチがONのとき。一度に1件)
+  // Instagram / TikTok / X の投稿を、ポップアップ内に公式の埋め込みで表示する(スイッチがONのとき。一度に1件)
   const snsEmbedSwitch = $('snsEmbedSwitch');
   const embedOfUrl = url => {
     const u = String(url || '').trim();
+    const x = u.match(/^https?:\/\/(?:www\.|mobile\.)?(?:x|twitter)\.com\/\w+\/status(?:es)?\/(\d+)/);
+    if (x) return { site: 'X', tweet: x[1] };
     let m = u.match(/^https?:\/\/(?:www\.)?instagram\.com\/(?:[\w.]+\/)?(p|reels?|tv)\/([\w-]+)/);
     if (m) return { site: 'Instagram', src: `https://www.instagram.com/${m[1] === 'reels' ? 'reel' : m[1]}/${m[2]}/embed/` };
     m = u.match(/^https?:\/\/(?:www\.|m\.)?tiktok\.com\/@[\w.-]+\/(?:video|photo)\/(\d+)/);
@@ -4672,6 +4674,17 @@ button:not(:disabled):active, [role="button"]:active, .tag-chip:active, .checks 
     tiktokIds.set(url, id);
     return id;
   };
+  // X は公式の widgets.js が要る。最初に X の投稿を表示するときだけ読み込む
+  let twWidgets = null;
+  const loadTwWidgets = () => twWidgets || (twWidgets = new Promise((resolve, reject) => {
+    const sc = document.createElement('script');
+    const fail = () => { twWidgets = null; sc.remove(); reject(new Error('widgets.js')); }; // 次に押したときに読み直す
+    sc.src = 'https://platform.twitter.com/widgets.js';
+    sc.async = true;
+    sc.onload = () => { const t = window.twttr; if (t && t.ready) t.ready(() => resolve(t)); else fail(); };
+    sc.onerror = fail;
+    document.head.appendChild(sc);
+  }));
   const closeSnsEmbed = () => {
     snsModalBody.querySelectorAll('.sns-embed').forEach(x => x.remove());
     snsModalBody.querySelectorAll('.sns-modal-link.is-shown').forEach(x => x.classList.remove('is-shown'));
@@ -4679,14 +4692,14 @@ button:not(:disabled):active, [role="button"]:active, .tag-chip:active, .checks 
   };
   // Instagram の埋め込みは中身の高さを知らせてくる。届かないときは幅からの目安(枠内でスクロールできる)
   const sizeSnsEmbed = () => {
-    const f = snsModalBody.querySelector('.sns-embed iframe');
+    const f = snsModalBody.querySelector('.sns-embed > iframe'); // X の枠は widgets.js が大きさを決める
     if (!f || !f.offsetWidth) return;
     const h = f.dataset.site === 'TikTok' ? f.offsetWidth * 16 / 9 : (Number(f.dataset.measured) || f.offsetWidth * 1.25 + 200);
     f.style.height = Math.round(h) + 'px';
   };
   window.addEventListener('message', e => {
     if (e.origin !== 'https://www.instagram.com') return;
-    const f = snsModalBody.querySelector('.sns-embed iframe');
+    const f = snsModalBody.querySelector('.sns-embed > iframe'); // X の枠は widgets.js が大きさを決める
     if (!f || e.source !== f.contentWindow) return;
     let d;
     try { d = typeof e.data === 'string' ? JSON.parse(e.data) : e.data; } catch (x) { return; }
@@ -4725,6 +4738,24 @@ button:not(:disabled):active, [role="button"]:active, .tag-chip:active, .checks 
       showChips();
     };
     if (info.src) { frame(info.src); return; }
+    if (info.tweet) {
+      showChips();
+      const holder = document.createElement('div');
+      holder.className = 'sns-embed-x';
+      const failed = () => { holder.remove(); msg.hidden = false; msg.textContent = '\u3053\u3053\u3067\u306f\u8868\u793a\u3067\u304d\u307e\u305b\u3093'; };
+      msg.after(holder);
+      const dark = [document.documentElement, document.body].some(el => el.classList.contains('dark-mode'));
+      loadTwWidgets()
+        .then(t => box.isConnected ? t.widgets.createTweet(info.tweet, holder, { dnt: true, conversation: 'none', align: 'center', lang: 'ja', theme: dark ? 'dark' : 'light' }) : null)
+        .then(el => {
+          if (!box.isConnected) return; // 取得中に閉じた・別の番号にした場合は何もしない
+          if (!el) { failed(); return; } // 削除・非公開など
+          msg.hidden = true;
+          showChips();
+        })
+        .catch(() => { if (box.isConnected) failed(); });
+      return;
+    }
     const player = id => 'https://www.tiktok.com/player/v1/' + id;
     if (info.id) { frame(player(info.id)); return; }
     showChips();
