@@ -1963,6 +1963,47 @@
     ]
   },
   {
+    "logid": "d631a527f243",
+    "date": "20261206",
+    "time": "",
+    "contents": "CL",
+    "title": "POST　Laki",
+    "groups": [
+      "L2",
+      "RIN",
+      "TBK",
+      "HIR",
+      "YUW",
+      "KAN",
+      "RRK",
+      "AKR",
+      "KIK"
+    ],
+    "sns": [
+      {
+        "type": "cl",
+        "urls": [
+          {
+            "url": "https://www.cl-live.com/posts/hrcsZhYR378GZ9Ju76mPJ1",
+            "member": [
+              "RIN",
+              "TBK",
+              "HIR",
+              "YUW",
+              "KAN",
+              "RRK",
+              "AKR",
+              "KIK"
+            ],
+            "tags": [
+              "ライブ密着配信中"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
     "logid": "a7eaf663ff75",
     "date": "20261205",
     "time": "2359",
