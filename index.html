@@ -1252,8 +1252,8 @@ button:not(:disabled):active, [role="button"]:active, .tag-chip:active, .checks 
 #vidModal.is-thumbs .vid-cap { display: flex; align-items: center; gap: 5px; min-width: 0; font-size: calc(var(--data-font-scale) * var(--fs-s)); font-weight: 600; }
 #vidModal.is-thumbs .sns-modal-item.is-playing { grid-column: 1 / -1; }
 #vidModal.is-thumbs .sns-modal-item.is-playing .sns-modal-link { display: none; }
-/* サムネイルの右下の「Open in YouTube」: 権利の都合で再生できない映像も、再生ボタンを押さずに YouTube へ移れる(再生中は、プレイヤーの下のリンクを使う)。サムネイルの下端から4px上に重ねる(場所は取らない) */
-#vidModal.is-thumbs .vid-open { display: block; position: relative; z-index: 2; align-self: flex-end; height: 18px; line-height: 18px; margin: -25px 4px 7px 0; padding: 0 7px; border-radius: var(--r-pill); background: rgba(0,0,0,.7); color: #fff; font-size: var(--fs-2xs); white-space: nowrap; text-decoration: none; }
+/* サムネイルの右下の「Open in YouTube」: 権利の都合で再生できない映像も、再生ボタンを押さずに YouTube へ移れる(再生中は、プレイヤーの下のリンクを使う)。サムネイルには重ねず、すぐ下の右端に置く */
+#vidModal.is-thumbs .vid-open { display: block; align-self: flex-end; margin: 0; color: var(--text); font-size: var(--fs-xs); white-space: nowrap; text-decoration: underline; }
 #vidModal.is-thumbs .sns-modal-item.is-playing .vid-open { display: none; }
 #vidModal.is-thumbs .vid-player { display: block; }
 .vid-player iframe { display: block; width: 100%; aspect-ratio: 16 / 9; height: auto; min-height: 200px; border: 0; border-radius: var(--r-s, 8px); background: #000; }
