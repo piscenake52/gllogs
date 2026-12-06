@@ -501,6 +501,53 @@ class TestVideoThumbnails(ViewerCase):
         self.assertEqual(self.errors, [])
 
 
+class TestSnsEmbed(ViewerCase):
+    def test_instagram_and_tiktok_open_inside_popup(self):
+        urls = ["https://www.instagram.com/p/AbC_d-1/", "https://vt.tiktok.com/ZSabc123/",
+                "https://www.instagram.com/someone/", "https://www.instagram.com/reels/XyZ9/"]
+        sns = [{"type": "instagram", "urls": [{"url": u, "member": ["YZH"], "with": ["MMK"]} for u in urls]}]
+        for vw, vh in ((1280, 800), (360, 780)):
+            pg = self.open([row(2, "1700", "SNS", "post", sns=sns)], viewport=(vw, vh))
+            pg.click("#linkToggleBtn")
+            pg.route("https://www.instagram.com/**", lambda r: r.fulfill(status=200, content_type="text/html", body="x"))
+            pg.route("https://www.tiktok.com/**", lambda r: r.fulfill(
+                status=200, content_type="application/json", headers={"access-control-allow-origin": "*"},
+                body='{"embed_product_id":"123456"}') if "/oembed" in r.request.url else r.fulfill(status=200, content_type="text/html", body="x"))
+            pg.click(".link-icon")
+            pg.wait_for_selector("#snsModalOverlay.is-open")
+            self.assertEqual(pg.query_selector_all("#snsScopeSwitch"), [])
+            # ランプは常に member と with の両方
+            self.assertEqual(pg.eval_on_selector_all("#snsModal .sns-modal-lamps:first-of-type > i", "a=>a.filter(e=>e.offsetWidth).length"), 8)
+            self.assertEqual(pg.get_attribute("#snsEmbedSwitch", "aria-checked"), "false")
+            pg.click("#snsEmbedSwitch")
+            links = pg.query_selector_all("#snsModal a.sns-modal-link")
+            src = lambda: pg.eval_on_selector_all("#snsModal .sns-embed iframe", "a=>a.map(e=>e.src)")
+            links[0].click()
+            pg.wait_for_selector("#snsModal .sns-embed iframe", state="attached")
+            self.assertEqual(src(), ["https://www.instagram.com/p/AbC_d-1/embed/"])
+            pg.wait_for_timeout(400)
+            self.assertGreaterEqual(pg.eval_on_selector("#snsModal .sns-embed iframe", "e=>e.offsetWidth"), 326)
+            self.assertFalse(pg.eval_on_selector("#snsModal", "e=>e.scrollWidth>e.clientWidth"))
+            pg.wait_for_timeout(600)  # スクロール後も番号ボタンが見えている
+            self.assertTrue(pg.evaluate("(()=>{const a=document.querySelector('#snsModal .sns-modal-link.is-shown').getBoundingClientRect(),m=document.querySelector('#snsModal').getBoundingClientRect();return a.top>=m.top-1&&a.bottom<=m.bottom})()"))
+            links[1].click()
+            pg.wait_for_function("document.querySelector('#snsModal iframe[src*=player]')")
+            self.assertEqual(src(), ["https://www.tiktok.com/player/v1/123456"])
+            links[3].click()
+            self.assertEqual(src(), ["https://www.instagram.com/reel/XyZ9/embed/"])
+            links[3].click()  # 同じ番号で閉じる
+            self.assertEqual(src(), [])
+            # アカウントのページは別タブのまま
+            with pg.context.expect_page():
+                links[2].click()
+            self.assertEqual(src(), [])
+            links[0].click()
+            pg.click("#snsModalCloseBtn")
+            pg.wait_for_function("!document.querySelector('#snsModal .sns-embed')")
+            pg.click(".link-icon")
+            self.assertEqual(pg.get_attribute("#snsEmbedSwitch", "aria-checked"), "true")
+
+
 class TestSingleVideoPopup(ViewerCase):
     """映像が1本だけ: データ行のポップアップはサムネイルを大きく、曲のポップアップは狭くして再生で広げる。"""
 

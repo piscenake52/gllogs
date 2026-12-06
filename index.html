@@ -1126,7 +1126,6 @@ html.stat-on .alb-stat { width: 1.6em; margin-left: 0; opacity: 1; pointer-event
 .sns-modal-link.has-member-lamp { position: relative; } /* 誰の投稿か分かるよう、投稿者のメンバーカラーで右上にランプを出す(最大4人。2個ずつ2段で並べる) */
 .sns-modal-lamps { position: absolute; top: -3px; right: -3px; display: grid; grid-template-columns: repeat(2, 5px); gap: 1px; pointer-events: none; }
 .sns-modal-lamps > i.w { border-radius: 0; } /* with(同写り):memberと同じ大きさの四角。memberの丸に続けて並べる */
-.sns-modal.is-post .sns-modal-lamps > i.w { display: none; } /* POST表示:投稿者(member)のみ */
 .sns-modal-lamps.is-single { grid-template-columns: 5px; } /* 1人のときは従来どおり角に1つだけ */
 .sns-modal-lamps.is-nine { grid-template-columns: repeat(3, 5px); } /* 9人のときだけ3列×3段(大きさは同じ)。右端基準なので左へ広がり、番号に少し重なってもよい */
 .sns-modal-lamps > i { display: block; width: 5px; height: 5px; box-sizing: border-box; border-radius: 50%; background-color: var(--lamp-color); box-shadow: 0 0 0 1px var(--bg), inset 0 0 0 1px rgba(0,0,0,.4); } /* 色の部分は常に5px。縁(背景色の輪)は外側に描き、内側の薄い灰色の線で白・黄など明るい色も同じ大きさに見えるようにする */
@@ -1143,6 +1142,14 @@ html.dark-mode .sns-modal-lamps > i, body.dark-mode .sns-modal-lamps > i { box-s
 .items.map-mode .map-pin, .items.setlist-icon-mode .setlist-icon:not(.is-always) { width: 1.6em; }
 .help-key .ui-ic { width: 15px; height: 15px; margin-right: 2px; vertical-align: -3px; }
 .song-stat-btn .ui-ic, .song-vid-btn .ui-ic { width: 1.2em; height: 1.2em; }
+/* ポップアップ内の埋め込み(Instagram / TikTok)。表示中は幅を少し広げ、狭い画面では左右の余白を縮めて幅326px(Instagramの下限)を確保する */
+#snsModal.has-embed { width: min(394px, 100%); max-width: min(394px, 100%); }
+@media (max-width: 420px) { #snsModalOverlay:has(.has-embed) { padding-left: 4px; padding-right: 4px; } }
+.sns-embed { display: flex; flex-direction: column; gap: 4px; padding: 8px 0; border-bottom: 1px solid var(--border); }
+.sns-embed iframe { display: block; width: max(100%, min(326px, 100% + 36px)); margin: 0 calc((100% - max(100%, min(326px, 100% + 36px))) / 2); border: 0; background: var(--btn-bg); }
+.sns-embed > a { align-self: flex-end; color: var(--text); font-size: var(--fs-s); }
+.sns-embed-msg { font-size: var(--fs-s); text-align: center; padding: 16px 0; }
+.sns-modal-link.is-shown { border-color: var(--accent); box-shadow: 0 0 0 1px var(--accent); }
 .sns-tag-track { position: relative; width: 28px; height: 16px; border-radius: var(--r-pill); box-sizing: border-box; background: var(--btn-bg); border: 1px solid var(--input-border); transition: background-color var(--dur-m); }
 .sns-tag-knob { position: absolute; top: 1px; left: 1px; width: 12px; height: 12px; border-radius: 50%; background: var(--sub); transition: transform var(--dur-m) var(--ease-m), background-color var(--dur-m); }
 .sns-tag-switch[aria-checked="true"] .sns-tag-track { background: var(--accent); border-color: var(--accent); }
@@ -1465,7 +1472,7 @@ button:not(:disabled):active, [role="button"]:active, .tag-chip:active, .checks 
     <button type="button" class="sns-modal-close" id="snsModalCloseBtn" aria-label="Close">&#215;</button>
     <div class="sns-modal-body" id="snsModalBody"></div>
     <div class="sns-modal-foot">
-      <button type="button" class="sns-tag-switch sns-scope-switch" id="snsScopeSwitch" role="switch" aria-checked="true"><span class="sns-tag-track"><span class="sns-tag-knob"></span></span><span id="snsScopeLabel">ALL</span></button>
+      <button type="button" class="sns-tag-switch" id="snsEmbedSwitch" role="switch" aria-label="EMBED" aria-checked="false"><span class="sns-tag-track"><span class="sns-tag-knob"></span></span><span class="sns-tag-emoji" aria-hidden="true"><svg class="vid-thumb-ic" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="2.5"/><path d="M10 9l5 3-5 3z"/></svg></span></button>
       <button type="button" class="sns-tag-switch" id="snsTagSwitch" role="switch" aria-label="TAG" aria-checked="false"><span class="sns-tag-track"><span class="sns-tag-knob"></span></span><span class="sns-tag-emoji" aria-hidden="true"><svg class="ui-ic" viewBox="0 0 24 24" aria-hidden="true"><g transform="translate(12 12) scale(1.12) translate(-12 -12)"><path d="M3 3.5A.5.5 0 0 1 3.5 3H11.7a1 1 0 0 1 .7.3l8.3 8.3a1.6 1.6 0 0 1 0 2.2l-6.9 6.9a1.6 1.6 0 0 1-2.2 0L2.3 12.4A1 1 0 0 1 2 11.7z" fill="#fcd29a" stroke="#e39a3d" stroke-width="1.3" stroke-linejoin="round"/><circle cx="7.6" cy="7.6" r="1.7" fill="#fff" stroke="#e39a3d" stroke-width="1"/></g></svg></span></button>
     </div>
   </div>
@@ -4626,16 +4633,13 @@ button:not(:disabled):active, [role="button"]:active, .tag-chip:active, .checks 
     }
   };
   const setSnsTagMode = (on, animate) => setTagModeFor({ body: snsModalBody, box: snsModalBox, sw: snsTagSwitch }, on, animate);
-  // ALL / POST:ALLは投稿者(member)と同写り(with)の両方、POSTは投稿者のみのランプを出す。状態は保存する
-  const snsScopeSwitch = $('snsScopeSwitch');
   // ランプの列数:表示するランプが1個なら1列、9個以上なら3列、それ以外は2列(従来のmember 1人/9人の扱いを、memberとwithの合計に広げた)
   const relayoutSnsLamps = () => {
-    const post = snsModalBox.classList.contains('is-post');
     snsModalBody.querySelectorAll('.sns-modal-lamps').forEach(el => {
-      const n = el.querySelectorAll(post ? 'i:not(.w)' : 'i').length;
+      const n = el.querySelectorAll('i').length;
       const nm = el.querySelectorAll('i:not(.w)').length;
-      // ALLでwithがいるとき:右上から左へ、memberに続けてwithを並べる(段ごとの個数は従来どおり。2個ずつ、9個以上は3個ずつ)
-      const mixed = !post && nm > 0 && n > nm;
+      // withがいるとき:右上から左へ、memberに続けてwithを並べる(段ごとの個数は従来どおり。2個ずつ、9個以上は3個ずつ)
+      const mixed = nm > 0 && n > nm;
       el.classList.toggle('is-single', n === 1);
       el.classList.toggle('is-nine', n >= 9);
       el.style.gridTemplateColumns = '';
@@ -4643,22 +4647,110 @@ button:not(:disabled):active, [role="button"]:active, .tag-chip:active, .checks 
       el.style.display = n === 0 ? 'none' : '';
     });
   };
-  const setSnsScope = all => {
-    snsModalBox.classList.toggle('is-post', !all);
-    snsScopeSwitch.setAttribute('aria-checked', all ? 'true' : 'false');
-    $('snsScopeLabel').textContent = all ? 'ALL' : 'POST';
-    relayoutSnsLamps();
-  };
-  snsScopeSwitch.onclick = () => {
-    const all = snsScopeSwitch.getAttribute('aria-checked') !== 'true';
-    setSnsScope(all);
-    store.set('snsScopeMode', all ? 'all' : 'post');
-  };
   snsTagSwitch.onclick = () => {
     const on = snsTagSwitch.getAttribute('aria-checked') !== 'true';
     setSnsTagMode(on, true);
     store.set('snsTagMode', on ? '1' : '0');
   };
+  // Instagram / TikTok の投稿を、ポップアップ内に公式の埋め込みで表示する(スイッチがONのとき。一度に1件)
+  const snsEmbedSwitch = $('snsEmbedSwitch');
+  const embedOfUrl = url => {
+    const u = String(url || '').trim();
+    let m = u.match(/^https?:\/\/(?:www\.)?instagram\.com\/(?:[\w.]+\/)?(p|reels?|tv)\/([\w-]+)/);
+    if (m) return { site: 'Instagram', src: `https://www.instagram.com/${m[1] === 'reels' ? 'reel' : m[1]}/${m[2]}/embed/` };
+    m = u.match(/^https?:\/\/(?:www\.|m\.)?tiktok\.com\/@[\w.-]+\/(?:video|photo)\/(\d+)/);
+    if (m) return { site: 'TikTok', id: m[1] };
+    if (/^https?:\/\/(?:(?:vt|vm)\.tiktok\.com|(?:www\.)?tiktok\.com\/t)\/[\w-]+/.test(u)) return { site: 'TikTok', short: u };
+    return null;
+  };
+  const tiktokIds = new Map(); // 短縮URL → 投稿ID(oEmbed で調べる)
+  const tiktokIdOf = async url => {
+    if (tiktokIds.has(url)) return tiktokIds.get(url);
+    const res = await fetch('https://www.tiktok.com/oembed?url=' + encodeURIComponent(url));
+    const id = String((await res.json()).embed_product_id || '');
+    if (!/^\d+$/.test(id)) throw new Error('no video id');
+    tiktokIds.set(url, id);
+    return id;
+  };
+  const closeSnsEmbed = () => {
+    snsModalBody.querySelectorAll('.sns-embed').forEach(x => x.remove());
+    snsModalBody.querySelectorAll('.sns-modal-link.is-shown').forEach(x => x.classList.remove('is-shown'));
+    snsModalBox.classList.remove('has-embed');
+  };
+  // Instagram の埋め込みは中身の高さを知らせてくる。届かないときは幅からの目安(枠内でスクロールできる)
+  const sizeSnsEmbed = () => {
+    const f = snsModalBody.querySelector('.sns-embed iframe');
+    if (!f || !f.offsetWidth) return;
+    const h = f.dataset.site === 'TikTok' ? f.offsetWidth * 16 / 9 : (Number(f.dataset.measured) || f.offsetWidth * 1.25 + 200);
+    f.style.height = Math.round(h) + 'px';
+  };
+  window.addEventListener('message', e => {
+    if (e.origin !== 'https://www.instagram.com') return;
+    const f = snsModalBody.querySelector('.sns-embed iframe');
+    if (!f || e.source !== f.contentWindow) return;
+    let d;
+    try { d = typeof e.data === 'string' ? JSON.parse(e.data) : e.data; } catch (x) { return; }
+    const h = d && d.type === 'MEASURE' && d.details && Number(d.details.height);
+    if (!h) return;
+    f.dataset.measured = h;
+    sizeSnsEmbed();
+  });
+  window.addEventListener('resize', sizeSnsEmbed);
+  const showSnsEmbed = (link, info) => {
+    const again = link.classList.contains('is-shown');
+    closeSnsEmbed();
+    if (again) return; // 同じ番号をもう一度押したら閉じる
+    const box = document.createElement('div'), msg = document.createElement('div'), a = document.createElement('a');
+    box.className = 'sns-embed';
+    msg.className = 'sns-embed-msg';
+    msg.textContent = '\u8aad\u307f\u8fbc\u307f\u4e2d...';
+    a.href = link.href; a.target = '_blank'; a.rel = 'noopener noreferrer';
+    a.textContent = info.site + ' \u3067\u958b\u304f';
+    box.append(msg, a);
+    link.classList.add('is-shown');
+    snsModalBox.classList.add('has-embed');
+    link.closest('.sns-modal-type-row').after(box);
+    // 番号の行が上に残る位置までスクロールする(埋め込みは縦に長いので、下端に合わせると番号が隠れる)
+    const showChips = () => link.closest('.sns-modal-type-row').scrollIntoView({ block: 'start', behavior: reduceMotion() ? 'auto' : 'smooth' });
+    const frame = src => {
+      const f = document.createElement('iframe');
+      f.title = info.site;
+      f.dataset.site = info.site;
+      f.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen';
+      f.allowFullscreen = true;
+      f.referrerPolicy = 'strict-origin-when-cross-origin';
+      f.src = src;
+      msg.replaceWith(f);
+      sizeSnsEmbed();
+      showChips();
+    };
+    if (info.src) { frame(info.src); return; }
+    const player = id => 'https://www.tiktok.com/player/v1/' + id;
+    if (info.id) { frame(player(info.id)); return; }
+    showChips();
+    tiktokIdOf(info.short)
+      .then(id => { if (box.isConnected) frame(player(id)); }) // 取得中に閉じた・別の番号にした場合は何もしない
+      .catch(() => { msg.textContent = '\u3053\u3053\u3067\u306f\u8868\u793a\u3067\u304d\u307e\u305b\u3093'; });
+  };
+  const setSnsEmbedMode = on => {
+    snsEmbedSwitch.setAttribute('aria-checked', on ? 'true' : 'false');
+    if (!on) closeSnsEmbed();
+  };
+  snsEmbedSwitch.onclick = () => {
+    const on = snsEmbedSwitch.getAttribute('aria-checked') !== 'true';
+    setSnsEmbedMode(on);
+    store.set('snsEmbedMode', on ? '1' : '0');
+  };
+  snsModalBody.addEventListener('click', e => {
+    const link = e.target.closest('a.sns-modal-link');
+    if (!link || snsEmbedSwitch.getAttribute('aria-checked') !== 'true' || e.button || e.ctrlKey || e.metaKey || e.shiftKey) return;
+    const info = embedOfUrl(link.getAttribute('href'));
+    if (!info) return; // 他のSNSやアカウントのページは、従来どおり別タブ
+    e.preventDefault();
+    showSnsEmbed(link, info);
+  });
+  // 閉じたら埋め込みを消す(再生を止める)
+  new MutationObserver(() => { if (!snsModalOverlay.classList.contains('is-open')) closeSnsEmbed(); }).observe(snsModalOverlay, { attributes: true, attributeFilter: ['class'] });
   const openSnsModal = sns => {
     try {
       // 表示順はデータの入力順ではなく、SNS_TYPE_DISPLAY_NAMESに定義した順番に固定する
@@ -4776,9 +4868,8 @@ button:not(:disabled):active, [role="button"]:active, .tag-chip:active, .checks 
     let tagOn = false;
     tagOn = store.get('snsTagMode') === '1'; // 前回のON/OFFを引き継ぐ(保存がなければOFF)
     setSnsTagMode(tagOn, false);
-    let scopeAll = true;
-    scopeAll = store.get('snsScopeMode') !== 'post';
-    setSnsScope(scopeAll);
+    snsModalBox.classList.remove('has-embed');
+    setSnsEmbedMode(store.get('snsEmbedMode') === '1'); // 前回のON/OFFを引き継ぐ
     snsModalOverlay.classList.add('is-open');
   };
   bindMoreChips(snsModalBody);
