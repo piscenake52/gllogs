@@ -4825,8 +4825,8 @@ button:not(:disabled):active, [role="button"]:active, .tag-chip:active, .checks 
     try { u = new URL(String(url || '').trim()); } catch (err) { return null; }
     if (u.protocol !== 'https:') return null; // httpのページはhttpsのviewerの枠内に出せない
     const h = u.hostname.toLowerCase();
-    if (h === 'girls2-fc.jp') return FC_MEMBER_ONLY.test(u.pathname.split('/')[2] || '') || !/^\/page\//.test(u.pathname) ? null : { site: h, src: u.href, web: true };
-    return WEB_EMBED_HOSTS.some(d => h === d || h.endsWith('.' + d)) ? { site: h.replace(/^www\./, ''), src: u.href, web: true } : null;
+    if (h === 'girls2-fc.jp') return FC_MEMBER_ONLY.test(u.pathname.split('/')[2] || '') || !/^\/page\//.test(u.pathname) ? null : { site: 'Web', src: u.href, web: true };
+    return WEB_EMBED_HOSTS.some(d => h === d || h.endsWith('.' + d)) ? { site: 'Web', src: u.href, web: true } : null;
   };
   const openPostModal = (url, info) => {
     const box = document.createElement('div'), a = document.createElement('a'), f = document.createElement('iframe');

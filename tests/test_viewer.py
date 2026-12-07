@@ -637,13 +637,13 @@ class TestSnsEmbed(ViewerCase):
         self.assertEqual(pg.eval_on_selector("#postModal iframe", "e=>e.src"), ok[0])
         self.assertIn("allow-same-origin", pg.get_attribute("#postModal iframe", "sandbox"))
         self.assertNotIn("allow-top-navigation", pg.get_attribute("#postModal iframe", "sandbox"))
-        self.assertEqual(pg.text_content("#postModal .sns-embed > a"), "Open in girls2-fc.jp")
+        self.assertEqual(pg.text_content("#postModal .sns-embed > a"), "Open in Web")
         self.assertGreaterEqual(pg.eval_on_selector("#postModal iframe", "e=>e.offsetHeight"), 300)
         pg.click("#postModalCloseBtn")
         pg.wait_for_function("!document.querySelector('#postModal iframe')")
         pg.click("a.item-title:has-text('headline')")
         pg.wait_for_selector("#postModal iframe", state="attached")
-        self.assertEqual(pg.text_content("#postModal .sns-embed > a"), "Open in tokyoheadline.com")
+        self.assertEqual(pg.text_content("#postModal .sns-embed > a"), "Open in Web")
         pg.click("#postModalCloseBtn")
         for name in ("tbs", "fcblog", "gtube", "plain"):  # 禁止されているサイト・会員限定ページ・httpは、従来どおり別タブ
             with pg.context.expect_page():
