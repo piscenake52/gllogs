@@ -2292,6 +2292,54 @@
     ]
   },
   {
+    "logid": "80eefecc57e3",
+    "date": "20261207",
+    "time": "",
+    "contents": "SNS",
+    "title": "SNS　Laki",
+    "groups": [
+      "L2",
+      "TBK",
+      "HIR",
+      "YUW"
+    ],
+    "sns": [
+      {
+        "type": "x",
+        "urls": [
+          {
+            "url": "https://x.com/Laki922official/status/2129855433255051280",
+            "member": [
+              "TBK",
+              "YUW"
+            ],
+            "tags": [
+              "TikTok更新",
+              "小波津志"
+            ]
+          }
+        ]
+      },
+      {
+        "type": "tiktok",
+        "urls": [
+          {
+            "url": "https://vt.tiktok.com/ZSs3vv6FG/",
+            "member": [
+              "TBK",
+              "YUW"
+            ],
+            "tags": [
+              "WORK≒LIFE",
+              "PSYCHICFEVER",
+              "小波津志"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
     "logid": "4cda0aed2160",
     "date": "20261206",
     "time": "2359",
