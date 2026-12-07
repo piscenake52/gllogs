@@ -1,0 +1,32 @@
+{
+  "date": "20261208",
+  "time": "0900",
+  "contents": "RADIO",
+  "title": "TBSラジオ「パンサー向井の#ふらっと」",
+  "url": "https://www.tbsradio.jp/flat/",
+  "groups": [
+    "G2",
+    "MSK",
+    "YOK",
+    "KUR"
+  ],
+  "tags": [
+    "=",
+    "ふらっと954"
+  ],
+  "sns": [
+    {
+      "type": "x",
+      "urls": [
+        {
+          "url": "https://x.com/flat954/status/2129863499622785027",
+          "member": [],
+          "tags": [
+            "9時台ゲスト"
+          ]
+        }
+      ]
+    }
+  ],
+  "_issue": "4385"
+}
