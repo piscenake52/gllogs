@@ -1060,7 +1060,16 @@
     "artist": "Laki",
     "title": "3・2・1...BREAK！",
     "link": "https://music.youtube.com/watch?v=Zfp0Zp-ciow",
-    "lyrics": "https://www.uta-net.com/song/314111/"
+    "lyrics": "https://www.uta-net.com/song/314111/",
+    "videos": [
+      {
+        "type": "Other",
+        "url": "https://youtu.be/GMWUkGoi4h8",
+        "tags": [
+          "さやりさおはスタコラボ"
+        ]
+      }
+    ]
   },
   {
     "artist": "Laki",
