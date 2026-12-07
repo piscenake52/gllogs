@@ -2301,6 +2301,94 @@
     ]
   },
   {
+    "setlistid": "202608081130",
+    "artist": "Laki",
+    "member": [
+      "RIN",
+      "TBK",
+      "HIR",
+      "YUW",
+      "KAN",
+      "RRK",
+      "AKR",
+      "KIK"
+    ],
+    "title": "コカ・コーラ SUMMER FES 音楽LIVE",
+    "venue": "六本木ヒルズアリーナ",
+    "songs": [
+      {
+        "order": 1,
+        "title": "ラキラキLOVE!",
+        "type": "song",
+        "original": "",
+        "notes": ""
+      },
+      {
+        "order": 2,
+        "title": "Song for you",
+        "type": "song",
+        "original": "",
+        "notes": ""
+      },
+      {
+        "order": 3,
+        "title": "CLOVER",
+        "type": "song",
+        "original": "",
+        "notes": ""
+      },
+      {
+        "order": 4,
+        "title": "夏の魔法",
+        "type": "song",
+        "original": "",
+        "notes": ""
+      },
+      {
+        "order": 5,
+        "title": "Dreams, Stand Up!",
+        "type": "song",
+        "original": "",
+        "notes": ""
+      },
+      {
+        "order": 6,
+        "title": "Dance Track",
+        "type": "dt",
+        "original": "",
+        "notes": ""
+      },
+      {
+        "order": 7,
+        "title": "3・2・1...BREAK！",
+        "type": "song",
+        "original": "",
+        "notes": ""
+      },
+      {
+        "order": 8,
+        "title": "Unicorn Dance",
+        "type": "song",
+        "original": "",
+        "notes": ""
+      },
+      {
+        "order": 9,
+        "title": "Ladybug",
+        "type": "song",
+        "original": "",
+        "notes": ""
+      },
+      {
+        "order": 10,
+        "title": "Shooting Star",
+        "type": "song",
+        "original": "",
+        "notes": ""
+      }
+    ]
+  },
+  {
     "setlistid": "202607301800",
     "artist": "Girls², Laki",
     "title": "Girls EXPO",
