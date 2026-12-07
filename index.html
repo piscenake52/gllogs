@@ -1150,7 +1150,9 @@ html.dark-mode .sns-modal-lamps > i, body.dark-mode .sns-modal-lamps > i { box-s
 #snsModal.has-embed, #postModal { width: min(394px, 100%); max-width: min(394px, 100%); }
 #postModal .sns-modal-body { margin-top: 25px; }
 #postModal .sns-embed { border-bottom: 0; padding-top: 0; }
-#postModal .sns-embed-web > iframe { display: block; width: 100%; margin: 0; height: min(72vh, 640px); border: 0; border-radius: var(--r-s, 8px); background: #fff; }
+/* Webサイトの枠: 相手のページの文字は変えられないので、viewerの文字サイズ設定(--data-font-scale)と同じ倍率で、枠ごと拡大・縮小する(拡大すると、ページの表示幅はその分せまくなる) */
+#postModal .sns-web-frame { position: relative; width: 100%; height: min(72vh, 640px); overflow: hidden; border-radius: var(--r-s, 8px); background: #fff; }
+#postModal .sns-web-frame > iframe { position: absolute; left: 0; top: 0; width: calc(100% / var(--data-font-scale)); height: calc(100% / var(--data-font-scale)); margin: 0; border: 0; background: #fff; transform: scale(var(--data-font-scale)); transform-origin: 0 0; }
 @media (max-width: 420px) { #snsModalOverlay:has(.has-embed), #postModalOverlay { padding-left: 4px; padding-right: 4px; } }
 .sns-embed { display: flex; flex-direction: column; gap: 4px; padding: 8px 0; border-bottom: 1px solid var(--border); }
 .sns-embed > iframe { display: block; width: max(100%, min(326px, 100% + 36px)); margin: 0 calc((100% - max(100%, min(326px, 100% + 36px))) / 2); border: 0; background: var(--btn-bg); }
@@ -4839,7 +4841,7 @@ button:not(:disabled):active, [role="button"]:active, .tag-chip:active, .checks 
     f.src = info.src;
     a.href = url; a.target = '_blank'; a.rel = 'noopener noreferrer';
     a.textContent = 'Open in ' + info.site;
-    box.append(f, a);
+    if (info.web) { const w = document.createElement('div'); w.className = 'sns-web-frame'; w.appendChild(f); box.append(w, a); } else box.append(f, a);
     postModalBody.textContent = '';
     postModalBody.appendChild(box);
     postModalOverlay.classList.add('is-open');
