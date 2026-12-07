@@ -707,6 +707,23 @@ class TestSnsEmbed(ViewerCase):
             links[2].click()  # アカウントのページは別タブ
 
 
+class TestTextSizeSlider(ViewerCase):
+    """文字サイズのバー: ドラッグ中は「%」の表示だけ動かし、離したとき(change)に反映する(ヘッダーの拡大率が変わってバーが動くのを防ぐ)"""
+
+    def test_applies_on_release(self):
+        pg = self.open([row(2, "1700", "ETC", "a")])
+        scale = lambda: pg.evaluate("getComputedStyle(document.documentElement).getPropertyValue('--data-font-scale').trim()")
+        self.assertEqual(scale(), "1")
+        pg.evaluate("""() => { const s = document.getElementById('textSizeSlider'); s.value = '20'; s.dispatchEvent(new Event('input', { bubbles: true })); }""")
+        self.assertEqual(scale(), "1")  # ドラッグ中は変えない
+        self.assertEqual(pg.eval_on_selector("#textSizePanelPct", "e=>e.textContent"), "120%")
+        pg.evaluate("document.getElementById('textSizeSlider').dispatchEvent(new Event('change', { bubbles: true }))")
+        self.assertEqual(scale(), "1.2")
+        self.assertEqual(pg.evaluate("localStorage.getItem('gl_log_text_size_percent')"), "20")
+        pg.evaluate("document.getElementById('textSizePlusBtn').click()")  # ＋ボタンはすぐ反映
+        self.assertEqual(scale(), "1.25")
+
+
 class TestSingleVideoPopup(ViewerCase):
     """映像が1本だけ: データ行のポップアップはサムネイルを大きく、曲のポップアップは狭くして再生で広げる。"""
 

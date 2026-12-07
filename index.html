@@ -5937,8 +5937,12 @@ button:not(:disabled):active, [role="button"]:active, .tag-chip:active, .checks 
     else openTextSizePanel();
   };
 
-  // スライダー操作:ドラッグに連動してリアルタイムに反映する
+  // スライダー操作:ドラッグ中は「%」の表示だけ動かし、バーを離したとき(change)に文字サイズを反映する
+  // (ドラッグ中に反映すると、ヘッダーの拡大率が変わってバー自体が動き、カーソルとずれるため)
   textSizeSlider.addEventListener('input', () => {
+    textSizePanelPct.textContent = (100 + clampTextSize(parseInt(textSizeSlider.value, 10) || 0)) + '%';
+  });
+  textSizeSlider.addEventListener('change', () => {
     textSizePercent = clampTextSize(parseInt(textSizeSlider.value, 10) || 0);
     applyTextSize();
   });
