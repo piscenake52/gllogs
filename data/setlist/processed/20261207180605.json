@@ -1,0 +1,82 @@
+{
+  "setlistid": "202608081130",
+  "songs": [
+    {
+      "order": 1,
+      "title": "Like it!!",
+      "type": "song",
+      "original": "",
+      "notes": ""
+    },
+    {
+      "order": 2,
+      "title": "ずっとずっとずっと",
+      "type": "song",
+      "original": "",
+      "notes": ""
+    },
+    {
+      "order": 3,
+      "title": "WORK≒LiFE",
+      "type": "song",
+      "original": "",
+      "notes": ""
+    },
+    {
+      "order": 4,
+      "title": "夏の魔法",
+      "type": "song",
+      "original": "",
+      "notes": ""
+    },
+    {
+      "order": 5,
+      "title": "Dub♡Love!!",
+      "type": "song",
+      "original": "",
+      "notes": ""
+    },
+    {
+      "order": 6,
+      "title": "Gimme 143",
+      "type": "song",
+      "original": "",
+      "notes": ""
+    },
+    {
+      "order": 7,
+      "title": "Magic",
+      "type": "cover",
+      "original": "Girls²",
+      "notes": ""
+    },
+    {
+      "order": 8,
+      "title": "Seventeen's Summer",
+      "type": "song",
+      "original": "",
+      "notes": "",
+      "member": [
+        "YZH",
+        "MMK",
+        "MSK",
+        "YOK",
+        "KUR",
+        "MNM",
+        "KIR",
+        "RIN",
+        "TBK",
+        "HIR",
+        "YUW",
+        "KAN",
+        "RRK",
+        "AKR",
+        "KIK"
+      ]
+    }
+  ],
+  "source": "official",
+  "weather": [
+    "sunny"
+  ]
+}
