@@ -189,6 +189,30 @@ class TestStartup(HelperCase):
         self.assertEqual(self.errors, [])
 
 
+class TestGroupsLock(HelperCase):
+    """groups で選んだメンバーは、relations と sns の with では選べない"""
+
+    def test_relations_and_with_lock_group_members(self):
+        pg = self.open()
+        self.new_log(pg, contents="ETC", title="t")
+        pg.evaluate("v => { const e = document.getElementById('glih-f-groups'); e.value = v; e.dispatchEvent(new Event('input', { bubbles: true })); }", "L2,RIN")
+        rel = "#glih-f-relations"
+        chip = lambda code: pg.locator(".fgcol:has(%s) .chip[data-v=%s]" % (rel, code)).first
+        self.assertTrue(chip("RIN").is_disabled())
+        self.assertFalse(chip("TBK").is_disabled())
+        pg.evaluate("v => { const e = document.getElementById('glih-f-groups'); e.value = v; e.dispatchEvent(new Event('input', { bubbles: true })); }", "L2")
+        self.assertFalse(chip("RIN").is_disabled())  # groups から外すと選べる
+        pg.evaluate("v => { const e = document.getElementById('glih-f-groups'); e.value = v; e.dispatchEvent(new Event('input', { bubbles: true })); }", "L2,RIN")
+        self.assertTrue(chip("RIN").is_disabled())
+        # sns の with(+ を押すと出る)
+        pg.locator(".snsh .chip.plus").first.click()
+        wch = pg.locator(".snsh .chip[data-v=RIN]")
+        self.assertEqual(wch.count(), 2)  # member と with
+        self.assertFalse(wch.nth(0).is_disabled())  # member(投稿者)は対象外
+        self.assertTrue(wch.nth(1).is_disabled())
+        self.assertEqual(self.errors, [])
+
+
 class TestOpenSnsEditor(HelperCase):
     """viewerのsnsポップアップの番号ボタンの長押しから開く: ?id=...&sns=<url>#logs で、その行を読み込み、そのリンクの編集(member / tags)を開く"""
     U1, U2 = "https://x.com/a/status/1", "https://x.com/a/status/2"

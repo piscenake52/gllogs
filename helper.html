@@ -123,6 +123,7 @@ html:has(#glih), body:has(#glih), :has(> #glih), :has(#glih):not(#glih) { backgr
 #glih .tchips { gap:5px; }
 #glih .tchips .chip { padding:5px 8px; }
 #glih .tchips .chip[data-v="mc"], #glih .tchips .chip[data-v="dt"] { box-sizing:border-box; width:40px; padding-left:0; padding-right:0; } /* mc / dt: 40px wide */
+#glih .chip.glock { opacity:.3; pointer-events:none; cursor:not-allowed; }
 #glih .chipr .chip.rm { text-decoration:line-through; opacity:.55; border-color:#d33; }
 #glih .fwarn { font-size:12px; line-height:1.6; border:1px solid #d9a400; background:rgba(217,164,0,.12); border-radius:8px; padding:6px 9px; margin:0 0 8px; word-break:break-all; }
 #glih .fwarn button.small { padding:3px 8px; font-size:11px; margin:2px 4px 2px 0; }
@@ -1516,6 +1517,20 @@ html:has(#glih), body:has(#glih), :has(> #glih), :has(#glih):not(#glih) { backgr
     refresh();
   }
   // member chips under the groups input of the find tab (same chips as the logs tab): two-way synced with the comma-separated text
+  // relations and the sns `with` chips: a member already chosen in groups cannot be chosen again (the chip is locked; a chip that is already on stays clickable so it can be turned off)
+  var GLOCK = [];
+  function groupCodes() { var g = $('f-groups'); return g ? g.value.split(/[,\u3001\s]+/).filter(Boolean).map(function (x) { return x.toUpperCase(); }) : []; }
+  function refreshLocks() {
+    var gc = groupCodes();
+    GLOCK = GLOCK.filter(function (c) { if (c.isConnected) c._seen = true; return c.isConnected || !c._seen; });
+    GLOCK.forEach(function (c) { [].forEach.call(c.querySelectorAll('.chip'), function (b) {
+      var v = b.getAttribute('data-v'); if (v === 'G2' || v === 'L2') return;
+      var lock = gc.indexOf(v) >= 0 && !b.classList.contains('on'); b.classList.toggle('glock', lock); b.disabled = lock;
+    }); });
+  }
+  function lockByGroups(chips) { GLOCK.push(chips); refreshLocks(); setTimeout(refreshLocks, 0); }
+  document.addEventListener('input', function (e) { if (e.target && e.target.id === 'glih-f-groups') refreshLocks(); });
+  document.addEventListener('click', function (e) { if (e.target && e.target.closest && e.target.closest('.chip')) setTimeout(refreshLocks, 0); });
   function addGroupChips(el, membersOnly, chipsOnly) {
     var fw = el.parentNode, col = document.createElement('div'); col.className = 'fgcol';
     fw.parentNode.classList.add('top', 'tl'); // label aligned to the top (the input is the first row of the column)
@@ -1533,6 +1548,7 @@ html:has(#glih), body:has(#glih), :has(> #glih), :has(#glih):not(#glih) { backgr
       };
     });
     el.addEventListener('input', sync); sync();
+    if (el.id === 'glih-f-relations') { lockByGroups(chips); el.addEventListener('input', refreshLocks); }
     foldGroups(chips, !!membersOnly);
     if (chipsOnly) fw.hidden = true; // chips only: the text box stays as the value holder
   }
@@ -2196,6 +2212,7 @@ html:has(#glih), body:has(#glih), :has(> #glih), :has(#glih):not(#glih) { backgr
     (codes || []).forEach(function (m) { var v = String(m).toUpperCase(), hit = false; all.forEach(function (b) { if (b.getAttribute('data-v') === v) { hit = true; if (v === 'G2' || v === 'L2') b.classList.add('gh-on'); else b.classList.add('on'); } }); if (!hit) extras.push(m); });
     all.forEach(function (b) { var v = b.getAttribute('data-v'); if (v !== 'G2' && v !== 'L2') b.onclick = function () { b.classList.toggle('on'); }; }); // G2 / L2 only show / hide the member rows (never written to sns)
     foldGroups(chips, true);
+    if (caption === 'with') lockByGroups(chips);
     return { box: chips, extras: extras, cap: cap };
   }
   // with is hidden until the + chip (next to G2 / L2 of the member chips) is ON: then the with chips (own G2 / L2) show below the member chips. + OFF hides them and clears the with picks. Returns sync() (after the chips were reset)
