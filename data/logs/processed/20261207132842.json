@@ -1,0 +1,55 @@
+{
+  "date": "20261207",
+  "time": "2359",
+  "contents": "TICKET",
+  "title": "Laki LIVE TOUR 2027 -LINK UP- チケット一般先行抽選",
+  "url": "https://l-tike.com/concert/mevent/?mid=637140",
+  "groups": [
+    "L2",
+    "RIN",
+    "TBK",
+    "HIR",
+    "YUW",
+    "KAN",
+    "RRK",
+    "AKR",
+    "KIK"
+  ],
+  "tags": [
+    "=",
+    "LINK UP"
+  ],
+  "sns": [
+    {
+      "type": "gl2family",
+      "urls": [
+        {
+          "url": "https://girls2-fc.jp/page/familyNews/1231858087841759233",
+          "member": [],
+          "tags": [
+            "LINK UP"
+          ]
+        }
+      ]
+    }
+  ],
+  "_repeat": [
+    {
+      "date": "20261207",
+      "time": "2359",
+      "title": "Laki LIVE TOUR 2027 -LINK UP- チケット一般先行抽選 受付締切 愛知",
+      "contents": "CLOSE",
+      "url": "https://l-tike.com/concert/mevent/?mid=637140",
+      "display_sp": "LIVE TOUR 2027 -LINK UP- 一般先行抽選 受付締切 愛知"
+    },
+    {
+      "date": "20261208",
+      "time": "2359",
+      "title": "Laki LIVE TOUR 2027 -LINK UP- チケット一般先行抽選 受付締切 大阪",
+      "contents": "CLOSE",
+      "url": "https://l-tike.com/concert/mevent/?mid=637140",
+      "display_sp": "LIVE TOUR 2027 -LINK UP- 一般先行抽選 受付締切 大阪"
+    }
+  ],
+  "_issue": "4362"
+}
