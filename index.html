@@ -3357,6 +3357,7 @@ button:not(:disabled):active, [role="button"]:active, .tag-chip:active, .checks 
       lk.setAttribute('aria-label', 'Links');
       lk.onclick = e => {
         e.stopPropagation();
+        snsModalLogId = item.logid || '';
         openSnsModal(item.sns);
       };
     }
@@ -3648,6 +3649,7 @@ button:not(:disabled):active, [role="button"]:active, .tag-chip:active, .checks 
     }, true);
   })();
 
+  let snsModalLogId = ''; // snsポップアップを開いた行のlogid(番号ボタンの長押しでhelperを開くのに使う)
   // 【隠し機能】年・月・日・曜日・時刻の表示と、📍・📋️・💞・🏷️・💽・🔗がすべてONの間だけ有効: 日付/時刻の3回連続タップでhelperを開く
   (() => {
     const DOUBLE_TAP_MS = 350;
@@ -3674,6 +3676,29 @@ button:not(:disabled):active, [role="button"]:active, .tag-chip:active, .checks 
       q.set('title', String(currentSong.title || ''));
       window.open(HELPER_URL + '?' + q.toString() + '#songs', '_blank', 'noopener');
     };
+    // snsポップアップの番号ボタンの長押し(0.6秒): その行を、押したリンクの編集を開いた状態でhelperに開く(普通に押したときの動作は変えない)
+    {
+      const snsModalBody = $('snsModalBody');
+      let timer = null, fired = false, sx = 0, sy = 0;
+      const clear = () => { clearTimeout(timer); timer = null; };
+      snsModalBody.addEventListener('pointerdown', e => {
+        const a = e.target.closest && e.target.closest('a.sns-modal-link[href]');
+        if (!a || !isEnabled() || !snsModalLogId || (e.pointerType === 'mouse' && e.button !== 0)) return;
+        fired = false; sx = e.clientX; sy = e.clientY;
+        clear();
+        timer = setTimeout(() => {
+          timer = null; fired = true;
+          if (window.getSelection) window.getSelection().removeAllRanges();
+          window.open(HELPER_URL + '?id=' + encodeURIComponent(snsModalLogId) + '&sns=' + encodeURIComponent(a.getAttribute('href')) + '#logs', '_blank', 'noopener');
+        }, 600);
+      });
+      snsModalBody.addEventListener('pointermove', e => { if (timer && Math.hypot(e.clientX - sx, e.clientY - sy) > 10) clear(); });
+      ['pointerup', 'pointercancel', 'pointerleave'].forEach(t => snsModalBody.addEventListener(t, clear));
+      // 長押しで開いたあとは、ボタンの通常の動作(リンクを開く・埋め込み表示)と、スマホの長押しメニュー・文字選択を止める
+      snsModalBody.addEventListener('click', e => { if (fired && e.target.closest('a.sns-modal-link')) { fired = false; e.preventDefault(); e.stopImmediatePropagation(); } }, true);
+      snsModalBody.addEventListener('contextmenu', e => { if ((timer || fired) && e.target.closest('a.sns-modal-link')) e.preventDefault(); });
+      snsModalBody.addEventListener('selectstart', e => { if ((timer || fired) && isEnabled()) e.preventDefault(); });
+    }
     const barOn = () => isEnabled() && songMode;
     const barVp = $('songTickerViewport');
     if (barVp) {

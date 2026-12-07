@@ -707,6 +707,44 @@ class TestSnsEmbed(ViewerCase):
             links[2].click()  # アカウントのページは別タブ
 
 
+class TestSnsLongPressHelper(ViewerCase):
+    """snsポップアップの番号ボタンの長押し: 隠し機能の条件がそろったときだけ、その行とリンクを指定してhelperを開く"""
+    ON = {"gl_log_map_mode": "true", "gl_log_setlist_icon_mode": "true", "gl_log_link_mode": "true", "gl_alb_mode": "true",
+          "gl_log_tag_mode": "true", "gl_vid_mode": "true",
+          "gl_log_date_parts": json.dumps({"year": True, "month": True, "day": True, "weekday": True, "time": True})}
+    SNS = [{"type": "x", "urls": [{"url": "https://x.com/a/status/1"}]}]
+
+    def prep(self, ls):
+        pg = self.open([row(2, "1700", "ETC", "withsns", sns=self.SNS)], ls=ls)
+        pg.evaluate("window.__opened = []; window.open = function (u) { window.__opened.push(u); return null; }")
+        pg.click("#heartToggleBtn")
+        pg.click(".link-icon")
+        pg.wait_for_selector("#snsModal a.sns-modal-link", state="visible")
+        return pg
+
+    def press(self, pg, ms):
+        box = pg.locator("#snsModal a.sns-modal-link").first.bounding_box()
+        pg.mouse.move(box["x"] + box["width"] / 2, box["y"] + box["height"] / 2)
+        pg.mouse.down()
+        pg.wait_for_timeout(ms)
+        pg.mouse.up()
+        return [u for u in pg.evaluate("window.__opened") if u and "piscenake52" in u]  # ほかの用途のwindow.openは数えない
+
+    def test_long_press_opens_helper_with_row_and_link(self):
+        pg = self.prep(self.ON)
+        got = self.press(pg, 800)
+        self.assertEqual(len(got), 1, got)
+        self.assertTrue(got[0].startswith("https://piscenake52.github.io/gllogs/?id="), got)
+        self.assertIn("&sns=" + "https%3A%2F%2Fx.com%2Fa%2Fstatus%2F1", got[0])
+        self.assertTrue(got[0].endswith("#logs"))
+
+    def test_short_press_and_disabled_do_nothing(self):
+        pg = self.prep(self.ON)
+        self.assertEqual(self.press(pg, 150), [])
+        pg2 = self.prep({k: v for k, v in self.ON.items() if k != "gl_log_map_mode"})  # 条件がそろっていないときは開かない
+        self.assertEqual(self.press(pg2, 800), [])
+
+
 class TestTextSizeSlider(ViewerCase):
     """文字サイズのバー: ドラッグ中は「%」の表示だけ動かし、離したとき(change)に反映する(ヘッダーの拡大率が変わってバーが動くのを防ぐ)"""
 

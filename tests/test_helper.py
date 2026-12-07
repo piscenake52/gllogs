@@ -13,7 +13,7 @@ import os
 import re
 import unittest
 from pathlib import Path
-from urllib.parse import parse_qs, urlsplit
+from urllib.parse import parse_qs, quote, urlsplit
 
 from tests.helpers import Repo
 
@@ -187,6 +187,25 @@ class TestStartup(HelperCase):
         self.assertIn("(1)", pg.inner_text("#glih-svtog"))
         self.assertTrue(pg.is_visible("#glih-sl"))
         self.assertEqual(self.errors, [])
+
+
+class TestOpenSnsEditor(HelperCase):
+    """viewerのsnsポップアップの番号ボタンの長押しから開く: ?id=...&sns=<url>#logs で、その行を読み込み、そのリンクの編集(member / tags)を開く"""
+    U1, U2 = "https://x.com/a/status/1", "https://x.com/a/status/2"
+
+    def test_opens_editor_of_the_link(self):
+        log = dict(LOG, sns=[{"type": "x", "urls": [{"url": self.U1}, {"url": self.U2, "member": ["MIO"]}]}])
+        pg = self.open("?id=abc123abc123&sns=" + quote(self.U2, safe="") + "#logs", logs=(log,))
+        pg.wait_for_selector("#glih .snse", state="attached")
+        self.assertEqual(pg.locator("#glih .snse").count(), 1)
+        self.assertEqual(pg.input_value("#glih .snse input.fin"), self.U2)  # 押したリンクだけ
+        self.assertEqual(self.errors, [])
+
+    def test_without_sns_param_nothing_opens(self):
+        log = dict(LOG, sns=[{"type": "x", "urls": [{"url": self.U1}]}])
+        pg = self.open("?id=abc123abc123#logs", logs=(log,))
+        pg.wait_for_selector("#glih .snsl .chipw", state="attached")
+        self.assertEqual(pg.locator("#glih .snse").count(), 0)
 
 
 class TestBulkUrlTitle(HelperCase):

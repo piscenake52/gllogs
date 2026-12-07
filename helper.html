@@ -4236,6 +4236,7 @@ html:has(#glih), body:has(#glih), :has(> #glih), :has(#glih):not(#glih) { backgr
         fstat('Not found: ' + id); return;
       }
       hideCands(); fstat('Found: ' + id); renderFound(kind, id, row);
+      if (qsns && kind === 'logs') { var su = qsns; qsns = ''; setTimeout(function () { openSnsEdit(su); }, 0); }
     }).catch(function (e) { fstat('Load error: ' + e.message); fload('Load error: ' + e.message + ' (press again to retry)'); });
   }
   // id helper: pick a date (and optionally a time) -> list the rows of that day (time + title + id). Picking one puts its id into the id box.
@@ -4303,6 +4304,17 @@ html:has(#glih), body:has(#glih), :has(> #glih), :has(#glih):not(#glih) { backgr
   };
   $('fid').value = (location.search.match(/[?&]id=([0-9a-f]{12}|\d{12})/) || [])[1] || '';
   var qid0 = $('fid').value;
+  var qsns = ''; // opened from the viewer's sns popup (long press on a number): ?id=...&sns=<url> -> after the row loads, open that link's editor (members / tags)
+  try { qsns = (new URLSearchParams(location.search).get('sns') || '').trim(); } catch (e) {}
+  function openSnsEdit(u) {
+    var ws = document.querySelectorAll('#glih .snsl .chipw'), w = null, n = function (x) { return String(x || '').replace(/\/+$/, ''); };
+    for (var i = 0; i < ws.length && !w; i++) if (ws[i]._u === u) w = ws[i];
+    for (var j = 0; j < ws.length && !w; j++) if (n(ws[j]._u) === n(u)) w = ws[j];
+    if (!w) return;
+    var eb = w.querySelector('button.ed'); if (!eb) return;
+    try { w.scrollIntoView({ block: 'center' }); } catch (e) {}
+    eb.click();
+  }
   // ---- logs / setlist tabs share one panel. new mode: nothing loaded, date / time (or anytime) at the top make a blank form. edit mode: a loaded row (the top date / time are hidden) ----
   function setVal(key, v) { var el = $('f-' + key); if (el && el.value !== v) { el.value = v; el.dispatchEvent(new Event('input', { bubbles: true })); } }
   function topReady(kind) {
