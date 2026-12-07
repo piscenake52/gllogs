@@ -1933,6 +1933,11 @@
       "MSK",
       "YOK"
     ],
+    "tags": [
+      "未知との遭遇",
+      "ランドセル背負った子供",
+      "公式ダディ"
+    ],
     "sns": [
       {
         "type": "radiko",
@@ -1964,6 +1969,25 @@
             ],
             "tags": [
               "佐野玲於"
+            ]
+          }
+        ]
+      },
+      {
+        "type": "youtube",
+        "urls": [
+          {
+            "url": "https://youtu.be/1YEh-emK8-A",
+            "member": [],
+            "tags": [
+              "EASY"
+            ]
+          },
+          {
+            "url": "https://music.youtube.com/watch?v=vuG1XmFmJew",
+            "member": [],
+            "tags": [
+              "Magic Xmas"
             ]
           }
         ]
