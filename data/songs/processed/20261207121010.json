@@ -1,0 +1,39 @@
+{
+  "artist": "Laki",
+  "title": "ラキラキLOVE!",
+  "videos": [
+    {
+      "type": "MV",
+      "url": "https://www.youtube.com/watch?v=0Kvls2y4GAg"
+    },
+    {
+      "type": "Performance",
+      "url": "https://youtu.be/khPS90co4lQ"
+    },
+    {
+      "type": "Live",
+      "url": "https://youtu.be/UwvlbSN5gbw",
+      "tags": [
+        "ナカGフェス"
+      ]
+    },
+    {
+      "type": "Other",
+      "url": "https://www.youtube.com/watch?v=resBrqL0DhE",
+      "tags": [
+        "目隠しダンス"
+      ]
+    },
+    {
+      "type": "Call Lecture",
+      "url": "https://www.youtube.com/watch?v=iz8YHJJPSEU"
+    },
+    {
+      "type": "Fancam",
+      "url": "https://youtu.be/KlTV8_beYkU",
+      "tags": [
+        "那須ハイランドパーク"
+      ]
+    }
+  ]
+}
