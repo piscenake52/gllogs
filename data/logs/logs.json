@@ -41811,6 +41811,18 @@
             "member": []
           }
         ]
+      },
+      {
+        "type": "youtube",
+        "urls": [
+          {
+            "url": "https://youtube.com/shorts/b3lRGFySJuo",
+            "member": [],
+            "tags": [
+              "Fancam"
+            ]
+          }
+        ]
       }
     ]
   },
