@@ -580,7 +580,16 @@
     "artist": "Laki",
     "title": "Brand New World!",
     "link": "https://music.youtube.com/watch?v=8xxrxpMAJOU",
-    "lyrics": "https://www.uta-net.com/song/315096/"
+    "lyrics": "https://www.uta-net.com/song/315096/",
+    "videos": [
+      {
+        "type": "Live",
+        "url": "https://youtu.be/mSwwCQtKJbI",
+        "tags": [
+          "Zepp DiverCity TOKYO"
+        ]
+      }
+    ]
   },
   {
     "artist": "Laki",
