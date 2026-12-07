@@ -1832,6 +1832,24 @@
     ]
   },
   {
+    "logid": "afdc50fc26b4",
+    "date": "20261208",
+    "time": "1900",
+    "contents": "CLOSE",
+    "title": "NATSLIVE 「Lakiガチャクッキング」　#016 レシピカード販売終了",
+    "display_pc": "Lakiガチャクッキング レシピカード販売終了",
+    "groups": [
+      "L2",
+      "KAN",
+      "RRK",
+      "AKR",
+      "KIK"
+    ],
+    "tags": [
+      "Lakiガチャクッキング"
+    ]
+  },
+  {
     "logid": "d1cf0e01b7fd",
     "date": "20261208",
     "time": "1200",
@@ -1941,6 +1959,24 @@
           }
         ]
       }
+    ]
+  },
+  {
+    "logid": "739a10d18509",
+    "date": "20261207",
+    "time": "1900",
+    "contents": "GOODS",
+    "title": "NATSLIVE 「Lakiガチャクッキング」　#016 レシピカード販売開始",
+    "display_pc": "Lakiガチャクッキング レシピカード販売開始",
+    "groups": [
+      "L2",
+      "KAN",
+      "RRK",
+      "AKR",
+      "KIK"
+    ],
+    "tags": [
+      "Lakiガチャクッキング"
     ]
   },
   {
