@@ -5605,7 +5605,8 @@
       "復活版スペシャル",
       "ひがひが",
       "りなりなちゃんねる",
-      "Gtube"
+      "Gtube",
+      "ラッキートーク！"
     ],
     "sns": [
       {
@@ -29735,7 +29736,8 @@
     "tags": [
       "声真似",
       "おな小",
-      "ラキ友"
+      "ラキ友",
+      "ラッキートーク！"
     ],
     "sns": [
       {
@@ -71655,6 +71657,9 @@
       "RRK",
       "AKR",
       "KIK"
+    ],
+    "tags": [
+      "ラッキートーク！"
     ]
   },
   {
@@ -86549,6 +86554,9 @@
     "groups": [
       "L2",
       "AKR"
+    ],
+    "tags": [
+      "ラッキートーク！"
     ]
   },
   {
@@ -93559,6 +93567,9 @@
     "groups": [
       "L2",
       "AKR"
+    ],
+    "tags": [
+      "ラッキートーク！"
     ]
   },
   {
@@ -97760,6 +97771,121 @@
     ]
   },
   {
+    "logid": "8db2490a940c",
+    "date": "20250328",
+    "time": "2140",
+    "contents": "RADIO",
+    "title": "文化放送 「Lucky²のラッキートーク！」",
+    "url": "https://www.joqr.co.jp/qr/program/lucky/",
+    "groups": [
+      "L2",
+      "RIN",
+      "YUR",
+      "TBK",
+      "HIR",
+      "YUW",
+      "KAN",
+      "RRK",
+      "AKR",
+      "KIK"
+    ],
+    "tags": [
+      "ラッキートーク！"
+    ]
+  },
+  {
+    "logid": "c7ab8f106635",
+    "date": "20250328",
+    "time": "2100",
+    "contents": "RADIO",
+    "title": "文化放送 レコメン？「Lucky²のラッキートーク！」 拡大版SP",
+    "url": "https://www.joqr.co.jp/qr/program/lucky/",
+    "groups": [
+      "L2",
+      "RIN",
+      "YUR",
+      "HIR",
+      "YUW",
+      "KAN",
+      "AKR",
+      "KIK"
+    ],
+    "tags": [
+      "ラッキートーク！"
+    ],
+    "sns": [
+      {
+        "type": "x",
+        "urls": [
+          {
+            "url": "https://x.com/Lucky2_official/status/1903069088542318705",
+            "member": []
+          },
+          {
+            "url": "https://x.com/joqrlucky/status/1903069214921068734",
+            "member": []
+          },
+          {
+            "url": "https://x.com/joqrlucky/status/1903070151916007482",
+            "member": []
+          },
+          {
+            "url": "https://x.com/reco_question/status/1905588258815259021",
+            "member": []
+          },
+          {
+            "url": "https://x.com/Lucky2_official/status/1905589627773489334",
+            "member": []
+          },
+          {
+            "url": "https://x.com/Lucky2_official/status/1905586198799958207",
+            "member": []
+          },
+          {
+            "url": "https://x.com/joqrlucky/status/1905588724555018646",
+            "member": []
+          },
+          {
+            "url": "https://x.com/Lucky2_official/status/1905593567201902612",
+            "member": []
+          },
+          {
+            "url": "https://x.com/Lucky2_official/status/1905594846926024881",
+            "member": []
+          },
+          {
+            "url": "https://x.com/Lucky2_official/status/1905596804038635718",
+            "member": []
+          },
+          {
+            "url": "https://x.com/Lucky2_official/status/1905599456499957926",
+            "member": []
+          },
+          {
+            "url": "https://x.com/Lucky2_official/status/1905601093448720724",
+            "member": []
+          },
+          {
+            "url": "https://x.com/Lucky2_official/status/1905597586087838046",
+            "member": []
+          },
+          {
+            "url": "https://x.com/Lucky2_official/status/1905600083212861627",
+            "member": []
+          },
+          {
+            "url": "https://x.com/Lucky2_official/status/1905602211201405055",
+            "member": []
+          },
+          {
+            "url": "https://x.com/Lucky2_official/status/1905604047169880292",
+            "member": []
+          }
+        ]
+      }
+    ]
+  },
+  {
     "logid": "c55229285cd6",
     "date": "20250328",
     "time": "2000",
@@ -98341,6 +98467,37 @@
     ]
   },
   {
+    "logid": "3c9c0f004b5e",
+    "date": "20250321",
+    "time": "2140",
+    "contents": "RADIO",
+    "title": "文化放送 「Lucky²のラッキートーク！」",
+    "groups": [
+      "L2",
+      "TBK",
+      "KAN",
+      "KIK"
+    ],
+    "tags": [
+      "ラッキートーク！"
+    ],
+    "sns": [
+      {
+        "type": "x",
+        "urls": [
+          {
+            "url": "https://x.com/Lucky2_official/status/1902631196334407872",
+            "member": []
+          },
+          {
+            "url": "https://x.com/joqrlucky/status/1903110283830366403",
+            "member": []
+          }
+        ]
+      }
+    ]
+  },
+  {
     "logid": "e88b08764120",
     "date": "20250321",
     "time": "2000",
@@ -98659,6 +98816,40 @@
     ]
   },
   {
+    "logid": "38405f5fe845",
+    "date": "20250318",
+    "time": "1800",
+    "contents": "CLOSE",
+    "title": "Lucky²のラッキートーク！メッセージ募集受付締切",
+    "url": "https://www.joqr.co.jp/qr/program/lucky/",
+    "groups": [
+      "L2",
+      "RIN",
+      "YUR",
+      "TBK",
+      "HIR",
+      "YUW",
+      "KAN",
+      "RRK",
+      "AKR",
+      "KIK"
+    ],
+    "tags": [
+      "ラッキートーク！"
+    ],
+    "sns": [
+      {
+        "type": "x",
+        "urls": [
+          {
+            "url": "https://x.com/joqrlucky/status/1901549846529781780",
+            "member": []
+          }
+        ]
+      }
+    ]
+  },
+  {
     "logid": "c490dcd2f327",
     "date": "20250318",
     "time": "1200",
@@ -98952,6 +99143,33 @@
     "groups": [
       "L2",
       "HIR"
+    ]
+  },
+  {
+    "logid": "6e80d7308b03",
+    "date": "20250314",
+    "time": "2140",
+    "contents": "RADIO",
+    "title": "文化放送 「Lucky²のラッキートーク！」",
+    "groups": [
+      "L2",
+      "YUR",
+      "YUW",
+      "AKR"
+    ],
+    "tags": [
+      "ラッキートーク！"
+    ],
+    "sns": [
+      {
+        "type": "x",
+        "urls": [
+          {
+            "url": "https://x.com/joqrlucky/status/1900546880884641802",
+            "member": []
+          }
+        ]
+      }
     ]
   },
   {
@@ -100506,6 +100724,40 @@
         "urls": [
           {
             "url": "https://x.com/joqrgirls/status/1893948725380137296",
+            "member": []
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "logid": "5eb7577f3244",
+    "date": "20250225",
+    "time": "1800",
+    "contents": "CLOSE",
+    "title": "Lucky²のラッキートーク！メッセージ募集受付締切",
+    "url": "https://www.joqr.co.jp/qr/program/lucky/",
+    "groups": [
+      "L2",
+      "RIN",
+      "YUR",
+      "TBK",
+      "HIR",
+      "YUW",
+      "KAN",
+      "RRK",
+      "AKR",
+      "KIK"
+    ],
+    "tags": [
+      "ラッキートーク！"
+    ],
+    "sns": [
+      {
+        "type": "x",
+        "urls": [
+          {
+            "url": "https://x.com/joqrlucky/status/1893946792779100404",
             "member": []
           }
         ]
@@ -102152,6 +102404,40 @@
         "urls": [
           {
             "url": "https://x.com/joqrgirls/status/1886332335672733708",
+            "member": []
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "logid": "4fd9e070fe0d",
+    "date": "20250204",
+    "time": "1800",
+    "contents": "CLOSE",
+    "title": "Lucky²のラッキートーク！メッセージ募集受付締切",
+    "url": "https://www.joqr.co.jp/qr/program/lucky/",
+    "groups": [
+      "L2",
+      "RIN",
+      "YUR",
+      "TBK",
+      "HIR",
+      "YUW",
+      "KAN",
+      "RRK",
+      "AKR",
+      "KIK"
+    ],
+    "tags": [
+      "ラッキートーク！"
+    ],
+    "sns": [
+      {
+        "type": "x",
+        "urls": [
+          {
+            "url": "https://x.com/joqrlucky/status/1886331420098080787",
             "member": []
           }
         ]
@@ -104001,6 +104287,40 @@
     ]
   },
   {
+    "logid": "b40c40383c9f",
+    "date": "20250114",
+    "time": "1800",
+    "contents": "CLOSE",
+    "title": "Lucky²のラッキートーク！メッセージ募集受付締切",
+    "url": "https://www.joqr.co.jp/qr/program/lucky/",
+    "groups": [
+      "L2",
+      "RIN",
+      "YUR",
+      "TBK",
+      "HIR",
+      "YUW",
+      "KAN",
+      "RRK",
+      "AKR",
+      "KIK"
+    ],
+    "tags": [
+      "ラッキートーク！"
+    ],
+    "sns": [
+      {
+        "type": "x",
+        "urls": [
+          {
+            "url": "https://x.com/joqrlucky/status/1878712790854345066",
+            "member": []
+          }
+        ]
+      }
+    ]
+  },
+  {
     "logid": "9498b6a97a86",
     "date": "20250114",
     "time": "1200",
@@ -105647,6 +105967,40 @@
     ]
   },
   {
+    "logid": "b962445fc88d",
+    "date": "20241224",
+    "time": "1800",
+    "contents": "CLOSE",
+    "title": "Lucky²のラッキートーク！メッセージ募集受付締切",
+    "url": "https://www.joqr.co.jp/qr/program/lucky/",
+    "groups": [
+      "L2",
+      "RIN",
+      "YUR",
+      "TBK",
+      "HIR",
+      "YUW",
+      "KAN",
+      "RRK",
+      "AKR",
+      "KIK"
+    ],
+    "tags": [
+      "ラッキートーク！"
+    ],
+    "sns": [
+      {
+        "type": "x",
+        "urls": [
+          {
+            "url": "https://x.com/joqrlucky/status/1871105506494026029",
+            "member": []
+          }
+        ]
+      }
+    ]
+  },
+  {
     "logid": "7972c0a8aefe",
     "date": "20241224",
     "time": "1200",
@@ -106752,6 +107106,40 @@
         "urls": [
           {
             "url": "https://x.com/joqrgirls/status/1866016471488565310",
+            "member": []
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "logid": "7e9254b1bd81",
+    "date": "20241210",
+    "time": "1800",
+    "contents": "CLOSE",
+    "title": "Lucky²のラッキートーク！メッセージ募集受付締切",
+    "url": "https://www.joqr.co.jp/qr/program/lucky/",
+    "groups": [
+      "L2",
+      "RIN",
+      "YUR",
+      "TBK",
+      "HIR",
+      "YUW",
+      "KAN",
+      "RRK",
+      "AKR",
+      "KIK"
+    ],
+    "tags": [
+      "ラッキートーク！"
+    ],
+    "sns": [
+      {
+        "type": "x",
+        "urls": [
+          {
+            "url": "https://x.com/joqrlucky/status/1866017868971962486",
             "member": []
           }
         ]
@@ -108152,6 +108540,39 @@
     ]
   },
   {
+    "logid": "8b5daf330cdd",
+    "date": "20241122",
+    "time": "2140",
+    "contents": "RADIO",
+    "title": "文化放送 「Lucky²のラッキートーク！」 『CLOVER』先行OA",
+    "groups": [
+      "L2",
+      "RIN",
+      "YUR",
+      "TBK",
+      "HIR",
+      "YUW",
+      "KAN",
+      "RRK",
+      "AKR",
+      "KIK"
+    ],
+    "tags": [
+      "ラッキートーク！"
+    ],
+    "sns": [
+      {
+        "type": "x",
+        "urls": [
+          {
+            "url": "https://x.com/Lucky2_official/status/1857408631496450312",
+            "member": []
+          }
+        ]
+      }
+    ]
+  },
+  {
     "logid": "eeee5be4d994",
     "date": "20241122",
     "time": "2000",
@@ -108488,6 +108909,40 @@
     ],
     "tags": [
       "がるがるトーク"
+    ]
+  },
+  {
+    "logid": "204168734476",
+    "date": "20241119",
+    "time": "1800",
+    "contents": "CLOSE",
+    "title": "Lucky²のラッキートーク！メッセージ募集受付締切",
+    "url": "https://www.joqr.co.jp/qr/program/lucky/",
+    "groups": [
+      "L2",
+      "RIN",
+      "YUR",
+      "TBK",
+      "HIR",
+      "YUW",
+      "KAN",
+      "RRK",
+      "AKR",
+      "KIK"
+    ],
+    "tags": [
+      "ラッキートーク！"
+    ],
+    "sns": [
+      {
+        "type": "x",
+        "urls": [
+          {
+            "url": "https://x.com/joqrlucky/status/1858409104089502063",
+            "member": []
+          }
+        ]
+      }
     ]
   },
   {
@@ -110298,6 +110753,9 @@
       "RRK",
       "AKR",
       "KIK"
+    ],
+    "tags": [
+      "ラッキートーク！"
     ]
   },
   {
@@ -112196,6 +112654,40 @@
     ]
   },
   {
+    "logid": "82fc89ef2f5e",
+    "date": "20241008",
+    "time": "1700",
+    "contents": "CLOSE",
+    "title": "Lucky²のラッキートーク！メッセージ募集受付締切",
+    "url": "https://www.joqr.co.jp/qr/program/lucky/",
+    "groups": [
+      "L2",
+      "RIN",
+      "YUR",
+      "TBK",
+      "HIR",
+      "YUW",
+      "KAN",
+      "RRK",
+      "AKR",
+      "KIK"
+    ],
+    "tags": [
+      "ラッキートーク！"
+    ],
+    "sns": [
+      {
+        "type": "x",
+        "urls": [
+          {
+            "url": "https://x.com/joqrlucky/status/1843213451734495724",
+            "member": []
+          }
+        ]
+      }
+    ]
+  },
+  {
     "logid": "715cafaa072a",
     "date": "20241008",
     "time": "1200",
@@ -112689,6 +113181,9 @@
       "RRK",
       "AKR",
       "KIK"
+    ],
+    "tags": [
+      "ラッキートーク！"
     ]
   },
   {
@@ -113692,6 +114187,23 @@
     ]
   },
   {
+    "logid": "542cb71de2c2",
+    "date": "20240920",
+    "time": "2359",
+    "contents": "CLOSE",
+    "title": "「Lucky²のラッキートーク！」オリジナルCチーム手書きカードプレゼント応募受付締切",
+    "url": "https://www.joqr.co.jp/qr/program/lucky/",
+    "groups": [
+      "L2",
+      "TBK",
+      "KAN",
+      "KIK"
+    ],
+    "tags": [
+      "ラッキートーク！"
+    ]
+  },
+  {
     "logid": "a78a58aad209",
     "date": "20240920",
     "time": "2000",
@@ -114114,6 +114626,40 @@
     ]
   },
   {
+    "logid": "e2e1ec66855c",
+    "date": "20240917",
+    "time": "1900",
+    "contents": "CLOSE",
+    "title": "Lucky²のラッキートーク！メッセージ募集受付締切",
+    "url": "https://www.joqr.co.jp/qr/program/lucky/",
+    "groups": [
+      "L2",
+      "RIN",
+      "YUR",
+      "TBK",
+      "HIR",
+      "YUW",
+      "KAN",
+      "RRK",
+      "AKR",
+      "KIK"
+    ],
+    "tags": [
+      "ラッキートーク！"
+    ],
+    "sns": [
+      {
+        "type": "x",
+        "urls": [
+          {
+            "url": "https://x.com/joqrlucky/status/1835613515224326271",
+            "member": []
+          }
+        ]
+      }
+    ]
+  },
+  {
     "logid": "035e15384f4c",
     "date": "20240917",
     "time": "1200",
@@ -114410,6 +114956,23 @@
     ],
     "tags": [
       "がるがるトーク"
+    ]
+  },
+  {
+    "logid": "48ffcb92a590",
+    "date": "20240913",
+    "time": "2359",
+    "contents": "CLOSE",
+    "title": "「Lucky²のラッキートーク！」オリジナルBチーム手書きカードプレゼント応募受付締切",
+    "url": "https://www.joqr.co.jp/qr/program/lucky/",
+    "groups": [
+      "L2",
+      "YUR",
+      "YUW",
+      "AKR"
+    ],
+    "tags": [
+      "ラッキートーク！"
     ]
   },
   {
@@ -114867,6 +115430,23 @@
     "groups": [
       "L2",
       "YUR"
+    ]
+  },
+  {
+    "logid": "dcbbbad40d49",
+    "date": "20240906",
+    "time": "2359",
+    "contents": "CLOSE",
+    "title": "「Lucky²のラッキートーク！」オリジナルAチーム手書きカードプレゼント応募受付締切",
+    "url": "https://www.joqr.co.jp/qr/program/lucky/",
+    "groups": [
+      "L2",
+      "RIN",
+      "HIR",
+      "RRK"
+    ],
+    "tags": [
+      "ラッキートーク！"
     ]
   },
   {
@@ -115751,6 +116331,40 @@
     ]
   },
   {
+    "logid": "ec10bd805c85",
+    "date": "20240826",
+    "time": "2000",
+    "contents": "CLOSE",
+    "title": "Lucky²のラッキートーク！メッセージ募集受付締切",
+    "url": "https://www.joqr.co.jp/qr/program/lucky/",
+    "groups": [
+      "L2",
+      "RIN",
+      "YUR",
+      "TBK",
+      "HIR",
+      "YUW",
+      "KAN",
+      "RRK",
+      "AKR",
+      "KIK"
+    ],
+    "tags": [
+      "ラッキートーク！"
+    ],
+    "sns": [
+      {
+        "type": "x",
+        "urls": [
+          {
+            "url": "https://x.com/joqrlucky/status/1827594115489656981",
+            "member": []
+          }
+        ]
+      }
+    ]
+  },
+  {
     "logid": "46003da15897",
     "date": "20240826",
     "time": "1700",
@@ -115912,6 +116526,9 @@
       "RRK",
       "AKR",
       "KIK"
+    ],
+    "tags": [
+      "ラッキートーク！"
     ]
   },
   {
@@ -116909,6 +117526,9 @@
       "RRK",
       "AKR",
       "KIK"
+    ],
+    "tags": [
+      "ラッキートーク！"
     ]
   },
   {
@@ -117321,6 +117941,40 @@
     "groups": [
       "L2",
       "YUR"
+    ]
+  },
+  {
+    "logid": "00d59d45a54d",
+    "date": "20240806",
+    "time": "2000",
+    "contents": "CLOSE",
+    "title": "Lucky²のラッキートーク！メッセージ募集受付締切",
+    "url": "https://www.joqr.co.jp/qr/program/lucky/",
+    "groups": [
+      "L2",
+      "RIN",
+      "YUR",
+      "TBK",
+      "HIR",
+      "YUW",
+      "KAN",
+      "RRK",
+      "AKR",
+      "KIK"
+    ],
+    "tags": [
+      "ラッキートーク！"
+    ],
+    "sns": [
+      {
+        "type": "x",
+        "urls": [
+          {
+            "url": "https://x.com/joqrlucky/status/1820389846877340091",
+            "member": []
+          }
+        ]
+      }
     ]
   },
   {
@@ -118944,6 +119598,40 @@
             "member": [
               "KIK"
             ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "logid": "44112c7255bb",
+    "date": "20240717",
+    "time": "1900",
+    "contents": "CLOSE",
+    "title": "Lucky²のラッキートーク！メッセージ募集受付締切",
+    "url": "https://www.joqr.co.jp/qr/program/lucky/",
+    "groups": [
+      "L2",
+      "RIN",
+      "YUR",
+      "TBK",
+      "HIR",
+      "YUW",
+      "KAN",
+      "RRK",
+      "AKR",
+      "KIK"
+    ],
+    "tags": [
+      "ラッキートーク！"
+    ],
+    "sns": [
+      {
+        "type": "x",
+        "urls": [
+          {
+            "url": "https://x.com/joqrlucky/status/1813159964292309460",
+            "member": []
           }
         ]
       }
@@ -120653,6 +121341,29 @@
     ]
   },
   {
+    "logid": "2b639dccd99b",
+    "date": "20240625",
+    "time": "1900",
+    "contents": "CLOSE",
+    "title": "Lucky²のラッキートーク！メッセージ募集受付締切",
+    "url": "https://www.joqr.co.jp/qr/program/lucky/",
+    "groups": [
+      "L2",
+      "RIN",
+      "YUR",
+      "TBK",
+      "HIR",
+      "YUW",
+      "KAN",
+      "RRK",
+      "AKR",
+      "KIK"
+    ],
+    "tags": [
+      "ラッキートーク！"
+    ]
+  },
+  {
     "logid": "523cfd24bf39",
     "date": "20240625",
     "time": "1200",
@@ -122251,6 +122962,44 @@
     ],
     "tags": [
       "がるがるトーク"
+    ]
+  },
+  {
+    "logid": "196a6cc9d1aa",
+    "date": "20240604",
+    "time": "1900",
+    "contents": "CLOSE",
+    "title": "Lucky²のラッキートーク！メッセージ募集受付締切",
+    "url": "https://www.joqr.co.jp/qr/program/lucky/",
+    "groups": [
+      "L2",
+      "RIN",
+      "YUR",
+      "TBK",
+      "HIR",
+      "YUW",
+      "KAN",
+      "RRK",
+      "AKR",
+      "KIK"
+    ],
+    "tags": [
+      "ラッキートーク！"
+    ],
+    "sns": [
+      {
+        "type": "x",
+        "urls": [
+          {
+            "url": "https://x.com/joqrlucky/status/1797530315738816721",
+            "member": []
+          },
+          {
+            "url": "https://x.com/joqrlucky/status/1797531410066219212",
+            "member": []
+          }
+        ]
+      }
     ]
   },
   {
@@ -126688,6 +127437,19 @@
     ]
   },
   {
+    "logid": "9560b8ae4932",
+    "date": "20240405",
+    "time": "2140",
+    "contents": "RADIO",
+    "title": "文化放送 「Lucky²のラッキートーク！」",
+    "groups": [
+      "L2"
+    ],
+    "tags": [
+      "ラッキートーク！"
+    ]
+  },
+  {
     "logid": "e324b8ee42f2",
     "date": "20240405",
     "time": "1200",
@@ -126975,6 +127737,34 @@
     ],
     "tags": [
       "がるがるちゃんねる"
+    ]
+  },
+  {
+    "logid": "16a9985f2831",
+    "date": "20240331",
+    "time": "1715",
+    "contents": "RADIO",
+    "title": "文化放送 「Lucky²のラッキートーク！」",
+    "url": "https://radiko.jp/share/?t=20240331171500&sid=QRR",
+    "groups": [
+      "L2",
+      "RIN",
+      "HIR",
+      "RRK"
+    ],
+    "tags": [
+      "ラッキートーク！"
+    ],
+    "sns": [
+      {
+        "type": "x",
+        "urls": [
+          {
+            "url": "https://x.com/Lucky2_official/status/1773983759127445698",
+            "member": []
+          }
+        ]
+      }
     ]
   },
   {
@@ -127694,6 +128484,34 @@
     ]
   },
   {
+    "logid": "259b88ff37d9",
+    "date": "20240324",
+    "time": "1715",
+    "contents": "RADIO",
+    "title": "文化放送 「Lucky²のラッキートーク！」",
+    "url": "https://radiko.jp/share/?t=20240324171500&sid=QRR",
+    "groups": [
+      "L2",
+      "TBK",
+      "KAN",
+      "KIK"
+    ],
+    "tags": [
+      "ラッキートーク！"
+    ],
+    "sns": [
+      {
+        "type": "x",
+        "urls": [
+          {
+            "url": "https://x.com/Lucky2_official/status/1771446792905019842",
+            "member": []
+          }
+        ]
+      }
+    ]
+  },
+  {
     "logid": "50935c9ee379",
     "date": "20240324",
     "time": "1200",
@@ -128291,6 +129109,34 @@
     ]
   },
   {
+    "logid": "538217b4ea3c",
+    "date": "20240317",
+    "time": "1715",
+    "contents": "RADIO",
+    "title": "文化放送 「Lucky²のラッキートーク！」",
+    "url": "https://radiko.jp/share/?t=20240317171500&sid=QRR",
+    "groups": [
+      "L2",
+      "YUR",
+      "YUW",
+      "AKR"
+    ],
+    "tags": [
+      "ラッキートーク！"
+    ],
+    "sns": [
+      {
+        "type": "x",
+        "urls": [
+          {
+            "url": "https://x.com/Lucky2_official/status/1768910077124288967",
+            "member": []
+          }
+        ]
+      }
+    ]
+  },
+  {
     "logid": "dc024956d760",
     "date": "20240317",
     "time": "1200",
@@ -128344,6 +129190,29 @@
     "groups": [
       "L2",
       "KIK"
+    ]
+  },
+  {
+    "logid": "ea28c406b34b",
+    "date": "20240315",
+    "time": "2359",
+    "contents": "CLOSE",
+    "title": "「Lucky²のラッキートーク！」オリジナルマグカップ受注販売締切",
+    "url": "https://girls2-fc.jp/page/familyNews/893790544608624642",
+    "groups": [
+      "L2",
+      "RIN",
+      "YUR",
+      "TBK",
+      "HIR",
+      "YUW",
+      "KAN",
+      "RRK",
+      "AKR",
+      "KIK"
+    ],
+    "tags": [
+      "ラッキートーク！"
     ]
   },
   {
@@ -128720,6 +129589,34 @@
     "groups": [
       "G2",
       "TOA"
+    ]
+  },
+  {
+    "logid": "6d1cfac9b9db",
+    "date": "20240310",
+    "time": "1715",
+    "contents": "RADIO",
+    "title": "文化放送 「Lucky²のラッキートーク！」",
+    "url": "https://radiko.jp/share/?t=20240310171500&sid=QRR",
+    "groups": [
+      "L2",
+      "RIN",
+      "HIR",
+      "RRK"
+    ],
+    "tags": [
+      "ラッキートーク！"
+    ],
+    "sns": [
+      {
+        "type": "x",
+        "urls": [
+          {
+            "url": "https://x.com/Lucky2_official/status/1766373358961152012",
+            "member": []
+          }
+        ]
+      }
     ]
   },
   {
@@ -129163,6 +130060,57 @@
     "groups": [
       "L2",
       "KIK"
+    ]
+  },
+  {
+    "logid": "6913e1031fbe",
+    "date": "20240303",
+    "time": "1800",
+    "contents": "GOODS",
+    "title": "「Lucky²のラッキートーク！」オリジナルマグカップ受注販売開始",
+    "url": "https://girls2-fc.jp/page/familyNews/893790544608624642",
+    "groups": [
+      "L2",
+      "RIN",
+      "YUR",
+      "TBK",
+      "HIR",
+      "YUW",
+      "KAN",
+      "RRK",
+      "AKR",
+      "KIK"
+    ],
+    "tags": [
+      "ラッキートーク！"
+    ]
+  },
+  {
+    "logid": "67b3b4de9b88",
+    "date": "20240303",
+    "time": "1715",
+    "contents": "RADIO",
+    "title": "文化放送 「Lucky²のラッキートーク！」",
+    "url": "https://radiko.jp/share/?t=20240303171500&sid=QRR",
+    "groups": [
+      "L2",
+      "TBK",
+      "KAN",
+      "KIK"
+    ],
+    "tags": [
+      "ラッキートーク！"
+    ],
+    "sns": [
+      {
+        "type": "x",
+        "urls": [
+          {
+            "url": "https://x.com/Lucky2_official/status/1763837451532145136",
+            "member": []
+          }
+        ]
+      }
     ]
   },
   {
@@ -129791,6 +130739,34 @@
     ]
   },
   {
+    "logid": "11d3d46cbaa3",
+    "date": "20240225",
+    "time": "1715",
+    "contents": "RADIO",
+    "title": "文化放送 「Lucky²のラッキートーク！」",
+    "url": "https://radiko.jp/share/?t=20240225171500&sid=QRR",
+    "groups": [
+      "L2",
+      "YUR",
+      "YUW",
+      "AKR"
+    ],
+    "tags": [
+      "ラッキートーク！"
+    ],
+    "sns": [
+      {
+        "type": "x",
+        "urls": [
+          {
+            "url": "https://x.com/Lucky2_official/status/1761299931317309623",
+            "member": []
+          }
+        ]
+      }
+    ]
+  },
+  {
     "logid": "a699ac9184dc",
     "date": "20240225",
     "time": "1445",
@@ -130401,6 +131377,23 @@
     "groups": [
       "L2",
       "YUR"
+    ]
+  },
+  {
+    "logid": "bfcb0166d5ee",
+    "date": "20240218",
+    "time": "1715",
+    "contents": "RADIO",
+    "title": "文化放送 「Lucky²のラッキートーク！」",
+    "url": "https://radiko.jp/share/?t=20240218171500&sid=QRR",
+    "groups": [
+      "L2",
+      "RIN",
+      "HIR",
+      "RRK"
+    ],
+    "tags": [
+      "ラッキートーク！"
     ]
   },
   {
@@ -131623,6 +132616,39 @@
     ]
   },
   {
+    "logid": "25e61abeb776",
+    "date": "20240205",
+    "time": "2359",
+    "contents": "CLOSE",
+    "title": "「Lucky²のラッキートーク！」手書きバレンタインカードプレゼント応募受付締切",
+    "groups": [
+      "L2",
+      "RIN",
+      "YUR",
+      "TBK",
+      "HIR",
+      "YUW",
+      "KAN",
+      "RRK",
+      "AKR",
+      "KIK"
+    ],
+    "tags": [
+      "ラッキートーク！"
+    ],
+    "sns": [
+      {
+        "type": "x",
+        "urls": [
+          {
+            "url": "https://x.com/joqrlucky/status/1754140495314587786",
+            "member": []
+          }
+        ]
+      }
+    ]
+  },
+  {
     "logid": "9cc255b299a3",
     "date": "20240205",
     "time": "1700",
@@ -131701,6 +132727,34 @@
     "groups": [
       "L2",
       "KAN"
+    ]
+  },
+  {
+    "logid": "063756b25908",
+    "date": "20240204",
+    "time": "1715",
+    "contents": "RADIO",
+    "title": "文化放送 「Lucky²のラッキートーク！」",
+    "url": "https://radiko.jp/share/?t=20240204171500&sid=QRR",
+    "groups": [
+      "L2",
+      "TBK",
+      "KAN",
+      "KIK"
+    ],
+    "tags": [
+      "ラッキートーク！"
+    ],
+    "sns": [
+      {
+        "type": "x",
+        "urls": [
+          {
+            "url": "https://x.com/Lucky2_official/status/1753690161643434157",
+            "member": []
+          }
+        ]
+      }
     ]
   },
   {
@@ -132253,6 +133307,34 @@
     ]
   },
   {
+    "logid": "91af42ece56d",
+    "date": "20240128",
+    "time": "1715",
+    "contents": "RADIO",
+    "title": "文化放送 「Lucky²のラッキートーク！」",
+    "url": "https://radiko.jp/share/?t=20240128171500&sid=QRR",
+    "groups": [
+      "L2",
+      "YUR",
+      "YUW",
+      "AKR"
+    ],
+    "tags": [
+      "ラッキートーク！"
+    ],
+    "sns": [
+      {
+        "type": "x",
+        "urls": [
+          {
+            "url": "https://x.com/Lucky2_official/status/1751171748979212704",
+            "member": []
+          }
+        ]
+      }
+    ]
+  },
+  {
     "logid": "fde97bcbda08",
     "date": "20240128",
     "time": "1200",
@@ -132770,6 +133852,34 @@
     ]
   },
   {
+    "logid": "a8229bab7e96",
+    "date": "20240121",
+    "time": "1715",
+    "contents": "RADIO",
+    "title": "文化放送 「Lucky²のラッキートーク！」",
+    "url": "https://radiko.jp/share/?t=20240121171500&sid=QRR",
+    "groups": [
+      "L2",
+      "RIN",
+      "HIR",
+      "RRK"
+    ],
+    "tags": [
+      "ラッキートーク！"
+    ],
+    "sns": [
+      {
+        "type": "x",
+        "urls": [
+          {
+            "url": "https://x.com/Lucky2_official/status/1748616935452131495",
+            "member": []
+          }
+        ]
+      }
+    ]
+  },
+  {
     "logid": "3c72cda941ed",
     "date": "20240121",
     "time": "1200",
@@ -133264,6 +134374,34 @@
     ]
   },
   {
+    "logid": "4430f30bca6e",
+    "date": "20240114",
+    "time": "1715",
+    "contents": "RADIO",
+    "title": "文化放送 「Lucky²のラッキートーク！」",
+    "url": "https://radiko.jp/share/?t=20240114171500&sid=QRR",
+    "groups": [
+      "L2",
+      "TBK",
+      "KAN",
+      "KIK"
+    ],
+    "tags": [
+      "ラッキートーク！"
+    ],
+    "sns": [
+      {
+        "type": "x",
+        "urls": [
+          {
+            "url": "https://x.com/Lucky2_official/status/1746098038505173303",
+            "member": []
+          }
+        ]
+      }
+    ]
+  },
+  {
     "logid": "b96ef5e4b696",
     "date": "20240114",
     "time": "1400",
@@ -133752,6 +134890,34 @@
     ]
   },
   {
+    "logid": "4f32cbc1e26a",
+    "date": "20240107",
+    "time": "1715",
+    "contents": "RADIO",
+    "title": "文化放送 「Lucky²のラッキートーク！」",
+    "url": "https://radiko.jp/share/?t=20240107171500&sid=QRR",
+    "groups": [
+      "L2",
+      "YUR",
+      "YUW",
+      "AKR"
+    ],
+    "tags": [
+      "ラッキートーク！"
+    ],
+    "sns": [
+      {
+        "type": "x",
+        "urls": [
+          {
+            "url": "https://x.com/Lucky2_official/status/1743567948126773413",
+            "member": []
+          }
+        ]
+      }
+    ]
+  },
+  {
     "logid": "5123a4e89e62",
     "date": "20240107",
     "time": "1200",
@@ -134183,6 +135349,34 @@
       "RRK",
       "AKR",
       "KIK"
+    ]
+  },
+  {
+    "logid": "cd4db14992dc",
+    "date": "20231231",
+    "time": "1715",
+    "contents": "RADIO",
+    "title": "文化放送 「Lucky²のラッキートーク！」",
+    "url": "https://radiko.jp/share/?t=20231231171500&sid=QRR",
+    "groups": [
+      "L2",
+      "RIN",
+      "HIR",
+      "RRK"
+    ],
+    "tags": [
+      "ラッキートーク！"
+    ],
+    "sns": [
+      {
+        "type": "x",
+        "urls": [
+          {
+            "url": "https://x.com/Lucky2_official/status/1741040970886762749",
+            "member": []
+          }
+        ]
+      }
     ]
   },
   {
@@ -134756,6 +135950,23 @@
     ]
   },
   {
+    "logid": "4e0f4bff81ae",
+    "date": "20231224",
+    "time": "1715",
+    "contents": "RADIO",
+    "title": "文化放送 「Lucky²のラッキートーク！」",
+    "url": "https://radiko.jp/share/?t=20231224171500&sid=QRR",
+    "groups": [
+      "L2",
+      "TBK",
+      "KAN",
+      "KIK"
+    ],
+    "tags": [
+      "ラッキートーク！"
+    ]
+  },
+  {
     "logid": "2be1b2732814",
     "date": "20231224",
     "time": "1600",
@@ -135303,6 +136514,34 @@
     ]
   },
   {
+    "logid": "56e915e8024b",
+    "date": "20231217",
+    "time": "1715",
+    "contents": "RADIO",
+    "title": "文化放送 「Lucky²のラッキートーク！」",
+    "url": "https://radiko.jp/share/?t=20231217171500&sid=QRR",
+    "groups": [
+      "L2",
+      "YUR",
+      "YUW",
+      "AKR"
+    ],
+    "tags": [
+      "ラッキートーク！"
+    ],
+    "sns": [
+      {
+        "type": "x",
+        "urls": [
+          {
+            "url": "https://x.com/Lucky2_official/status/1735975011784237389",
+            "member": []
+          }
+        ]
+      }
+    ]
+  },
+  {
     "logid": "ee2d1efc8805",
     "date": "20231217",
     "time": "1200",
@@ -135780,6 +137019,34 @@
     ]
   },
   {
+    "logid": "12e37a8871e3",
+    "date": "20231210",
+    "time": "1715",
+    "contents": "RADIO",
+    "title": "文化放送 「Lucky²のラッキートーク！」",
+    "url": "https://radiko.jp/share/?t=20231210171500&sid=QRR",
+    "groups": [
+      "L2",
+      "RIN",
+      "HIR",
+      "RRK"
+    ],
+    "tags": [
+      "ラッキートーク！"
+    ],
+    "sns": [
+      {
+        "type": "x",
+        "urls": [
+          {
+            "url": "https://x.com/Lucky2_official/status/1733396975624860139",
+            "member": []
+          }
+        ]
+      }
+    ]
+  },
+  {
     "logid": "c6ea73ae8b8d",
     "date": "20231210",
     "time": "1200",
@@ -136154,6 +137421,34 @@
     "groups": [
       "G2",
       "MNM"
+    ]
+  },
+  {
+    "logid": "6a628d33a385",
+    "date": "20231203",
+    "time": "1715",
+    "contents": "RADIO",
+    "title": "文化放送 「Lucky²のラッキートーク！」",
+    "url": "https://radiko.jp/share/?t=20231203171500&sid=QRR",
+    "groups": [
+      "L2",
+      "TBK",
+      "KAN",
+      "KIK"
+    ],
+    "tags": [
+      "ラッキートーク！"
+    ],
+    "sns": [
+      {
+        "type": "x",
+        "urls": [
+          {
+            "url": "https://x.com/Lucky2_official/status/1730859345771160022",
+            "member": []
+          }
+        ]
+      }
     ]
   },
   {
@@ -136691,6 +137986,34 @@
     ]
   },
   {
+    "logid": "713f10cbfe1a",
+    "date": "20231126",
+    "time": "1715",
+    "contents": "RADIO",
+    "title": "文化放送 「Lucky²のラッキートーク！」",
+    "url": "https://radiko.jp/share/?t=20231126171500&sid=QRR",
+    "groups": [
+      "L2",
+      "YUR",
+      "YUW",
+      "AKR"
+    ],
+    "tags": [
+      "ラッキートーク！"
+    ],
+    "sns": [
+      {
+        "type": "x",
+        "urls": [
+          {
+            "url": "https://x.com/Lucky2_official/status/1728362043764584864",
+            "member": []
+          }
+        ]
+      }
+    ]
+  },
+  {
     "logid": "84f7725f37e5",
     "date": "20231126",
     "time": "1200",
@@ -137212,6 +138535,34 @@
     ]
   },
   {
+    "logid": "c64a6949026a",
+    "date": "20231119",
+    "time": "1715",
+    "contents": "RADIO",
+    "title": "文化放送 「Lucky²のラッキートーク！」",
+    "url": "https://radiko.jp/share/?t=20231119171500&sid=QRR",
+    "groups": [
+      "L2",
+      "RIN",
+      "HIR",
+      "RRK"
+    ],
+    "tags": [
+      "ラッキートーク！"
+    ],
+    "sns": [
+      {
+        "type": "x",
+        "urls": [
+          {
+            "url": "https://x.com/Lucky2_official/status/1725788503815102709",
+            "member": []
+          }
+        ]
+      }
+    ]
+  },
+  {
     "logid": "84678156659b",
     "date": "20231119",
     "time": "1600",
@@ -137694,6 +139045,34 @@
     "groups": [
       "L2",
       "RIN"
+    ]
+  },
+  {
+    "logid": "2c24d6107f08",
+    "date": "20231112",
+    "time": "1715",
+    "contents": "RADIO",
+    "title": "文化放送 「Lucky²のラッキートーク！」",
+    "url": "https://radiko.jp/share/?t=20231112171500&sid=QRR",
+    "groups": [
+      "L2",
+      "TBK",
+      "KAN",
+      "KIK"
+    ],
+    "tags": [
+      "ラッキートーク！"
+    ],
+    "sns": [
+      {
+        "type": "x",
+        "urls": [
+          {
+            "url": "https://x.com/Lucky2_official/status/1723262086703423887",
+            "member": []
+          }
+        ]
+      }
     ]
   },
   {
@@ -138255,6 +139634,34 @@
     "groups": [
       "L2",
       "HIR"
+    ]
+  },
+  {
+    "logid": "f0c40d9351c9",
+    "date": "20231105",
+    "time": "1715",
+    "contents": "RADIO",
+    "title": "文化放送 「Lucky²のラッキートーク！」",
+    "url": "https://radiko.jp/share/?t=20231105171500&sid=QRR",
+    "groups": [
+      "L2",
+      "YUR",
+      "YUW",
+      "AKR"
+    ],
+    "tags": [
+      "ラッキートーク！"
+    ],
+    "sns": [
+      {
+        "type": "x",
+        "urls": [
+          {
+            "url": "https://x.com/Lucky2_official/status/1720717244463038916",
+            "member": []
+          }
+        ]
+      }
     ]
   },
   {
@@ -138833,6 +140240,34 @@
     "groups": [
       "L2",
       "YUR"
+    ]
+  },
+  {
+    "logid": "39a1273bb7a7",
+    "date": "20231029",
+    "time": "1715",
+    "contents": "RADIO",
+    "title": "文化放送 「Lucky²のラッキートーク！」",
+    "url": "https://radiko.jp/share/?t=20231029171500&sid=QRR",
+    "groups": [
+      "L2",
+      "RIN",
+      "HIR",
+      "RRK"
+    ],
+    "tags": [
+      "ラッキートーク！"
+    ],
+    "sns": [
+      {
+        "type": "x",
+        "urls": [
+          {
+            "url": "https://x.com/Lucky2_official/status/1718175772375212117",
+            "member": []
+          }
+        ]
+      }
     ]
   },
   {
@@ -139428,6 +140863,23 @@
     "groups": [
       "L2",
       "AKR"
+    ]
+  },
+  {
+    "logid": "858a56a10310",
+    "date": "20231022",
+    "time": "1715",
+    "contents": "RADIO",
+    "title": "文化放送 「Lucky²のラッキートーク！」",
+    "url": "https://radiko.jp/share/?t=20231022171500&sid=QRR",
+    "groups": [
+      "L2",
+      "TBK",
+      "KAN",
+      "KIK"
+    ],
+    "tags": [
+      "ラッキートーク！"
     ]
   },
   {
@@ -140072,6 +141524,34 @@
     ]
   },
   {
+    "logid": "272322df1179",
+    "date": "20231015",
+    "time": "1715",
+    "contents": "RADIO",
+    "title": "文化放送 「Lucky²のラッキートーク！」",
+    "url": "https://radiko.jp/share/?t=20231015171500&sid=QRR",
+    "groups": [
+      "L2",
+      "YUR",
+      "YUW",
+      "AKR"
+    ],
+    "tags": [
+      "ラッキートーク！"
+    ],
+    "sns": [
+      {
+        "type": "x",
+        "urls": [
+          {
+            "url": "https://x.com/Lucky2_official/status/1713103610798907632",
+            "member": []
+          }
+        ]
+      }
+    ]
+  },
+  {
     "logid": "029e954e17ca",
     "date": "20231015",
     "time": "1200",
@@ -140571,6 +142051,23 @@
     ]
   },
   {
+    "logid": "dd10cea20422",
+    "date": "20231008",
+    "time": "1715",
+    "contents": "RADIO",
+    "title": "文化放送 「Lucky²のラッキートーク！」",
+    "url": "https://radiko.jp/share/?t=20231008171500&sid=QRR",
+    "groups": [
+      "L2",
+      "RIN",
+      "HIR",
+      "RRK"
+    ],
+    "tags": [
+      "ラッキートーク！"
+    ]
+  },
+  {
     "logid": "8d5e4e3c3230",
     "date": "20231008",
     "time": "1415",
@@ -141031,6 +142528,34 @@
     "groups": [
       "L2",
       "YUW"
+    ]
+  },
+  {
+    "logid": "e5ca72b46d47",
+    "date": "20231001",
+    "time": "1715",
+    "contents": "RADIO",
+    "title": "文化放送 「Lucky²のラッキートーク！」",
+    "url": "https://radiko.jp/share/?t=20231001171500&sid=QRR",
+    "groups": [
+      "L2",
+      "TBK",
+      "KAN",
+      "KIK"
+    ],
+    "tags": [
+      "ラッキートーク！"
+    ],
+    "sns": [
+      {
+        "type": "x",
+        "urls": [
+          {
+            "url": "https://x.com/Lucky2_official/status/1708036300006416484",
+            "member": []
+          }
+        ]
+      }
     ]
   },
   {
@@ -141642,6 +143167,34 @@
     ]
   },
   {
+    "logid": "e7248ce8c5be",
+    "date": "20230924",
+    "time": "1715",
+    "contents": "RADIO",
+    "title": "文化放送 「Lucky²のラッキートーク！」",
+    "url": "https://radiko.jp/share/?t=20230924171500&sid=QRR",
+    "groups": [
+      "L2",
+      "YUR",
+      "YUW",
+      "AKR"
+    ],
+    "tags": [
+      "ラッキートーク！"
+    ],
+    "sns": [
+      {
+        "type": "x",
+        "urls": [
+          {
+            "url": "https://x.com/Lucky2_official/status/1705504681756352960",
+            "member": []
+          }
+        ]
+      }
+    ]
+  },
+  {
     "logid": "6795d49b3817",
     "date": "20230924",
     "time": "1200",
@@ -142179,6 +143732,23 @@
     ]
   },
   {
+    "logid": "e0dd66dd2c1b",
+    "date": "20230917",
+    "time": "1715",
+    "contents": "RADIO",
+    "title": "文化放送 「Lucky²のラッキートーク！」",
+    "url": "https://radiko.jp/share/?t=20230917171500&sid=QRR",
+    "groups": [
+      "L2",
+      "RIN",
+      "HIR",
+      "RRK"
+    ],
+    "tags": [
+      "ラッキートーク！"
+    ]
+  },
+  {
     "logid": "d4ff9de809d1",
     "date": "20230917",
     "time": "1200",
@@ -142611,6 +144181,23 @@
     "groups": [
       "L2",
       "YUW"
+    ]
+  },
+  {
+    "logid": "613980095f34",
+    "date": "20230910",
+    "time": "1715",
+    "contents": "RADIO",
+    "title": "文化放送 「Lucky²のラッキートーク！」",
+    "url": "https://radiko.jp/share/?t=20230910171500&sid=QRR",
+    "groups": [
+      "L2",
+      "TBK",
+      "KAN",
+      "KIK"
+    ],
+    "tags": [
+      "ラッキートーク！"
     ]
   },
   {
@@ -143062,6 +144649,34 @@
     "groups": [
       "L2",
       "HIR"
+    ]
+  },
+  {
+    "logid": "e662a6b07137",
+    "date": "20230903",
+    "time": "1715",
+    "contents": "RADIO",
+    "title": "文化放送 「Lucky²のラッキートーク！」",
+    "url": "https://radiko.jp/share/?t=20230903171500&sid=QRR",
+    "groups": [
+      "L2",
+      "YUR",
+      "YUW",
+      "AKR"
+    ],
+    "tags": [
+      "ラッキートーク！"
+    ],
+    "sns": [
+      {
+        "type": "x",
+        "urls": [
+          {
+            "url": "https://x.com/Lucky2_official/status/1697894304809939128",
+            "member": []
+          }
+        ]
+      }
     ]
   },
   {
@@ -144092,6 +145707,23 @@
     ]
   },
   {
+    "logid": "668bb56685f2",
+    "date": "20230820",
+    "time": "1715",
+    "contents": "RADIO",
+    "title": "文化放送 「Lucky²のラッキートーク！」",
+    "url": "https://radiko.jp/share/?t=20230820171500&sid=QRR",
+    "groups": [
+      "L2",
+      "RIN",
+      "HIR",
+      "RRK"
+    ],
+    "tags": [
+      "ラッキートーク！"
+    ]
+  },
+  {
     "logid": "f4756997f0aa",
     "date": "20230820",
     "time": "1200",
@@ -144518,6 +146150,23 @@
     "groups": [
       "L2",
       "KAN"
+    ]
+  },
+  {
+    "logid": "075a73ea09e7",
+    "date": "20230813",
+    "time": "1715",
+    "contents": "RADIO",
+    "title": "文化放送 「Lucky²のラッキートーク！」",
+    "url": "https://radiko.jp/share/?t=20230813171500&sid=QRR",
+    "groups": [
+      "L2",
+      "TBK",
+      "KAN",
+      "KIK"
+    ],
+    "tags": [
+      "ラッキートーク！"
     ]
   },
   {
@@ -144967,6 +146616,23 @@
     "groups": [
       "L2",
       "AKR"
+    ]
+  },
+  {
+    "logid": "61800ea6859f",
+    "date": "20230806",
+    "time": "1715",
+    "contents": "RADIO",
+    "title": "文化放送 「Lucky²のラッキートーク！」",
+    "url": "https://radiko.jp/share/?t=20230806171500&sid=QRR",
+    "groups": [
+      "L2",
+      "YUR",
+      "YUW",
+      "AKR"
+    ],
+    "tags": [
+      "ラッキートーク！"
     ]
   },
   {
@@ -145517,6 +147183,23 @@
     "groups": [
       "L2",
       "RIN"
+    ]
+  },
+  {
+    "logid": "64290f4a6de3",
+    "date": "20230730",
+    "time": "1715",
+    "contents": "RADIO",
+    "title": "文化放送 「Lucky²のラッキートーク！」",
+    "url": "https://radiko.jp/share/?t=20230730171500&sid=QRR",
+    "groups": [
+      "L2",
+      "RIN",
+      "HIR",
+      "RRK"
+    ],
+    "tags": [
+      "ラッキートーク！"
     ]
   },
   {
@@ -146115,6 +147798,23 @@
     ]
   },
   {
+    "logid": "e50286d77146",
+    "date": "20230723",
+    "time": "1715",
+    "contents": "RADIO",
+    "title": "文化放送 「Lucky²のラッキートーク！」",
+    "url": "https://radiko.jp/share/?t=20230723171500&sid=QRR",
+    "groups": [
+      "L2",
+      "TBK",
+      "KAN",
+      "KIK"
+    ],
+    "tags": [
+      "ラッキートーク！"
+    ]
+  },
+  {
     "logid": "1ab12860bb4f",
     "date": "20230723",
     "time": "1200",
@@ -146572,6 +148272,23 @@
     "groups": [
       "L2",
       "RIN"
+    ]
+  },
+  {
+    "logid": "6ac939357a68",
+    "date": "20230716",
+    "time": "1715",
+    "contents": "RADIO",
+    "title": "文化放送 「Lucky²のラッキートーク！」",
+    "url": "https://radiko.jp/share/?t=20230716171500&sid=QRR",
+    "groups": [
+      "L2",
+      "YUR",
+      "YUW",
+      "AKR"
+    ],
+    "tags": [
+      "ラッキートーク！"
     ]
   },
   {
@@ -147099,6 +148816,23 @@
     ]
   },
   {
+    "logid": "8242fcd88387",
+    "date": "20230709",
+    "time": "1715",
+    "contents": "RADIO",
+    "title": "文化放送 「Lucky²のラッキートーク！」",
+    "url": "https://radiko.jp/share/?t=20230709171500&sid=QRR",
+    "groups": [
+      "L2",
+      "RIN",
+      "HIR",
+      "RRK"
+    ],
+    "tags": [
+      "ラッキートーク！"
+    ]
+  },
+  {
     "logid": "ad1ceb8c0701",
     "date": "20230709",
     "time": "1200",
@@ -147481,6 +149215,23 @@
     "groups": [
       "L2",
       "TBK"
+    ]
+  },
+  {
+    "logid": "a09d22f2c5da",
+    "date": "20230702",
+    "time": "1715",
+    "contents": "RADIO",
+    "title": "文化放送 「Lucky²のラッキートーク！」",
+    "url": "https://radiko.jp/share/?t=20230702171500&sid=QRR",
+    "groups": [
+      "L2",
+      "TBK",
+      "KAN",
+      "KIK"
+    ],
+    "tags": [
+      "ラッキートーク！"
     ]
   },
   {
@@ -148026,6 +149777,23 @@
     ]
   },
   {
+    "logid": "124853d5f53e",
+    "date": "20230625",
+    "time": "1715",
+    "contents": "RADIO",
+    "title": "文化放送 「Lucky²のラッキートーク！」",
+    "url": "https://www.joqr.co.jp/qr/program/lucky/",
+    "groups": [
+      "L2",
+      "YUR",
+      "YUW",
+      "AKR"
+    ],
+    "tags": [
+      "ラッキートーク！"
+    ]
+  },
+  {
     "logid": "a80e329781b2",
     "date": "20230625",
     "time": "1200",
@@ -148504,6 +150272,23 @@
     ]
   },
   {
+    "logid": "f0d68aed9635",
+    "date": "20230618",
+    "time": "1715",
+    "contents": "RADIO",
+    "title": "文化放送 「Lucky²のラッキートーク！」",
+    "url": "https://radiko.jp/share/?t=20230618171500&sid=QRR",
+    "groups": [
+      "L2",
+      "RIN",
+      "HIR",
+      "RRK"
+    ],
+    "tags": [
+      "ラッキートーク！"
+    ]
+  },
+  {
     "logid": "8dec2847d157",
     "date": "20230618",
     "time": "1200",
@@ -148893,6 +150678,23 @@
     "groups": [
       "G2",
       "KUR"
+    ]
+  },
+  {
+    "logid": "f3e1f1655271",
+    "date": "20230611",
+    "time": "1715",
+    "contents": "RADIO",
+    "title": "文化放送 「Lucky²のラッキートーク！」",
+    "url": "https://radiko.jp/share/?t=20230611171500&sid=QRR",
+    "groups": [
+      "L2",
+      "TBK",
+      "KAN",
+      "KIK"
+    ],
+    "tags": [
+      "ラッキートーク！"
     ]
   },
   {
@@ -149341,6 +151143,34 @@
     "groups": [
       "L2",
       "AKR"
+    ]
+  },
+  {
+    "logid": "d68cd731dbfe",
+    "date": "20230604",
+    "time": "1715",
+    "contents": "RADIO",
+    "title": "文化放送 「Lucky²のラッキートーク！」",
+    "url": "https://radiko.jp/share/?t=20230604171500&sid=QRR",
+    "groups": [
+      "L2",
+      "YUR",
+      "YUW",
+      "AKR"
+    ],
+    "tags": [
+      "ラッキートーク！"
+    ],
+    "sns": [
+      {
+        "type": "x",
+        "urls": [
+          {
+            "url": "https://x.com/Lucky2_official/status/1664910020876591105",
+            "member": []
+          }
+        ]
+      }
     ]
   },
   {
@@ -149835,6 +151665,23 @@
     ]
   },
   {
+    "logid": "5c89cf5e1dbc",
+    "date": "20230528",
+    "time": "1715",
+    "contents": "RADIO",
+    "title": "文化放送 「Lucky²のラッキートーク！」",
+    "url": "https://radiko.jp/share/?t=20230528171500&sid=QRR",
+    "groups": [
+      "L2",
+      "RIN",
+      "HIR",
+      "RRK"
+    ],
+    "tags": [
+      "ラッキートーク！"
+    ]
+  },
+  {
     "logid": "5f5a078d2eef",
     "date": "20230528",
     "time": "1200",
@@ -150323,6 +152170,23 @@
     "groups": [
       "L2",
       "KIK"
+    ]
+  },
+  {
+    "logid": "4b124a07c8f6",
+    "date": "20230521",
+    "time": "1715",
+    "contents": "RADIO",
+    "title": "文化放送 「Lucky²のラッキートーク！」",
+    "url": "https://radiko.jp/share/?t=20230521171500&sid=QRR",
+    "groups": [
+      "L2",
+      "TBK",
+      "KAN",
+      "KIK"
+    ],
+    "tags": [
+      "ラッキートーク！"
     ]
   },
   {
@@ -150817,6 +152681,23 @@
     ]
   },
   {
+    "logid": "2e98d89fe31d",
+    "date": "20230514",
+    "time": "1715",
+    "contents": "RADIO",
+    "title": "文化放送 「Lucky²のラッキートーク！」",
+    "url": "https://radiko.jp/share/?t=20230514171500&sid=QRR",
+    "groups": [
+      "L2",
+      "YUR",
+      "YUW",
+      "AKR"
+    ],
+    "tags": [
+      "ラッキートーク！"
+    ]
+  },
+  {
     "logid": "5e02db6499af",
     "date": "20230514",
     "time": "1200",
@@ -151254,6 +153135,23 @@
     ]
   },
   {
+    "logid": "e62828cbec5b",
+    "date": "20230507",
+    "time": "1715",
+    "contents": "RADIO",
+    "title": "文化放送 「Lucky²のラッキートーク！」",
+    "url": "https://www.joqr.co.jp/qr/program/lucky/",
+    "groups": [
+      "L2",
+      "RIN",
+      "HIR",
+      "RRK"
+    ],
+    "tags": [
+      "ラッキートーク！"
+    ]
+  },
+  {
     "logid": "f11679cc223d",
     "date": "20230507",
     "time": "1200",
@@ -151638,6 +153536,23 @@
     "groups": [
       "L2",
       "KAN"
+    ]
+  },
+  {
+    "logid": "19642ed52e13",
+    "date": "20230430",
+    "time": "1715",
+    "contents": "RADIO",
+    "title": "文化放送 「Lucky²のラッキートーク！」",
+    "url": "https://radiko.jp/share/?t=20230430171500&sid=QRR",
+    "groups": [
+      "L2",
+      "TBK",
+      "KAN",
+      "KIK"
+    ],
+    "tags": [
+      "ラッキートーク！"
     ]
   },
   {
@@ -152212,6 +154127,23 @@
     ]
   },
   {
+    "logid": "00b4f895a728",
+    "date": "20230423",
+    "time": "1715",
+    "contents": "RADIO",
+    "title": "文化放送 「Lucky²のラッキートーク！」",
+    "url": "https://radiko.jp/share/?t=20230423171500&sid=QRR",
+    "groups": [
+      "L2",
+      "YUR",
+      "YUW",
+      "AKR"
+    ],
+    "tags": [
+      "ラッキートーク！"
+    ]
+  },
+  {
     "logid": "be28fd1c0787",
     "date": "20230423",
     "time": "1200",
@@ -152684,6 +154616,23 @@
     ]
   },
   {
+    "logid": "2e87269303fd",
+    "date": "20230416",
+    "time": "1715",
+    "contents": "RADIO",
+    "title": "文化放送 「Lucky²のラッキートーク！」",
+    "url": "https://radiko.jp/share/?t=20230416171500&sid=QRR",
+    "groups": [
+      "L2",
+      "RIN",
+      "HIR",
+      "RRK"
+    ],
+    "tags": [
+      "ラッキートーク！"
+    ]
+  },
+  {
     "logid": "98062604c8cf",
     "date": "20230416",
     "time": "1200",
@@ -153138,6 +155087,23 @@
     "groups": [
       "G2",
       "MSK"
+    ]
+  },
+  {
+    "logid": "47c25b09e475",
+    "date": "20230409",
+    "time": "1715",
+    "contents": "RADIO",
+    "title": "文化放送 「Lucky²のラッキートーク！」",
+    "url": "https://radiko.jp/share/?t=20230409171500&sid=QRR",
+    "groups": [
+      "L2",
+      "TBK",
+      "KAN",
+      "KIK"
+    ],
+    "tags": [
+      "ラッキートーク！"
     ]
   },
   {
@@ -153645,6 +155611,23 @@
       "KIR",
       "L2",
       "YUW"
+    ]
+  },
+  {
+    "logid": "dd42b1ff9469",
+    "date": "20230402",
+    "time": "1715",
+    "contents": "RADIO",
+    "title": "文化放送 「Lucky²のラッキートーク！」",
+    "url": "https://radiko.jp/share/?t=20230402171500&sid=QRR",
+    "groups": [
+      "L2",
+      "YUR",
+      "YUW",
+      "AKR"
+    ],
+    "tags": [
+      "ラッキートーク！"
     ]
   },
   {
@@ -154423,6 +156406,23 @@
     ]
   },
   {
+    "logid": "5c1f2d705b9d",
+    "date": "20230323",
+    "time": "1900",
+    "contents": "RADIO",
+    "title": "文化放送 「Lucky²のラッキートーク！」",
+    "url": "https://radiko.jp/share/?t=20230323190000&sid=QRR",
+    "groups": [
+      "L2",
+      "RIN",
+      "HIR",
+      "RRK"
+    ],
+    "tags": [
+      "ラッキートーク！"
+    ]
+  },
+  {
     "logid": "d477df665b27",
     "date": "20230323",
     "time": "1700",
@@ -154898,6 +156898,23 @@
       "KIR",
       "TOA",
       "RAN"
+    ]
+  },
+  {
+    "logid": "4e6ae231a2cb",
+    "date": "20230316",
+    "time": "1900",
+    "contents": "RADIO",
+    "title": "文化放送 「Lucky²のラッキートーク！」",
+    "url": "https://radiko.jp/share/?t=20230316190000&sid=QRR",
+    "groups": [
+      "L2",
+      "TBK",
+      "KAN",
+      "KIK"
+    ],
+    "tags": [
+      "ラッキートーク！"
     ]
   },
   {
@@ -155399,6 +157416,23 @@
     ],
     "tags": [
       "Lucky²が踊る「きかんしゃトーマス みんなでゴー！」"
+    ]
+  },
+  {
+    "logid": "9f83ac87414d",
+    "date": "20230309",
+    "time": "1900",
+    "contents": "RADIO",
+    "title": "文化放送 「Lucky²のラッキートーク！」",
+    "url": "https://radiko.jp/share/?t=20230309190000&sid=QRR",
+    "groups": [
+      "L2",
+      "YUR",
+      "YUW",
+      "AKR"
+    ],
+    "tags": [
+      "ラッキートーク！"
     ]
   },
   {
@@ -155939,6 +157973,23 @@
       "HIR",
       "YUW",
       "KAN"
+    ]
+  },
+  {
+    "logid": "8cb81c0eadb2",
+    "date": "20230302",
+    "time": "1900",
+    "contents": "RADIO",
+    "title": "文化放送 「Lucky²のラッキートーク！」",
+    "url": "https://radiko.jp/share/?t=20230302190000&sid=QRR",
+    "groups": [
+      "L2",
+      "RIN",
+      "HIR",
+      "RRK"
+    ],
+    "tags": [
+      "ラッキートーク！"
     ]
   },
   {
@@ -156553,6 +158604,23 @@
     ]
   },
   {
+    "logid": "1ebda2913931",
+    "date": "20230223",
+    "time": "1900",
+    "contents": "RADIO",
+    "title": "文化放送 「Lucky²のラッキートーク！」",
+    "url": "https://radiko.jp/share/?t=20230223190000&sid=QRR",
+    "groups": [
+      "L2",
+      "TBK",
+      "KAN",
+      "KIK"
+    ],
+    "tags": [
+      "ラッキートーク！"
+    ]
+  },
+  {
     "logid": "581b59aca26b",
     "date": "20230223",
     "time": "1730",
@@ -157118,6 +159186,23 @@
     ]
   },
   {
+    "logid": "4be3b4710039",
+    "date": "20230216",
+    "time": "1900",
+    "contents": "RADIO",
+    "title": "文化放送 「Lucky²のラッキートーク！」",
+    "url": "https://radiko.jp/share/?t=20230216190000&sid=QRR",
+    "groups": [
+      "L2",
+      "YUR",
+      "YUW",
+      "AKR"
+    ],
+    "tags": [
+      "ラッキートーク！"
+    ]
+  },
+  {
     "logid": "6fc2e2bb6bfc",
     "date": "20230216",
     "time": "1830",
@@ -157617,6 +159702,23 @@
     "groups": [
       "G2",
       "MSK"
+    ]
+  },
+  {
+    "logid": "d6458c0a2acb",
+    "date": "20230209",
+    "time": "1900",
+    "contents": "RADIO",
+    "title": "文化放送 「Lucky²のラッキートーク！」",
+    "url": "https://radiko.jp/share/?t=20230209190000&sid=QRR",
+    "groups": [
+      "L2",
+      "RIN",
+      "HIR",
+      "RRK"
+    ],
+    "tags": [
+      "ラッキートーク！"
     ]
   },
   {
@@ -158277,6 +160379,23 @@
     ]
   },
   {
+    "logid": "f865cca39a8b",
+    "date": "20230202",
+    "time": "1900",
+    "contents": "RADIO",
+    "title": "文化放送 「Lucky²のラッキートーク！」",
+    "url": "https://radiko.jp/share/?t=20230202190000&sid=QRR",
+    "groups": [
+      "L2",
+      "TBK",
+      "KAN",
+      "KIK"
+    ],
+    "tags": [
+      "ラッキートーク！"
+    ]
+  },
+  {
     "logid": "89c5080d79ab",
     "date": "20230202",
     "time": "1700",
@@ -158842,6 +160961,23 @@
     ]
   },
   {
+    "logid": "d9d1349a7799",
+    "date": "20230126",
+    "time": "1900",
+    "contents": "RADIO",
+    "title": "文化放送 「Lucky²のラッキートーク！」",
+    "url": "https://radiko.jp/share/?t=20230126190000&sid=QRR",
+    "groups": [
+      "L2",
+      "YUR",
+      "YUW",
+      "AKR"
+    ],
+    "tags": [
+      "ラッキートーク！"
+    ]
+  },
+  {
     "logid": "4408a83733b1",
     "date": "20230126",
     "time": "1700",
@@ -159345,6 +161481,23 @@
     ]
   },
   {
+    "logid": "f86d35031ab3",
+    "date": "20230119",
+    "time": "1900",
+    "contents": "RADIO",
+    "title": "文化放送 「Lucky²のラッキートーク！」",
+    "url": "https://radiko.jp/share/?t=20230119190000&sid=QRR",
+    "groups": [
+      "L2",
+      "RIN",
+      "HIR",
+      "RRK"
+    ],
+    "tags": [
+      "ラッキートーク！"
+    ]
+  },
+  {
     "logid": "29498c5fe900",
     "date": "20230119",
     "time": "1700",
@@ -159839,6 +161992,23 @@
       "G2",
       "MMK",
       "MSK"
+    ]
+  },
+  {
+    "logid": "6dfee373097c",
+    "date": "20230112",
+    "time": "1900",
+    "contents": "RADIO",
+    "title": "文化放送 「Lucky²のラッキートーク！」",
+    "url": "https://radiko.jp/share/?t=20230112190000&sid=QRR",
+    "groups": [
+      "L2",
+      "TBK",
+      "KAN",
+      "KIK"
+    ],
+    "tags": [
+      "ラッキートーク！"
     ]
   },
   {
@@ -160388,6 +162558,23 @@
       "L2",
       "YUW",
       "KAN"
+    ]
+  },
+  {
+    "logid": "00c729994643",
+    "date": "20230105",
+    "time": "1900",
+    "contents": "RADIO",
+    "title": "文化放送 「Lucky²のラッキートーク！」",
+    "url": "https://radiko.jp/share/?t=20230105190000&sid=QRR",
+    "groups": [
+      "L2",
+      "YUR",
+      "YUW",
+      "AKR"
+    ],
+    "tags": [
+      "ラッキートーク！"
     ]
   },
   {
@@ -161269,6 +163456,23 @@
     ]
   },
   {
+    "logid": "c6b80da321d3",
+    "date": "20221229",
+    "time": "1900",
+    "contents": "RADIO",
+    "title": "文化放送 「Lucky²のラッキートーク！」",
+    "url": "https://radiko.jp/share/?t=20221229190000&sid=QRR",
+    "groups": [
+      "L2",
+      "RIN",
+      "HIR",
+      "RRK"
+    ],
+    "tags": [
+      "ラッキートーク！"
+    ]
+  },
+  {
     "logid": "53734efdbc2d",
     "date": "20221229",
     "time": "1700",
@@ -161907,6 +164111,40 @@
     ]
   },
   {
+    "logid": "db5e78e85172",
+    "date": "20221222",
+    "time": "1900",
+    "contents": "CLOSE",
+    "title": "「Lucky²のラッキートーク！」チェキプレゼント応募受付締切",
+    "url": "https://lucky2.jp/info/archive/?id=545299&paged=1",
+    "groups": [
+      "L2",
+      "YUR",
+      "YUW",
+      "AKR"
+    ],
+    "tags": [
+      "ラッキートーク！"
+    ]
+  },
+  {
+    "logid": "05fb58a03c27",
+    "date": "20221222",
+    "time": "1900",
+    "contents": "RADIO",
+    "title": "文化放送 「Lucky²のラッキートーク！」",
+    "url": "https://radiko.jp/share/?t=20221222190000&sid=QRR",
+    "groups": [
+      "L2",
+      "TBK",
+      "KAN",
+      "KIK"
+    ],
+    "tags": [
+      "ラッキートーク！"
+    ]
+  },
+  {
     "logid": "874ce574912d",
     "date": "20221222",
     "time": "1700",
@@ -162404,6 +164642,40 @@
       "HIR",
       "YUW",
       "KAN"
+    ]
+  },
+  {
+    "logid": "88c573b8673b",
+    "date": "20221215",
+    "time": "1900",
+    "contents": "CLOSE",
+    "title": "「Lucky²のラッキートーク！」チェキプレゼント応募受付締切",
+    "url": "https://lucky2.jp/info/archive/?id=545299&paged=1",
+    "groups": [
+      "L2",
+      "RIN",
+      "HIR",
+      "RRK"
+    ],
+    "tags": [
+      "ラッキートーク！"
+    ]
+  },
+  {
+    "logid": "d4ce95d5e82d",
+    "date": "20221215",
+    "time": "1900",
+    "contents": "RADIO",
+    "title": "文化放送 「Lucky²のラッキートーク！」",
+    "url": "https://radiko.jp/share/?t=20221215190000&sid=QRR",
+    "groups": [
+      "L2",
+      "YUR",
+      "YUW",
+      "AKR"
+    ],
+    "tags": [
+      "ラッキートーク！"
     ]
   },
   {
@@ -163017,6 +165289,23 @@
     ]
   },
   {
+    "logid": "2ff88be577f8",
+    "date": "20221208",
+    "time": "1900",
+    "contents": "RADIO",
+    "title": "文化放送 「Lucky²のラッキートーク！」",
+    "url": "https://radiko.jp/share/?t=20221208190000&sid=QRR",
+    "groups": [
+      "L2",
+      "RIN",
+      "HIR",
+      "RRK"
+    ],
+    "tags": [
+      "ラッキートーク！"
+    ]
+  },
+  {
     "logid": "14648256655a",
     "date": "20221208",
     "time": "1700",
@@ -163525,6 +165814,23 @@
       "KIR",
       "TOA",
       "RAN"
+    ]
+  },
+  {
+    "logid": "2bf11d9ea584",
+    "date": "20221201",
+    "time": "1900",
+    "contents": "RADIO",
+    "title": "文化放送 「Lucky²のラッキートーク！」",
+    "url": "https://radiko.jp/share/?t=20221201190000&sid=QRR",
+    "groups": [
+      "L2",
+      "TBK",
+      "KAN",
+      "KIK"
+    ],
+    "tags": [
+      "ラッキートーク！"
     ]
   },
   {
@@ -164083,6 +166389,25 @@
       "HIR",
       "YUW",
       "KAN"
+    ]
+  },
+  {
+    "logid": "c0a9e39e3d44",
+    "date": "20221124",
+    "time": "1900",
+    "contents": "RADIO",
+    "title": "文化放送 「Lucky²のラッキートーク！」",
+    "url": "https://radiko.jp/share/?t=20221124190000&sid=QRR",
+    "groups": [
+      "L2",
+      "YUR",
+      "YUW",
+      "AKR",
+      "G2",
+      "TOA"
+    ],
+    "tags": [
+      "ラッキートーク！"
     ]
   },
   {
@@ -164672,6 +166997,23 @@
     ]
   },
   {
+    "logid": "78897bdcdb02",
+    "date": "20221117",
+    "time": "1900",
+    "contents": "RADIO",
+    "title": "文化放送 「Lucky²のラッキートーク！」",
+    "url": "https://radiko.jp/share/?t=20221117190000&sid=QRR",
+    "groups": [
+      "L2",
+      "RIN",
+      "HIR",
+      "RRK"
+    ],
+    "tags": [
+      "ラッキートーク！"
+    ]
+  },
+  {
     "logid": "e06a88fc2fd5",
     "date": "20221117",
     "time": "1700",
@@ -165169,6 +167511,23 @@
     ]
   },
   {
+    "logid": "bcebbd2932f1",
+    "date": "20221110",
+    "time": "1900",
+    "contents": "RADIO",
+    "title": "文化放送 「Lucky²のラッキートーク！」",
+    "url": "https://radiko.jp/share/?t=20221110190000&sid=QRR",
+    "groups": [
+      "L2",
+      "TBK",
+      "KAN",
+      "KIK"
+    ],
+    "tags": [
+      "ラッキートーク！"
+    ]
+  },
+  {
     "logid": "dd84f9d778e5",
     "date": "20221110",
     "time": "1700",
@@ -165618,6 +167977,23 @@
       "KIR",
       "TOA",
       "RAN"
+    ]
+  },
+  {
+    "logid": "2eb2505101e0",
+    "date": "20221103",
+    "time": "1900",
+    "contents": "RADIO",
+    "title": "文化放送 「Lucky²のラッキートーク！」",
+    "url": "https://radiko.jp/share/?t=20221103190000&sid=QRR",
+    "groups": [
+      "L2",
+      "YUR",
+      "YUW",
+      "AKR"
+    ],
+    "tags": [
+      "ラッキートーク！"
     ]
   },
   {
@@ -166898,7 +169274,11 @@
           }
         ]
       }
-    ]
+    ],
+    "tags": [
+      "ラッキートーク！"
+    ],
+    "url": "https://radiko.jp/share/?t=20221020190000&sid=QRR"
   },
   {
     "logid": "0d40a04ea5aa",
@@ -167426,7 +169806,11 @@
           }
         ]
       }
-    ]
+    ],
+    "tags": [
+      "ラッキートーク！"
+    ],
+    "url": "https://radiko.jp/share/?t=20221013190000&sid=QRR"
   },
   {
     "logid": "81227dfc86c0",
@@ -167986,7 +170370,11 @@
           }
         ]
       }
-    ]
+    ],
+    "tags": [
+      "ラッキートーク！"
+    ],
+    "url": "https://radiko.jp/share/?t=20221006190000&sid=QRR"
   },
   {
     "logid": "bef2adb77300",
@@ -168601,6 +170989,9 @@
           }
         ]
       }
+    ],
+    "tags": [
+      "ラッキートーク！"
     ]
   },
   {
@@ -168683,6 +171074,9 @@
       "AKR",
       "KIK",
       "YUR"
+    ],
+    "tags": [
+      "ラッキートーク！"
     ]
   },
   {
@@ -182634,6 +185028,9 @@
     "groups": [
       "L2",
       "KAN"
+    ],
+    "tags": [
+      "ラッキートーク！"
     ]
   },
   {
@@ -182909,6 +185306,31 @@
     ]
   },
   {
+    "logid": "26551f8169cf",
+    "date": "20220505",
+    "time": "2000",
+    "contents": "RADIO",
+    "title": "文化放送 「Lucky²のラッキートーク！」 特別番組",
+    "url": "https://radiko.jp/share/?t=20220505200000&sid=QRR",
+    "groups": [
+      "L2",
+      "RIN",
+      "YUR",
+      "TBK",
+      "HIR",
+      "YUW",
+      "KAN",
+      "RRK",
+      "AKR",
+      "KIK",
+      "G2",
+      "MSK"
+    ],
+    "tags": [
+      "ラッキートーク！"
+    ]
+  },
+  {
     "logid": "83868bb1f865",
     "date": "20220505",
     "time": "1700",
@@ -182993,6 +185415,31 @@
     "groups": [
       "L2",
       "YUR"
+    ]
+  },
+  {
+    "logid": "93c7384e2a76",
+    "date": "20220505",
+    "time": "",
+    "contents": "ANNIVERSARY",
+    "title": "文化放送 「Lucky²のラッキートーク！」 特別番組放送記念日",
+    "url": "https://x.com/i/status/1519545791123054592",
+    "groups": [
+      "L2",
+      "RIN",
+      "YUR",
+      "TBK",
+      "HIR",
+      "YUW",
+      "KAN",
+      "RRK",
+      "AKR",
+      "KIK",
+      "G2",
+      "MSK"
+    ],
+    "tags": [
+      "ラッキートーク！"
     ]
   },
   {
