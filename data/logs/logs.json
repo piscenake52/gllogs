@@ -2135,6 +2135,7 @@
     "title": "SNS　Girls²",
     "groups": [
       "G2",
+      "MMK",
       "KUR"
     ],
     "sns": [
@@ -2148,6 +2149,17 @@
             ],
             "tags": [
               "ラジオ出演情報"
+            ]
+          },
+          {
+            "url": "https://x.com/Girls2_official/status/2130240178002547078",
+            "member": [
+              "MMK",
+              "KUR"
+            ],
+            "tags": [
+              "LDH LIVE EXPO",
+              "世界"
             ]
           }
         ]
