@@ -55264,6 +55264,25 @@
     ]
   },
   {
+    "logid": "7915cffaa010",
+    "date": "20260826",
+    "time": "1930",
+    "contents": "SNS",
+    "title": "Instagram Live　Laki",
+    "groups": [
+      "L2",
+      "RIN",
+      "YUR",
+      "TBK",
+      "HIR",
+      "YUW",
+      "KAN",
+      "RRK",
+      "AKR",
+      "KIK"
+    ]
+  },
+  {
     "logid": "addbf756f486",
     "date": "20260826",
     "time": "1200",
@@ -55952,6 +55971,17 @@
           }
         ]
       }
+    ]
+  },
+  {
+    "logid": "eec6ed3608c3",
+    "date": "20260819",
+    "time": "1930",
+    "contents": "SNS",
+    "title": "Instagram Live　増田來亜",
+    "groups": [
+      "G2",
+      "KUR"
     ]
   },
   {
@@ -57977,6 +58007,36 @@
     ]
   },
   {
+    "logid": "87b09f929445",
+    "date": "20260728",
+    "time": "1520",
+    "contents": "SNS",
+    "title": "Instagram Live　Laki",
+    "groups": [
+      "L2",
+      "RIN",
+      "YUR",
+      "TBK",
+      "HIR",
+      "YUW",
+      "KAN",
+      "RRK",
+      "AKR",
+      "KIK"
+    ],
+    "sns": [
+      {
+        "type": "x",
+        "urls": [
+          {
+            "url": "https://x.com/i/status/2081944557235917305",
+            "member": []
+          }
+        ]
+      }
+    ]
+  },
+  {
     "logid": "675122a01b67",
     "date": "20260728",
     "time": "1200",
@@ -58418,6 +58478,28 @@
       "RRK",
       "AKR",
       "KIK"
+    ]
+  },
+  {
+    "logid": "cb286035aa4c",
+    "date": "20260723",
+    "time": "1900",
+    "contents": "SNS",
+    "title": "Instagram Live　鶴屋美咲",
+    "groups": [
+      "G2",
+      "MSK"
+    ]
+  },
+  {
+    "logid": "3daa883de085",
+    "date": "20260723",
+    "time": "1900",
+    "contents": "CL",
+    "title": "CLキャス　鶴屋美咲",
+    "groups": [
+      "G2",
+      "MSK"
     ]
   },
   {
@@ -59817,6 +59899,36 @@
     "groups": [
       "L2",
       "AKR"
+    ]
+  },
+  {
+    "logid": "c4e87faa3109",
+    "date": "20260703",
+    "time": "2030",
+    "contents": "SNS",
+    "title": "Instagram Live　Laki",
+    "groups": [
+      "L2",
+      "RIN",
+      "YUR",
+      "TBK",
+      "HIR",
+      "YUW",
+      "KAN",
+      "RRK",
+      "AKR",
+      "KIK"
+    ],
+    "sns": [
+      {
+        "type": "x",
+        "urls": [
+          {
+            "url": "https://x.com/i/status/2072624060400583133",
+            "member": []
+          }
+        ]
+      }
     ]
   },
   {
@@ -61249,6 +61361,35 @@
     ]
   },
   {
+    "logid": "9ba2d04ca924",
+    "date": "20260620",
+    "time": "2100",
+    "contents": "SNS",
+    "title": "Instagram Live　小田柚葉",
+    "groups": [
+      "G2",
+      "YZH"
+    ]
+  },
+  {
+    "logid": "e6b7dd48a613",
+    "date": "20260620",
+    "time": "1800",
+    "contents": "SNS",
+    "title": "Instagram Live　Girls²",
+    "groups": [
+      "G2",
+      "YZH",
+      "MMK",
+      "MSK",
+      "YOK",
+      "KUR",
+      "MNM",
+      "KIR",
+      "TOA"
+    ]
+  },
+  {
     "logid": "ba8dc1cf0d8c",
     "date": "20260620",
     "time": "1200",
@@ -61599,6 +61740,29 @@
     "groups": [
       "G2",
       "STF"
+    ]
+  },
+  {
+    "logid": "698adc465b5a",
+    "date": "20260616",
+    "time": "1830",
+    "contents": "SNS",
+    "title": "Instagram Live　鶴屋美咲・増田來亜",
+    "groups": [
+      "G2",
+      "MSK",
+      "KUR"
+    ],
+    "sns": [
+      {
+        "type": "x",
+        "urls": [
+          {
+            "url": "https://x.com/i/status/2066728879520469323",
+            "member": []
+          }
+        ]
+      }
     ]
   },
   {
@@ -62489,6 +62653,24 @@
     ]
   },
   {
+    "logid": "7110a90212c6",
+    "date": "20260602",
+    "time": "1500",
+    "contents": "SNS",
+    "title": "Instagram Live　Girls²",
+    "groups": [
+      "G2",
+      "YZH",
+      "MMK",
+      "MSK",
+      "YOK",
+      "KUR",
+      "MNM",
+      "KIR",
+      "TOA"
+    ]
+  },
+  {
     "logid": "cfbc99b0651f",
     "date": "20260602",
     "time": "1200",
@@ -62521,6 +62703,36 @@
       "MNM",
       "KIR",
       "TOA"
+    ]
+  },
+  {
+    "logid": "fde85c4418b7",
+    "date": "20260601",
+    "time": "1830",
+    "contents": "SNS",
+    "title": "Instagram Live　Laki",
+    "groups": [
+      "L2",
+      "RIN",
+      "YUR",
+      "TBK",
+      "HIR",
+      "YUW",
+      "KAN",
+      "RRK",
+      "AKR",
+      "KIK"
+    ],
+    "sns": [
+      {
+        "type": "x",
+        "urls": [
+          {
+            "url": "https://x.com/i/status/2061047538342383688",
+            "member": []
+          }
+        ]
+      }
     ]
   },
   {
@@ -62969,6 +63181,28 @@
     "groups": [
       "L2",
       "RRK"
+    ]
+  },
+  {
+    "logid": "15e3bb05e10d",
+    "date": "20260526",
+    "time": "1900",
+    "contents": "SNS",
+    "title": "Instagram Live　上村梨々香",
+    "groups": [
+      "L2",
+      "RRK"
+    ],
+    "sns": [
+      {
+        "type": "x",
+        "urls": [
+          {
+            "url": "https://x.com/i/status/2058857414850678929",
+            "member": []
+          }
+        ]
+      }
     ]
   },
   {
@@ -64078,6 +64312,28 @@
     ]
   },
   {
+    "logid": "6a281a3da87e",
+    "date": "20260512",
+    "time": "1800",
+    "contents": "SNS",
+    "title": "TikTok Live　佐藤栞奈",
+    "groups": [
+      "L2",
+      "KAN"
+    ],
+    "sns": [
+      {
+        "type": "x",
+        "urls": [
+          {
+            "url": "https://x.com/i/status/2054102497212694529",
+            "member": []
+          }
+        ]
+      }
+    ]
+  },
+  {
     "logid": "1a349c87ee7c",
     "date": "20260512",
     "time": "1200",
@@ -64437,6 +64693,17 @@
           }
         ]
       }
+    ]
+  },
+  {
+    "logid": "f1e516c3447e",
+    "date": "20260508",
+    "time": "1830",
+    "contents": "SNS",
+    "title": "Instagram Live　森朱里",
+    "groups": [
+      "L2",
+      "AKR"
     ]
   },
   {
@@ -66075,6 +66342,17 @@
     ]
   },
   {
+    "logid": "bf0f5418ac3f",
+    "date": "20260421",
+    "time": "2030",
+    "contents": "SNS",
+    "title": "Instagram Live　小川桜花",
+    "groups": [
+      "G2",
+      "YOK"
+    ]
+  },
+  {
     "logid": "1e16b38915ae",
     "date": "20260421",
     "time": "1200",
@@ -66452,6 +66730,61 @@
             "member": [
               "AKR"
             ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "logid": "1c4574c0faf5",
+    "date": "20260417",
+    "time": "1930",
+    "contents": "SNS",
+    "title": "Instagram Live　Girls²",
+    "groups": [
+      "G2",
+      "YZH",
+      "MMK",
+      "MSK",
+      "YOK",
+      "KUR",
+      "MNM",
+      "KIR",
+      "TOA"
+    ],
+    "sns": [
+      {
+        "type": "x",
+        "urls": [
+          {
+            "url": "https://x.com/i/status/2045043770350301670",
+            "member": []
+          },
+          {
+            "url": "https://x.com/i/status/2044370156680552859",
+            "member": []
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "logid": "80062369951b",
+    "date": "20260417",
+    "time": "1800",
+    "contents": "SNS",
+    "title": "Instagram Live　森朱里",
+    "groups": [
+      "L2",
+      "AKR"
+    ],
+    "sns": [
+      {
+        "type": "x",
+        "urls": [
+          {
+            "url": "https://x.com/i/status/2044707470627762662",
+            "member": []
           }
         ]
       }
@@ -68989,6 +69322,37 @@
     ]
   },
   {
+    "logid": "83a98d89e8fc",
+    "date": "20260316",
+    "time": "1700",
+    "contents": "SNS",
+    "title": "Instagram Live　増田來亜・山口綺羅・山口莉愛・森朱里・佐藤妃希",
+    "groups": [
+      "G2",
+      "KUR",
+      "KIR",
+      "L2",
+      "RIN",
+      "AKR",
+      "KIK"
+    ],
+    "sns": [
+      {
+        "type": "x",
+        "urls": [
+          {
+            "url": "https://x.com/i/status/2033143424128520446",
+            "member": []
+          },
+          {
+            "url": "https://x.com/i/status/2033126480730034671",
+            "member": []
+          }
+        ]
+      }
+    ]
+  },
+  {
     "logid": "c5cf41f0ce8d",
     "date": "20260316",
     "time": "1200",
@@ -69220,6 +69584,36 @@
       "RRK",
       "AKR",
       "KIK"
+    ]
+  },
+  {
+    "logid": "b84d30f69efa",
+    "date": "20260312",
+    "time": "1800",
+    "contents": "SNS",
+    "title": "Instagram Live　Laki",
+    "groups": [
+      "L2",
+      "RIN",
+      "YUR",
+      "TBK",
+      "HIR",
+      "YUW",
+      "KAN",
+      "RRK",
+      "AKR",
+      "KIK"
+    ],
+    "sns": [
+      {
+        "type": "x",
+        "urls": [
+          {
+            "url": "https://x.com/i/status/2031663924798800260",
+            "member": []
+          }
+        ]
+      }
     ]
   },
   {
@@ -70832,6 +71226,28 @@
     ]
   },
   {
+    "logid": "208d41e36d7c",
+    "date": "20260220",
+    "time": "1815",
+    "contents": "SNS",
+    "title": "Instagram Live　菱田未渚美",
+    "groups": [
+      "G2",
+      "MNM"
+    ],
+    "sns": [
+      {
+        "type": "x",
+        "urls": [
+          {
+            "url": "https://x.com/i/status/2024768118531490165",
+            "member": []
+          }
+        ]
+      }
+    ]
+  },
+  {
     "logid": "d651d793fca9",
     "date": "20260220",
     "time": "1657",
@@ -71052,6 +71468,31 @@
             "member": [
               "KIK"
             ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "logid": "2eecbd493169",
+    "date": "20260218",
+    "time": "1800",
+    "contents": "SNS",
+    "title": "Instagram Live　比嘉優和・佐藤栞奈・上村梨々香・森朱里",
+    "groups": [
+      "L2",
+      "YUW",
+      "KAN",
+      "RRK",
+      "AKR"
+    ],
+    "sns": [
+      {
+        "type": "x",
+        "urls": [
+          {
+            "url": "https://x.com/i/status/2023714642561036596",
+            "member": []
           }
         ]
       }
@@ -71430,6 +71871,64 @@
             "member": [
               "AKR"
             ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "logid": "40b8cff3ae9b",
+    "date": "20260213",
+    "time": "2000",
+    "contents": "SNS",
+    "title": "Instagram Live　Girls²",
+    "groups": [
+      "G2",
+      "YZH",
+      "MMK",
+      "MSK",
+      "YOK",
+      "KUR",
+      "MNM",
+      "KIR",
+      "TOA"
+    ],
+    "sns": [
+      {
+        "type": "x",
+        "urls": [
+          {
+            "url": "https://x.com/i/status/2021554817131282749",
+            "member": []
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "logid": "77cf5ee24882",
+    "date": "20260213",
+    "time": "2000",
+    "contents": "SNS",
+    "title": "TikTok Live　Girls²",
+    "groups": [
+      "G2",
+      "YZH",
+      "MMK",
+      "MSK",
+      "YOK",
+      "KUR",
+      "MNM",
+      "KIR",
+      "TOA"
+    ],
+    "sns": [
+      {
+        "type": "x",
+        "urls": [
+          {
+            "url": "https://x.com/i/status/2021554817131282749",
+            "member": []
           }
         ]
       }
@@ -72641,6 +73140,35 @@
     ]
   },
   {
+    "logid": "e0a64f35bf14",
+    "date": "20260128",
+    "time": "1700",
+    "contents": "SNS",
+    "title": "Instagram Live　Girls²",
+    "groups": [
+      "G2",
+      "YZH",
+      "MMK",
+      "MSK",
+      "YOK",
+      "KUR",
+      "MNM",
+      "KIR",
+      "TOA"
+    ],
+    "sns": [
+      {
+        "type": "x",
+        "urls": [
+          {
+            "url": "https://x.com/i/status/2016390299325759922",
+            "member": []
+          }
+        ]
+      }
+    ]
+  },
+  {
     "logid": "ecab17c8587c",
     "date": "20260128",
     "time": "1200",
@@ -72791,6 +73319,28 @@
     ]
   },
   {
+    "logid": "3816da5497e6",
+    "date": "20260126",
+    "time": "1820",
+    "contents": "SNS",
+    "title": "TikTok Live　山口綺羅",
+    "groups": [
+      "G2",
+      "KIR"
+    ]
+  },
+  {
+    "logid": "db03ec052465",
+    "date": "20260126",
+    "time": "1800",
+    "contents": "SNS",
+    "title": "Instagram Live　山口綺羅",
+    "groups": [
+      "G2",
+      "KIR"
+    ]
+  },
+  {
     "logid": "ddcf3864e255",
     "date": "20260126",
     "time": "1700",
@@ -72851,6 +73401,28 @@
     "groups": [
       "G2",
       "KIR"
+    ]
+  },
+  {
+    "logid": "d6896fbd3b1b",
+    "date": "20260125",
+    "time": "1730",
+    "contents": "SNS",
+    "title": "Instagram Live　佐藤妃希",
+    "groups": [
+      "L2",
+      "KIK"
+    ],
+    "sns": [
+      {
+        "type": "x",
+        "urls": [
+          {
+            "url": "https://x.com/i/status/2014996678185734146",
+            "member": []
+          }
+        ]
+      }
     ]
   },
   {
@@ -73387,6 +73959,33 @@
     ]
   },
   {
+    "logid": "2e5237cabee8",
+    "date": "20260119",
+    "time": "1900",
+    "contents": "SNS",
+    "title": "TikTok Live　山口莉愛・佐藤栞奈",
+    "groups": [
+      "L2",
+      "RIN",
+      "KAN"
+    ],
+    "sns": [
+      {
+        "type": "x",
+        "urls": [
+          {
+            "url": "https://x.com/i/status/2012838358699938128",
+            "member": []
+          },
+          {
+            "url": "https://x.com/i/status/2013204505979154530",
+            "member": []
+          }
+        ]
+      }
+    ]
+  },
+  {
     "logid": "cf12369f02a8",
     "date": "20260119",
     "time": "1700",
@@ -73840,6 +74439,28 @@
     ],
     "tags": [
       "がるがるちゃんねる"
+    ]
+  },
+  {
+    "logid": "df6e4ae621c0",
+    "date": "20260112",
+    "time": "1700",
+    "contents": "SNS",
+    "title": "Instagram Live　永山椿",
+    "groups": [
+      "L2",
+      "TBK"
+    ],
+    "sns": [
+      {
+        "type": "x",
+        "urls": [
+          {
+            "url": "https://x.com/i/status/2010224047246962897",
+            "member": []
+          }
+        ]
+      }
     ]
   },
   {
@@ -76063,6 +76684,25 @@
     ]
   },
   {
+    "logid": "70d320ce3e23",
+    "date": "20251217",
+    "time": "1730",
+    "contents": "SNS",
+    "title": "Instagram Live　Laki",
+    "groups": [
+      "L2",
+      "RIN",
+      "YUR",
+      "TBK",
+      "HIR",
+      "YUW",
+      "KAN",
+      "RRK",
+      "AKR",
+      "KIK"
+    ]
+  },
+  {
     "logid": "3925e4fb4e4a",
     "date": "20251217",
     "time": "1200",
@@ -77780,6 +78420,29 @@
     "ref": "44ffff0c2437"
   },
   {
+    "logid": "b946040ad09c",
+    "date": "20251123",
+    "time": "1500",
+    "contents": "SNS",
+    "title": "Instagram Live　山口莉愛・比嘉優和",
+    "groups": [
+      "L2",
+      "RIN",
+      "YUW"
+    ],
+    "sns": [
+      {
+        "type": "x",
+        "urls": [
+          {
+            "url": "https://x.com/Laki922official/status/1992437016777437556",
+            "member": []
+          }
+        ]
+      }
+    ]
+  },
+  {
     "logid": "5bfcae0ef807",
     "date": "20251123",
     "time": "1200",
@@ -78786,6 +79449,28 @@
     ]
   },
   {
+    "logid": "bb4e86ec56b6",
+    "date": "20251111",
+    "time": "1800",
+    "contents": "SNS",
+    "title": "Instagram Live　深澤日彩",
+    "groups": [
+      "L2",
+      "HIR"
+    ],
+    "sns": [
+      {
+        "type": "x",
+        "urls": [
+          {
+            "url": "https://x.com/Laki922official/status/1987830071974080685",
+            "member": []
+          }
+        ]
+      }
+    ]
+  },
+  {
     "logid": "185c055a8cd1",
     "date": "20251111",
     "time": "1200",
@@ -79171,6 +79856,42 @@
             "member": [
               "KIK"
             ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "logid": "18b353de10cd",
+    "date": "20251105",
+    "time": "1900",
+    "contents": "SNS",
+    "title": "Instagram Live　小田柚葉",
+    "groups": [
+      "G2",
+      "YZH"
+    ]
+  },
+  {
+    "logid": "f8faf30e653d",
+    "date": "20251105",
+    "time": "1800",
+    "contents": "SNS",
+    "title": "Instagram Live　永山椿・上村梨々香・森朱里・佐藤妃希",
+    "groups": [
+      "L2",
+      "TBK",
+      "RRK",
+      "AKR",
+      "KIK"
+    ],
+    "sns": [
+      {
+        "type": "x",
+        "urls": [
+          {
+            "url": "https://x.com/Laki922official/status/1985947312187974077",
+            "member": []
           }
         ]
       }
@@ -80293,6 +81014,36 @@
     ]
   },
   {
+    "logid": "2660747ff81f",
+    "date": "20251023",
+    "time": "1800",
+    "contents": "SNS",
+    "title": "Instagram Live　Laki",
+    "groups": [
+      "L2",
+      "RIN",
+      "YUR",
+      "TBK",
+      "HIR",
+      "YUW",
+      "KAN",
+      "RRK",
+      "AKR",
+      "KIK"
+    ],
+    "sns": [
+      {
+        "type": "x",
+        "urls": [
+          {
+            "url": "https://x.com/Laki922official/status/1980970266940604681",
+            "member": []
+          }
+        ]
+      }
+    ]
+  },
+  {
     "logid": "83bdc09965f1",
     "date": "20251023",
     "time": "1700",
@@ -80439,6 +81190,28 @@
             "member": [
               "KIK"
             ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "logid": "34d433e13733",
+    "date": "20251022",
+    "time": "1930",
+    "contents": "SNS",
+    "title": "TikTok Live　上村梨々香",
+    "groups": [
+      "L2",
+      "RRK"
+    ],
+    "sns": [
+      {
+        "type": "x",
+        "urls": [
+          {
+            "url": "https://x.com/Laki922official/status/1980562250919563276",
+            "member": []
           }
         ]
       }
@@ -80707,6 +81480,28 @@
     "groups": [
       "L2",
       "RIN"
+    ]
+  },
+  {
+    "logid": "67b0a8021bcd",
+    "date": "20251018",
+    "time": "1530",
+    "contents": "SNS",
+    "title": "TikTok Live　森朱里",
+    "groups": [
+      "L2",
+      "AKR"
+    ],
+    "sns": [
+      {
+        "type": "x",
+        "urls": [
+          {
+            "url": "https://x.com/Laki922official/status/1979115290068648261",
+            "member": []
+          }
+        ]
+      }
     ]
   },
   {
@@ -81495,6 +82290,39 @@
     "groups": [
       "L2",
       "HIR"
+    ]
+  },
+  {
+    "logid": "045e944db1fd",
+    "date": "20251004",
+    "time": "1930",
+    "contents": "SNS",
+    "title": "Instagram Live　隅谷百花",
+    "groups": [
+      "G2",
+      "MMK"
+    ]
+  },
+  {
+    "logid": "356a96528c40",
+    "date": "20251004",
+    "time": "1530",
+    "contents": "SNS",
+    "title": "TikTok Live　比嘉優和",
+    "groups": [
+      "L2",
+      "YUW"
+    ],
+    "sns": [
+      {
+        "type": "x",
+        "urls": [
+          {
+            "url": "https://x.com/Laki922official/status/1974046734398758993",
+            "member": []
+          }
+        ]
+      }
     ]
   },
   {
@@ -82594,6 +83422,28 @@
       "L2",
       "YUW",
       "RRK"
+    ]
+  },
+  {
+    "logid": "0a9d16eb42ed",
+    "date": "20250922",
+    "time": "1900",
+    "contents": "SNS",
+    "title": "Instagram Live　佐藤栞奈",
+    "groups": [
+      "L2",
+      "KAN"
+    ],
+    "sns": [
+      {
+        "type": "x",
+        "urls": [
+          {
+            "url": "https://x.com/Laki922official/status/1969749796727689265",
+            "member": []
+          }
+        ]
+      }
     ]
   },
   {
@@ -83800,6 +84650,28 @@
     ]
   },
   {
+    "logid": "de11c12bc688",
+    "date": "20250903",
+    "time": "2000",
+    "contents": "SNS",
+    "title": "Instagram Live　深澤日彩",
+    "groups": [
+      "L2",
+      "HIR"
+    ],
+    "sns": [
+      {
+        "type": "x",
+        "urls": [
+          {
+            "url": "https://x.com/Lucky2_official/status/1962819524086112771",
+            "member": []
+          }
+        ]
+      }
+    ]
+  },
+  {
     "logid": "14c421915275",
     "date": "20250903",
     "time": "1200",
@@ -83921,6 +84793,17 @@
     "groups": [
       "G2",
       "YZH"
+    ]
+  },
+  {
+    "logid": "a1907b54a1ae",
+    "date": "20250831",
+    "time": "1900",
+    "contents": "SNS",
+    "title": "Instagram Live　原田都愛",
+    "groups": [
+      "G2",
+      "TOA"
     ]
   },
   {
@@ -84353,6 +85236,28 @@
     ]
   },
   {
+    "logid": "6fcfe5019035",
+    "date": "20250829",
+    "time": "1900",
+    "contents": "SNS",
+    "title": "TikTok Live　佐藤妃希",
+    "groups": [
+      "L2",
+      "KIK"
+    ],
+    "sns": [
+      {
+        "type": "x",
+        "urls": [
+          {
+            "url": "https://x.com/Lucky2_official/status/1961013979616325665",
+            "member": []
+          }
+        ]
+      }
+    ]
+  },
+  {
     "logid": "22e1736c0b57",
     "date": "20250829",
     "time": "1200",
@@ -84493,6 +85398,64 @@
             "member": [
               "KIK"
             ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "logid": "031fa605825d",
+    "date": "20250827",
+    "time": "1815",
+    "contents": "SNS",
+    "title": "TikTok Live　Girls²",
+    "groups": [
+      "G2",
+      "YZH",
+      "MMK",
+      "MSK",
+      "YOK",
+      "KUR",
+      "MNM",
+      "KIR",
+      "TOA"
+    ],
+    "sns": [
+      {
+        "type": "x",
+        "urls": [
+          {
+            "url": "https://x.com/Girls2_official/status/1960320235032227999",
+            "member": []
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "logid": "06b0a730ff73",
+    "date": "20250827",
+    "time": "1715",
+    "contents": "SNS",
+    "title": "Instagram Live　Girls²",
+    "groups": [
+      "G2",
+      "YZH",
+      "MMK",
+      "MSK",
+      "YOK",
+      "KUR",
+      "MNM",
+      "KIR",
+      "TOA"
+    ],
+    "sns": [
+      {
+        "type": "x",
+        "urls": [
+          {
+            "url": "https://x.com/Girls2_official/status/1960320235032227999",
+            "member": []
           }
         ]
       }
@@ -84785,6 +85748,28 @@
     ]
   },
   {
+    "logid": "a71960e91b3e",
+    "date": "20250823",
+    "time": "1530",
+    "contents": "SNS",
+    "title": "TikTok Live　佐藤栞奈",
+    "groups": [
+      "L2",
+      "KAN"
+    ],
+    "sns": [
+      {
+        "type": "x",
+        "urls": [
+          {
+            "url": "https://x.com/Lucky2_official/status/1958833359012209085",
+            "member": []
+          }
+        ]
+      }
+    ]
+  },
+  {
     "logid": "a0acd2e4cebc",
     "date": "20250823",
     "time": "1200",
@@ -84917,6 +85902,17 @@
       "MNM",
       "KIR",
       "TOA"
+    ]
+  },
+  {
+    "logid": "d91dc69e0faf",
+    "date": "20250821",
+    "time": "1900",
+    "contents": "SNS",
+    "title": "Instagram Live　小川桜花",
+    "groups": [
+      "G2",
+      "YOK"
     ]
   },
   {
@@ -85167,6 +86163,50 @@
     "groups": [
       "G2",
       "TOA"
+    ]
+  },
+  {
+    "logid": "779be517ba2b",
+    "date": "20250819",
+    "time": "1930",
+    "contents": "SNS",
+    "title": "TikTok Live　増田來亜",
+    "groups": [
+      "G2",
+      "KUR"
+    ]
+  },
+  {
+    "logid": "a2a805045044",
+    "date": "20250819",
+    "time": "1900",
+    "contents": "SNS",
+    "title": "Instagram Live　増田來亜",
+    "groups": [
+      "G2",
+      "KUR"
+    ]
+  },
+  {
+    "logid": "e079f34435d2",
+    "date": "20250819",
+    "time": "1715",
+    "contents": "SNS",
+    "title": "TikTok Live　山口莉愛",
+    "groups": [
+      "L2",
+      "RIN"
+    ]
+  },
+  {
+    "logid": "f674b791cd10",
+    "date": "20250819",
+    "time": "1700",
+    "contents": "SNS",
+    "title": "Instagram Live　山口莉愛",
+    "groups": [
+      "L2",
+      "RIN"
     ]
   },
   {
@@ -85629,6 +86669,36 @@
     ]
   },
   {
+    "logid": "283709558d65",
+    "date": "20250812",
+    "time": "2000",
+    "contents": "SNS",
+    "title": "Instagram Live　Lucky²",
+    "groups": [
+      "L2",
+      "RIN",
+      "YUR",
+      "TBK",
+      "HIR",
+      "YUW",
+      "KAN",
+      "RRK",
+      "AKR",
+      "KIK"
+    ],
+    "sns": [
+      {
+        "type": "x",
+        "urls": [
+          {
+            "url": "https://x.com/Lucky2_official/status/1954832020305228015",
+            "member": []
+          }
+        ]
+      }
+    ]
+  },
+  {
     "logid": "fce2b3c5a7a4",
     "date": "20250812",
     "time": "1200",
@@ -85903,6 +86973,42 @@
     "groups": [
       "L2",
       "HIR"
+    ]
+  },
+  {
+    "logid": "580715160426",
+    "date": "20250808",
+    "time": "1200",
+    "contents": "SNS",
+    "title": "Instagram Live　Girls²",
+    "groups": [
+      "G2",
+      "YZH",
+      "MMK",
+      "MSK",
+      "YOK",
+      "KUR",
+      "MNM",
+      "KIR",
+      "TOA"
+    ]
+  },
+  {
+    "logid": "49725b229f2c",
+    "date": "20250808",
+    "time": "1200",
+    "contents": "SNS",
+    "title": "TikTok Live　Girls²",
+    "groups": [
+      "G2",
+      "YZH",
+      "MMK",
+      "MSK",
+      "YOK",
+      "KUR",
+      "MNM",
+      "KIR",
+      "TOA"
     ]
   },
   {
@@ -88210,6 +89316,36 @@
     ]
   },
   {
+    "logid": "7f113785232a",
+    "date": "20250711",
+    "time": "2000",
+    "contents": "SNS",
+    "title": "Instagram Live　Lucky²",
+    "groups": [
+      "L2",
+      "RIN",
+      "YUR",
+      "TBK",
+      "HIR",
+      "YUW",
+      "KAN",
+      "RRK",
+      "AKR",
+      "KIK"
+    ],
+    "sns": [
+      {
+        "type": "x",
+        "urls": [
+          {
+            "url": "https://x.com/Lucky2_official/status/1943236317191770542",
+            "member": []
+          }
+        ]
+      }
+    ]
+  },
+  {
     "logid": "9d1cfed8b043",
     "date": "20250711",
     "time": "1200",
@@ -88278,6 +89414,17 @@
       "RRK",
       "AKR",
       "KIK"
+    ]
+  },
+  {
+    "logid": "deed5aa65ab7",
+    "date": "20250710",
+    "time": "2200",
+    "contents": "SNS",
+    "title": "Instagram Live　山口綺羅",
+    "groups": [
+      "G2",
+      "KIR"
     ]
   },
   {
@@ -93523,6 +94670,17 @@
     ]
   },
   {
+    "logid": "b1bdc00343cf",
+    "date": "20250504",
+    "time": "1830",
+    "contents": "SNS",
+    "title": "TikTok Live　増田來亜",
+    "groups": [
+      "G2",
+      "KUR"
+    ]
+  },
+  {
     "logid": "a673e8f1613a",
     "date": "20250504",
     "time": "1200",
@@ -93534,6 +94692,39 @@
     "groups": [
       "G2",
       "MNM"
+    ]
+  },
+  {
+    "logid": "67dd53902448",
+    "date": "20250503",
+    "time": "1400",
+    "contents": "SNS",
+    "title": "TikTok Live　鶴屋美咲・小川桜花・原田都愛・菱田未渚美",
+    "groups": [
+      "G2",
+      "MSK",
+      "YOK",
+      "TOA",
+      "MNM"
+    ],
+    "sns": [
+      {
+        "type": "x",
+        "urls": [
+          {
+            "url": "https://x.com/Girls2_official/status/1918281851648774358",
+            "member": []
+          },
+          {
+            "url": "https://x.com/Girls2_official/status/1884826653609931163",
+            "member": []
+          },
+          {
+            "url": "https://x.com/Girls2_official/status/1904383404457484792",
+            "member": []
+          }
+        ]
+      }
     ]
   },
   {
@@ -94866,6 +96057,28 @@
           }
         ]
       }
+    ]
+  },
+  {
+    "logid": "4ea9f3d89f8e",
+    "date": "20250418",
+    "time": "1900",
+    "contents": "SNS",
+    "title": "TikTok Live　鶴屋美咲",
+    "groups": [
+      "G2",
+      "MSK"
+    ]
+  },
+  {
+    "logid": "aae22e9f714b",
+    "date": "20250418",
+    "time": "1830",
+    "contents": "SNS",
+    "title": "Instagram Live　鶴屋美咲",
+    "groups": [
+      "G2",
+      "MSK"
     ]
   },
   {
@@ -102677,6 +103890,29 @@
     ]
   },
   {
+    "logid": "1fcc95098379",
+    "date": "20250115",
+    "time": "1830",
+    "contents": "SNS",
+    "title": "Instagram Live　深澤日彩・上村梨々香",
+    "groups": [
+      "L2",
+      "HIR",
+      "RRK"
+    ],
+    "sns": [
+      {
+        "type": "x",
+        "urls": [
+          {
+            "url": "https://x.com/Lucky2_official/status/1879078123133870345",
+            "member": []
+          }
+        ]
+      }
+    ]
+  },
+  {
     "logid": "a532b5ace651",
     "date": "20250115",
     "time": "1200",
@@ -110148,6 +111384,29 @@
     ]
   },
   {
+    "logid": "ea83551d90fa",
+    "date": "20241017",
+    "time": "1730",
+    "contents": "SNS",
+    "title": "TikTok Live　山口莉愛・永山椿",
+    "groups": [
+      "L2",
+      "RIN",
+      "TBK"
+    ],
+    "sns": [
+      {
+        "type": "x",
+        "urls": [
+          {
+            "url": "https://x.com/Lucky2_official/status/1846463242018898193",
+            "member": []
+          }
+        ]
+      }
+    ]
+  },
+  {
     "logid": "b0b0edb3bf8c",
     "date": "20241017",
     "time": "1700",
@@ -110713,6 +111972,29 @@
     "time": "",
     "contents": "ANNIVERSARY",
     "ref": "2fb1494b7427"
+  },
+  {
+    "logid": "65d859bb113f",
+    "date": "20241010",
+    "time": "1830",
+    "contents": "SNS",
+    "title": "TikTok Live　深澤日彩・上村梨々香",
+    "groups": [
+      "L2",
+      "HIR",
+      "RRK"
+    ],
+    "sns": [
+      {
+        "type": "x",
+        "urls": [
+          {
+            "url": "https://x.com/Lucky2_official/status/1843924461210530250",
+            "member": []
+          }
+        ]
+      }
+    ]
   },
   {
     "logid": "ec078ac942af",
@@ -111332,6 +112614,29 @@
             "member": [
               "KIK"
             ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "logid": "6767f8462480",
+    "date": "20241002",
+    "time": "1900",
+    "contents": "SNS",
+    "title": "TikTok Live　比嘉優和・佐藤栞奈",
+    "groups": [
+      "L2",
+      "YUW",
+      "KAN"
+    ],
+    "sns": [
+      {
+        "type": "x",
+        "urls": [
+          {
+            "url": "https://x.com/Lucky2_official/status/1841025395426279727",
+            "member": []
           }
         ]
       }
@@ -112984,6 +114289,29 @@
     ]
   },
   {
+    "logid": "e4d4366fa581",
+    "date": "20240915",
+    "time": "1400",
+    "contents": "SNS",
+    "title": "TikTok Live　杉浦優來・永山椿",
+    "groups": [
+      "L2",
+      "YUR",
+      "TBK"
+    ],
+    "sns": [
+      {
+        "type": "x",
+        "urls": [
+          {
+            "url": "https://x.com/Lucky2_official/status/1834867960105627961",
+            "member": []
+          }
+        ]
+      }
+    ]
+  },
+  {
     "logid": "7c03f25e8560",
     "date": "20240915",
     "time": "1200",
@@ -113205,6 +114533,29 @@
     ],
     "tags": [
       "がるがるちゃんねる"
+    ]
+  },
+  {
+    "logid": "b754f59f2660",
+    "date": "20240912",
+    "time": "1700",
+    "contents": "SNS",
+    "title": "TikTok Live　佐藤栞奈・佐藤妃希",
+    "groups": [
+      "L2",
+      "KAN",
+      "KIK"
+    ],
+    "sns": [
+      {
+        "type": "x",
+        "urls": [
+          {
+            "url": "https://x.com/Lucky2_official/status/1833787243108106622",
+            "member": []
+          }
+        ]
+      }
     ]
   },
   {
@@ -113642,6 +114993,31 @@
     ]
   },
   {
+    "logid": "86766fc6999a",
+    "date": "20240905",
+    "time": "1900",
+    "contents": "SNS",
+    "title": "Instagram Live　小田柚葉・隅谷百花・菱田未渚美・山口綺羅",
+    "groups": [
+      "G2",
+      "YZH",
+      "MMK",
+      "MNM",
+      "KIR"
+    ],
+    "sns": [
+      {
+        "type": "x",
+        "urls": [
+          {
+            "url": "https://x.com/Girls2_official/status/1831518313211686995",
+            "member": []
+          }
+        ]
+      }
+    ]
+  },
+  {
     "logid": "7b237c4ff5a7",
     "date": "20240905",
     "time": "1700",
@@ -113696,6 +115072,29 @@
             "member": [
               "KIK"
             ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "logid": "953a86644728",
+    "date": "20240904",
+    "time": "1830",
+    "contents": "SNS",
+    "title": "TikTok Live　山口莉愛・上村梨々香",
+    "groups": [
+      "L2",
+      "RIN",
+      "RRK"
+    ],
+    "sns": [
+      {
+        "type": "x",
+        "urls": [
+          {
+            "url": "https://x.com/Lucky2_official/status/1830908751752372308",
+            "member": []
           }
         ]
       }
@@ -113833,6 +115232,17 @@
     ],
     "tags": [
       "がるがるちゃんねる"
+    ]
+  },
+  {
+    "logid": "0dc5d9b17e4b",
+    "date": "20240902",
+    "time": "1600",
+    "contents": "SNS",
+    "title": "Instagram Live　鶴屋美咲",
+    "groups": [
+      "G2",
+      "MSK"
     ]
   },
   {
@@ -115371,6 +116781,46 @@
     ]
   },
   {
+    "logid": "f4fce6b301dd",
+    "date": "20240814",
+    "time": "1830",
+    "contents": "SNS",
+    "title": "TikTok Live　Girls²・Lucky²",
+    "groups": [
+      "G2",
+      "YZH",
+      "MMK",
+      "MSK",
+      "YOK",
+      "KUR",
+      "MNM",
+      "KIR",
+      "TOA",
+      "RAN",
+      "L2",
+      "RIN",
+      "YUR",
+      "TBK",
+      "HIR",
+      "YUW",
+      "KAN",
+      "RRK",
+      "AKR",
+      "KIK"
+    ],
+    "sns": [
+      {
+        "type": "x",
+        "urls": [
+          {
+            "url": "https://x.com/Lucky2_official/status/1823306235074244608",
+            "member": []
+          }
+        ]
+      }
+    ]
+  },
+  {
     "logid": "55f632d7bc50",
     "date": "20240814",
     "time": "1200",
@@ -115991,6 +117441,36 @@
     ]
   },
   {
+    "logid": "c8bcccee54e9",
+    "date": "20240803",
+    "time": "1330",
+    "contents": "SNS",
+    "title": "TikTok Live　小田柚葉・増田來亜・菱田未渚美・原田都愛・永山椿・比嘉優和・上村梨々香・佐藤妃希",
+    "groups": [
+      "G2",
+      "YZH",
+      "KUR",
+      "MNM",
+      "TOA",
+      "L2",
+      "TBK",
+      "YUW",
+      "RRK",
+      "KIK"
+    ],
+    "sns": [
+      {
+        "type": "x",
+        "urls": [
+          {
+            "url": "https://x.com/Lucky2_official/status/1819365145963123099",
+            "member": []
+          }
+        ]
+      }
+    ]
+  },
+  {
     "logid": "ae10123c1b51",
     "date": "20240803",
     "time": "1200",
@@ -116389,6 +117869,37 @@
     ],
     "tags": [
       "がるがるトーク"
+    ]
+  },
+  {
+    "logid": "9220dfcad8a1",
+    "date": "20240729",
+    "time": "2030",
+    "contents": "SNS",
+    "title": "TikTok Live　隅谷百花・鶴屋美咲・小川桜花・山口綺羅・山口莉愛・杉浦優來・深澤日彩・佐藤栞奈・森朱里",
+    "groups": [
+      "G2",
+      "MMK",
+      "MSK",
+      "YOK",
+      "KIR",
+      "L2",
+      "RIN",
+      "YUR",
+      "HIR",
+      "KAN",
+      "AKR"
+    ],
+    "sns": [
+      {
+        "type": "x",
+        "urls": [
+          {
+            "url": "https://x.com/Lucky2_official/status/1817520270711964129",
+            "member": []
+          }
+        ]
+      }
     ]
   },
   {
@@ -117232,6 +118743,29 @@
     ]
   },
   {
+    "logid": "eba05492bb81",
+    "date": "20240719",
+    "time": "1830",
+    "contents": "SNS",
+    "title": "TikTok Live　山口莉愛・佐藤栞奈",
+    "groups": [
+      "L2",
+      "RIN",
+      "KAN"
+    ],
+    "sns": [
+      {
+        "type": "x",
+        "urls": [
+          {
+            "url": "https://x.com/Lucky2_official/status/1813881662767514004",
+            "member": []
+          }
+        ]
+      }
+    ]
+  },
+  {
     "logid": "0968aecf6c0f",
     "date": "20240719",
     "time": "1200",
@@ -117771,6 +119305,29 @@
       "KIR",
       "TOA",
       "RAN"
+    ]
+  },
+  {
+    "logid": "35acf33165ff",
+    "date": "20240711",
+    "time": "2000",
+    "contents": "SNS",
+    "title": "TikTok Live　杉浦優來・深澤日彩",
+    "groups": [
+      "L2",
+      "YUR",
+      "HIR"
+    ],
+    "sns": [
+      {
+        "type": "x",
+        "urls": [
+          {
+            "url": "https://x.com/Lucky2_official/status/1810970178089574886",
+            "member": []
+          }
+        ]
+      }
     ]
   },
   {
@@ -119236,6 +120793,28 @@
     ]
   },
   {
+    "logid": "cd608ee83366",
+    "date": "20240624",
+    "time": "2030",
+    "contents": "SNS",
+    "title": "TikTok Live　杉浦優來",
+    "groups": [
+      "L2",
+      "YUR"
+    ],
+    "sns": [
+      {
+        "type": "x",
+        "urls": [
+          {
+            "url": "https://x.com/Lucky2_official/status/1804857470936039787",
+            "member": []
+          }
+        ]
+      }
+    ]
+  },
+  {
     "logid": "d25a01bc5014",
     "date": "20240624",
     "time": "1700",
@@ -119422,6 +121001,29 @@
             "member": [
               "AKR"
             ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "logid": "2ac1db96d629",
+    "date": "20240621",
+    "time": "1900",
+    "contents": "SNS",
+    "title": "TikTok Live　比嘉優和・森朱里",
+    "groups": [
+      "L2",
+      "YUW",
+      "AKR"
+    ],
+    "sns": [
+      {
+        "type": "x",
+        "urls": [
+          {
+            "url": "https://x.com/Lucky2_official/status/1803733790319313171",
+            "member": []
           }
         ]
       }
@@ -119988,6 +121590,29 @@
     ]
   },
   {
+    "logid": "e1a686d4e999",
+    "date": "20240614",
+    "time": "1830",
+    "contents": "SNS",
+    "title": "TikTok Live　永山椿・上村梨々香",
+    "groups": [
+      "L2",
+      "TBK",
+      "RRK"
+    ],
+    "sns": [
+      {
+        "type": "x",
+        "urls": [
+          {
+            "url": "https://x.com/Lucky2_official/status/1801192690304086464",
+            "member": []
+          }
+        ]
+      }
+    ]
+  },
+  {
     "logid": "731683ee21d7",
     "date": "20240614",
     "time": "1200",
@@ -120135,6 +121760,25 @@
       "MNM",
       "KIR",
       "TOA"
+    ]
+  },
+  {
+    "logid": "6284747f7bd1",
+    "date": "20240613",
+    "time": "1100",
+    "contents": "SNS",
+    "title": "Instagram Live　Girls²",
+    "groups": [
+      "G2",
+      "YZH",
+      "MMK",
+      "MSK",
+      "YOK",
+      "KUR",
+      "MNM",
+      "KIR",
+      "TOA",
+      "RAN"
     ]
   },
   {
@@ -120739,6 +122383,28 @@
     ]
   },
   {
+    "logid": "5776919f6ee5",
+    "date": "20240531",
+    "time": "1800",
+    "contents": "SNS",
+    "title": "TikTok Live　山口莉愛",
+    "groups": [
+      "L2",
+      "RIN"
+    ],
+    "sns": [
+      {
+        "type": "x",
+        "urls": [
+          {
+            "url": "https://x.com/Lucky2_official/status/1796091645252825131",
+            "member": []
+          }
+        ]
+      }
+    ]
+  },
+  {
     "logid": "3eab88b62b49",
     "date": "20240531",
     "time": "1200",
@@ -121076,6 +122742,28 @@
             "member": [
               "KIK"
             ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "logid": "50ac06929491",
+    "date": "20240529",
+    "time": "1730",
+    "contents": "SNS",
+    "title": "TikTok Live　深澤日彩",
+    "groups": [
+      "L2",
+      "HIR"
+    ],
+    "sns": [
+      {
+        "type": "x",
+        "urls": [
+          {
+            "url": "https://x.com/Lucky2_official/status/1795377773068087370",
+            "member": []
           }
         ]
       }
@@ -121547,6 +123235,28 @@
     ]
   },
   {
+    "logid": "96af3c9c543b",
+    "date": "20240524",
+    "time": "1900",
+    "contents": "SNS",
+    "title": "TikTok Live　佐藤妃希",
+    "groups": [
+      "L2",
+      "KIK"
+    ],
+    "sns": [
+      {
+        "type": "x",
+        "urls": [
+          {
+            "url": "https://x.com/Lucky2_official/status/1793558496908325248",
+            "member": []
+          }
+        ]
+      }
+    ]
+  },
+  {
     "logid": "929340dfbefa",
     "date": "20240524",
     "time": "1200",
@@ -121705,6 +123415,33 @@
     ]
   },
   {
+    "logid": "a5b742ab21b9",
+    "date": "20240522",
+    "time": "1900",
+    "contents": "SNS",
+    "title": "TikTok Live　杉浦優來・永山椿・比嘉優和・佐藤栞奈・上村梨々香・森朱里",
+    "groups": [
+      "L2",
+      "YUR",
+      "TBK",
+      "YUW",
+      "KAN",
+      "RRK",
+      "AKR"
+    ],
+    "sns": [
+      {
+        "type": "x",
+        "urls": [
+          {
+            "url": "https://x.com/Lucky2_official/status/1792853243959165126",
+            "member": []
+          }
+        ]
+      }
+    ]
+  },
+  {
     "logid": "539feb563384",
     "date": "20240522",
     "time": "1200",
@@ -121772,6 +123509,18 @@
     "groups": [
       "L2",
       "AKR"
+    ]
+  },
+  {
+    "logid": "f98d973fdb76",
+    "date": "20240521",
+    "time": "1930",
+    "contents": "SNS",
+    "title": "Instagram Live　小田柚葉・隅谷百花",
+    "groups": [
+      "G2",
+      "YZH",
+      "MMK"
     ]
   },
   {
@@ -121899,6 +123648,17 @@
     ],
     "tags": [
       "がるがるちゃんねる"
+    ]
+  },
+  {
+    "logid": "80de33937718",
+    "date": "20240520",
+    "time": "1340",
+    "contents": "SNS",
+    "title": "Instagram Live　増田來亜",
+    "groups": [
+      "G2",
+      "KUR"
     ]
   },
   {
@@ -122897,6 +124657,29 @@
     ],
     "tags": [
       "がるがるちゃんねる"
+    ]
+  },
+  {
+    "logid": "0f426b0e0d68",
+    "date": "20240506",
+    "time": "1615",
+    "contents": "SNS",
+    "title": "TikTok Live　山口莉愛・森朱里",
+    "groups": [
+      "L2",
+      "RIN",
+      "AKR"
+    ],
+    "sns": [
+      {
+        "type": "x",
+        "urls": [
+          {
+            "url": "https://x.com/Lucky2_official/status/1787059014112772422",
+            "member": []
+          }
+        ]
+      }
     ]
   },
   {
@@ -124067,6 +125850,29 @@
     ]
   },
   {
+    "logid": "eeb023941030",
+    "date": "20240417",
+    "time": "1830",
+    "contents": "SNS",
+    "title": "TikTok Live　杉浦優來・比嘉優和",
+    "groups": [
+      "L2",
+      "YUR",
+      "YUW"
+    ],
+    "sns": [
+      {
+        "type": "x",
+        "urls": [
+          {
+            "url": "https://x.com/Lucky2_official/status/1780144098009141418",
+            "member": []
+          }
+        ]
+      }
+    ]
+  },
+  {
     "logid": "1a41628e58df",
     "date": "20240417",
     "time": "1200",
@@ -124323,6 +126129,29 @@
     ]
   },
   {
+    "logid": "826c1db15cc8",
+    "date": "20240413",
+    "time": "1130",
+    "contents": "SNS",
+    "title": "TikTok Live　森朱里・佐藤妃希",
+    "groups": [
+      "L2",
+      "AKR",
+      "KIK"
+    ],
+    "sns": [
+      {
+        "type": "x",
+        "urls": [
+          {
+            "url": "https://x.com/Lucky2_official/status/1778694547603599843",
+            "member": []
+          }
+        ]
+      }
+    ]
+  },
+  {
     "logid": "092e64bd51c7",
     "date": "20240412",
     "time": "1200",
@@ -124501,6 +126330,39 @@
     "groups": [
       "G2",
       "MSK"
+    ]
+  },
+  {
+    "logid": "82bb888bc695",
+    "date": "20240409",
+    "time": "1715",
+    "contents": "SNS",
+    "title": "Instagram Live　深澤日彩",
+    "groups": [
+      "L2",
+      "HIR"
+    ],
+    "sns": [
+      {
+        "type": "x",
+        "urls": [
+          {
+            "url": "https://x.com/Lucky2_official/status/1777247140651348219",
+            "member": []
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "logid": "8a4f16da4439",
+    "date": "20240409",
+    "time": "1715",
+    "contents": "CL",
+    "title": "CLキャス　深澤日彩",
+    "groups": [
+      "L2",
+      "HIR"
     ]
   },
   {
@@ -124771,6 +126633,29 @@
     ]
   },
   {
+    "logid": "e7bf9f4cb24f",
+    "date": "20240404",
+    "time": "1845",
+    "contents": "SNS",
+    "title": "TikTok Live　山口莉愛・佐藤栞奈",
+    "groups": [
+      "L2",
+      "RIN",
+      "KAN"
+    ],
+    "sns": [
+      {
+        "type": "x",
+        "urls": [
+          {
+            "url": "https://x.com/Lucky2_official/status/1775433308815655298",
+            "member": []
+          }
+        ]
+      }
+    ]
+  },
+  {
     "logid": "792dc28b2217",
     "date": "20240404",
     "time": "1700",
@@ -124936,6 +126821,39 @@
       "がるがるトーク"
     ],
     "url": "https://radiko.jp/share/?t=20240401220000&sid=QRR"
+  },
+  {
+    "logid": "64855ad25c44",
+    "date": "20240401",
+    "time": "1830",
+    "contents": "SNS",
+    "title": "Instagram Live　佐藤妃希",
+    "groups": [
+      "L2",
+      "KIK"
+    ],
+    "sns": [
+      {
+        "type": "x",
+        "urls": [
+          {
+            "url": "https://x.com/Lucky2_official/status/1774365642084450323",
+            "member": []
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "logid": "391348f1880d",
+    "date": "20240401",
+    "time": "1830",
+    "contents": "CL",
+    "title": "CLキャス　佐藤妃希",
+    "groups": [
+      "L2",
+      "KIK"
+    ]
   },
   {
     "logid": "a4d33b6e4ede",
@@ -125179,6 +127097,43 @@
     ]
   },
   {
+    "logid": "232ba6eb0e6a",
+    "date": "20240329",
+    "time": "1830",
+    "contents": "SNS",
+    "title": "Instagram Live　永山椿",
+    "groups": [
+      "L2",
+      "TBK"
+    ],
+    "sns": [
+      {
+        "type": "x",
+        "urls": [
+          {
+            "url": "https://x.com/Lucky2_official/status/1773277926567313664",
+            "member": []
+          },
+          {
+            "url": "https://x.com/CL_OFFICIAL_ACC/status/1773308498207797555",
+            "member": []
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "logid": "9265ede60ec3",
+    "date": "20240329",
+    "time": "1830",
+    "contents": "CL",
+    "title": "CLキャス　永山椿",
+    "groups": [
+      "L2",
+      "TBK"
+    ]
+  },
+  {
     "logid": "4d1f8f3aa23b",
     "date": "20240329",
     "time": "1200",
@@ -125358,6 +127313,17 @@
     ]
   },
   {
+    "logid": "417cbc3867ac",
+    "date": "20240327",
+    "time": "2000",
+    "contents": "SNS",
+    "title": "Instagram Live　隅谷百花",
+    "groups": [
+      "G2",
+      "MMK"
+    ]
+  },
+  {
     "logid": "9a268455e7ca",
     "date": "20240327",
     "time": "1200",
@@ -125425,6 +127391,17 @@
     "groups": [
       "L2",
       "RIN"
+    ]
+  },
+  {
+    "logid": "d50e84906c02",
+    "date": "20240326",
+    "time": "1900",
+    "contents": "SNS",
+    "title": "Instagram Live　小田柚葉",
+    "groups": [
+      "G2",
+      "YZH"
     ]
   },
   {
@@ -125688,6 +127665,29 @@
     ]
   },
   {
+    "logid": "1d32a8afd9bb",
+    "date": "20240323",
+    "time": "1215",
+    "contents": "SNS",
+    "title": "TikTok Live　杉浦優來・深澤日彩",
+    "groups": [
+      "L2",
+      "YUR",
+      "HIR"
+    ],
+    "sns": [
+      {
+        "type": "x",
+        "urls": [
+          {
+            "url": "https://x.com/Lucky2_official/status/1771084408382218309",
+            "member": []
+          }
+        ]
+      }
+    ]
+  },
+  {
     "logid": "2b04c5727bc4",
     "date": "20240323",
     "time": "1200",
@@ -125850,6 +127850,18 @@
     ],
     "tags": [
       "がるがるトーク"
+    ]
+  },
+  {
+    "logid": "a7bdb7ba4a6e",
+    "date": "20240320",
+    "time": "1700",
+    "contents": "SNS",
+    "title": "TikTok Live　佐藤栞奈・上村梨々香",
+    "groups": [
+      "L2",
+      "KAN",
+      "RRK"
     ]
   },
   {
@@ -126062,6 +128074,39 @@
     ]
   },
   {
+    "logid": "29feced8f61d",
+    "date": "20240318",
+    "time": "1830",
+    "contents": "SNS",
+    "title": "Instagram Live　比嘉優和",
+    "groups": [
+      "L2",
+      "YUW"
+    ],
+    "sns": [
+      {
+        "type": "x",
+        "urls": [
+          {
+            "url": "https://x.com/Lucky2_official/status/1769273376626126891",
+            "member": []
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "logid": "17b57d086aba",
+    "date": "20240318",
+    "time": "1830",
+    "contents": "CL",
+    "title": "CLキャス　比嘉優和",
+    "groups": [
+      "L2",
+      "YUW"
+    ]
+  },
+  {
     "logid": "57de3aef1f1d",
     "date": "20240318",
     "time": "1700",
@@ -126261,6 +128306,33 @@
     ]
   },
   {
+    "logid": "f79bafc8404a",
+    "date": "20240314",
+    "time": "1800",
+    "contents": "SNS",
+    "title": "TikTok Live　深澤日彩・佐藤栞奈",
+    "groups": [
+      "L2",
+      "HIR",
+      "KAN"
+    ],
+    "sns": [
+      {
+        "type": "x",
+        "urls": [
+          {
+            "url": "https://x.com/Lucky2_official/status/1767857065882685733",
+            "member": []
+          },
+          {
+            "url": "https://x.com/koukolly/status/1759531008263852087",
+            "member": []
+          }
+        ]
+      }
+    ]
+  },
+  {
     "logid": "7d1d52e6dff3",
     "date": "20240314",
     "time": "1700",
@@ -126294,6 +128366,43 @@
     ],
     "tags": [
       "がるがるトーク"
+    ]
+  },
+  {
+    "logid": "55465f7dbc2d",
+    "date": "20240313",
+    "time": "1815",
+    "contents": "SNS",
+    "title": "Instagram Live　山口莉愛・森朱里・佐藤妃希",
+    "groups": [
+      "L2",
+      "RIN",
+      "AKR",
+      "KIK"
+    ],
+    "sns": [
+      {
+        "type": "x",
+        "urls": [
+          {
+            "url": "https://x.com/Lucky2_official/status/1767480354955460850",
+            "member": []
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "logid": "cd5b05ce17cc",
+    "date": "20240313",
+    "time": "1815",
+    "contents": "CL",
+    "title": "CLキャス　山口莉愛・森朱里・佐藤妃希",
+    "groups": [
+      "L2",
+      "RIN",
+      "AKR",
+      "KIK"
     ]
   },
   {
@@ -126699,6 +128808,29 @@
     ]
   },
   {
+    "logid": "fe94f1280129",
+    "date": "20240307",
+    "time": "1830",
+    "contents": "SNS",
+    "title": "TikTok Live　永山椿・上村梨々香",
+    "groups": [
+      "L2",
+      "TBK",
+      "RRK"
+    ],
+    "sns": [
+      {
+        "type": "x",
+        "urls": [
+          {
+            "url": "https://x.com/Lucky2_official/status/1765303312025534849",
+            "member": []
+          }
+        ]
+      }
+    ]
+  },
+  {
     "logid": "cffb5e945d58",
     "date": "20240307",
     "time": "1700",
@@ -126844,6 +128976,17 @@
     ]
   },
   {
+    "logid": "32e0726e1074",
+    "date": "20240304",
+    "time": "1710",
+    "contents": "SNS",
+    "title": "Instagram Live　菱田未渚美",
+    "groups": [
+      "G2",
+      "MNM"
+    ]
+  },
+  {
     "logid": "06aa24391678",
     "date": "20240304",
     "time": "1700",
@@ -126951,6 +129094,19 @@
       "KIR",
       "TOA",
       "RAN"
+    ]
+  },
+  {
+    "logid": "38acc8373352",
+    "date": "20240229",
+    "time": "1900",
+    "contents": "SNS",
+    "title": "TikTok Live　永山椿・比嘉優和・佐藤妃希",
+    "groups": [
+      "L2",
+      "TBK",
+      "YUW",
+      "KIK"
     ]
   },
   {
@@ -127263,6 +129419,36 @@
     "ref": "efb166eccfbe"
   },
   {
+    "logid": "cc808ff611f8",
+    "date": "20240227",
+    "time": "1740",
+    "contents": "SNS",
+    "title": "TikTok Live　Lucky²",
+    "groups": [
+      "L2",
+      "RIN",
+      "YUR",
+      "TBK",
+      "HIR",
+      "YUW",
+      "KAN",
+      "RRK",
+      "AKR",
+      "KIK"
+    ],
+    "sns": [
+      {
+        "type": "x",
+        "urls": [
+          {
+            "url": "https://x.com/Lucky2_official/status/1762392573401055511",
+            "member": []
+          }
+        ]
+      }
+    ]
+  },
+  {
     "logid": "64bee429cfed",
     "date": "20240227",
     "time": "1200",
@@ -127386,6 +129572,28 @@
     ]
   },
   {
+    "logid": "a140df501d34",
+    "date": "20240226",
+    "time": "2000",
+    "contents": "SNS",
+    "title": "TikTok Live　深澤日彩",
+    "groups": [
+      "L2",
+      "HIR"
+    ],
+    "sns": [
+      {
+        "type": "x",
+        "urls": [
+          {
+            "url": "https://x.com/Lucky2_official/status/1761713334469165264",
+            "member": []
+          }
+        ]
+      }
+    ]
+  },
+  {
     "logid": "acc0abb2585f",
     "date": "20240226",
     "time": "1700",
@@ -127478,6 +129686,25 @@
     ]
   },
   {
+    "logid": "a699ac9184dc",
+    "date": "20240225",
+    "time": "1445",
+    "contents": "SNS",
+    "title": "TikTok Live　Lucky²",
+    "groups": [
+      "L2",
+      "RIN",
+      "YUR",
+      "TBK",
+      "HIR",
+      "YUW",
+      "KAN",
+      "RRK",
+      "AKR",
+      "KIK"
+    ]
+  },
+  {
     "logid": "eb2baf2ef19a",
     "date": "20240225",
     "time": "1200",
@@ -127548,6 +129775,30 @@
     ]
   },
   {
+    "logid": "584ee777239c",
+    "date": "20240224",
+    "time": "1245",
+    "contents": "SNS",
+    "title": "TikTok Live　杉浦優來・比嘉優和・上村梨々香",
+    "groups": [
+      "L2",
+      "YUR",
+      "YUW",
+      "RRK"
+    ],
+    "sns": [
+      {
+        "type": "x",
+        "urls": [
+          {
+            "url": "https://x.com/Lucky2_official/status/1760942587849146711",
+            "member": []
+          }
+        ]
+      }
+    ]
+  },
+  {
     "logid": "edb64396ee58",
     "date": "20240224",
     "time": "1200",
@@ -127573,6 +129824,25 @@
     "groups": [
       "L2",
       "TBK"
+    ]
+  },
+  {
+    "logid": "cd72215f7334",
+    "date": "20240223",
+    "time": "1500",
+    "contents": "SNS",
+    "title": "TikTok Live　Lucky²",
+    "groups": [
+      "L2",
+      "RIN",
+      "YUR",
+      "TBK",
+      "HIR",
+      "YUW",
+      "KAN",
+      "RRK",
+      "AKR",
+      "KIK"
     ]
   },
   {
@@ -127665,6 +129935,28 @@
       "RRK",
       "AKR",
       "KIK"
+    ]
+  },
+  {
+    "logid": "33124ca2294d",
+    "date": "20240222",
+    "time": "1930",
+    "contents": "SNS",
+    "title": "TikTok Live　上村梨々香",
+    "groups": [
+      "L2",
+      "RRK"
+    ],
+    "sns": [
+      {
+        "type": "x",
+        "urls": [
+          {
+            "url": "https://x.com/Lucky2_official/status/1760245368351260950",
+            "member": []
+          }
+        ]
+      }
     ]
   },
   {
@@ -127833,6 +130125,29 @@
     ]
   },
   {
+    "logid": "4c838f475de4",
+    "date": "20240220",
+    "time": "1730",
+    "contents": "SNS",
+    "title": "TikTok Live　山口莉愛・佐藤妃希",
+    "groups": [
+      "L2",
+      "RIN",
+      "KIK"
+    ],
+    "sns": [
+      {
+        "type": "x",
+        "urls": [
+          {
+            "url": "https://x.com/Lucky2_official/status/1759489077077045401",
+            "member": []
+          }
+        ]
+      }
+    ]
+  },
+  {
     "logid": "bf321076dcd2",
     "date": "20240220",
     "time": "1200",
@@ -127933,6 +130248,29 @@
     ]
   },
   {
+    "logid": "906f6c0d34f3",
+    "date": "20240219",
+    "time": "1700",
+    "contents": "SNS",
+    "title": "TikTok Live　深澤日彩・佐藤栞奈",
+    "groups": [
+      "L2",
+      "HIR",
+      "KAN"
+    ],
+    "sns": [
+      {
+        "type": "x",
+        "urls": [
+          {
+            "url": "https://x.com/Lucky2_official/status/1759155595180208196",
+            "member": []
+          }
+        ]
+      }
+    ]
+  },
+  {
     "logid": "613fc09e46b1",
     "date": "20240219",
     "time": "1200",
@@ -127978,6 +130316,36 @@
       "RRK",
       "AKR",
       "KIK"
+    ]
+  },
+  {
+    "logid": "4e90a3761eb5",
+    "date": "20240218",
+    "time": "1515",
+    "contents": "SNS",
+    "title": "TikTok Live　Lucky²",
+    "groups": [
+      "L2",
+      "RIN",
+      "YUR",
+      "TBK",
+      "HIR",
+      "YUW",
+      "KAN",
+      "RRK",
+      "AKR",
+      "KIK"
+    ],
+    "sns": [
+      {
+        "type": "x",
+        "urls": [
+          {
+            "url": "https://x.com/Lucky2_official/status/1759093258607817116",
+            "member": []
+          }
+        ]
+      }
     ]
   },
   {
@@ -128119,6 +130487,30 @@
     ]
   },
   {
+    "logid": "7b2d3ce3e214",
+    "date": "20240217",
+    "time": "1000",
+    "contents": "SNS",
+    "title": "TikTok Live　山口莉愛・深澤日彩・比嘉優和",
+    "groups": [
+      "L2",
+      "RIN",
+      "HIR",
+      "YUW"
+    ],
+    "sns": [
+      {
+        "type": "x",
+        "urls": [
+          {
+            "url": "https://x.com/Lucky2_official/status/1758638639633101035",
+            "member": []
+          }
+        ]
+      }
+    ]
+  },
+  {
     "logid": "d9b69d480e14",
     "date": "20240217",
     "time": "",
@@ -128147,6 +130539,28 @@
     ],
     "tags": [
       "がるがるトーク"
+    ]
+  },
+  {
+    "logid": "bf9d99b4125a",
+    "date": "20240216",
+    "time": "1845",
+    "contents": "SNS",
+    "title": "TikTok Live　永山椿",
+    "groups": [
+      "L2",
+      "TBK"
+    ],
+    "sns": [
+      {
+        "type": "x",
+        "urls": [
+          {
+            "url": "https://x.com/Lucky2_official/status/1758058586734018985",
+            "member": []
+          }
+        ]
+      }
     ]
   },
   {
@@ -128284,6 +130698,29 @@
     ]
   },
   {
+    "logid": "051f1f5424ca",
+    "date": "20240215",
+    "time": "1800",
+    "contents": "SNS",
+    "title": "TikTok Live　山口莉愛・深澤日彩",
+    "groups": [
+      "L2",
+      "RIN",
+      "HIR"
+    ],
+    "sns": [
+      {
+        "type": "x",
+        "urls": [
+          {
+            "url": "https://x.com/Lucky2_official/status/1757686323098558862",
+            "member": []
+          }
+        ]
+      }
+    ]
+  },
+  {
     "logid": "7d6e9c44d621",
     "date": "20240215",
     "time": "1700",
@@ -128404,6 +130841,17 @@
     ]
   },
   {
+    "logid": "f55a3b792a75",
+    "date": "20240213",
+    "time": "1900",
+    "contents": "SNS",
+    "title": "Instagram Live　増田來亜",
+    "groups": [
+      "G2",
+      "KUR"
+    ]
+  },
+  {
     "logid": "376b1dbe340b",
     "date": "20240213",
     "time": "1800",
@@ -128453,6 +130901,19 @@
           }
         ]
       }
+    ]
+  },
+  {
+    "logid": "353285f041cb",
+    "date": "20240213",
+    "time": "1300",
+    "contents": "SNS",
+    "title": "TikTok Live　佐藤妃希・上村梨々香・永山椿",
+    "groups": [
+      "L2",
+      "KIK",
+      "RRK",
+      "TBK"
     ]
   },
   {
@@ -128548,6 +131009,19 @@
     ]
   },
   {
+    "logid": "136609983264",
+    "date": "20240212",
+    "time": "1310",
+    "contents": "SNS",
+    "title": "TikTok Live　杉浦優來・佐藤栞奈・森朱里",
+    "groups": [
+      "L2",
+      "YUR",
+      "KAN",
+      "AKR"
+    ]
+  },
+  {
     "logid": "892fbe876766",
     "date": "20240212",
     "time": "1200",
@@ -128639,6 +131113,36 @@
     ]
   },
   {
+    "logid": "bea8c2a8aca2",
+    "date": "20240211",
+    "time": "1145",
+    "contents": "SNS",
+    "title": "TikTok Live　Lucky²",
+    "groups": [
+      "L2",
+      "RIN",
+      "YUR",
+      "TBK",
+      "HIR",
+      "YUW",
+      "KAN",
+      "RRK",
+      "AKR",
+      "KIK"
+    ],
+    "sns": [
+      {
+        "type": "x",
+        "urls": [
+          {
+            "url": "https://x.com/Lucky2_official/status/1756554675925778448",
+            "member": []
+          }
+        ]
+      }
+    ]
+  },
+  {
     "logid": "8bcc1dd588b1",
     "date": "20240210",
     "time": "1200",
@@ -128692,6 +131196,28 @@
     "groups": [
       "L2",
       "TBK"
+    ]
+  },
+  {
+    "logid": "e42a20b19494",
+    "date": "20240210",
+    "time": "1150",
+    "contents": "SNS",
+    "title": "TikTok Live　佐藤妃希",
+    "groups": [
+      "L2",
+      "KIK"
+    ],
+    "sns": [
+      {
+        "type": "x",
+        "urls": [
+          {
+            "url": "https://x.com/Lucky2_official/status/1755903648532681020",
+            "member": []
+          }
+        ]
+      }
     ]
   },
   {
@@ -128756,6 +131282,28 @@
       "KIR",
       "TOA",
       "RAN"
+    ]
+  },
+  {
+    "logid": "dc7db52b15b4",
+    "date": "20240208",
+    "time": "2015",
+    "contents": "SNS",
+    "title": "TikTok Live　杉浦優來",
+    "groups": [
+      "L2",
+      "YUR"
+    ],
+    "sns": [
+      {
+        "type": "x",
+        "urls": [
+          {
+            "url": "https://x.com/Lucky2_official/status/1755145192070639848",
+            "member": []
+          }
+        ]
+      }
     ]
   },
   {
@@ -128897,6 +131445,29 @@
     ]
   },
   {
+    "logid": "54d41aa9f84f",
+    "date": "20240206",
+    "time": "2000",
+    "contents": "SNS",
+    "title": "TikTok Live　比嘉優和・佐藤栞奈",
+    "groups": [
+      "L2",
+      "YUW",
+      "KAN"
+    ],
+    "sns": [
+      {
+        "type": "x",
+        "urls": [
+          {
+            "url": "https://x.com/Lucky2_official/status/1754414556858704246",
+            "member": []
+          }
+        ]
+      }
+    ]
+  },
+  {
     "logid": "e9d841930209",
     "date": "20240206",
     "time": "1200",
@@ -128969,6 +131540,37 @@
     ]
   },
   {
+    "logid": "2e8966ab9630",
+    "date": "20240205",
+    "time": "1600",
+    "contents": "SNS",
+    "title": "TikTok Live　上村梨々香・森朱里",
+    "groups": [
+      "L2",
+      "RRK",
+      "AKR"
+    ],
+    "sns": [
+      {
+        "type": "x",
+        "urls": [
+          {
+            "url": "https://x.com/Lucky2_official/status/1754100998581494077",
+            "member": []
+          },
+          {
+            "url": "https://x.com/Lucky2_official/status/1754090709181972705",
+            "member": []
+          },
+          {
+            "url": "https://x.com/Lucky2_official/status/1754396331068837942",
+            "member": []
+          }
+        ]
+      }
+    ]
+  },
+  {
     "logid": "3eda70b6679d",
     "date": "20240205",
     "time": "1200",
@@ -128994,6 +131596,40 @@
     "groups": [
       "L2",
       "KAN"
+    ]
+  },
+  {
+    "logid": "3efc2c0880f1",
+    "date": "20240204",
+    "time": "1530",
+    "contents": "SNS",
+    "title": "TikTok Live　Lucky²",
+    "groups": [
+      "L2",
+      "RIN",
+      "YUR",
+      "TBK",
+      "HIR",
+      "YUW",
+      "KAN",
+      "RRK",
+      "AKR",
+      "KIK"
+    ],
+    "sns": [
+      {
+        "type": "x",
+        "urls": [
+          {
+            "url": "https://x.com/Lucky2_official/status/1753345512139579842",
+            "member": []
+          },
+          {
+            "url": "https://x.com/Lucky2_official/status/1754027945541378467",
+            "member": []
+          }
+        ]
+      }
     ]
   },
   {
@@ -129039,6 +131675,29 @@
     ]
   },
   {
+    "logid": "32a3a0953613",
+    "date": "20240203",
+    "time": "1730",
+    "contents": "SNS",
+    "title": "TikTok Live　山口莉愛・佐藤妃希",
+    "groups": [
+      "L2",
+      "RIN",
+      "KIK"
+    ],
+    "sns": [
+      {
+        "type": "x",
+        "urls": [
+          {
+            "url": "https://x.com/Lucky2_official/status/1753345512139579842",
+            "member": []
+          }
+        ]
+      }
+    ]
+  },
+  {
     "logid": "92be784c5e60",
     "date": "20240203",
     "time": "1200",
@@ -129064,6 +131723,29 @@
     "groups": [
       "L2",
       "HIR"
+    ]
+  },
+  {
+    "logid": "80282c93555d",
+    "date": "20240202",
+    "time": "1945",
+    "contents": "SNS",
+    "title": "TikTok Live　杉浦優來・比嘉優和",
+    "groups": [
+      "L2",
+      "YUR",
+      "YUW"
+    ],
+    "sns": [
+      {
+        "type": "x",
+        "urls": [
+          {
+            "url": "https://x.com/Lucky2_official/status/1752965267788083417",
+            "member": []
+          }
+        ]
+      }
     ]
   },
   {
@@ -129108,6 +131790,36 @@
     ],
     "tags": [
       "がるがるちゃんねる"
+    ]
+  },
+  {
+    "logid": "0700a1a68e32",
+    "date": "20240201",
+    "time": "1615",
+    "contents": "SNS",
+    "title": "TikTok Live　Lucky²",
+    "groups": [
+      "L2",
+      "RIN",
+      "YUR",
+      "TBK",
+      "HIR",
+      "YUW",
+      "KAN",
+      "RRK",
+      "AKR",
+      "KIK"
+    ],
+    "sns": [
+      {
+        "type": "x",
+        "urls": [
+          {
+            "url": "https://x.com/Lucky2_official/status/1752602616427634875",
+            "member": []
+          }
+        ]
+      }
     ]
   },
   {
@@ -129534,6 +132246,36 @@
     ]
   },
   {
+    "logid": "4990b4161491",
+    "date": "20240127",
+    "time": "1930",
+    "contents": "SNS",
+    "title": "TikTok Live　Lucky²",
+    "groups": [
+      "L2",
+      "RIN",
+      "YUR",
+      "TBK",
+      "HIR",
+      "YUW",
+      "KAN",
+      "RRK",
+      "AKR",
+      "KIK"
+    ],
+    "sns": [
+      {
+        "type": "x",
+        "urls": [
+          {
+            "url": "https://x.com/Lucky2_official/status/1750793704762392883",
+            "member": []
+          }
+        ]
+      }
+    ]
+  },
+  {
     "logid": "3115e773feae",
     "date": "20240127",
     "time": "1200",
@@ -129559,6 +132301,17 @@
     "groups": [
       "L2",
       "TBK"
+    ]
+  },
+  {
+    "logid": "3eb647dcf8a6",
+    "date": "20240126",
+    "time": "1945",
+    "contents": "SNS",
+    "title": "Instagram Live　小川桜花",
+    "groups": [
+      "G2",
+      "YOK"
     ]
   },
   {
@@ -129595,6 +132348,29 @@
       "RRK",
       "AKR",
       "KIK"
+    ]
+  },
+  {
+    "logid": "e64ea9653cbc",
+    "date": "20240125",
+    "time": "1900",
+    "contents": "SNS",
+    "title": "TikTok Live　上村梨々香・森朱里",
+    "groups": [
+      "L2",
+      "RRK",
+      "AKR"
+    ],
+    "sns": [
+      {
+        "type": "x",
+        "urls": [
+          {
+            "url": "https://x.com/Lucky2_official/status/1750071983692492855",
+            "member": []
+          }
+        ]
+      }
     ]
   },
   {
@@ -129763,6 +132539,18 @@
     ]
   },
   {
+    "logid": "6da6048db29c",
+    "date": "20240123",
+    "time": "1730",
+    "contents": "SNS",
+    "title": "Instagram Live　鶴屋美咲・増田來亜",
+    "groups": [
+      "G2",
+      "MSK",
+      "KUR"
+    ]
+  },
+  {
     "logid": "d9aa6a1b720a",
     "date": "20240123",
     "time": "1200",
@@ -129916,6 +132704,17 @@
     "groups": [
       "L2",
       "AKR"
+    ]
+  },
+  {
+    "logid": "166c07c9bffc",
+    "date": "20240120",
+    "time": "1700",
+    "contents": "SNS",
+    "title": "Instagram Live　菱田未渚美",
+    "groups": [
+      "G2",
+      "MNM"
     ]
   },
   {
@@ -130148,6 +132947,29 @@
     ]
   },
   {
+    "logid": "b1c3dfe19572",
+    "date": "20240117",
+    "time": "1900",
+    "contents": "SNS",
+    "title": "Instagram Live　永山椿・佐藤栞奈",
+    "groups": [
+      "L2",
+      "TBK",
+      "KAN"
+    ],
+    "sns": [
+      {
+        "type": "x",
+        "urls": [
+          {
+            "url": "https://x.com/Lucky2_official/status/1747186051519815689",
+            "member": []
+          }
+        ]
+      }
+    ]
+  },
+  {
     "logid": "10abe4b4a129",
     "date": "20240117",
     "time": "1200",
@@ -130187,6 +133009,17 @@
     "groups": [
       "L2",
       "HIR"
+    ]
+  },
+  {
+    "logid": "cf5746d98aaa",
+    "date": "20240116",
+    "time": "2000",
+    "contents": "SNS",
+    "title": "Instagram Live　菱田未渚美",
+    "groups": [
+      "G2",
+      "MNM"
     ]
   },
   {
@@ -130312,6 +133145,29 @@
     "groups": [
       "L2",
       "TBK"
+    ]
+  },
+  {
+    "logid": "c95fbefa504b",
+    "date": "20240114",
+    "time": "1830",
+    "contents": "SNS",
+    "title": "Instagram Live　鶴屋美咲",
+    "groups": [
+      "G2",
+      "MSK"
+    ]
+  },
+  {
+    "logid": "b96ef5e4b696",
+    "date": "20240114",
+    "time": "1400",
+    "contents": "SNS",
+    "title": "TikTok Live　比嘉優和・上村梨々香",
+    "groups": [
+      "L2",
+      "YUW",
+      "RRK"
     ]
   },
   {
@@ -130625,6 +133481,41 @@
     "groups": [
       "G2",
       "KUR"
+    ]
+  },
+  {
+    "logid": "4acf567cb5ab",
+    "date": "20240109",
+    "time": "1900",
+    "contents": "SNS",
+    "title": "Instagram Live　山口莉愛・杉浦優來",
+    "groups": [
+      "L2",
+      "RIN",
+      "YUR"
+    ],
+    "sns": [
+      {
+        "type": "x",
+        "urls": [
+          {
+            "url": "https://x.com/Lucky2_official/status/1744307885797224650",
+            "member": []
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "logid": "d8897e9a89e1",
+    "date": "20240109",
+    "time": "1900",
+    "contents": "CL",
+    "title": "CLキャス　山口莉愛・杉浦優來",
+    "groups": [
+      "L2",
+      "RIN",
+      "YUR"
     ]
   },
   {
@@ -131433,6 +134324,17 @@
     ]
   },
   {
+    "logid": "131a9555b85c",
+    "date": "20231227",
+    "time": "2000",
+    "contents": "SNS",
+    "title": "Instagram Live　菱田未渚美",
+    "groups": [
+      "G2",
+      "MNM"
+    ]
+  },
+  {
     "logid": "53d9993b839c",
     "date": "20231227",
     "time": "1200",
@@ -132002,6 +134904,44 @@
     ]
   },
   {
+    "logid": "e57bffc5f03c",
+    "date": "20231221",
+    "time": "1915",
+    "contents": "SNS",
+    "title": "Instagram Live　Lucky²",
+    "groups": [
+      "L2",
+      "RIN",
+      "YUR",
+      "TBK",
+      "HIR",
+      "YUW",
+      "KAN",
+      "RRK",
+      "AKR",
+      "KIK"
+    ]
+  },
+  {
+    "logid": "11e3952737c5",
+    "date": "20231221",
+    "time": "1915",
+    "contents": "CL",
+    "title": "CLキャス　Lucky²",
+    "groups": [
+      "L2",
+      "RIN",
+      "YUR",
+      "TBK",
+      "HIR",
+      "YUW",
+      "KAN",
+      "RRK",
+      "AKR",
+      "KIK"
+    ]
+  },
+  {
     "logid": "d424482d41ef",
     "date": "20231221",
     "time": "1700",
@@ -132342,6 +135282,17 @@
     ]
   },
   {
+    "logid": "c321f43a1dd3",
+    "date": "20231215",
+    "time": "1900",
+    "contents": "SNS",
+    "title": "Instagram Live　増田來亜",
+    "groups": [
+      "G2",
+      "KUR"
+    ]
+  },
+  {
     "logid": "4be56a993154",
     "date": "20231215",
     "time": "1200",
@@ -132478,6 +135429,17 @@
     ],
     "tags": [
       "がるがるトーク"
+    ]
+  },
+  {
+    "logid": "395d1da6aa83",
+    "date": "20231213",
+    "time": "1900",
+    "contents": "SNS",
+    "title": "Instagram Live　鶴屋美咲",
+    "groups": [
+      "G2",
+      "MSK"
     ]
   },
   {
@@ -132878,6 +135840,17 @@
     ],
     "tags": [
       "がるがるちゃんねる"
+    ]
+  },
+  {
+    "logid": "507064cafd60",
+    "date": "20231207",
+    "time": "1600",
+    "contents": "SNS",
+    "title": "Instagram Live　山口綺羅",
+    "groups": [
+      "G2",
+      "KIR"
     ]
   },
   {
@@ -133404,6 +136377,18 @@
     ]
   },
   {
+    "logid": "2639d663bf3c",
+    "date": "20231128",
+    "time": "1900",
+    "contents": "SNS",
+    "title": "Instagram Live　佐藤栞奈・森朱里",
+    "groups": [
+      "L2",
+      "KAN",
+      "AKR"
+    ]
+  },
+  {
     "logid": "302e91811161",
     "date": "20231128",
     "time": "1200",
@@ -133710,6 +136695,18 @@
     "groups": [
       "L2",
       "KIK"
+    ]
+  },
+  {
+    "logid": "7ef8331f9434",
+    "date": "20231124",
+    "time": "1900",
+    "contents": "SNS",
+    "title": "TikTok Live　比嘉優和・永山椿",
+    "groups": [
+      "L2",
+      "YUW",
+      "TBK"
     ]
   },
   {
@@ -134208,6 +137205,18 @@
     "groups": [
       "L2",
       "RIN"
+    ]
+  },
+  {
+    "logid": "7aa0c023baff",
+    "date": "20231117",
+    "time": "1900",
+    "contents": "SNS",
+    "title": "Instagram Live　杉浦優來・深澤日彩",
+    "groups": [
+      "L2",
+      "YUR",
+      "HIR"
     ]
   },
   {
@@ -135467,6 +138476,18 @@
     ]
   },
   {
+    "logid": "af5285764a27",
+    "date": "20231101",
+    "time": "1945",
+    "contents": "SNS",
+    "title": "TikTok Live　比嘉優和・佐藤栞奈",
+    "groups": [
+      "L2",
+      "YUW",
+      "KAN"
+    ]
+  },
+  {
     "logid": "5008ad25208c",
     "date": "20231031",
     "time": "1200",
@@ -135912,6 +138933,18 @@
       "RRK",
       "AKR",
       "KIK"
+    ]
+  },
+  {
+    "logid": "0800e3b7b7ec",
+    "date": "20231026",
+    "time": "1845",
+    "contents": "SNS",
+    "title": "Instagram Live　山口莉愛・上村梨々香",
+    "groups": [
+      "L2",
+      "RIN",
+      "RRK"
     ]
   },
   {
@@ -136727,6 +139760,18 @@
     ]
   },
   {
+    "logid": "a5859f75a45b",
+    "date": "20231017",
+    "time": "1900",
+    "contents": "SNS",
+    "title": "TikTok Live　永山椿・佐藤妃希",
+    "groups": [
+      "L2",
+      "TBK",
+      "KIK"
+    ]
+  },
+  {
     "logid": "bf6156edd36f",
     "date": "20231017",
     "time": "1200",
@@ -137129,6 +140174,18 @@
     ]
   },
   {
+    "logid": "e9db9fc7607f",
+    "date": "20231012",
+    "time": "2000",
+    "contents": "SNS",
+    "title": "Instagram Live　小川桜花・菱田未渚美",
+    "groups": [
+      "G2",
+      "YOK",
+      "MNM"
+    ]
+  },
+  {
     "logid": "d6d960d06831",
     "date": "20231012",
     "time": "1700",
@@ -137406,6 +140463,25 @@
     "groups": [
       "L2",
       "HIR"
+    ]
+  },
+  {
+    "logid": "8d5e4e3c3230",
+    "date": "20231008",
+    "time": "1415",
+    "contents": "SNS",
+    "title": "TikTok Live　Lucky²",
+    "groups": [
+      "L2",
+      "RIN",
+      "YUR",
+      "TBK",
+      "HIR",
+      "YUW",
+      "KAN",
+      "RRK",
+      "AKR",
+      "KIK"
     ]
   },
   {
@@ -137853,6 +140929,18 @@
     ]
   },
   {
+    "logid": "8a659fbaefe0",
+    "date": "20231001",
+    "time": "1500",
+    "contents": "SNS",
+    "title": "Instagram Live　小川桜花・増田來亜",
+    "groups": [
+      "G2",
+      "YOK",
+      "KUR"
+    ]
+  },
+  {
     "logid": "ac43b46ae81b",
     "date": "20231001",
     "time": "1200",
@@ -138151,6 +141239,30 @@
     ],
     "tags": [
       "がるがるトーク"
+    ]
+  },
+  {
+    "logid": "8b0320f15ac3",
+    "date": "20230927",
+    "time": "1930",
+    "contents": "SNS",
+    "title": "TikTok Live　小田柚葉・隅谷百花",
+    "groups": [
+      "G2",
+      "YZH",
+      "MMK"
+    ]
+  },
+  {
+    "logid": "9f437aeded4d",
+    "date": "20230927",
+    "time": "1900",
+    "contents": "SNS",
+    "title": "Instagram Live　深澤日彩・森朱里",
+    "groups": [
+      "L2",
+      "HIR",
+      "AKR"
     ]
   },
   {
@@ -138564,6 +141676,44 @@
     "title": "CLキャス",
     "groups": [
       "L2"
+    ]
+  },
+  {
+    "logid": "8b55ab0930cd",
+    "date": "20230922",
+    "time": "1900",
+    "contents": "SNS",
+    "title": "Instagram Live　Lucky²",
+    "groups": [
+      "L2",
+      "RIN",
+      "YUR",
+      "TBK",
+      "HIR",
+      "YUW",
+      "KAN",
+      "RRK",
+      "AKR",
+      "KIK"
+    ]
+  },
+  {
+    "logid": "2726e10b30a8",
+    "date": "20230922",
+    "time": "1900",
+    "contents": "SNS",
+    "title": "TikTok Live　Lucky²",
+    "groups": [
+      "L2",
+      "RIN",
+      "YUR",
+      "TBK",
+      "HIR",
+      "YUW",
+      "KAN",
+      "RRK",
+      "AKR",
+      "KIK"
     ]
   },
   {
@@ -139536,6 +142686,18 @@
     ]
   },
   {
+    "logid": "be573d25b469",
+    "date": "20230906",
+    "time": "1900",
+    "contents": "SNS",
+    "title": "Instagram Live　杉浦優來・佐藤栞奈",
+    "groups": [
+      "L2",
+      "YUR",
+      "KAN"
+    ]
+  },
+  {
     "logid": "13fe90535ad5",
     "date": "20230906",
     "time": "1200",
@@ -140018,6 +143180,18 @@
     ]
   },
   {
+    "logid": "dfe15cebe292",
+    "date": "20230830",
+    "time": "1845",
+    "contents": "SNS",
+    "title": "TikTok Live　山口莉愛・佐藤妃希",
+    "groups": [
+      "L2",
+      "RIN",
+      "KIK"
+    ]
+  },
+  {
     "logid": "aca20b30b5a7",
     "date": "20230830",
     "time": "1200",
@@ -140300,6 +143474,17 @@
     "groups": [
       "L2",
       "RIN"
+    ]
+  },
+  {
+    "logid": "638bfba7bfa5",
+    "date": "20230827",
+    "time": "1630",
+    "contents": "SNS",
+    "title": "Instagram Live　増田來亜",
+    "groups": [
+      "G2",
+      "KUR"
     ]
   },
   {
@@ -140641,6 +143826,17 @@
     "groups": [
       "L2",
       "TBK"
+    ]
+  },
+  {
+    "logid": "301ca07c93f7",
+    "date": "20230822",
+    "time": "1700",
+    "contents": "SNS",
+    "title": "Instagram Live　原田都愛",
+    "groups": [
+      "G2",
+      "TOA"
     ]
   },
   {
@@ -141442,6 +144638,18 @@
       "KIR",
       "TOA",
       "RAN"
+    ]
+  },
+  {
+    "logid": "9355da483449",
+    "date": "20230810",
+    "time": "1845",
+    "contents": "SNS",
+    "title": "Instagram Live　永山椿・上村梨々香",
+    "groups": [
+      "L2",
+      "TBK",
+      "RRK"
     ]
   },
   {
@@ -142455,6 +145663,18 @@
     ]
   },
   {
+    "logid": "6373f53d95e0",
+    "date": "20230726",
+    "time": "1600",
+    "contents": "SNS",
+    "title": "TikTok Live　永山椿・比嘉優和",
+    "groups": [
+      "L2",
+      "TBK",
+      "YUW"
+    ]
+  },
+  {
     "logid": "43c3b37a8f41",
     "date": "20230726",
     "time": "1200",
@@ -142752,6 +145972,25 @@
     ]
   },
   {
+    "logid": "70eeb8df1758",
+    "date": "20230723",
+    "time": "1900",
+    "contents": "SNS",
+    "title": "Instagram Live　Lucky²",
+    "groups": [
+      "L2",
+      "RIN",
+      "YUR",
+      "TBK",
+      "HIR",
+      "YUW",
+      "KAN",
+      "RRK",
+      "AKR",
+      "KIK"
+    ]
+  },
+  {
     "logid": "1ab12860bb4f",
     "date": "20230723",
     "time": "1200",
@@ -142925,6 +146164,18 @@
       "KIR",
       "TOA",
       "RAN"
+    ]
+  },
+  {
+    "logid": "66a7ab81be16",
+    "date": "20230720",
+    "time": "1715",
+    "contents": "SNS",
+    "title": "TikTok Live　上村梨々香・佐藤妃希",
+    "groups": [
+      "L2",
+      "RRK",
+      "KIK"
     ]
   },
   {
@@ -143316,6 +146567,18 @@
     ]
   },
   {
+    "logid": "6e5b21533a1e",
+    "date": "20230715",
+    "time": "1645",
+    "contents": "SNS",
+    "title": "Instagram Live　山口莉愛・森朱里",
+    "groups": [
+      "L2",
+      "RIN",
+      "AKR"
+    ]
+  },
+  {
     "logid": "a73df59aef5f",
     "date": "20230715",
     "time": "1200",
@@ -143612,6 +146875,19 @@
     ],
     "tags": [
       "がるがるちゃんねる"
+    ]
+  },
+  {
+    "logid": "c5cd56e4a03f",
+    "date": "20230710",
+    "time": "1515",
+    "contents": "SNS",
+    "title": "TikTok Live　杉浦優來・比嘉優和・佐藤栞奈",
+    "groups": [
+      "L2",
+      "YUR",
+      "YUW",
+      "KAN"
     ]
   },
   {
@@ -144084,6 +147360,18 @@
     ]
   },
   {
+    "logid": "35c3e0eb376f",
+    "date": "20230702",
+    "time": "1600",
+    "contents": "SNS",
+    "title": "Instagram Live　小田柚葉・隅谷百花",
+    "groups": [
+      "G2",
+      "YZH",
+      "MMK"
+    ]
+  },
+  {
     "logid": "0bce9a64a4e8",
     "date": "20230702",
     "time": "1200",
@@ -144243,6 +147531,18 @@
       "RRK",
       "AKR",
       "KIK"
+    ]
+  },
+  {
+    "logid": "3aa1e6e34fba",
+    "date": "20230629",
+    "time": "1900",
+    "contents": "SNS",
+    "title": "TikTok Live　永山椿・森朱里",
+    "groups": [
+      "L2",
+      "TBK",
+      "AKR"
     ]
   },
   {
@@ -144960,6 +148260,18 @@
     ]
   },
   {
+    "logid": "00c5fdd2d83d",
+    "date": "20230620",
+    "time": "1900",
+    "contents": "SNS",
+    "title": "Instagram Live　山口莉愛・佐藤栞奈",
+    "groups": [
+      "L2",
+      "RIN",
+      "KAN"
+    ]
+  },
+  {
     "logid": "b01f33fab948",
     "date": "20230620",
     "time": "1200",
@@ -145135,6 +148447,18 @@
     "groups": [
       "L2",
       "HIR"
+    ]
+  },
+  {
+    "logid": "783228c88087",
+    "date": "20230616",
+    "time": "1800",
+    "contents": "SNS",
+    "title": "TikTok Live　深澤日彩・上村梨々香",
+    "groups": [
+      "L2",
+      "HIR",
+      "RRK"
     ]
   },
   {
@@ -145730,6 +149054,18 @@
     ]
   },
   {
+    "logid": "be5398ec9df0",
+    "date": "20230607",
+    "time": "1900",
+    "contents": "SNS",
+    "title": "Instagram Live　森朱里・佐藤妃希",
+    "groups": [
+      "L2",
+      "AKR",
+      "KIK"
+    ]
+  },
+  {
     "logid": "82156add3cc7",
     "date": "20230607",
     "time": "1200",
@@ -145769,6 +149105,18 @@
     "groups": [
       "L2",
       "RIN"
+    ]
+  },
+  {
+    "logid": "31021dd70e0f",
+    "date": "20230606",
+    "time": "1700",
+    "contents": "SNS",
+    "title": "Instagram Live　鶴屋美咲・山口綺羅",
+    "groups": [
+      "G2",
+      "MSK",
+      "KIR"
     ]
   },
   {
@@ -145869,6 +149217,29 @@
     "groups": [
       "L2",
       "AKR"
+    ]
+  },
+  {
+    "logid": "4214f946da65",
+    "date": "20230604",
+    "time": "1530",
+    "contents": "SNS",
+    "title": "TikTok Live　杉浦優來・比嘉優和",
+    "groups": [
+      "L2",
+      "YUR",
+      "YUW"
+    ],
+    "sns": [
+      {
+        "type": "x",
+        "urls": [
+          {
+            "url": "https://x.com/Lucky2_official/status/1664912349151612928",
+            "member": []
+          }
+        ]
+      }
     ]
   },
   {
@@ -146410,6 +149781,28 @@
     ]
   },
   {
+    "logid": "60d5ba8d99a6",
+    "date": "20230526",
+    "time": "1700",
+    "contents": "SNS",
+    "title": "Instagram Live　小田柚葉",
+    "groups": [
+      "G2",
+      "YZH"
+    ],
+    "sns": [
+      {
+        "type": "x",
+        "urls": [
+          {
+            "url": "https://x.com/Girls2_official/status/1661644321962205186",
+            "member": []
+          }
+        ]
+      }
+    ]
+  },
+  {
     "logid": "3ccd8294c597",
     "date": "20230526",
     "time": "1200",
@@ -146499,6 +149892,18 @@
       "RRK",
       "AKR",
       "KIK"
+    ]
+  },
+  {
+    "logid": "58c41d73b282",
+    "date": "20230525",
+    "time": "1900",
+    "contents": "SNS",
+    "title": "Instagram Live　山口莉愛・永山椿",
+    "groups": [
+      "L2",
+      "RIN",
+      "TBK"
     ]
   },
   {
@@ -147001,6 +150406,18 @@
     ]
   },
   {
+    "logid": "e23363be18ac",
+    "date": "20230518",
+    "time": "1930",
+    "contents": "SNS",
+    "title": "TikTok Live　深澤日彩・佐藤栞奈",
+    "groups": [
+      "L2",
+      "HIR",
+      "KAN"
+    ]
+  },
+  {
     "logid": "3e5435231c92",
     "date": "20230518",
     "time": "1700",
@@ -147329,6 +150746,18 @@
     "groups": [
       "L2",
       "AKR"
+    ]
+  },
+  {
+    "logid": "0ca294dac0ef",
+    "date": "20230512",
+    "time": "1900",
+    "contents": "SNS",
+    "title": "Instagram Live　比嘉優和・上村梨々香",
+    "groups": [
+      "L2",
+      "YUW",
+      "RRK"
     ]
   },
   {
@@ -147864,6 +151293,18 @@
     ],
     "tags": [
       "がるがるちゃんねる"
+    ]
+  },
+  {
+    "logid": "bfe36dd223a8",
+    "date": "20230504",
+    "time": "1630",
+    "contents": "SNS",
+    "title": "TikTok Live　山口莉愛・森朱里",
+    "groups": [
+      "L2",
+      "RIN",
+      "AKR"
     ]
   },
   {
@@ -148431,6 +151872,18 @@
     ]
   },
   {
+    "logid": "37fe4710a8fe",
+    "date": "20230425",
+    "time": "1900",
+    "contents": "SNS",
+    "title": "Instagram Live　杉浦優來・深澤日彩",
+    "groups": [
+      "L2",
+      "YUR",
+      "HIR"
+    ]
+  },
+  {
     "logid": "084bb2af2670",
     "date": "20230425",
     "time": "1200",
@@ -148719,6 +152172,18 @@
     ]
   },
   {
+    "logid": "e01347a81b53",
+    "date": "20230421",
+    "time": "1730",
+    "contents": "SNS",
+    "title": "TikTok Live　永山椿・佐藤栞奈",
+    "groups": [
+      "L2",
+      "TBK",
+      "KAN"
+    ]
+  },
+  {
     "logid": "27e0778cbe18",
     "date": "20230421",
     "time": "1200",
@@ -148944,6 +152409,18 @@
     "groups": [
       "L2",
       "YUR"
+    ]
+  },
+  {
+    "logid": "95c1fbce38b7",
+    "date": "20230418",
+    "time": "1915",
+    "contents": "SNS",
+    "title": "Instagram Live　比嘉優和・佐藤妃希",
+    "groups": [
+      "L2",
+      "YUW",
+      "KIK"
     ]
   },
   {
@@ -149327,6 +152804,18 @@
     "url": "https://radiko.jp/share/?t=20230412213000&sid=QRR"
   },
   {
+    "logid": "6ccdcbcb76f0",
+    "date": "20230412",
+    "time": "1900",
+    "contents": "SNS",
+    "title": "TikTok Live　深澤日彩・森朱里",
+    "groups": [
+      "L2",
+      "HIR",
+      "AKR"
+    ]
+  },
+  {
     "logid": "85478502f91c",
     "date": "20230412",
     "time": "1200",
@@ -149584,6 +153073,29 @@
     ]
   },
   {
+    "logid": "0d708177bfdf",
+    "date": "20230408",
+    "time": "1730",
+    "contents": "SNS",
+    "title": "Instagram Live　菱田未渚美",
+    "groups": [
+      "G2",
+      "MNM"
+    ]
+  },
+  {
+    "logid": "cd917fcf981e",
+    "date": "20230408",
+    "time": "1710",
+    "contents": "SNS",
+    "title": "Instagram Live　比嘉優和・佐藤栞奈",
+    "groups": [
+      "L2",
+      "YUW",
+      "KAN"
+    ]
+  },
+  {
     "logid": "3ed4822d1d13",
     "date": "20230408",
     "time": "1200",
@@ -149705,6 +153217,25 @@
     "display_pc": "#391　「がるがるちゃんねる」撮影",
     "display_sp": "#391　「がるがるちゃんねる」撮影",
     "url": "https://girls2-fc.jp/page/gtube/771971832600331379",
+    "groups": [
+      "G2",
+      "YZH",
+      "MMK",
+      "MSK",
+      "YOK",
+      "KUR",
+      "MNM",
+      "KIR",
+      "TOA",
+      "RAN"
+    ]
+  },
+  {
+    "logid": "289196e1c571",
+    "date": "20230406",
+    "time": "2015",
+    "contents": "SNS",
+    "title": "Instagram Live　Girls²",
     "groups": [
       "G2",
       "YZH",
@@ -149907,6 +153438,18 @@
     ]
   },
   {
+    "logid": "5cffc5fc1024",
+    "date": "20230403",
+    "time": "1900",
+    "contents": "SNS",
+    "title": "TikTok Live　杉浦優來・佐藤妃希",
+    "groups": [
+      "L2",
+      "YUR",
+      "KIK"
+    ]
+  },
+  {
     "logid": "8a8aa4f976dc",
     "date": "20230403",
     "time": "1700",
@@ -150062,6 +153605,18 @@
     "groups": [
       "L2",
       "RIN"
+    ]
+  },
+  {
+    "logid": "55111a15a935",
+    "date": "20230331",
+    "time": "1800",
+    "contents": "SNS",
+    "title": "Instagram Live　永山椿・上村梨々香",
+    "groups": [
+      "L2",
+      "TBK",
+      "RRK"
     ]
   },
   {
@@ -150449,6 +154004,18 @@
     ]
   },
   {
+    "logid": "f974d2ffb712",
+    "date": "20230327",
+    "time": "1900",
+    "contents": "SNS",
+    "title": "TikTok Live　山口莉愛・深澤日彩",
+    "groups": [
+      "L2",
+      "RIN",
+      "HIR"
+    ]
+  },
+  {
     "logid": "f52614503c02",
     "date": "20230327",
     "time": "1700",
@@ -150608,6 +154175,21 @@
     "groups": [
       "L2",
       "YUR"
+    ]
+  },
+  {
+    "logid": "6a66e1848904",
+    "date": "20230325",
+    "time": "1300",
+    "contents": "SNS",
+    "title": "Instagram Live　小川桜花・山口綺羅・比嘉優和・森朱里",
+    "groups": [
+      "G2",
+      "YOK",
+      "KIR",
+      "L2",
+      "YUW",
+      "AKR"
     ]
   },
   {
@@ -150863,6 +154445,18 @@
     ]
   },
   {
+    "logid": "554aea1c2251",
+    "date": "20230321",
+    "time": "1730",
+    "contents": "SNS",
+    "title": "TikTok Live　比嘉優和・佐藤栞奈",
+    "groups": [
+      "L2",
+      "YUW",
+      "KAN"
+    ]
+  },
+  {
     "logid": "1da8db0fb8bd",
     "date": "20230321",
     "time": "1200",
@@ -151037,6 +154631,18 @@
     ]
   },
   {
+    "logid": "fc01548d2b15",
+    "date": "20230319",
+    "time": "1600",
+    "contents": "SNS",
+    "title": "Instagram Live　山口莉愛・佐藤妃希",
+    "groups": [
+      "L2",
+      "RIN",
+      "KIK"
+    ]
+  },
+  {
     "logid": "8af8d18a3e98",
     "date": "20230319",
     "time": "1200",
@@ -151168,6 +154774,18 @@
       "KIR",
       "TOA",
       "RAN"
+    ]
+  },
+  {
+    "logid": "75ae12ccfa78",
+    "date": "20230316",
+    "time": "1830",
+    "contents": "SNS",
+    "title": "Instagram Live　永山椿・深澤日彩",
+    "groups": [
+      "L2",
+      "TBK",
+      "HIR"
     ]
   },
   {
@@ -151886,6 +155504,18 @@
     ]
   },
   {
+    "logid": "31c92d0a747e",
+    "date": "20230306",
+    "time": "1845",
+    "contents": "SNS",
+    "title": "Instagram Live　杉浦優來・森朱里",
+    "groups": [
+      "L2",
+      "YUR",
+      "AKR"
+    ]
+  },
+  {
     "logid": "0c15e809e784",
     "date": "20230306",
     "time": "1700",
@@ -152207,6 +155837,18 @@
     ],
     "tags": [
       "がるがるちゃんねる"
+    ]
+  },
+  {
+    "logid": "73ad3fb5713f",
+    "date": "20230302",
+    "time": "1600",
+    "contents": "SNS",
+    "title": "Instagram Live　鶴屋美咲・山口綺羅",
+    "groups": [
+      "G2",
+      "MSK",
+      "KIR"
     ]
   },
   {
@@ -152558,6 +156200,25 @@
     ]
   },
   {
+    "logid": "69e34a93b0f9",
+    "date": "20230226",
+    "time": "1745",
+    "contents": "SNS",
+    "title": "Instagram Live　Lucky²",
+    "groups": [
+      "L2",
+      "RIN",
+      "YUR",
+      "TBK",
+      "HIR",
+      "YUW",
+      "KAN",
+      "RRK",
+      "AKR",
+      "KIK"
+    ]
+  },
+  {
     "logid": "e3c057c0cfa9",
     "date": "20230226",
     "time": "1200",
@@ -152765,6 +156426,25 @@
       "KIR",
       "TOA",
       "RAN"
+    ]
+  },
+  {
+    "logid": "581b59aca26b",
+    "date": "20230223",
+    "time": "1730",
+    "contents": "SNS",
+    "title": "Instagram Live　Lucky²",
+    "groups": [
+      "L2",
+      "RIN",
+      "YUR",
+      "TBK",
+      "HIR",
+      "YUW",
+      "KAN",
+      "RRK",
+      "AKR",
+      "KIK"
     ]
   },
   {
@@ -153112,6 +156792,18 @@
     ]
   },
   {
+    "logid": "372289371cc9",
+    "date": "20230219",
+    "time": "1430",
+    "contents": "SNS",
+    "title": "TikTok Live　隅谷百花・小川桜花",
+    "groups": [
+      "G2",
+      "MMK",
+      "YOK"
+    ]
+  },
+  {
     "logid": "d14908148a34",
     "date": "20230218",
     "time": "1200",
@@ -153299,6 +156991,18 @@
     "groups": [
       "L2",
       "AKR"
+    ]
+  },
+  {
+    "logid": "6fc2e2bb6bfc",
+    "date": "20230216",
+    "time": "1830",
+    "contents": "SNS",
+    "title": "TikTok Live　比嘉優和・上村梨々香",
+    "groups": [
+      "L2",
+      "YUW",
+      "RRK"
     ]
   },
   {
@@ -154237,6 +157941,25 @@
     "ref": "d12e5616a340"
   },
   {
+    "logid": "df138b4666e5",
+    "date": "20230205",
+    "time": "1730",
+    "contents": "SNS",
+    "title": "Instagram Live　Lucky²",
+    "groups": [
+      "L2",
+      "RIN",
+      "YUR",
+      "TBK",
+      "HIR",
+      "YUW",
+      "KAN",
+      "RRK",
+      "AKR",
+      "KIK"
+    ]
+  },
+  {
     "logid": "3b651e56476d",
     "date": "20230205",
     "time": "1200",
@@ -154339,6 +158062,17 @@
     "time": "",
     "contents": "ANNIVERSARY",
     "ref": "eedf8e0731e3"
+  },
+  {
+    "logid": "4bb35d42f8d3",
+    "date": "20230203",
+    "time": "1900",
+    "contents": "SNS",
+    "title": "Instagram Live　原田都愛",
+    "groups": [
+      "G2",
+      "TOA"
+    ]
   },
   {
     "logid": "4f96f98a43c7",
@@ -154802,6 +158536,29 @@
     ]
   },
   {
+    "logid": "8d2430ae3773",
+    "date": "20230128",
+    "time": "1530",
+    "contents": "SNS",
+    "title": "Instagram Live　佐藤栞奈・佐藤妃希",
+    "groups": [
+      "L2",
+      "KAN",
+      "KIK"
+    ]
+  },
+  {
+    "logid": "9ffb56f90e97",
+    "date": "20230128",
+    "time": "1430",
+    "contents": "SNS",
+    "title": "Instagram Live　山口綺羅",
+    "groups": [
+      "G2",
+      "KIR"
+    ]
+  },
+  {
     "logid": "659e6db0c369",
     "date": "20230128",
     "time": "1200",
@@ -154841,6 +158598,17 @@
     "groups": [
       "L2",
       "TBK"
+    ]
+  },
+  {
+    "logid": "9de598cd65c3",
+    "date": "20230127",
+    "time": "1900",
+    "contents": "SNS",
+    "title": "Instagram Live　増田來亜",
+    "groups": [
+      "G2",
+      "KUR"
     ]
   },
   {
@@ -155534,6 +159302,30 @@
     ]
   },
   {
+    "logid": "40ae4ba66eb6",
+    "date": "20230118",
+    "time": "1930",
+    "contents": "SNS",
+    "title": "Instagram Live　小田柚葉",
+    "groups": [
+      "G2",
+      "YZH"
+    ]
+  },
+  {
+    "logid": "850bd2c55f60",
+    "date": "20230118",
+    "time": "1845",
+    "contents": "SNS",
+    "title": "TikTok Live　山口莉愛・上村梨々香・森朱里",
+    "groups": [
+      "L2",
+      "RIN",
+      "RRK",
+      "AKR"
+    ]
+  },
+  {
     "logid": "87d38ee03861",
     "date": "20230118",
     "time": "1200",
@@ -155765,6 +159557,25 @@
     ]
   },
   {
+    "logid": "0d79cb0f020d",
+    "date": "20230115",
+    "time": "1730",
+    "contents": "SNS",
+    "title": "Instagram Live　Lucky²",
+    "groups": [
+      "L2",
+      "RIN",
+      "YUR",
+      "TBK",
+      "HIR",
+      "YUW",
+      "KAN",
+      "RRK",
+      "AKR",
+      "KIK"
+    ]
+  },
+  {
     "logid": "cccff2b3f61e",
     "date": "20230115",
     "time": "1200",
@@ -155892,6 +159703,18 @@
       "HIR",
       "YUW",
       "KAN"
+    ]
+  },
+  {
+    "logid": "d0a4d98bd11b",
+    "date": "20230112",
+    "time": "1930",
+    "contents": "SNS",
+    "title": "TikTok Live　隅谷百花・鶴屋美咲",
+    "groups": [
+      "G2",
+      "MMK",
+      "MSK"
     ]
   },
   {
@@ -157427,6 +161250,44 @@
     ]
   },
   {
+    "logid": "404bf57f47fd",
+    "date": "20221228",
+    "time": "1545",
+    "contents": "SNS",
+    "title": "Instagram Live　Lucky²",
+    "groups": [
+      "L2",
+      "RIN",
+      "YUR",
+      "TBK",
+      "HIR",
+      "YUW",
+      "KAN",
+      "RRK",
+      "AKR",
+      "KIK"
+    ]
+  },
+  {
+    "logid": "1eb64ea04bb1",
+    "date": "20221228",
+    "time": "1530",
+    "contents": "SNS",
+    "title": "TikTok Live　Lucky²",
+    "groups": [
+      "L2",
+      "RIN",
+      "YUR",
+      "TBK",
+      "HIR",
+      "YUW",
+      "KAN",
+      "RRK",
+      "AKR",
+      "KIK"
+    ]
+  },
+  {
     "logid": "0dc558bba6c8",
     "date": "20221228",
     "time": "1200",
@@ -157723,6 +161584,25 @@
     ]
   },
   {
+    "logid": "71a3766a874f",
+    "date": "20221225",
+    "time": "1100",
+    "contents": "SNS",
+    "title": "Instagram Live　Girls²",
+    "groups": [
+      "G2",
+      "YZH",
+      "MMK",
+      "MSK",
+      "YOK",
+      "KUR",
+      "MNM",
+      "KIR",
+      "TOA",
+      "RAN"
+    ]
+  },
+  {
     "logid": "408af789269b",
     "date": "20221225",
     "time": "",
@@ -158007,6 +161887,18 @@
     ],
     "tags": [
       "がるがるトーク"
+    ]
+  },
+  {
+    "logid": "dcef04ced850",
+    "date": "20221221",
+    "time": "1500",
+    "contents": "SNS",
+    "title": "Instagram Live　鶴屋美咲・山口綺羅",
+    "groups": [
+      "G2",
+      "MSK",
+      "KIR"
     ]
   },
   {
@@ -158480,6 +162372,18 @@
     ]
   },
   {
+    "logid": "841dc0fd5c65",
+    "date": "20221214",
+    "time": "2000",
+    "contents": "SNS",
+    "title": "TikTok Live　鶴屋美咲・増田來亜",
+    "groups": [
+      "G2",
+      "MSK",
+      "KUR"
+    ]
+  },
+  {
     "logid": "b9c9c302b451",
     "date": "20221214",
     "time": "1200",
@@ -158614,6 +162518,18 @@
     ],
     "tags": [
       "柚葉24じ"
+    ]
+  },
+  {
+    "logid": "b6421e2219f1",
+    "date": "20221212",
+    "time": "1815",
+    "contents": "SNS",
+    "title": "Instagram Live　山口綺羅・原田都愛",
+    "groups": [
+      "G2",
+      "KIR",
+      "TOA"
     ]
   },
   {
@@ -158964,6 +162880,19 @@
     ]
   },
   {
+    "logid": "d866c9e26553",
+    "date": "20221208",
+    "time": "1930",
+    "contents": "SNS",
+    "title": "TikTok Live　山口莉愛・深澤日彩・上村梨々香",
+    "groups": [
+      "L2",
+      "RIN",
+      "HIR",
+      "RRK"
+    ]
+  },
+  {
     "logid": "14648256655a",
     "date": "20221208",
     "time": "1700",
@@ -159054,6 +162983,19 @@
     ]
   },
   {
+    "logid": "dc12e4a33a52",
+    "date": "20221207",
+    "time": "1730",
+    "contents": "SNS",
+    "title": "TikTok Live　隅谷百花・増田來亜・山口綺羅",
+    "groups": [
+      "G2",
+      "MMK",
+      "KUR",
+      "KIR"
+    ]
+  },
+  {
     "logid": "bf17e6c2f122",
     "date": "20221207",
     "time": "1200",
@@ -159121,6 +163063,19 @@
     "groups": [
       "L2",
       "HIR"
+    ]
+  },
+  {
+    "logid": "7be507f9dc98",
+    "date": "20221206",
+    "time": "1900",
+    "contents": "SNS",
+    "title": "Instagram Live　杉浦優來・比嘉優和・森朱里",
+    "groups": [
+      "L2",
+      "YUR",
+      "YUW",
+      "AKR"
     ]
   },
   {
@@ -159195,6 +163150,19 @@
       "HIR",
       "YUW",
       "KAN"
+    ]
+  },
+  {
+    "logid": "ca1a4866d8b0",
+    "date": "20221205",
+    "time": "1900",
+    "contents": "SNS",
+    "title": "Instagram Live　小川桜花・菱田未渚美・石井蘭",
+    "groups": [
+      "G2",
+      "YOK",
+      "MNM",
+      "RAN"
     ]
   },
   {
@@ -159436,6 +163404,18 @@
     ]
   },
   {
+    "logid": "ab03f6e074a7",
+    "date": "20221201",
+    "time": "1830",
+    "contents": "SNS",
+    "title": "Instagram Live　永山椿・佐藤妃希",
+    "groups": [
+      "L2",
+      "TBK",
+      "KIK"
+    ]
+  },
+  {
     "logid": "e8df56c004cf",
     "date": "20221201",
     "time": "1700",
@@ -159450,6 +163430,18 @@
     ],
     "tags": [
       "がるがるちゃんねる"
+    ]
+  },
+  {
+    "logid": "306fbc0b1223",
+    "date": "20221201",
+    "time": "1630",
+    "contents": "SNS",
+    "title": "Instagram Live　鶴屋美咲・増田來亜",
+    "groups": [
+      "G2",
+      "MSK",
+      "KUR"
     ]
   },
   {
@@ -159913,6 +163905,17 @@
     ]
   },
   {
+    "logid": "2c739500d319",
+    "date": "20221125",
+    "time": "1800",
+    "contents": "SNS",
+    "title": "TikTok Live　隅谷百花",
+    "groups": [
+      "G2",
+      "MMK"
+    ]
+  },
+  {
     "logid": "36d1cb62ab22",
     "date": "20221125",
     "time": "1200",
@@ -160079,6 +164082,18 @@
     ],
     "tags": [
       "がるがるトーク"
+    ]
+  },
+  {
+    "logid": "53c73468dc97",
+    "date": "20221123",
+    "time": "1345",
+    "contents": "SNS",
+    "title": "TikTok Live　杉浦優來・森朱里",
+    "groups": [
+      "L2",
+      "YUR",
+      "AKR"
     ]
   },
   {
@@ -160638,6 +164653,18 @@
     ]
   },
   {
+    "logid": "3534824fca73",
+    "date": "20221116",
+    "time": "1900",
+    "contents": "SNS",
+    "title": "Instagram Live　深澤日彩・杉浦優來",
+    "groups": [
+      "L2",
+      "HIR",
+      "YUR"
+    ]
+  },
+  {
     "logid": "a04e581d3319",
     "date": "20221116",
     "time": "1200",
@@ -160649,6 +164676,18 @@
     "groups": [
       "L2",
       "YUW"
+    ]
+  },
+  {
+    "logid": "f6f8d46363ba",
+    "date": "20221115",
+    "time": "1715",
+    "contents": "SNS",
+    "title": "Instagram Live　山口綺羅・原田都愛",
+    "groups": [
+      "G2",
+      "KIR",
+      "TOA"
     ]
   },
   {
@@ -161545,6 +165584,18 @@
     ]
   },
   {
+    "logid": "7e167030a984",
+    "date": "20221102",
+    "time": "1900",
+    "contents": "SNS",
+    "title": "TikTok Live　永山椿・佐藤栞奈",
+    "groups": [
+      "L2",
+      "TBK",
+      "KAN"
+    ]
+  },
+  {
     "logid": "2032aebde4fb",
     "date": "20221102",
     "time": "1200",
@@ -162016,6 +166067,18 @@
     "suffix": "開催記念日"
   },
   {
+    "logid": "131dff07aeef",
+    "date": "20221028",
+    "time": "1700",
+    "contents": "SNS",
+    "title": "TikTok Live　鶴屋美咲・増田來亜",
+    "groups": [
+      "G2",
+      "MSK",
+      "KUR"
+    ]
+  },
+  {
     "logid": "cfe743b2261e",
     "date": "20221028",
     "time": "1620",
@@ -162111,6 +166174,25 @@
       "L2",
       "TBK",
       "HIR"
+    ]
+  },
+  {
+    "logid": "16819ef52584",
+    "date": "20221027",
+    "time": "1830",
+    "contents": "SNS",
+    "title": "Instagram Live　Lucky²",
+    "groups": [
+      "L2",
+      "RIN",
+      "YUR",
+      "TBK",
+      "HIR",
+      "YUW",
+      "KAN",
+      "RRK",
+      "AKR",
+      "KIK"
     ]
   },
   {
@@ -163031,6 +167113,18 @@
     ]
   },
   {
+    "logid": "b13be960da15",
+    "date": "20221016",
+    "time": "1600",
+    "contents": "SNS",
+    "title": "TikTok Live　鶴屋美咲・石井蘭",
+    "groups": [
+      "G2",
+      "MSK",
+      "RAN"
+    ]
+  },
+  {
     "logid": "e659ee785a6f",
     "date": "20221016",
     "time": "1200",
@@ -163314,6 +167408,18 @@
     ],
     "tags": [
       "がるがるトーク"
+    ]
+  },
+  {
+    "logid": "3d3d70109593",
+    "date": "20221012",
+    "time": "1845",
+    "contents": "SNS",
+    "title": "Instagram Live　杉浦優來・佐藤栞奈",
+    "groups": [
+      "L2",
+      "YUR",
+      "KAN"
     ]
   },
   {
@@ -163759,6 +167865,18 @@
     ]
   },
   {
+    "logid": "bef2adb77300",
+    "date": "20221006",
+    "time": "1800",
+    "contents": "SNS",
+    "title": "Instagram Live　隅谷百花・菱田未渚美",
+    "groups": [
+      "G2",
+      "MMK",
+      "MNM"
+    ]
+  },
+  {
     "logid": "1251040003d1",
     "date": "20221006",
     "time": "1700",
@@ -163849,6 +167967,18 @@
       "がるがるトーク"
     ],
     "url": "https://radiko.jp/share/?t=20221005213000&sid=QRR"
+  },
+  {
+    "logid": "c106f33ac207",
+    "date": "20221005",
+    "time": "1900",
+    "contents": "SNS",
+    "title": "TikTok Live　深澤日彩・佐藤妃希",
+    "groups": [
+      "L2",
+      "HIR",
+      "KIK"
+    ]
   },
   {
     "logid": "b409cb3bbf04",
@@ -164135,6 +168265,18 @@
     "time": "",
     "contents": "ANNIVERSARY",
     "ref": "83758e077db1"
+  },
+  {
+    "logid": "387a4ba50b02",
+    "date": "20221001",
+    "time": "1930",
+    "contents": "SNS",
+    "title": "TikTok Live　増田來亜・原田都愛",
+    "groups": [
+      "G2",
+      "KUR",
+      "TOA"
+    ]
   },
   {
     "logid": "ba3303f29750",
@@ -164437,6 +168579,17 @@
     "url": "https://radiko.jp/share/?t=20220928213000&sid=QRR"
   },
   {
+    "logid": "89c3100885b4",
+    "date": "20220928",
+    "time": "1600",
+    "contents": "SNS",
+    "title": "Instagram Live　山口綺羅",
+    "groups": [
+      "G2",
+      "KIR"
+    ]
+  },
+  {
     "logid": "0a4e7de3a544",
     "date": "20220928",
     "time": "1200",
@@ -164504,6 +168657,18 @@
     "groups": [
       "L2",
       "RIN"
+    ]
+  },
+  {
+    "logid": "8918df139b97",
+    "date": "20220927",
+    "time": "1900",
+    "contents": "SNS",
+    "title": "Instagram Live　比嘉優和・森朱里",
+    "groups": [
+      "L2",
+      "YUW",
+      "AKR"
     ]
   },
   {
@@ -164664,6 +168829,18 @@
     ]
   },
   {
+    "logid": "387b34d53d68",
+    "date": "20220925",
+    "time": "1630",
+    "contents": "SNS",
+    "title": "TikTok Live　山口莉愛・永山椿",
+    "groups": [
+      "L2",
+      "RIN",
+      "TBK"
+    ]
+  },
+  {
     "logid": "6a0b77c59913",
     "date": "20220925",
     "time": "1200",
@@ -164809,6 +168986,17 @@
       "KIR",
       "TOA",
       "RAN"
+    ]
+  },
+  {
+    "logid": "847ad66d78d1",
+    "date": "20220922",
+    "time": "1930",
+    "contents": "SNS",
+    "title": "TikTok Live　小田柚葉",
+    "groups": [
+      "G2",
+      "YZH"
     ]
   },
   {
@@ -165324,6 +169512,17 @@
     ]
   },
   {
+    "logid": "5747780cd0ea",
+    "date": "20220915",
+    "time": "1700",
+    "contents": "SNS",
+    "title": "Instagram Live　増田來亜",
+    "groups": [
+      "G2",
+      "KUR"
+    ]
+  },
+  {
     "logid": "1e5abcd72edd",
     "date": "20220915",
     "time": "1200",
@@ -165391,6 +169590,18 @@
     "groups": [
       "G2",
       "KUR"
+    ]
+  },
+  {
+    "logid": "53cff1a4e1d2",
+    "date": "20220914",
+    "time": "1900",
+    "contents": "SNS",
+    "title": "Instagram Live　杉浦優來・上村梨々香",
+    "groups": [
+      "L2",
+      "YUR",
+      "RRK"
     ]
   },
   {
@@ -165898,6 +170109,18 @@
     "groups": [
       "L2",
       "KAN"
+    ]
+  },
+  {
+    "logid": "3d93e8da1c9f",
+    "date": "20220907",
+    "time": "1830",
+    "contents": "SNS",
+    "title": "Instagram Live　山口莉愛・佐藤妃希",
+    "groups": [
+      "L2",
+      "RIN",
+      "KIK"
     ]
   },
   {
@@ -166776,6 +170999,18 @@
     ]
   },
   {
+    "logid": "49ea52280362",
+    "date": "20220826",
+    "time": "1900",
+    "contents": "SNS",
+    "title": "TikTok Live　比嘉優和・佐藤栞奈",
+    "groups": [
+      "L2",
+      "YUW",
+      "KAN"
+    ]
+  },
+  {
     "logid": "0a5c63789bad",
     "date": "20220826",
     "time": "1200",
@@ -166918,6 +171153,18 @@
     ]
   },
   {
+    "logid": "980e3a0d8b4f",
+    "date": "20220824",
+    "time": "1900",
+    "contents": "SNS",
+    "title": "TikTok Live　小川桜花・山口綺羅",
+    "groups": [
+      "G2",
+      "YOK",
+      "KIR"
+    ]
+  },
+  {
     "logid": "43c46d58a72d",
     "date": "20220824",
     "time": "1200",
@@ -167001,6 +171248,17 @@
     "time": "",
     "contents": "ANNIVERSARY",
     "ref": "d9fa9986f281"
+  },
+  {
+    "logid": "aebe8181e909",
+    "date": "20220823",
+    "time": "1300",
+    "contents": "SNS",
+    "title": "Instagram Live　石井蘭",
+    "groups": [
+      "G2",
+      "RAN"
+    ]
   },
   {
     "logid": "fc3254655889",
@@ -167650,6 +171908,18 @@
     ]
   },
   {
+    "logid": "f93cb36bce40",
+    "date": "20220815",
+    "time": "1815",
+    "contents": "SNS",
+    "title": "Instagram Live　深澤日彩・佐藤栞奈",
+    "groups": [
+      "L2",
+      "HIR",
+      "KAN"
+    ]
+  },
+  {
     "logid": "f5f7bd1747d9",
     "date": "20220815",
     "time": "1700",
@@ -168293,6 +172563,18 @@
     ]
   },
   {
+    "logid": "b06b80f2a888",
+    "date": "20220808",
+    "time": "1400",
+    "contents": "SNS",
+    "title": "TikTok Live　山口莉愛・森朱里",
+    "groups": [
+      "L2",
+      "RIN",
+      "AKR"
+    ]
+  },
+  {
     "logid": "06de2d880e93",
     "date": "20220808",
     "time": "1200",
@@ -168645,6 +172927,30 @@
     ]
   },
   {
+    "logid": "f518d3f0f54c",
+    "date": "20220803",
+    "time": "1830",
+    "contents": "SNS",
+    "title": "Instagram Live　永山椿・比嘉優和",
+    "groups": [
+      "L2",
+      "TBK",
+      "YUW"
+    ]
+  },
+  {
+    "logid": "b7c567069945",
+    "date": "20220803",
+    "time": "1615",
+    "contents": "SNS",
+    "title": "TikTok Live　隅谷百花・鶴屋美咲",
+    "groups": [
+      "G2",
+      "MMK",
+      "MSK"
+    ]
+  },
+  {
     "logid": "9539c92a0af5",
     "date": "20220803",
     "time": "1200",
@@ -168808,6 +173114,18 @@
     ],
     "tags": [
       "がるがるちゃんねる"
+    ]
+  },
+  {
+    "logid": "fcceea07c32d",
+    "date": "20220801",
+    "time": "1700",
+    "contents": "SNS",
+    "title": "Instagram Live　小川桜花・菱田未渚美",
+    "groups": [
+      "G2",
+      "YOK",
+      "MNM"
     ]
   },
   {
@@ -169218,6 +173536,18 @@
     ]
   },
   {
+    "logid": "013f9de59e9f",
+    "date": "20220728",
+    "time": "1700",
+    "contents": "SNS",
+    "title": "TikTok Live　小田柚葉・原田都愛",
+    "groups": [
+      "G2",
+      "YZH",
+      "TOA"
+    ]
+  },
+  {
     "logid": "ac5f088845a5",
     "date": "20220728",
     "time": "1200",
@@ -169299,6 +173629,18 @@
     "groups": [
       "L2",
       "TBK"
+    ]
+  },
+  {
+    "logid": "c0b8ada4f1bb",
+    "date": "20220727",
+    "time": "1730",
+    "contents": "SNS",
+    "title": "Instagram Live　佐藤栞奈・佐藤妃希",
+    "groups": [
+      "L2",
+      "KAN",
+      "KIK"
     ]
   },
   {
@@ -169952,6 +174294,18 @@
     ]
   },
   {
+    "logid": "368c5f482e2d",
+    "date": "20220721",
+    "time": "1800",
+    "contents": "SNS",
+    "title": "TikTok Live　小川桜花・菱田未渚美",
+    "groups": [
+      "G2",
+      "YOK",
+      "MNM"
+    ]
+  },
+  {
     "logid": "c6c5281068bd",
     "date": "20220721",
     "time": "1700",
@@ -170065,6 +174419,18 @@
       "G2",
       "YZH",
       "TOA"
+    ]
+  },
+  {
+    "logid": "1f4a3dcb1cb9",
+    "date": "20220720",
+    "time": "1730",
+    "contents": "SNS",
+    "title": "Instagram Live　山口莉愛・杉浦優來",
+    "groups": [
+      "L2",
+      "RIN",
+      "YUR"
     ]
   },
   {
@@ -170572,6 +174938,17 @@
     "groups": [
       "L2",
       "TBK"
+    ]
+  },
+  {
+    "logid": "7c478f4d7d0c",
+    "date": "20220715",
+    "time": "1730",
+    "contents": "SNS",
+    "title": "Instagram Live　原田都愛",
+    "groups": [
+      "G2",
+      "TOA"
     ]
   },
   {
@@ -171486,6 +175863,18 @@
     ]
   },
   {
+    "logid": "e136f8a41128",
+    "date": "20220707",
+    "time": "1730",
+    "contents": "SNS",
+    "title": "Instagram Live　深澤日彩・森朱里",
+    "groups": [
+      "L2",
+      "HIR",
+      "AKR"
+    ]
+  },
+  {
     "logid": "52be527d52e5",
     "date": "20220707",
     "time": "1700",
@@ -171599,6 +175988,18 @@
     "groups": [
       "L2",
       "RRK"
+    ]
+  },
+  {
+    "logid": "f1bb541b2445",
+    "date": "20220706",
+    "time": "1930",
+    "contents": "SNS",
+    "title": "TikTok Live　増田來亜・菱田未渚美",
+    "groups": [
+      "G2",
+      "KUR",
+      "MNM"
     ]
   },
   {
@@ -171788,6 +176189,18 @@
     ]
   },
   {
+    "logid": "04a3d37d9c17",
+    "date": "20220704",
+    "time": "1715",
+    "contents": "SNS",
+    "title": "Instagram Live　隅谷百花・菱田未渚美",
+    "groups": [
+      "G2",
+      "MMK",
+      "MNM"
+    ]
+  },
+  {
     "logid": "4a25ed1ca13f",
     "date": "20220704",
     "time": "1700",
@@ -171956,6 +176369,18 @@
     "setlistid": "202207031300",
     "tags": [
       "Zepp Nagoya"
+    ]
+  },
+  {
+    "logid": "6c24fcceb406",
+    "date": "20220703",
+    "time": "1230",
+    "contents": "SNS",
+    "title": "TikTok Live　鶴屋美咲・山口綺羅",
+    "groups": [
+      "G2",
+      "MSK",
+      "KIR"
     ]
   },
   {
@@ -172347,6 +176772,30 @@
     ]
   },
   {
+    "logid": "8c3405abcc6c",
+    "date": "20220629",
+    "time": "1800",
+    "contents": "SNS",
+    "title": "Instagram Live　山口莉愛・佐藤栞奈",
+    "groups": [
+      "L2",
+      "RIN",
+      "KAN"
+    ]
+  },
+  {
+    "logid": "bc0f0c4c4e7b",
+    "date": "20220629",
+    "time": "1800",
+    "contents": "SNS",
+    "title": "Instagram Live　鶴屋美咲・菱田未渚美",
+    "groups": [
+      "G2",
+      "MSK",
+      "MNM"
+    ]
+  },
+  {
     "logid": "9c2d8332ac2d",
     "date": "20220629",
     "time": "1200",
@@ -172719,6 +177168,19 @@
     ]
   },
   {
+    "logid": "ce6af479d7c7",
+    "date": "20220626",
+    "time": "1715",
+    "contents": "SNS",
+    "title": "Instagram Live　杉浦優來・深澤日彩・比嘉優和",
+    "groups": [
+      "L2",
+      "YUR",
+      "HIR",
+      "YUW"
+    ]
+  },
+  {
     "logid": "f1a0e025a356",
     "date": "20220626",
     "time": "1200",
@@ -173037,6 +177499,20 @@
       "KIR",
       "TOA",
       "RAN"
+    ]
+  },
+  {
+    "logid": "b5fc7dbb1d9a",
+    "date": "20220623",
+    "time": "1845",
+    "contents": "SNS",
+    "title": "Instagram Live　永山椿・深澤日彩・比嘉優和・佐藤栞奈",
+    "groups": [
+      "L2",
+      "TBK",
+      "HIR",
+      "YUW",
+      "KAN"
     ]
   },
   {
@@ -173563,6 +178039,18 @@
     ]
   },
   {
+    "logid": "bbee8d0e6d04",
+    "date": "20220618",
+    "time": "1830",
+    "contents": "SNS",
+    "title": "TikTok Live　山口莉愛・佐藤栞奈",
+    "groups": [
+      "L2",
+      "RIN",
+      "KAN"
+    ]
+  },
+  {
     "logid": "a7b59be9879a",
     "date": "20220618",
     "time": "1800",
@@ -173619,6 +178107,18 @@
       "MNM",
       "KIR",
       "TOA",
+      "RAN"
+    ]
+  },
+  {
+    "logid": "c2f4f9c7da7a",
+    "date": "20220618",
+    "time": "1445",
+    "contents": "SNS",
+    "title": "Instagram Live　山口綺羅・石井蘭",
+    "groups": [
+      "G2",
+      "KIR",
       "RAN"
     ]
   },
@@ -174574,6 +179074,30 @@
     ]
   },
   {
+    "logid": "3370dee5b81e",
+    "date": "20220610",
+    "time": "1830",
+    "contents": "SNS",
+    "title": "Instagram Live　比嘉優和・上村梨々香",
+    "groups": [
+      "L2",
+      "YUW",
+      "RRK"
+    ]
+  },
+  {
+    "logid": "1b22798ac95c",
+    "date": "20220610",
+    "time": "1715",
+    "contents": "SNS",
+    "title": "TikTok Live　増田來亜・山口綺羅",
+    "groups": [
+      "G2",
+      "KUR",
+      "KIR"
+    ]
+  },
+  {
     "logid": "a8833df91250",
     "date": "20220610",
     "time": "1200",
@@ -174793,6 +179317,30 @@
     "groups": [
       "L2",
       "YUR"
+    ]
+  },
+  {
+    "logid": "961ce0bcad60",
+    "date": "20220608",
+    "time": "1830",
+    "contents": "SNS",
+    "title": "Instagram Live　杉浦優來・佐藤栞奈",
+    "groups": [
+      "L2",
+      "YUR",
+      "KAN"
+    ]
+  },
+  {
+    "logid": "a1468e5754ab",
+    "date": "20220608",
+    "time": "1715",
+    "contents": "SNS",
+    "title": "Instagram Live　鶴屋美咲・菱田未渚美",
+    "groups": [
+      "G2",
+      "MSK",
+      "MNM"
     ]
   },
   {
@@ -175435,6 +179983,44 @@
     ]
   },
   {
+    "logid": "14d79a8a3f0a",
+    "date": "20220602",
+    "time": "1850",
+    "contents": "SNS",
+    "title": "TikTok Live　Lucky²",
+    "groups": [
+      "L2",
+      "RIN",
+      "YUR",
+      "TBK",
+      "HIR",
+      "YUW",
+      "KAN",
+      "RRK",
+      "AKR",
+      "KIK"
+    ]
+  },
+  {
+    "logid": "d4ef956beba4",
+    "date": "20220602",
+    "time": "1830",
+    "contents": "SNS",
+    "title": "Instagram Live　Lucky²",
+    "groups": [
+      "L2",
+      "RIN",
+      "YUR",
+      "TBK",
+      "HIR",
+      "YUW",
+      "KAN",
+      "RRK",
+      "AKR",
+      "KIK"
+    ]
+  },
+  {
     "logid": "57e118a15991",
     "date": "20220602",
     "time": "1700",
@@ -176064,6 +180650,30 @@
     ]
   },
   {
+    "logid": "548297e29c0c",
+    "date": "20220528",
+    "time": "1600",
+    "contents": "SNS",
+    "title": "TikTok Live　隅谷百花・増田來亜",
+    "groups": [
+      "G2",
+      "MMK",
+      "KUR"
+    ]
+  },
+  {
+    "logid": "58c643ad3482",
+    "date": "20220528",
+    "time": "1530",
+    "contents": "SNS",
+    "title": "TikTok Live　山口綺羅・原田都愛",
+    "groups": [
+      "G2",
+      "KIR",
+      "TOA"
+    ]
+  },
+  {
     "logid": "2e906dff71e4",
     "date": "20220528",
     "time": "1200",
@@ -176131,6 +180741,18 @@
     "groups": [
       "L2",
       "RIN"
+    ]
+  },
+  {
+    "logid": "2fc3bc18683c",
+    "date": "20220527",
+    "time": "1830",
+    "contents": "SNS",
+    "title": "TikTok Live　永山椿・比嘉優和",
+    "groups": [
+      "L2",
+      "TBK",
+      "YUW"
     ]
   },
   {
@@ -176240,6 +180862,17 @@
     ]
   },
   {
+    "logid": "05a56c9df4e6",
+    "date": "20220526",
+    "time": "1900",
+    "contents": "SNS",
+    "title": "Instagram Live　山口莉愛",
+    "groups": [
+      "L2",
+      "RIN"
+    ]
+  },
+  {
     "logid": "12e2169b47fc",
     "date": "20220526",
     "time": "1700",
@@ -176323,6 +180956,18 @@
     "groups": [
       "L2",
       "YUR"
+    ]
+  },
+  {
+    "logid": "d4c04620816d",
+    "date": "20220525",
+    "time": "1930",
+    "contents": "SNS",
+    "title": "Instagram Live　小川桜花・菱田未渚美",
+    "groups": [
+      "G2",
+      "YOK",
+      "MNM"
     ]
   },
   {
@@ -176610,6 +181255,18 @@
     ]
   },
   {
+    "logid": "f6c14c617eaf",
+    "date": "20220522",
+    "time": "1500",
+    "contents": "SNS",
+    "title": "Instagram Live　隅谷百花・鶴屋美咲",
+    "groups": [
+      "G2",
+      "MMK",
+      "MSK"
+    ]
+  },
+  {
     "logid": "b11093710e1f",
     "date": "20220522",
     "time": "1430",
@@ -176756,6 +181413,17 @@
     "display_pc": "比嘉優和　楽しかったぁ💕",
     "display_sp": "比嘉優和　楽しかったぁ💕",
     "url": "https://girls2-fc.jp/page/lucky2blogs/657761698953823169",
+    "groups": [
+      "L2",
+      "YUW"
+    ]
+  },
+  {
+    "logid": "1121c8efba5e",
+    "date": "20220520",
+    "time": "1830",
+    "contents": "SNS",
+    "title": "Instagram Live　比嘉優和",
     "groups": [
       "L2",
       "YUW"
@@ -177373,6 +182041,18 @@
     ]
   },
   {
+    "logid": "f7b55e2ef695",
+    "date": "20220513",
+    "time": "1800",
+    "contents": "SNS",
+    "title": "Instagram Live　永山椿・佐藤栞奈",
+    "groups": [
+      "L2",
+      "TBK",
+      "KAN"
+    ]
+  },
+  {
     "logid": "3bc11e9fa7ed",
     "date": "20220513",
     "time": "1200",
@@ -177621,6 +182301,18 @@
     "groups": [
       "L2",
       "YUR"
+    ]
+  },
+  {
+    "logid": "7d893abe7443",
+    "date": "20220510",
+    "time": "1415",
+    "contents": "SNS",
+    "title": "TikTok Live　増田來亜・山口綺羅",
+    "groups": [
+      "G2",
+      "KUR",
+      "KIR"
     ]
   },
   {
@@ -177902,6 +182594,18 @@
     "groups": [
       "L2",
       "YUR"
+    ]
+  },
+  {
+    "logid": "ec1fc77230c8",
+    "date": "20220507",
+    "time": "1300",
+    "contents": "SNS",
+    "title": "Instagram Live　杉浦優來・深澤日彩",
+    "groups": [
+      "L2",
+      "YUR",
+      "HIR"
     ]
   },
   {
@@ -178740,6 +183444,25 @@
     ]
   },
   {
+    "logid": "5805a2503d48",
+    "date": "20220427",
+    "time": "1600",
+    "contents": "SNS",
+    "title": "Instagram Live　Girls²",
+    "groups": [
+      "G2",
+      "YZH",
+      "MMK",
+      "MSK",
+      "YOK",
+      "KUR",
+      "MNM",
+      "KIR",
+      "TOA",
+      "RAN"
+    ]
+  },
+  {
     "logid": "361a23b62c40",
     "date": "20220427",
     "time": "1200",
@@ -178851,6 +183574,18 @@
     "time": "",
     "contents": "ANNIVERSARY",
     "ref": "9cfc0ece12a7"
+  },
+  {
+    "logid": "2d5769e38982",
+    "date": "20220426",
+    "time": "1830",
+    "contents": "SNS",
+    "title": "Instagram Live　山口莉愛・比嘉優和",
+    "groups": [
+      "L2",
+      "RIN",
+      "YUW"
+    ]
   },
   {
     "logid": "05f6852a518a",
@@ -179051,6 +183786,17 @@
     "groups": [
       "L2",
       "RIN"
+    ]
+  },
+  {
+    "logid": "2a2be8ee1ce4",
+    "date": "20220424",
+    "time": "1300",
+    "contents": "SNS",
+    "title": "Instagram Live　永山椿",
+    "groups": [
+      "L2",
+      "TBK"
     ]
   },
   {
@@ -179732,6 +184478,17 @@
     ]
   },
   {
+    "logid": "1e2827973678",
+    "date": "20220416",
+    "time": "1300",
+    "contents": "SNS",
+    "title": "Instagram Live　杉浦優來",
+    "groups": [
+      "L2",
+      "YUR"
+    ]
+  },
+  {
     "logid": "065a8eb69ca3",
     "date": "20220416",
     "time": "1200",
@@ -180206,6 +184963,18 @@
     ],
     "tags": [
       "がるがるちゃんねる"
+    ]
+  },
+  {
+    "logid": "467a22efedd7",
+    "date": "20220411",
+    "time": "1700",
+    "contents": "SNS",
+    "title": "TikTok Live　小川桜花・山口綺羅",
+    "groups": [
+      "G2",
+      "YOK",
+      "KIR"
     ]
   },
   {
@@ -180751,6 +185520,18 @@
     ]
   },
   {
+    "logid": "00c0a2a08445",
+    "date": "20220405",
+    "time": "1830",
+    "contents": "SNS",
+    "title": "Instagram Live　比嘉優和・佐藤栞奈",
+    "groups": [
+      "L2",
+      "YUW",
+      "KAN"
+    ]
+  },
+  {
     "logid": "c04df7d93976",
     "date": "20220405",
     "time": "1200",
@@ -181028,6 +185809,18 @@
     ]
   },
   {
+    "logid": "91a37bb92a54",
+    "date": "20220402",
+    "time": "1400",
+    "contents": "SNS",
+    "title": "Instagram Live　隅谷百花・菱田未渚美",
+    "groups": [
+      "G2",
+      "MMK",
+      "MNM"
+    ]
+  },
+  {
     "logid": "16c2896e851f",
     "date": "20220402",
     "time": "1200",
@@ -181094,6 +185887,18 @@
     "url": "https://girls2-fc.jp/page/lucky2blogs/640013072567632937",
     "groups": [
       "L2",
+      "YUR"
+    ]
+  },
+  {
+    "logid": "fc15d4953499",
+    "date": "20220401",
+    "time": "1530",
+    "contents": "SNS",
+    "title": "Instagram Live　山口莉愛・杉浦優來",
+    "groups": [
+      "L2",
+      "RIN",
       "YUR"
     ]
   },
@@ -181621,6 +186426,29 @@
     ]
   },
   {
+    "logid": "8f69b74b1261",
+    "date": "20220326",
+    "time": "1330",
+    "contents": "SNS",
+    "title": "TikTok Live　鶴屋美咲・増田來亜",
+    "groups": [
+      "G2",
+      "MSK",
+      "KUR"
+    ]
+  },
+  {
+    "logid": "64e6de713297",
+    "date": "20220326",
+    "time": "1300",
+    "contents": "SNS",
+    "title": "TikTok Live　石井蘭",
+    "groups": [
+      "G2",
+      "RAN"
+    ]
+  },
+  {
     "logid": "07753f6a1b05",
     "date": "20220326",
     "time": "1200",
@@ -181712,6 +186540,18 @@
     "setlistid": "202203251800",
     "tags": [
       "品川ステラボール"
+    ]
+  },
+  {
+    "logid": "3bb3e9487ad1",
+    "date": "20220325",
+    "time": "1600",
+    "contents": "SNS",
+    "title": "Instagram Live　小田柚葉・原田都愛",
+    "groups": [
+      "G2",
+      "YZH",
+      "TOA"
     ]
   },
   {
@@ -182635,6 +187475,18 @@
     ]
   },
   {
+    "logid": "549dec46fbca",
+    "date": "20220315",
+    "time": "1700",
+    "contents": "SNS",
+    "title": "Instagram Live　深澤日彩・比嘉優和",
+    "groups": [
+      "L2",
+      "HIR",
+      "YUW"
+    ]
+  },
+  {
     "logid": "b5bf8959cc07",
     "date": "20220315",
     "time": "1200",
@@ -183287,6 +188139,18 @@
     "setlistid": "202203081800",
     "tags": [
       "なんばHatch"
+    ]
+  },
+  {
+    "logid": "453582f8ebe7",
+    "date": "20220308",
+    "time": "1630",
+    "contents": "SNS",
+    "title": "Instagram Live　増田來亜・石井蘭",
+    "groups": [
+      "G2",
+      "KUR",
+      "RAN"
     ]
   },
   {
@@ -184871,6 +189735,18 @@
     ]
   },
   {
+    "logid": "0d698fc6db38",
+    "date": "20220219",
+    "time": "1430",
+    "contents": "SNS",
+    "title": "Instagram Live　小田柚葉・増田來亜",
+    "groups": [
+      "G2",
+      "YZH",
+      "KUR"
+    ]
+  },
+  {
     "logid": "587dce16d41d",
     "date": "20220219",
     "time": "1200",
@@ -185308,6 +190184,18 @@
     ]
   },
   {
+    "logid": "ec1d86388085",
+    "date": "20220214",
+    "time": "1730",
+    "contents": "SNS",
+    "title": "TikTok Live　原田都愛・石井蘭",
+    "groups": [
+      "G2",
+      "TOA",
+      "RAN"
+    ]
+  },
+  {
     "logid": "e6d406cf0cab",
     "date": "20220214",
     "time": "1700",
@@ -185495,6 +190383,29 @@
     ]
   },
   {
+    "logid": "23ea124e91bf",
+    "date": "20220212",
+    "time": "1400",
+    "contents": "SNS",
+    "title": "Instagram Live　杉浦優來",
+    "groups": [
+      "L2",
+      "YUR"
+    ]
+  },
+  {
+    "logid": "774f80fc5433",
+    "date": "20220212",
+    "time": "1300",
+    "contents": "SNS",
+    "title": "Instagram Live　小川桜花・菱田未渚美",
+    "groups": [
+      "G2",
+      "YOK",
+      "MNM"
+    ]
+  },
+  {
     "logid": "a8d4d5f3d8c5",
     "date": "20220212",
     "time": "1200",
@@ -185654,6 +190565,17 @@
       "KIR",
       "TOA",
       "RAN"
+    ]
+  },
+  {
+    "logid": "fc23dccdf769",
+    "date": "20220210",
+    "time": "1830",
+    "contents": "SNS",
+    "title": "Instagram Live　佐藤栞奈",
+    "groups": [
+      "L2",
+      "KAN"
     ]
   },
   {
