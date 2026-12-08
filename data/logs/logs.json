@@ -1909,6 +1909,56 @@
     ]
   },
   {
+    "logid": "aa0c33c9bd91",
+    "date": "20261209",
+    "time": "0950",
+    "contents": "TV",
+    "title": "フジテレビ系「ノンストップ!」",
+    "groups": [
+      "G2",
+      "YZH",
+      "MMK",
+      "MSK",
+      "YOK",
+      "KUR",
+      "MNM",
+      "KIR",
+      "L2",
+      "RIN",
+      "TBK",
+      "HIR",
+      "YUW",
+      "KAN",
+      "RRK",
+      "AKR",
+      "KIK"
+    ],
+    "tags": [
+      "LDH LIVE EXPO"
+    ],
+    "sns": [
+      {
+        "type": "x",
+        "urls": [
+          {
+            "url": "https://x.com/nonstop_fujitv/status/2130245894687822154",
+            "member": [],
+            "tags": [
+              "ノンストップ"
+            ]
+          },
+          {
+            "url": "https://x.com/Girls2_official/status/2130254542742913103",
+            "member": [],
+            "tags": [
+              "ご覧ください"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
     "logid": "05ded06556b4",
     "date": "20261208",
     "time": "2359",
