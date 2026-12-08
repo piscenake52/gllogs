@@ -2128,6 +2128,33 @@
     ]
   },
   {
+    "logid": "351a995b6449",
+    "date": "20261208",
+    "time": "",
+    "contents": "SNS",
+    "title": "SNS　Girls²",
+    "groups": [
+      "G2",
+      "KUR"
+    ],
+    "sns": [
+      {
+        "type": "x",
+        "urls": [
+          {
+            "url": "https://x.com/Girls2_official/status/2130217800296014025",
+            "member": [
+              "KUR"
+            ],
+            "tags": [
+              "ラジオ出演情報"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
     "logid": "4367be2b9579",
     "date": "20261207",
     "time": "2359",
