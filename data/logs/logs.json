@@ -2211,6 +2211,34 @@
     ]
   },
   {
+    "logid": "0f702a087367",
+    "date": "20261208",
+    "time": "",
+    "contents": "SNS",
+    "title": "SNS　ワンダンス",
+    "groups": [
+      "G2",
+      "KIR"
+    ],
+    "sns": [
+      {
+        "type": "x",
+        "urls": [
+          {
+            "url": "https://x.com/Girls2_official/status/2130261575605125571",
+            "member": [
+              "KIR"
+            ],
+            "tags": [
+              "ワンダンス公開中",
+              "ON⇄KIRA"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
     "logid": "4367be2b9579",
     "date": "20261207",
     "time": "2359",
