@@ -123990,6 +123990,52 @@
     ]
   },
   {
+    "logid": "9d1683a76340",
+    "date": "20240515",
+    "time": "1930",
+    "contents": "SNS",
+    "title": "Instagram Live　小川桜花・菱田未渚美・RUI・YUNA・HINATA",
+    "groups": [
+      "G2",
+      "YOK",
+      "MNM"
+    ],
+    "sns": [
+      {
+        "type": "x",
+        "urls": [
+          {
+            "url": "https://x.com/iscream_ldh/status/1790343924193870170",
+            "member": []
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "logid": "55440dfe2def",
+    "date": "20240515",
+    "time": "1930",
+    "contents": "CL",
+    "title": "CLキャス　小川桜花・菱田未渚美・RUI・YUNA・HINATA",
+    "groups": [
+      "G2",
+      "YOK",
+      "MNM"
+    ],
+    "sns": [
+      {
+        "type": "x",
+        "urls": [
+          {
+            "url": "https://x.com/iscream_ldh/status/1790343924193870170",
+            "member": []
+          }
+        ]
+      }
+    ]
+  },
+  {
     "logid": "89907d8449bb",
     "date": "20240515",
     "time": "1200",
@@ -124830,6 +124876,66 @@
     ],
     "tags": [
       "がるがるちゃんねる"
+    ]
+  },
+  {
+    "logid": "a02c9cef5237",
+    "date": "20240430",
+    "time": "1915",
+    "contents": "CL",
+    "title": "CLキャス　Girls²・iScream",
+    "groups": [
+      "G2",
+      "YZH",
+      "MMK",
+      "MSK",
+      "YOK",
+      "KUR",
+      "MNM",
+      "KIR",
+      "TOA",
+      "RAN"
+    ],
+    "sns": [
+      {
+        "type": "x",
+        "urls": [
+          {
+            "url": "https://x.com/CL_OFFICIAL_ACC/status/1784561785066197444",
+            "member": []
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "logid": "90df4ff0a3a9",
+    "date": "20240430",
+    "time": "1900",
+    "contents": "SNS",
+    "title": "Instagram Live　Girls²・iScream",
+    "groups": [
+      "G2",
+      "YZH",
+      "MMK",
+      "MSK",
+      "YOK",
+      "KUR",
+      "MNM",
+      "KIR",
+      "TOA",
+      "RAN"
+    ],
+    "sns": [
+      {
+        "type": "x",
+        "urls": [
+          {
+            "url": "https://x.com/CL_OFFICIAL_ACC/status/1784561785066197444",
+            "member": []
+          }
+        ]
+      }
     ]
   },
   {
@@ -142303,6 +142409,25 @@
     ],
     "tags": [
       "がるがるトーク"
+    ]
+  },
+  {
+    "logid": "01ea287e7ce9",
+    "date": "20230913",
+    "time": "1930",
+    "contents": "SNS",
+    "title": "Instagram Live　Girls²・iScream",
+    "groups": [
+      "G2",
+      "YZH",
+      "MMK",
+      "MSK",
+      "YOK",
+      "KUR",
+      "MNM",
+      "KIR",
+      "TOA",
+      "RAN"
     ]
   },
   {
