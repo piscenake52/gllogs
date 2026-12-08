@@ -2372,6 +2372,7 @@
     "groups": [
       "G2",
       "MMK",
+      "MSK",
       "KUR"
     ],
     "sns": [
@@ -2411,6 +2412,20 @@
             "tags": [
               "CL",
               "WEEKLY SCHEDULE"
+            ]
+          }
+        ]
+      },
+      {
+        "type": "instagram",
+        "urls": [
+          {
+            "url": "https://www.instagram.com/p/Dgr10rxmG6B/",
+            "member": [
+              "MSK"
+            ],
+            "tags": [
+              "お花柄集めがち"
             ]
           }
         ]
