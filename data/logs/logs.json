@@ -2055,6 +2055,38 @@
     ]
   },
   {
+    "logid": "5e396c5f94b6",
+    "date": "20261209",
+    "time": "",
+    "contents": "SNS",
+    "title": "SNS　Laki",
+    "groups": [
+      "L2",
+      "RIN",
+      "TBK",
+      "HIR",
+      "YUW",
+      "KAN",
+      "RRK",
+      "AKR",
+      "KIK"
+    ],
+    "sns": [
+      {
+        "type": "x",
+        "urls": [
+          {
+            "url": "https://x.com/Laki922official/status/2130592606719807758",
+            "member": [],
+            "tags": [
+              "SOLD OUT"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
     "logid": "05ded06556b4",
     "date": "20261208",
     "time": "2359",
