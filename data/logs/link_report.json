@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-09T03:25:58Z",
+ "updated": "2026-12-10T07:28:58Z",
  "total": 12330,
- "checked": 11244,
- "ng": 39,
+ "checked": 11494,
+ "ng": 43,
  "items": [
   {
    "url": "https://girls2-fc.jp/page/magicaltelephone/Girls2_65",
@@ -184,6 +184,20 @@
    "since": 1796114256
   },
   {
+   "url": "https://www.ldh-liveschedule.jp/sys/tour/44706/",
+   "logids": [
+    "546102244903",
+    "ec18c3745b81",
+    "b481e6ad4207",
+    "72235419495f"
+   ],
+   "fields": [
+    "url"
+   ],
+   "reason": "HTTP 404",
+   "since": 1796887738
+  },
+  {
    "url": "https://girls2-fc.jp/page/wallpaper",
    "logids": [
     "57e630001484"
@@ -272,6 +286,17 @@
    "since": 1796786690
   },
   {
+   "url": "https://store-girls2.lucky2.jp/s/e09/news/detail/10037?ima=5540",
+   "logids": [
+    "8029e04a3e8c"
+   ],
+   "fields": [
+    "url"
+   ],
+   "reason": "HTTP 404",
+   "since": 1796887734
+  },
+  {
    "url": "https://qlover.jp/girls/audio/smDsZvThwnXbWE2n9oJq6nRY",
    "logids": [
     "8a7fe1464548"
@@ -281,6 +306,37 @@
    ],
    "reason": "HTTP 404",
    "since": 1796786739
+  },
+  {
+   "url": "https://www.joqr.co.jp/qr/program/lucky/",
+   "logids": [
+    "8db2490a940c",
+    "c7ab8f106635",
+    "38405f5fe845",
+    "5eb7577f3244",
+    "4fd9e070fe0d",
+    "b40c40383c9f",
+    "b962445fc88d",
+    "7e9254b1bd81",
+    "204168734476",
+    "82fc89ef2f5e",
+    "542cb71de2c2",
+    "e2e1ec66855c",
+    "48ffcb92a590",
+    "dcbbbad40d49",
+    "ec10bd805c85",
+    "00d59d45a54d",
+    "44112c7255bb",
+    "2b639dccd99b",
+    "196a6cc9d1aa",
+    "124853d5f53e",
+    "e62828cbec5b"
+   ],
+   "fields": [
+    "url"
+   ],
+   "reason": "HTTP 404",
+   "since": 1796887736
   },
   {
    "url": "https://qlover.jp/girls/articles/news/ar5ZxfAEHpaf7STwgHZ7F9ak",
@@ -303,6 +359,17 @@
    ],
    "reason": "HTTP 404",
    "since": 1796786748
+  },
+  {
+   "url": "https://www.greenland.co.jp/park/girls-park-2022-summer/",
+   "logids": [
+    "996d029789d2"
+   ],
+   "fields": [
+    "url"
+   ],
+   "reason": "HTTP 404",
+   "since": 1796887735
   },
   {
    "url": "https://qlover.jp/girls/video/smFJ3gwXDzvR99hW8uq6pTmi",
