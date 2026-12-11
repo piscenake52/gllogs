@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-10T07:28:58Z",
- "total": 12330,
- "checked": 11494,
- "ng": 43,
+ "updated": "2026-12-11T09:02:50Z",
+ "total": 12338,
+ "checked": 11744,
+ "ng": 44,
  "items": [
   {
    "url": "https://girls2-fc.jp/page/magicaltelephone/Girls2_65",
@@ -115,6 +115,17 @@
    "since": 1796786757
   },
   {
+   "url": "https://www.tv-asahi.co.jp/ch/contents/variety/0908/",
+   "logids": [
+    "2275e6c5523d"
+   ],
+   "fields": [
+    "url"
+   ],
+   "reason": "HTTP 404",
+   "since": 1796979770
+  },
+  {
    "url": "https://qlover.jp/girls/video/smk55bdTeSEKyVYbarsvmwKi",
    "logids": [
     "2fce6b71c98a"
@@ -139,8 +150,7 @@
   {
    "url": "https://girls2-fc.jp/page/girls2radio/",
    "logids": [
-    "346c23a4470d",
-    "82e9cee4b297"
+    "346c23a4470d"
    ],
    "fields": [
     "url"
