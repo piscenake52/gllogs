@@ -2059,6 +2059,47 @@
     ]
   },
   {
+    "logid": "34cfa5bd7e30",
+    "date": "20261212",
+    "time": "",
+    "contents": "SNS",
+    "title": "SNS　Laki",
+    "groups": [
+      "L2",
+      "RIN",
+      "TBK",
+      "HIR",
+      "YUW",
+      "KAN",
+      "RRK",
+      "AKR",
+      "KIK"
+    ],
+    "sns": [
+      {
+        "type": "instagram",
+        "urls": [
+          {
+            "url": "https://www.instagram.com/reel/Dg2ZwQYRozI/",
+            "member": [
+              "RIN",
+              "TBK",
+              "HIR",
+              "YUW",
+              "KAN",
+              "RRK",
+              "AKR",
+              "KIK"
+            ],
+            "tags": [
+              "my choreographyyy"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
     "logid": "9217ba824402",
     "date": "20261211",
     "time": "2000",
