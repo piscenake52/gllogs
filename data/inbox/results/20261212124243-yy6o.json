@@ -1,0 +1,12 @@
+{
+ "id": "20261212124243-yy6o",
+ "status": "done",
+ "time": "2026-12-12 12:43:02 JST",
+ "template": "queue_logs",
+ "queue_files": [
+  "data/logs/queue/20261212124243-yy6o.json"
+ ],
+ "errors": [],
+ "notes": [],
+ "skipped": false
+}
