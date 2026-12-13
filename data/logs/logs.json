@@ -1911,6 +1911,46 @@
     ]
   },
   {
+    "logid": "16d490e11f28",
+    "date": "20261213",
+    "time": "",
+    "contents": "SNS",
+    "title": "SNS　Girls²",
+    "groups": [
+      "G2",
+      "YZH",
+      "MMK",
+      "MSK",
+      "YOK",
+      "KUR",
+      "MNM",
+      "KIR"
+    ],
+    "sns": [
+      {
+        "type": "x",
+        "urls": [
+          {
+            "url": "https://x.com/Girls2_official/status/2132044235138642275",
+            "member": [
+              "YZH",
+              "MMK",
+              "MSK",
+              "YOK",
+              "KUR",
+              "MNM",
+              "KIR"
+            ],
+            "tags": [
+              "リハーサル順調です",
+              "アメコ"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
     "logid": "02ee7082fbfc",
     "date": "20261212",
     "time": "2300",
