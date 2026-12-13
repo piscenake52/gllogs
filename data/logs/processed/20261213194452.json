@@ -1,0 +1,42 @@
+{
+  "date": "20261220",
+  "time": "1830",
+  "contents": "RADIO",
+  "title": "Fm yokohama「RADIO MASHUP」",
+  "url": "https://www.fmyokohama.co.jp/program/radiomashup",
+  "groups": [
+    "L2",
+    "YUW",
+    "AKR"
+  ],
+  "sns": [
+    {
+      "type": "x",
+      "urls": [
+        {
+          "url": "https://x.com/Laki922official/status/2132052913618890788",
+          "member": [],
+          "tags": [
+            "出演決定"
+          ]
+        }
+      ]
+    }
+  ],
+  "_repeat": [
+    {
+      "date": "20261220",
+      "time": "1830",
+      "contents": "RADIO",
+      "url": "https://www.fmyokohama.co.jp/program/radiomashup"
+    },
+    {
+      "date": "20261227",
+      "time": "1830",
+      "title": "Fm yokohama「RADIO MASHUP」",
+      "contents": "RADIO",
+      "url": "https://www.fmyokohama.co.jp/program/radiomashup"
+    }
+  ],
+  "_issue": "4471"
+}
