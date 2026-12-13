@@ -2209,6 +2209,33 @@
     ]
   },
   {
+    "logid": "0f8141dbbb50",
+    "date": "20261211",
+    "time": "",
+    "contents": "SNS",
+    "title": "SNS　Girls²",
+    "groups": [
+      "G2",
+      "KUR"
+    ],
+    "sns": [
+      {
+        "type": "instagram",
+        "urls": [
+          {
+            "url": "https://www.instagram.com/reel/DgzXz0Azrkf/",
+            "member": [
+              "KUR"
+            ],
+            "tags": [
+              "DIGVII"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
     "logid": "ca028b9f7bc7",
     "date": "20261210",
     "time": "1800",
