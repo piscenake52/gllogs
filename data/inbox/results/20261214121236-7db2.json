@@ -1,0 +1,12 @@
+{
+ "id": "20261214121236-7db2",
+ "status": "done",
+ "time": "2026-12-14 12:12:54 JST",
+ "template": "queue_logs",
+ "queue_files": [
+  "data/logs/queue/20261214121236-7db2.json"
+ ],
+ "errors": [],
+ "notes": [],
+ "skipped": false
+}
