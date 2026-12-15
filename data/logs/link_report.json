@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-14T07:32:59Z",
- "total": 12351,
- "checked": 12351,
+ "updated": "2026-12-15T14:01:29Z",
+ "total": 12358,
+ "checked": 12358,
  "ng": 44,
  "items": [
   {
@@ -417,8 +417,7 @@
   {
    "url": "https://girls2-fc.jp/page/lucky2radio/",
    "logids": [
-    "b1ab0cf9e456",
-    "2e105a8bad53"
+    "b1ab0cf9e456"
    ],
    "fields": [
     "url"
