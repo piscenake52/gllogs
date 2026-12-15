@@ -1,0 +1,12 @@
+{
+ "id": "20261215120249-g3gf",
+ "status": "done",
+ "time": "2026-12-15 12:03:05 JST",
+ "template": "queue_logs",
+ "queue_files": [
+  "data/logs/queue/20261215120249-g3gf.json"
+ ],
+ "errors": [],
+ "notes": [],
+ "skipped": false
+}
