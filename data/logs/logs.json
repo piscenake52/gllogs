@@ -1864,7 +1864,8 @@
     "title": "SNS　Girls²",
     "groups": [
       "G2",
-      "YZH"
+      "YZH",
+      "KUR"
     ],
     "sns": [
       {
@@ -1888,6 +1889,20 @@
             "tags": [
               "アイディール・セミナー",
               "ビジュアル解禁"
+            ]
+          }
+        ]
+      },
+      {
+        "type": "instagram",
+        "urls": [
+          {
+            "url": "https://www.instagram.com/reel/DhAUC9hMbft/",
+            "member": [
+              "KUR"
+            ],
+            "tags": [
+              "ライちゃんといると"
             ]
           }
         ]

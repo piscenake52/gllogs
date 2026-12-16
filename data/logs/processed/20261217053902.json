@@ -1,0 +1,25 @@
+{
+  "logid": "44c44dc2aa16",
+  "groups": [
+    "G2",
+    "YZH",
+    "KUR"
+  ],
+  "sns": [
+    {
+      "type": "instagram",
+      "urls": [
+        {
+          "url": "https://www.instagram.com/reel/DhAUC9hMbft/",
+          "member": [
+            "KUR"
+          ],
+          "tags": [
+            "ライちゃんといると"
+          ]
+        }
+      ]
+    }
+  ],
+  "_issue": "4500"
+}
