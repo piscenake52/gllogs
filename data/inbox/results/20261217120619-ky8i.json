@@ -1,0 +1,12 @@
+{
+ "id": "20261217120619-ky8i",
+ "status": "done",
+ "time": "2026-12-17 12:06:38 JST",
+ "template": "queue_logs",
+ "queue_files": [
+  "data/logs/queue/20261217120619-ky8i.json"
+ ],
+ "errors": [],
+ "notes": [],
+ "skipped": false
+}
