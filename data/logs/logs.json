@@ -438,6 +438,23 @@
     ]
   },
   {
+    "logid": "24699326963f",
+    "date": "20270125",
+    "time": "1000",
+    "contents": "GLRADIO",
+    "title": "がるらじ ～GL² family RADIO～ 山口莉愛＆比嘉優和のがるらじ　後編",
+    "display_pc": "がるらじ 山口莉愛＆比嘉優和のがるらじ　後編",
+    "display_sp": "がるらじ 山口莉愛＆比嘉優和のがるらじ　後編",
+    "groups": [
+      "G2",
+      "MSK",
+      "KIR",
+      "L2",
+      "RIN",
+      "YUW"
+    ]
+  },
+  {
     "logid": "7dc7aea31797",
     "date": "20270123",
     "time": "1730",
@@ -492,6 +509,40 @@
     ]
   },
   {
+    "logid": "3901008422e4",
+    "date": "20270120",
+    "time": "1000",
+    "contents": "GLRADIO",
+    "title": "がるらじ ～GL² family RADIO～ 鶴屋美咲＆山口綺羅のがるらじ　後編",
+    "display_pc": "がるらじ 鶴屋美咲＆山口綺羅のがるらじ　後編",
+    "display_sp": "がるらじ 鶴屋美咲＆山口綺羅のがるらじ　後編",
+    "groups": [
+      "G2",
+      "MSK",
+      "KIR",
+      "L2",
+      "RIN",
+      "YUW"
+    ]
+  },
+  {
+    "logid": "fc7765da2e8c",
+    "date": "20270115",
+    "time": "1000",
+    "contents": "GLRADIO",
+    "title": "がるらじ ～GL² family RADIO～ 山口莉愛＆比嘉優和のがるらじ　前編",
+    "display_pc": "がるらじ 山口莉愛＆比嘉優和のがるらじ　前編",
+    "display_sp": "がるらじ 山口莉愛＆比嘉優和のがるらじ　前編",
+    "groups": [
+      "G2",
+      "MSK",
+      "KIR",
+      "L2",
+      "RIN",
+      "YUW"
+    ]
+  },
+  {
     "logid": "968acaaa9898",
     "date": "20270111",
     "time": "2359",
@@ -534,6 +585,23 @@
           }
         ]
       }
+    ]
+  },
+  {
+    "logid": "4e54fe6fafc7",
+    "date": "20270110",
+    "time": "1000",
+    "contents": "GLRADIO",
+    "title": "がるらじ ～GL² family RADIO～ 鶴屋美咲＆山口綺羅のがるらじ　前編",
+    "display_pc": "がるらじ 鶴屋美咲＆山口綺羅のがるらじ　前編",
+    "display_sp": "がるらじ 鶴屋美咲＆山口綺羅のがるらじ　前編",
+    "groups": [
+      "G2",
+      "MSK",
+      "KIR",
+      "L2",
+      "RIN",
+      "YUW"
     ]
   },
   {

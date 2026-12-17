@@ -1,0 +1,46 @@
+{
+  "date": "20270110",
+  "time": "1000",
+  "contents": "GLRADIO",
+  "title": "がるらじ ～GL² family RADIO～",
+  "display_pc": "がるらじ",
+  "groups": [
+    "G2",
+    "MSK",
+    "KIR",
+    "L2",
+    "RIN",
+    "YUW"
+  ],
+  "_repeat": [
+    {
+      "date": "20270110",
+      "time": "1000",
+      "title": "がるらじ ～GL² family RADIO～ 鶴屋美咲＆山口綺羅のがるらじ　前編",
+      "contents": "GLRADIO",
+      "display_sp": "がるらじ 鶴屋美咲＆山口綺羅のがるらじ　前編"
+    },
+    {
+      "date": "20270115",
+      "time": "1000",
+      "title": "がるらじ ～GL² family RADIO～ 山口莉愛＆比嘉優和のがるらじ　前編",
+      "contents": "GLRADIO",
+      "display_sp": "がるらじ 山口莉愛＆比嘉優和のがるらじ　前編"
+    },
+    {
+      "date": "20270120",
+      "time": "1000",
+      "title": "がるらじ ～GL² family RADIO～ 鶴屋美咲＆山口綺羅のがるらじ　後編",
+      "contents": "GLRADIO",
+      "display_sp": "がるらじ 鶴屋美咲＆山口綺羅のがるらじ　後編"
+    },
+    {
+      "date": "20270125",
+      "time": "1000",
+      "title": "がるらじ ～GL² family RADIO～ 山口莉愛＆比嘉優和のがるらじ　後編",
+      "contents": "GLRADIO",
+      "display_sp": "がるらじ 山口莉愛＆比嘉優和のがるらじ　後編"
+    }
+  ],
+  "_issue": "4512"
+}
