@@ -3381,7 +3381,13 @@
     "artist": "Girls²",
     "title": "Magic Xmas",
     "link": "https://music.youtube.com/watch?v=vuG1XmFmJew",
-    "lyrics": "https://www.uta-net.com/song/402091/"
+    "lyrics": "https://www.uta-net.com/song/402091/",
+    "videos": [
+      {
+        "type": "MV",
+        "url": "https://youtu.be/Lmp_LJnWdJQ"
+      }
+    ]
   },
   {
     "artist": "Girls²",
