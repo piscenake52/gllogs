@@ -1345,6 +1345,26 @@
     ]
   },
   {
+    "logid": "42c9386efe0a",
+    "date": "20261220",
+    "time": "2000",
+    "contents": "STREAMING",
+    "title": "AWA「Girls² Special LOUNGE 〜Christmas Prelude〜」 DAY2",
+    "url": "https://mf.awa.fm/open_girls2_1219",
+    "groups": [
+      "G2",
+      "YZH",
+      "MMK",
+      "YOK",
+      "KUR",
+      "MNM",
+      "KIR"
+    ],
+    "relations": [
+      "MSK"
+    ]
+  },
+  {
     "logid": "3c024454e686",
     "date": "20261220",
     "time": "1830",
@@ -1570,6 +1590,26 @@
           }
         ]
       }
+    ]
+  },
+  {
+    "logid": "0ffa506c9280",
+    "date": "20261219",
+    "time": "2000",
+    "contents": "STREAMING",
+    "title": "AWA「Girls² Special LOUNGE 〜Christmas Prelude〜」 DAY1",
+    "url": "https://mf.awa.fm/open_girls2_1219",
+    "groups": [
+      "G2",
+      "YZH",
+      "MMK",
+      "YOK",
+      "KUR",
+      "MNM",
+      "KIR"
+    ],
+    "relations": [
+      "MSK"
     ]
   },
   {
