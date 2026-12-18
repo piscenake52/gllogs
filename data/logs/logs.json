@@ -1680,6 +1680,35 @@
     ]
   },
   {
+    "logid": "fb966e534be4",
+    "date": "20261218",
+    "time": "1900",
+    "contents": "CL",
+    "title": "LDH NEWS CAST　小川桜花",
+    "groups": [
+      "G2",
+      "YOK"
+    ],
+    "tags": [
+      "LDH NEWS CAST",
+      "kaede"
+    ],
+    "sns": [
+      {
+        "type": "x",
+        "urls": [
+          {
+            "url": "https://x.com/CL_OFFICIAL_ACC/status/2133532684802547869",
+            "member": [],
+            "tags": [
+              "LDH NEWS CAST"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
     "logid": "ccc6f1fbb0bd",
     "date": "20261218",
     "time": "1200",
@@ -1734,21 +1763,6 @@
     ],
     "tags": [
       "Gtube"
-    ]
-  },
-  {
-    "logid": "fb966e534be4",
-    "date": "20261218",
-    "time": "",
-    "contents": "CL",
-    "title": "LDH NEWS CAST　小川桜花",
-    "groups": [
-      "G2",
-      "YOK"
-    ],
-    "tags": [
-      "LDH NEWS CAST",
-      "kaede"
     ]
   },
   {
