@@ -1,16 +1,14 @@
 {
-  "logid": "d237ae5ad0a1",
+  "logid": "0ffa506c9280",
   "groups": [
     "G2",
     "YZH",
-    "MMK",
     "YOK",
     "KUR",
-    "MNM",
     "KIR"
   ],
   "relations": [
-    "MSK"
+    "!clear"
   ],
-  "_issue": "4522"
+  "_issue": "4523"
 }
