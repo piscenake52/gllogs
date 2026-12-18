@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-17T22:04:22Z",
- "total": 12366,
- "checked": 12366,
- "ng": 44,
+ "updated": "2026-12-18T21:52:28Z",
+ "total": 12372,
+ "checked": 12372,
+ "ng": 45,
  "items": [
   {
    "url": "https://girls2-fc.jp/page/magicaltelephone/Girls2_65",
@@ -183,8 +183,7 @@
   {
    "url": "https://girls2-fc.jp/page/gtube",
    "logids": [
-    "5245ca3f0cca",
-    "9a48c31ab511"
+    "5245ca3f0cca"
    ],
    "fields": [
     "url"
@@ -424,6 +423,17 @@
    ],
    "reason": "page not found (site title only)",
    "since": 1795493504
+  },
+  {
+   "url": "https://girls2-fc.jp/page/gtube/",
+   "logids": [
+    "b73aa1de5963"
+   ],
+   "fields": [
+    "url"
+   ],
+   "reason": "page not found (site title only)",
+   "since": 1797630748
   },
   {
    "url": "https://girls2-fc.jp/page/magicaltelephone/634960553151824937",
