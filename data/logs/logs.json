@@ -1624,11 +1624,13 @@
       "G2",
       "YZH",
       "MMK",
-      "MSK",
       "YOK",
       "KUR",
       "MNM",
       "KIR"
+    ],
+    "relations": [
+      "MSK"
     ],
     "tags": [
       "Magic Xmas"
