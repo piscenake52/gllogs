@@ -1604,7 +1604,7 @@
     "logid": "d237ae5ad0a1",
     "date": "20261219",
     "time": "1300",
-    "contents": "EVENT",
+    "contents": "RELEASEEVENT",
     "title": "Magic Xmasイベント",
     "url": "https://girls2-fc.jp/page/news/1257997058485256192",
     "venue": "ららぽーと横浜 セントラルガーデンKiLaLa",
@@ -1620,6 +1620,7 @@
     "relations": [
       "MSK"
     ],
+    "setlistid": "202612191300",
     "tags": [
       "Magic Xmas"
     ],
