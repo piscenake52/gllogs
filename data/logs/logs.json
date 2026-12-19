@@ -1851,6 +1851,33 @@
     ]
   },
   {
+    "logid": "d262326fb15a",
+    "date": "20261218",
+    "time": "",
+    "contents": "SNS",
+    "title": "SNS　Laki",
+    "groups": [
+      "L2",
+      "KAN"
+    ],
+    "sns": [
+      {
+        "type": "instagram",
+        "urls": [
+          {
+            "url": "https://www.instagram.com/p/DhFfVpgE_jk/",
+            "member": [
+              "KAN"
+            ],
+            "tags": [
+              "韓国どでかリボン"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
     "logid": "85514354fdd2",
     "date": "20261217",
     "time": "2200",
