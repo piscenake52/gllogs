@@ -1840,6 +1840,33 @@
     ]
   },
   {
+    "logid": "72d3c1ea0328",
+    "date": "20261219",
+    "time": "",
+    "contents": "SNS",
+    "title": "SNS　Laki",
+    "groups": [
+      "L2",
+      "KAN"
+    ],
+    "sns": [
+      {
+        "type": "instagram",
+        "urls": [
+          {
+            "url": "https://www.instagram.com/p/DhIL8pUkrk_/",
+            "member": [
+              "KAN"
+            ],
+            "tags": [
+              "Christmas Market"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
     "logid": "ebc0db1c36e9",
     "date": "20261218",
     "time": "2000",
