@@ -1867,6 +1867,33 @@
     ]
   },
   {
+    "logid": "2c0e5261e638",
+    "date": "20261219",
+    "time": "",
+    "contents": "SNS",
+    "title": "SNS　Girls²",
+    "groups": [
+      "G2",
+      "YOK"
+    ],
+    "sns": [
+      {
+        "type": "instagram",
+        "urls": [
+          {
+            "url": "https://www.instagram.com/reel/DhIYOs2Si9R/",
+            "member": [
+              "YOK"
+            ],
+            "tags": [
+              "声出演妹"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
     "logid": "ebc0db1c36e9",
     "date": "20261218",
     "time": "2000",
