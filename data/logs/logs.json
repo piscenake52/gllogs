@@ -2025,7 +2025,8 @@
     "contents": "SNS",
     "title": "SNS　Girls²",
     "groups": [
-      "G2"
+      "G2",
+      "YZH"
     ],
     "sns": [
       {
@@ -2036,6 +2037,20 @@
             "member": [],
             "tags": [
               "欠席のお知らせ"
+            ]
+          }
+        ]
+      },
+      {
+        "type": "instagram",
+        "urls": [
+          {
+            "url": "https://www.instagram.com/p/DhDE3C0EpTe/",
+            "member": [
+              "YZH"
+            ],
+            "tags": [
+              "outfit"
             ]
           }
         ]
