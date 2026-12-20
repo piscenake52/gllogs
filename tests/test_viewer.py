@@ -473,6 +473,7 @@ class TestVideoThumbnails(ViewerCase):
         pg.route("https://i.ytimg.com/**", lambda r: r.fulfill(status=200, content_type="image/svg+xml",
                                                              body='<svg xmlns="http://www.w3.org/2000/svg"/>'))
         pg.route("https://www.youtube-nocookie.com/**", lambda r: r.fulfill(status=200, content_type="text/html", body="player"))
+        pg.route("https://www.youtube.com/iframe_api", lambda r: r.abort())  # 既定では YouTube の API に出ない(各テストが必要なら差し替える)
         pg.evaluate("""() => {
             const links = document.getElementById('vidModalBody');
             document.getElementById('vidModalOverlay').classList.add('is-open');
@@ -514,6 +515,42 @@ class TestVideoThumbnails(ViewerCase):
         pg.click("#vidModalCloseBtn")
         pg.wait_for_selector("#vidModal iframe", state="detached")
         self.assertEqual(self.errors, [])
+
+    FAKE_YT_API = """
+        window.YT = { Player: function (el, opts) { window.__ytOpts = opts; window.__ytEl = el; } };
+        setTimeout(function () { window.onYouTubeIframeAPIReady && window.onYouTubeIframeAPIReady(); }, 0);
+    """
+
+    def test_blocked_embed_shows_note_and_button_link(self):
+        pg = self.setup_popup()
+        pg.route("https://www.youtube.com/iframe_api", lambda r: r.fulfill(status=200, content_type="text/javascript", body=self.FAKE_YT_API))
+        pg.click("#vidThumbSwitch")
+        pg.wait_for_selector("#vidModal .sns-modal-link.has-thumb")
+        pg.click("#vidModal .sns-modal-link")
+        self.assertIn("enablejsapi=1", pg.locator("#vidModal iframe").get_attribute("src"))
+        pg.wait_for_function("window.__ytOpts")
+        self.assertFalse(pg.is_visible("#vidModal .vid-blocked"))  # 再生できるうちは何も足さない
+        pg.evaluate("window.__ytOpts.events.onError({ data: 2 })")  # 埋め込み禁止ではないエラー(パラメータ不正)は対象外
+        self.assertFalse(pg.is_visible("#vidModal .vid-blocked"))
+        pg.evaluate("window.__ytOpts.events.onError({ data: 150 })")
+        self.assertEqual(pg.inner_text("#vidModal .vid-blocked"), "This video cannot be played here.")
+        self.assertEqual(pg.inner_text("#vidModal .vid-player a"), "Open in YouTube")
+        self.assertEqual(pg.get_attribute("#vidModal .vid-player a", "target"), "_blank")
+        self.assertEqual(pg.locator("#vidModal .vid-blocked").count(), 1)
+        pg.evaluate("window.__ytOpts.events.onError({ data: 101 })")  # 2回目以降は注記を増やさない
+        self.assertEqual(pg.locator("#vidModal .vid-blocked").count(), 1)
+        self.assertEqual(self.errors, [])
+
+    def test_api_unavailable_keeps_playing(self):
+        pg = self.setup_popup()
+        pg.route("https://www.youtube.com/iframe_api", lambda r: r.abort())
+        pg.click("#vidThumbSwitch")
+        pg.wait_for_selector("#vidModal .sns-modal-link.has-thumb")
+        pg.click("#vidModal .sns-modal-link")
+        self.assertIn("/embed/abcdefghijk?", pg.locator("#vidModal iframe").get_attribute("src"))
+        pg.wait_for_timeout(300)
+        self.assertEqual(pg.locator("#vidModal .vid-blocked").count(), 0)
+        self.assertEqual(pg.inner_text("#vidModal .vid-player a"), "Open in YouTube")
 
 
 class TestSnsEmbed(ViewerCase):
