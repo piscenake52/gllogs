@@ -1650,6 +1650,33 @@
     ]
   },
   {
+    "logid": "67655578b1a9",
+    "date": "20261220",
+    "time": "",
+    "contents": "SNS",
+    "title": "SNS　Laki",
+    "groups": [
+      "L2",
+      "RRK"
+    ],
+    "sns": [
+      {
+        "type": "instagram",
+        "urls": [
+          {
+            "url": "https://www.instagram.com/p/DhKo2nwk9Vc/",
+            "member": [
+              "RRK"
+            ],
+            "tags": [
+              "まみい"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
     "logid": "b5d19e597391",
     "date": "20261219",
     "time": "2359",
