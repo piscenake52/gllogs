@@ -1,0 +1,34 @@
+{
+  "date": "20261220",
+  "contents": "SNS",
+  "title": "SNS　Girls²",
+  "groups": [
+    "G2",
+    "MMK"
+  ],
+  "sns": [
+    {
+      "type": "instagram",
+      "urls": [
+        {
+          "url": "https://www.instagram.com/p/DhKrr0YoHWO/",
+          "member": [
+            "MMK"
+          ],
+          "with": [
+            "YZH",
+            "MSK",
+            "YOK",
+            "KUR",
+            "MNM",
+            "KIR"
+          ],
+          "tags": [
+            "マジクリ"
+          ]
+        }
+      ]
+    }
+  ],
+  "_issue": "4555"
+}
