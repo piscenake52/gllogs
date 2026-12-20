@@ -4143,7 +4143,10 @@ html:has(#glih), body:has(#glih), :has(> #glih), :has(#glih):not(#glih) { backgr
   }
 
   // ---- candidate search: a keyword in the id box lists the rows whose title contains it ----
-  function normQ(s) { return String(s == null ? '' : s).normalize('NFKC').toLowerCase(); }
+  var QKANA_RE = new RegExp('[' + String.fromCharCode(0x30a1) + '-' + String.fromCharCode(0x30f6) + ']', 'g');
+  function normQ(s) { // query key: NFKC, lower case, katakana -> hiragana (a hiragana query also hits katakana values)
+    return String(s == null ? '' : s).normalize('NFKC').toLowerCase().replace(QKANA_RE, function (c) { return String.fromCharCode(c.charCodeAt(0) - 0x60); });
+  }
   function flat(v) { if (v == null) return ''; if (Array.isArray(v)) return v.map(flat).join(' '); if (typeof v === 'object') return flat(v.title) + ' ' + flat(v.original); return String(v); }
   function hayOf(kind, r) {
     return normQ(flat(r.title)); // the keyword search of the id box looks at the title only (a full id still loads that row)

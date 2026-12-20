@@ -279,6 +279,18 @@ class TestLogs(HelperCase):
                             "e.dispatchEvent(new Event('input', { bubbles: true })); }", groups)
                 pg.fill("#glih-f-contents", "SNS")
                 self.assertEqual(pg.input_value("#glih-f-title"), "SNS\u3000" + name)
+    def test_hiragana_query_hits_katakana_candidates(self):
+        """ひらがなで入力しても、カタカナの既存タグが候補に出る(逆も同じ)"""
+        for typed in ("\u3089\u3044", "\u30e9\u30a4"):
+            with self.subTest(typed=typed):
+                pg = self.open(logs=(dict(LOG, tags=["\u30e9\u30a4\u30d6\u6620\u50cf"]),))
+                self.new_log(pg)
+                pg.click("#glih-f-tags")
+                pg.fill("#glih-f-tags", typed)
+                pg.wait_for_selector("#glih-f-tags ~ .fsug button, .fsug:not([hidden]) button")
+                texts = pg.locator(".fsug:not([hidden]) button").all_inner_texts()
+                self.assertTrue(any(t.startswith("\u30e9\u30a4\u30d6\u6620\u50cf") for t in texts), texts)
+
     def test_diary_sns_add_gets_tag_and_member(self):
         pg = self.open()
         self.new_log(pg, contents="DIARY", title="テスト日記")
