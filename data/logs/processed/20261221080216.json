@@ -1,0 +1,30 @@
+{
+  "logid": "15cd0b21cb8c",
+  "groups": [
+    "G2",
+    "MMK",
+    "KUR"
+  ],
+  "sns": [
+    {
+      "type": "instagram",
+      "urls": [
+        {
+          "url": "https://www.instagram.com/p/DhKyhC8ICiI/",
+          "member": [
+            "KUR"
+          ],
+          "with": [
+            "YZH",
+            "MNM",
+            "KIR"
+          ],
+          "tags": [
+            "メイン編"
+          ]
+        }
+      ]
+    }
+  ],
+  "_issue": "4556"
+}
