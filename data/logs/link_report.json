@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-19T21:09:54Z",
- "total": 12376,
- "checked": 12376,
- "ng": 45,
+ "updated": "2026-12-20T21:23:46Z",
+ "total": 12379,
+ "checked": 12379,
+ "ng": 44,
  "items": [
   {
    "url": "https://girls2-fc.jp/page/magicaltelephone/Girls2_65",
@@ -146,17 +146,6 @@
    ],
    "reason": "page not found (site title only)",
    "since": 1796786661
-  },
-  {
-   "url": "https://girls2-fc.jp/page/girls2radio/",
-   "logids": [
-    "346c23a4470d"
-   ],
-   "fields": [
-    "url"
-   ],
-   "reason": "page not found (site title only)",
-   "since": 1795493484
   },
   {
    "url": "https://qlover.jp/girls/video/smHA6BiXhy8VVAkfU3grfA79",
