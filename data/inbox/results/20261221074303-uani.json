@@ -1,0 +1,12 @@
+{
+ "id": "20261221074303-uani",
+ "status": "done",
+ "time": "2026-12-21 07:43:22 JST",
+ "template": "add_logs.yml",
+ "queue_files": [
+  "data/logs/queue/20261221074303_20261221074303-uani.json"
+ ],
+ "errors": [],
+ "notes": [],
+ "skipped": false
+}
