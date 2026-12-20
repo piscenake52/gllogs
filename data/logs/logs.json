@@ -1384,6 +1384,18 @@
             ]
           }
         ]
+      },
+      {
+        "type": "youtube",
+        "urls": [
+          {
+            "url": "https://www.youtube.com/watch?v=CmZVZRhc7kQ",
+            "member": [],
+            "tags": [
+              "🎧WORK≒LIFE"
+            ]
+          }
+        ]
       }
     ]
   },
