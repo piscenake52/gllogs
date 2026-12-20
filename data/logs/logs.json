@@ -1414,7 +1414,7 @@
     "contents": "YOUTUBE",
     "title": "EP「EASY」発売記念インターネットサイン会 第2部",
     "display_sp": "「EASY」発売記念ネットサイン会 第2部",
-    "url": "https://girls2-fc.jp/page/familyNews/1259794814195466242",
+    "url": "https://www.youtube.com/live/FrgOEEF8mKI",
     "groups": [
       "G2",
       "YZH",
@@ -1423,6 +1423,20 @@
     "tags": [
       "EASY",
       "リミスタ"
+    ],
+    "sns": [
+      {
+        "type": "gl2family",
+        "urls": [
+          {
+            "url": "https://girls2-fc.jp/page/familyNews/1259794814195466242",
+            "member": [],
+            "tags": [
+              "サイン会開催決定"
+            ]
+          }
+        ]
+      }
     ]
   },
   {
