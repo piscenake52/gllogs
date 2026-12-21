@@ -203663,8 +203663,8 @@
     "date": "20211222",
     "time": "",
     "contents": "BD",
-    "title": "Blu-ray 「アニメ「ガル学。」全話・配信ライブ」 リリース",
-    "display_sp": "BD 「アニメ「ガル学。」全話・配信ライブ」 リリース",
+    "title": "BD　アニメ「ガル学。～聖ガールズスクエア学院～」+ライブ「ガル学。Anime LIVE 2021 ～ツナグツナグ～」",
+    "url": "https://m.ldhgirls-m.jp/news/detail?news_id=35967",
     "groups": [
       "G2",
       "YZH",
@@ -203676,6 +203676,9 @@
       "KIR",
       "TOA",
       "RAN"
+    ],
+    "tags": [
+      "ガル学。"
     ]
   },
   {
@@ -203707,6 +203710,13 @@
     "date": "20211222",
     "contents": "ANNIVERSARY",
     "ref": "cff7c37f1f7f",
+    "suffix": "記念日"
+  },
+  {
+    "logid": "11ce51efaf21",
+    "date": "20211222",
+    "contents": "ANNIVERSARY",
+    "ref": "6d93cd4f13f2",
     "suffix": "記念日"
   },
   {
