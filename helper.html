@@ -502,21 +502,27 @@ html:has(#glih), body:has(#glih), :has(> #glih), :has(#glih):not(#glih) { backgr
   var root = document.getElementById('glih');
   var DASH = '\u2014'; // em dash
   // tracking / display parameters are removed from links (a pasted or entered value, and everything that is sent):
-  // every site: utm_* / g_st / lang=ja. X: s t a, /photo/N /video/N, twitter.com -> x.com. Instagram: the whole query. YouTube: si (t stays). TikTok: _r _t. LDH: lang=jpn. CL: lang and the view parameters
-  function stripTrack(text) {
+  // every site: utm_* / g_st / lang=ja. X: s t a, /photo/N /video/N, twitter.com -> x.com. Instagram: the whole query. YouTube: si feature (t stays). TikTok: _r _t. LDH: lang=jpn. CL: lang and the view parameters
+  // conv (only for what the user types or pastes, not for what is sent): youtu.be/ID -> https://www.youtube.com/watch?v=ID (shorts / live / other forms stay), so that one video has one form of URL
+  function stripTrack(text, conv) {
     return String(text).replace(/https?:\/\/[^\s"'<>\\|｜]+/gi, function (u) {
       var m = u.match(/^(https?:\/\/)([^\/?#]+)([^?#]*)(\?[^#]*)?(#.*)?$/i); if (!m) return u;
-      var host = m[2], path = m[3], h = host.toLowerCase().replace(/:\d+$/, '').replace(/^(www|m|mobile|music)\./, ''), own = null;
+      var host = m[2], path = m[3], h = host.toLowerCase().replace(/:\d+$/, '').replace(/^(www|m|mobile|music)\./, ''), own = null, vid = '';
       if (h === 'x.com' || h === 'twitter.com') {
         if (h === 'twitter.com') host = 'x.com';
         path = path.replace(/(\/status\/\d+)\/(?:photo|video)\/\d+\/?$/i, '$1'); own = /^(s|t|a)(=|$)/;
       } else if (h === 'instagram.com') own = /^/;
-      else if (h === 'youtube.com' || h === 'youtu.be') own = /^si(=|$)/;
+      else if (h === 'youtube.com' || h === 'youtu.be') {
+        own = /^(si|feature)(=|$)/;
+        var sid = conv && host.toLowerCase() === 'youtu.be' ? path.match(/^\/([\w-]{11})\/?$/) : null;
+        if (sid) { host = 'www.youtube.com'; path = '/watch'; vid = 'v=' + sid[1]; }
+      }
       else if (/(^|\.)tiktok\.com$/.test(h)) own = /^(_r|_t)(=|$)/;
       else if (h === 'ldh.co.jp') own = /^lang=jpn$/;
       else if (/(^|\.)cl-live\.com$/.test(h)) own = /^(lang|app|nolayout|theme|replyFilter|replyOrder)(=|$)/;
       var all = m[4] ? m[4].slice(1).split('&') : [];
       var keep = all.filter(function (q) { return !(/^(utm_[^=]*|g_st)(=|$)/.test(q) || q === 'lang=ja' || (own && own.test(q))); });
+      if (vid) keep.unshift(vid);
       if (host === m[2] && path === m[3] && keep.length === all.length) return u;
       return m[1] + host + path + (keep.length ? '?' + keep.join('&') : '') + (m[5] || '');
     });
@@ -524,7 +530,11 @@ html:has(#glih), body:has(#glih), :has(> #glih), :has(#glih):not(#glih) { backgr
   function stripField(e) {
     var el = e.target; if (!el || !/^(INPUT|TEXTAREA)$/.test(el.tagName) || /^(password|checkbox|radio|file)$/.test(el.type)) return;
     if (e.type === 'input' && !/^insertFrom/.test(e.inputType || '')) return; // while typing, the value is left as it is
-    var v = stripTrack(el.value); if (v !== el.value) el.value = v;
+    var v = stripTrack(el.value, true);
+    if (v !== el.value) {
+      el.value = v;
+      if (e.type === 'change' && el.tagName === 'INPUT') el.dispatchEvent(new Event('input', { bubbles: true })); // one-line fields only (the videos rows, the chips): their handlers ran before the change, so let them read the new value. A paste box is not touched: it would be read again
+    }
   }
   root.addEventListener('input', stripField, true); root.addEventListener('change', stripField, true);
   function $(id) { return document.getElementById('glih-' + id); }
@@ -3324,7 +3334,7 @@ html:has(#glih), body:has(#glih), :has(> #glih), :has(#glih):not(#glih) { backgr
     function vAdd(type, url, tags, orig) {
       var w = document.createElement('div'), r = document.createElement('div'); r.style.cssText = 'display:flex;flex-wrap:wrap;gap:6px;margin:0 0 6px;align-items:center'; w.className = 'vw'; // w = one video (the chip + the editor row r)
       var t = alInput(); t.placeholder = 'type'; t.style.cssText = 'flex:0 0 6.5em;min-width:0'; t.value = type || '';
-      var u = alInput(); u.placeholder = 'https://youtu.be/...'; u.style.cssText = 'flex:1;min-width:0'; u.value = url || ''; r._u = u;
+      var u = alInput(); u.placeholder = 'https://www.youtube.com/watch?v=...'; u.style.cssText = 'flex:1;min-width:0'; u.value = url || ''; r._u = u;
       var x = document.createElement('button'); x.type = 'button'; x.className = 'small'; x.textContent = '\u2715'; x.setAttribute('aria-label', 'remove');
       x.onclick = function () { w.remove(); upd(); }; x.style.display = orig ? 'none' : ''; // a registered video is deleted with the x of its chip
       var tg = alInput(); tg.placeholder = 'tags (comma separated, optional)'; tg.style.cssText = 'flex:1;min-width:0'; tg.value = Array.isArray(tags) ? tags.join(',') : (tags || ''); r._tg = tg;

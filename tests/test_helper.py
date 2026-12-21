@@ -442,6 +442,15 @@ class TestPasteJson(HelperCase):
             "https://youtu.be/abc?si=zz&t=151": "https://youtu.be/abc?t=151",
             "https://music.youtube.com/watch?v=abc&si=zz": "https://music.youtube.com/watch?v=abc",
             "https://www.youtube.com/watch?v=abc&t=114s": "https://www.youtube.com/watch?v=abc&t=114s",
+            # 入力した youtu.be(動画ID11文字)は watch?v= の形にそろえる。si / feature は外す。shorts / live / 他の形は変えない
+            "https://youtu.be/evNu6YIFV0o?si=qVnnNKSF1cfxcOrQ": "https://www.youtube.com/watch?v=evNu6YIFV0o",
+            "https://youtu.be/evNu6YIFV0o?t=151&si=zz": "https://www.youtube.com/watch?v=evNu6YIFV0o&t=151",
+            "https://youtu.be/evNu6YIFV0o/": "https://www.youtube.com/watch?v=evNu6YIFV0o",
+            "https://www.youtube.com/watch?v=evNu6YIFV0o&feature=youtu.be": "https://www.youtube.com/watch?v=evNu6YIFV0o",
+            "https://www.youtube.com/watch?feature=share&v=evNu6YIFV0o&t=5": "https://www.youtube.com/watch?v=evNu6YIFV0o&t=5",
+            "https://youtube.com/shorts/2E293v2qYpw?si=zz": "https://youtube.com/shorts/2E293v2qYpw",
+            "https://www.youtube.com/live/NnWm1f4bKGM?feature=share": "https://www.youtube.com/live/NnWm1f4bKGM",
+            "https://music.youtube.com/watch?v=abc&feature=share": "https://music.youtube.com/watch?v=abc",
             "https://www.tiktok.com/@a/video/1?_r=1&_t=zz": "https://www.tiktok.com/@a/video/1",
             "https://example.com/?s=1&si=2": "https://example.com/?s=1&si=2",
             "https://example.com/a?utm_source=x&page=2&utm_medium=y#h": "https://example.com/a?page=2#h",
@@ -1050,7 +1059,7 @@ class TestSongs(HelperCase):
         pg.fill("#glih-st", "別の新しい曲")
         pg.press("#glih-st", "Enter")
         self.assert_detail(pg, True)
-        self.assertEqual(pg.input_value("#glih-sl"), "https://youtu.be/ccccccccccc")
+        self.assertEqual(pg.input_value("#glih-sl"), "https://www.youtube.com/watch?v=ccccccccccc")  # 入力した youtu.be は watch?v= の形になる
         self.assertIsNotNone(self.issue(pg, "#glih-go-songs"))
         pg.fill("#glih-sa", "")
         self.assert_detail(pg, False)
@@ -1078,9 +1087,12 @@ class TestSongs(HelperCase):
     def test_added_video_keeps_registered_ones(self):
         pg = self.open_song()
         pg.locator("#glih-svch .chip", has_text="Live").first.click()
-        pg.locator("#glih-svrows input[placeholder^=https]").fill("https://youtu.be/bbbbbbbbbbb")
+        row = pg.locator("#glih-svrows input[placeholder^=https]")
+        row.fill("https://youtu.be/bbbbbbbbbbb")
+        row.press("Tab")  # 入力を確定する(欄を出る)
         q = self.issue(pg, "#glih-go-songs")
-        self.assertEqual(q["videos"], "MV | https://youtu.be/aaaaaaaaaaa | 公式\nLive | https://youtu.be/bbbbbbbbbbb")
+        # 登録済みの MV はそのまま(youtu.be のまま)。新しく入力した Live だけが watch?v= の形になる
+        self.assertEqual(q["videos"], "MV | https://youtu.be/aaaaaaaaaaa | 公式\nLive | https://www.youtube.com/watch?v=bbbbbbbbbbb")
         sent = self.send(pg, "#glih-go-songs")
         self.write("data/songs/songs.json", [SONG])
         self.register(sent)
