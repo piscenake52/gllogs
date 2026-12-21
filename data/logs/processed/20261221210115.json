@@ -1,0 +1,29 @@
+{
+  "date": "20261225",
+  "time": "!clear",
+  "contents": "DVD",
+  "title": "DVD「デス≠キル／ゲーム」リリース",
+  "url": "https://deathkillgame.com/",
+  "sns": [
+    {
+      "type": "x",
+      "urls": [
+        {
+          "url": "https://x.com/deathkillgame/status/2134847956826370059",
+          "member": [],
+          "tags": [
+            "発売決定"
+          ]
+        }
+      ]
+    },
+    {
+      "_remove": "https://x.com/deathkillgame/status/2125107051651293373"
+    },
+    {
+      "_remove": "https://x.com/watch_UNEXT/status/2125787176063688916"
+    }
+  ],
+  "_copy_from": "c49a41141433",
+  "_issue": "4577"
+}
