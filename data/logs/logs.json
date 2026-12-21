@@ -1507,6 +1507,45 @@
     ]
   },
   {
+    "logid": "65c4cf8c57be",
+    "date": "20261221",
+    "time": "",
+    "contents": "SNS",
+    "title": "SNS　Girls²",
+    "groups": [
+      "G2",
+      "YZH",
+      "MMK",
+      "MSK",
+      "YOK",
+      "KUR",
+      "MNM",
+      "KIR"
+    ],
+    "sns": [
+      {
+        "type": "x",
+        "urls": [
+          {
+            "url": "https://x.com/Girls2_official/status/2134946662359695564",
+            "member": [
+              "YZH",
+              "MMK",
+              "MSK",
+              "YOK",
+              "KUR",
+              "MNM",
+              "KIR"
+            ],
+            "tags": [
+              "Baby DONT Cry"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
     "logid": "f1ae84eb6a77",
     "date": "20261220",
     "time": "2359",
