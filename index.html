@@ -186,8 +186,7 @@ body {
   position: fixed;
   top: 0;
   bottom: 0;
-  width: 20px;
-  margin-left: -10px; /* コンテナの端を中心にハンドルの当たり判定を広げる(線は端から外側へ離して描く: 下の .left / .right の ::before) */
+  width: 16px; /* 当たり判定はコンテナの外側だけ(中の文字・アイコンに重ねない)。位置は下の @media の .left / .right */
   cursor: ew-resize;
   z-index: 90;
   touch-action: none;
@@ -210,8 +209,6 @@ body {
   opacity: 1;
   background: var(--accent);
 }
-.width-resize-handle.left::before { left: calc(50% - 8px); } /* 線をコンテナの端から外側へ8px離す(枠や文字に接しないよう余白をとる) */
-.width-resize-handle.right::before { left: calc(50% + 8px); }
 .width-resize-handle.is-dragging { background: rgba(14,165,233,0.08); }
 body.is-resizing-container { cursor: ew-resize; user-select: none; }
 @media (min-width: 760px) {
@@ -219,8 +216,9 @@ body.is-resizing-container { cursor: ew-resize; user-select: none; }
   html { zoom: 1.25; } /* PC表示は、ブラウザ拡大125%相当を基準(100%)にする */
   .sticky-header { zoom: var(--data-font-scale); } /* 文字サイズ変更に合わせて、ヘッダーのボタン類も同じ倍率で拡大縮小 */
   .width-resize-handle { display: block; }
-  .width-resize-handle.left { left: calc(50% - var(--container-w) / 2); }
-  .width-resize-handle.right { left: calc(50% + var(--container-w) / 2); }
+  /* コンテナの端から6px外側に離して置く。右端のアイコンなどに反応させない。コンテナが画面幅いっぱいのときは、画面内に収めて、つかめる状態を保つ */
+  .width-resize-handle.left { left: max(0px, calc(50% - var(--container-w) / 2 - 22px)); }
+  .width-resize-handle.right { left: min(calc(100% - 16px), calc(50% + var(--container-w) / 2 + 6px)); }
 }
 /* --- 上部固定ヘッダー(タイトル・検索・テーマ切替・フィルター開閉) --- */
 .sticky-header { position: sticky; top: 0; background: var(--bg); z-index: var(--z-header); padding: 12px 0 0; margin-bottom: 12px; border-bottom: 1px solid var(--border); transition: background-color var(--dur-s), border-color var(--dur-s), box-shadow var(--dur-s); }

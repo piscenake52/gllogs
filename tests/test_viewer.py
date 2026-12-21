@@ -1157,5 +1157,60 @@ class TestAccessibility(ViewerCase):
             self.assertTrue(pg.get_attribute("#" + i, "aria-label"), i)
 
 
+class TestWidthResizeHandles(ViewerCase):
+    """画面幅を変える線(PC幅)。当たり判定はコンテナの外側だけにして、右端のアイコンなどに反応させない"""
+
+    def setup_pc(self, vw=1400):
+        pg = self.open([row(2, "1700", "SNS", "post")], viewport=(vw, 900))
+        pg.wait_for_selector(".item")
+        return pg
+
+    def rects(self, pg):
+        """画面上の位置(マウスや innerWidth と同じ単位)。PC幅は html の zoom で拡大されていて、getBoundingClientRect はその前の値を返すので、倍率を掛ける"""
+        z = pg.evaluate("window.__zoom ? window.__zoom() : 1")
+        r = lambda sel: pg.eval_on_selector(sel, "(e, z) => { const b = e.getBoundingClientRect(); return { x: b.x * z, r: b.right * z, w: b.width * z }; }", z)
+        return r(".container"), r("#widthHandleLeft"), r("#widthHandleRight")
+
+    def line_opacity(self, pg, sel):
+        return pg.evaluate("sel => parseFloat(getComputedStyle(document.querySelector(sel), '::before').opacity)", sel)
+
+    def test_handles_sit_outside_the_container(self):
+        pg = self.setup_pc()
+        c, hl, hr = self.rects(pg)
+        self.assertGreater(hr["x"], c["r"] + 2, (c, hr))   # 右の線の当たり判定は、コンテナの右端より外
+        self.assertLess(hl["r"], c["x"] - 2, (c, hl))      # 左も同じ
+        self.assertEqual(self.errors, [])
+
+    def test_hover_inside_container_edge_does_not_show_line(self):
+        pg = self.setup_pc()
+        c, hl, hr = self.rects(pg)
+        y = 300
+        pg.mouse.move(c["r"] - 6, y)   # コンテナの中(右端から少し内側)
+        pg.wait_for_timeout(350)
+        self.assertEqual(self.line_opacity(pg, "#widthHandleRight"), 0)
+        pg.mouse.move(c["x"] + 6, y)
+        pg.wait_for_timeout(350)
+        self.assertEqual(self.line_opacity(pg, "#widthHandleLeft"), 0)
+        pg.mouse.move(hr["x"] + hr["w"] / 2, y)   # 線の当たり判定の上では出る
+        pg.wait_for_function("parseFloat(getComputedStyle(document.querySelector('#widthHandleRight'), '::before').opacity) === 1", timeout=3000)
+
+    def test_drag_changes_width_and_handles_stay_reachable_at_full_width(self):
+        pg = self.setup_pc(1400)
+        c0, _, hr = self.rects(pg)
+        pg.mouse.move(hr["x"] + hr["w"] / 2, 300)
+        pg.mouse.down()
+        pg.mouse.move(hr["x"] + hr["w"] / 2 + 40, 300, steps=4)
+        pg.mouse.up()
+        c1, _, _ = self.rects(pg)
+        self.assertGreater(c1["w"], c0["w"] + 20, (c0, c1))
+        pg.evaluate("document.documentElement.style.setProperty('--container-w', '5000px')")  # 画面幅いっぱい
+        pg.wait_for_timeout(100)
+        vw = pg.evaluate("window.innerWidth")
+        _, hl, hr = self.rects(pg)
+        self.assertGreaterEqual(hl["x"], -0.5, hl)      # 画面の外に出て、つかめなくならない
+        self.assertLessEqual(hr["r"], vw + 0.5, (hr, vw))
+        self.assertEqual(self.errors, [])
+
+
 if __name__ == "__main__":
     unittest.main()
