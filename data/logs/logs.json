@@ -698,6 +698,7 @@
     "time": "2345",
     "contents": "TV",
     "title": "TBSテレビ「CDTV ライブ！ライブ！\n年越しカウントダウンFes.​ ​2026→2027」",
+    "url": "https://girls2-fc.jp/page/familyNews/1264850287953182721",
     "groups": [
       "G2",
       "YZH",
@@ -716,6 +717,18 @@
             "member": [],
             "tags": [
               "テレビ出演情報"
+            ]
+          }
+        ]
+      },
+      {
+        "type": "etc",
+        "urls": [
+          {
+            "url": "https://www.tbs.co.jp/cdtv_livelive/",
+            "member": [],
+            "tags": [
+              "番組公式サイト"
             ]
           }
         ]
