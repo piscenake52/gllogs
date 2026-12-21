@@ -203683,8 +203683,8 @@
     "date": "20211222",
     "time": "",
     "contents": "BD",
-    "title": "Blu-ray 「ガールズガーデン」 リリース",
-    "display_sp": "BD 「ガールズガーデン」 リリース",
+    "title": "BD「ガル学。～Girls Garden～」リリース",
+    "url": "https://www.tv-tokyo.co.jp/anime/girlsgarden/news/index.html#227285",
     "groups": [
       "G2",
       "YZH",
@@ -203696,7 +203696,17 @@
       "KIR",
       "TOA",
       "RAN"
+    ],
+    "tags": [
+      "ガル学。"
     ]
+  },
+  {
+    "logid": "1eb323c4aeb8",
+    "date": "20211222",
+    "contents": "ANNIVERSARY",
+    "ref": "cff7c37f1f7f",
+    "suffix": "記念日"
   },
   {
     "logid": "50b707b2f8d5",
