@@ -1,0 +1,79 @@
+{
+  "title": "ドラマ「ガル学。～Girls Garden～」",
+  "type": "blu-ray",
+  "artist": "Girls²",
+  "member": [
+    "YZH",
+    "MMK",
+    "MSK",
+    "YOK",
+    "KUR",
+    "MNM",
+    "KIR",
+    "TOA",
+    "RAN"
+  ],
+  "_logids": [
+    "cff7c37f1f7f"
+  ],
+  "date": "20211222",
+  "tracks": "!clear",
+  "editions": [
+    {
+      "name": "通常盤",
+      "format": "BD",
+      "note": "AIXW-3",
+      "price": 13200,
+      "tracks": [
+        {
+          "no": 1,
+          "title": "page01「卒業試験は突然に」"
+        },
+        {
+          "no": 2,
+          "title": "page02「放課後コーデ・コレクション」"
+        },
+        {
+          "no": 3,
+          "title": "page03「こころ、飾る」"
+        },
+        {
+          "no": 4,
+          "title": "page04「原宿ダンスコンテスト！」"
+        },
+        {
+          "no": 5,
+          "title": "page05「学院七不思議」"
+        },
+        {
+          "no": 6,
+          "title": "page06「スイーツの女神」"
+        },
+        {
+          "no": 7,
+          "title": "page07「君にとどけ！コーデ大作戦！」"
+        },
+        {
+          "no": 8,
+          "title": "page08「原宿ラビリンス」"
+        },
+        {
+          "no": 9,
+          "title": "page09「Girls²解散!? 〜最後の編集会議〜」"
+        },
+        {
+          "no": 10,
+          "title": "page10「原宿ネバーランド」"
+        },
+        {
+          "no": 11,
+          "title": "page11「Bad Days」"
+        },
+        {
+          "no": 12,
+          "title": "page12「Good Days」"
+        }
+      ]
+    }
+  ]
+}

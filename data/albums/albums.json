@@ -922,105 +922,6 @@
     ]
   },
   {
-    "id": "02b739344c18",
-    "title": "Infinity",
-    "type": "ep",
-    "artist": "Laki",
-    "member": [
-      "RIN",
-      "TBK",
-      "HIR",
-      "YUW",
-      "KAN",
-      "RRK",
-      "AKR",
-      "KIK"
-    ],
-    "date": "20251224",
-    "tracks": [
-      {
-        "no": 1,
-        "title": "Like it!!"
-      },
-      {
-        "no": 2,
-        "title": "Unicorn Dance"
-      },
-      {
-        "no": 3,
-        "title": "Love is Magic"
-      },
-      {
-        "no": 4,
-        "title": "Ladybug"
-      }
-    ],
-    "editions": [
-      {
-        "name": "CD+DVD",
-        "format": "CD+DVD",
-        "note": "RZCD-67419/B",
-        "price": 5000,
-        "extra": [
-          {
-            "no": "DVD1",
-            "title": "Like it!! (Music Video)"
-          },
-          {
-            "no": "DVD2",
-            "title": "Like it!! (Performance Video)"
-          },
-          {
-            "no": "DVD3",
-            "title": "Like it!! (Music Video Making Movie)"
-          },
-          {
-            "no": "DVD4",
-            "title": "Unicorn Dance (Dance Practice Video)"
-          },
-          {
-            "no": "DVD5",
-            "title": "Love is Magic (Dance Practice Video)"
-          }
-        ]
-      },
-      {
-        "name": "CD+BD",
-        "format": "CD+BD",
-        "note": "RZCD-67420/B",
-        "price": 5000,
-        "extra": [
-          {
-            "no": "BD1",
-            "title": "Like it!! (Music Video)"
-          },
-          {
-            "no": "BD2",
-            "title": "Like it!! (Performance Video)"
-          },
-          {
-            "no": "BD3",
-            "title": "Like it!! (Music Video Making Movie)"
-          },
-          {
-            "no": "BD4",
-            "title": "Unicorn Dance (Dance Practice Video)"
-          },
-          {
-            "no": "BD5",
-            "title": "Love is Magic (Dance Practice Video)"
-          }
-        ]
-      },
-      {
-        "name": "CD ONLY",
-        "format": "CD",
-        "note": "RZCD-67421",
-        "price": 2000
-      }
-    ]
-  },
-  {
     "id": "1790a9cfc54f",
     "title": "Snowflakes / Unmelting Snow",
     "type": "single",
@@ -1183,6 +1084,105 @@
             "title": "Unmelting Snow (Instrumental)"
           }
         ]
+      }
+    ]
+  },
+  {
+    "id": "02b739344c18",
+    "title": "Infinity",
+    "type": "ep",
+    "artist": "Laki",
+    "member": [
+      "RIN",
+      "TBK",
+      "HIR",
+      "YUW",
+      "KAN",
+      "RRK",
+      "AKR",
+      "KIK"
+    ],
+    "date": "20251224",
+    "tracks": [
+      {
+        "no": 1,
+        "title": "Like it!!"
+      },
+      {
+        "no": 2,
+        "title": "Unicorn Dance"
+      },
+      {
+        "no": 3,
+        "title": "Love is Magic"
+      },
+      {
+        "no": 4,
+        "title": "Ladybug"
+      }
+    ],
+    "editions": [
+      {
+        "name": "CD+DVD",
+        "format": "CD+DVD",
+        "note": "RZCD-67419/B",
+        "price": 5000,
+        "extra": [
+          {
+            "no": "DVD1",
+            "title": "Like it!! (Music Video)"
+          },
+          {
+            "no": "DVD2",
+            "title": "Like it!! (Performance Video)"
+          },
+          {
+            "no": "DVD3",
+            "title": "Like it!! (Music Video Making Movie)"
+          },
+          {
+            "no": "DVD4",
+            "title": "Unicorn Dance (Dance Practice Video)"
+          },
+          {
+            "no": "DVD5",
+            "title": "Love is Magic (Dance Practice Video)"
+          }
+        ]
+      },
+      {
+        "name": "CD+BD",
+        "format": "CD+BD",
+        "note": "RZCD-67420/B",
+        "price": 5000,
+        "extra": [
+          {
+            "no": "BD1",
+            "title": "Like it!! (Music Video)"
+          },
+          {
+            "no": "BD2",
+            "title": "Like it!! (Performance Video)"
+          },
+          {
+            "no": "BD3",
+            "title": "Like it!! (Music Video Making Movie)"
+          },
+          {
+            "no": "BD4",
+            "title": "Unicorn Dance (Dance Practice Video)"
+          },
+          {
+            "no": "BD5",
+            "title": "Love is Magic (Dance Practice Video)"
+          }
+        ]
+      },
+      {
+        "name": "CD ONLY",
+        "format": "CD",
+        "note": "RZCD-67421",
+        "price": 2000
       }
     ]
   },
@@ -5158,6 +5158,82 @@
           {
             "no": 15,
             "title": "Girls Revolution"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "1414a4ce15b7",
+    "title": "ドラマ「ガル学。～Girls Garden～」",
+    "type": "blu-ray",
+    "artist": "Girls²",
+    "member": [
+      "YZH",
+      "MMK",
+      "MSK",
+      "YOK",
+      "KUR",
+      "MNM",
+      "KIR",
+      "TOA",
+      "RAN"
+    ],
+    "date": "20211222",
+    "editions": [
+      {
+        "name": "通常盤",
+        "format": "BD",
+        "note": "AIXW-3",
+        "price": 13200,
+        "tracks": [
+          {
+            "no": 1,
+            "title": "page01「卒業試験は突然に」"
+          },
+          {
+            "no": 2,
+            "title": "page02「放課後コーデ・コレクション」"
+          },
+          {
+            "no": 3,
+            "title": "page03「こころ、飾る」"
+          },
+          {
+            "no": 4,
+            "title": "page04「原宿ダンスコンテスト！」"
+          },
+          {
+            "no": 5,
+            "title": "page05「学院七不思議」"
+          },
+          {
+            "no": 6,
+            "title": "page06「スイーツの女神」"
+          },
+          {
+            "no": 7,
+            "title": "page07「君にとどけ！コーデ大作戦！」"
+          },
+          {
+            "no": 8,
+            "title": "page08「原宿ラビリンス」"
+          },
+          {
+            "no": 9,
+            "title": "page09「Girls²解散!? 〜最後の編集会議〜」"
+          },
+          {
+            "no": 10,
+            "title": "page10「原宿ネバーランド」"
+          },
+          {
+            "no": 11,
+            "title": "page11「Bad Days」"
+          },
+          {
+            "no": 12,
+            "title": "page12「Good Days」"
           }
         ]
       }
