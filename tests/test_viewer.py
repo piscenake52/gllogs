@@ -614,11 +614,35 @@ class TestSnsEmbed(ViewerCase):
         self.assertEqual(pos(), before)
         self.assertEqual(before, [10, 10])
 
+    def test_youtube_blocked_embed_shows_note_and_button_link(self):
+        sns = [{"type": "youtube", "urls": [{"url": "https://www.youtube.com/watch?v=abcdefghijk"}]}]
+        pg = self.open([row(2, "1700", "SNS", "post", sns=sns)])
+        pg.route("https://www.youtube-nocookie.com/**", lambda r: r.fulfill(status=200, content_type="text/html", body="x"))
+        pg.route("https://www.youtube.com/iframe_api", lambda r: r.fulfill(status=200, content_type="text/javascript", body="""
+            window.YT = { Player: function (el, opts) { window.__ytOpts = opts; } };
+            setTimeout(function () { window.onYouTubeIframeAPIReady && window.onYouTubeIframeAPIReady(); }, 0);"""))
+        pg.click("#linkToggleBtn")
+        pg.click(".link-icon")
+        pg.wait_for_selector("#snsModalOverlay.is-open")
+        pg.click("#snsEmbedSwitch")
+        pg.query_selector_all("#snsModal a.sns-modal-link")[0].click()
+        pg.wait_for_function("window.__ytOpts")
+        self.assertEqual(pg.locator("#snsModal .vid-blocked").count(), 0)
+        pg.evaluate("window.__ytOpts.events.onError({ data: 2 })")
+        self.assertEqual(pg.locator("#snsModal .vid-blocked").count(), 0)
+        pg.evaluate("window.__ytOpts.events.onError({ data: 101 })")
+        self.assertEqual(pg.inner_text("#snsModal .sns-embed .vid-blocked"), "This video cannot be played here.")
+        self.assertEqual(pg.inner_text("#snsModal .sns-embed > a"), "Open in YouTube")
+        pg.evaluate("window.__ytOpts.events.onError({ data: 150 })")
+        self.assertEqual(pg.locator("#snsModal .vid-blocked").count(), 1)
+        self.assertEqual(self.errors, [])
+
     def test_youtube_and_shorts_open_inside_popup(self):
         urls = ["https://www.youtube.com/watch?v=abcdefghijk&t=30", "https://youtube.com/shorts/ZYXWVUTSRQP", "https://www.youtube.com/@channel"]
         sns = [{"type": "youtube", "urls": [{"url": u} for u in urls]}]
         pg = self.open([row(2, "1700", "SNS", "post", sns=sns)])
         pg.route("https://www.youtube-nocookie.com/**", lambda r: r.fulfill(status=200, content_type="text/html", body="x"))
+        pg.route("https://www.youtube.com/iframe_api", lambda r: r.abort())  # 既定では YouTube の API に出ない
         pg.click("#linkToggleBtn")
         pg.click(".link-icon")
         pg.wait_for_selector("#snsModalOverlay.is-open")
@@ -627,7 +651,8 @@ class TestSnsEmbed(ViewerCase):
         src = lambda: pg.eval_on_selector_all("#snsModal .sns-embed iframe", "a=>a.map(e=>e.src)")
         links[0].click()
         pg.wait_for_selector("#snsModal .sns-embed iframe", state="attached")
-        self.assertEqual(src(), ["https://www.youtube-nocookie.com/embed/abcdefghijk?autoplay=1&playsinline=1&rel=0&start=30"])
+        origin = pg.evaluate("encodeURIComponent(location.origin)")
+        self.assertEqual(src(), ["https://www.youtube-nocookie.com/embed/abcdefghijk?autoplay=1&playsinline=1&rel=0&enablejsapi=1&origin=%s&start=30" % origin])
         links[1].click()
         self.assertIn("/embed/ZYXWVUTSRQP?", src()[0])
         pg.wait_for_timeout(300)

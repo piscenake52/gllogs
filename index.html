@@ -1262,8 +1262,9 @@ button:not(:disabled):active, [role="button"]:active, .tag-chip:active, .checks 
 .vid-player iframe { display: block; width: 100%; aspect-ratio: 16 / 9; height: auto; min-height: 200px; border: 0; border-radius: var(--r-s, 8px); background: #000; }
 .vid-player a { display: block; text-align: right; margin-top: 3px; color: var(--text); font-size: var(--fs-xs); }
 /* 埋め込みが禁止されている映像(YouTube の onError 100/101/150): 注記を出し、YouTube へ移るリンクをボタンの形にして目立たせる */
-.vid-player .vid-blocked { display: block; text-align: right; margin-top: 3px; color: var(--text); font-size: var(--fs-xs); opacity: .8; }
-.vid-player.is-blocked a { text-align: center; margin-top: 6px; padding: 7px 10px; border: 1px solid currentColor; border-radius: var(--r-s, 8px); font-size: var(--fs-s); font-weight: 600; text-decoration: none; }
+.vid-player .vid-blocked, .sns-embed .vid-blocked { display: block; text-align: right; margin-top: 3px; color: var(--text); font-size: var(--fs-xs); opacity: .8; }
+.vid-player.is-blocked a, .sns-embed.is-blocked > a { text-align: center; margin-top: 6px; padding: 7px 10px; border: 1px solid currentColor; border-radius: var(--r-s, 8px); font-size: var(--fs-s); font-weight: 600; text-decoration: none; }
+.sns-embed.is-blocked > a { align-self: stretch; }
 #vidModal.is-thumbs { width: min(394px, 100%); } /* 左右の余白を残して、映像を幅356px(16:9で高さ200px)にできる幅 */
 @media (hover: hover) and (pointer: fine) {
   #vidModal.is-thumbs { display: flex; flex-direction: column; resize: both; min-width: 280px; max-width: calc(100vw - 40px); min-height: 300px; max-height: calc(92vh / var(--vz)); }
@@ -4713,7 +4714,7 @@ button:not(:disabled):active, [role="button"]:active, .tag-chip:active, .checks 
   const embedOfUrl = url => {
     const u = String(url || '').trim();
     const yt = ytOfUrl(u); // 通常・短縮・Shorts・live・embed の動画URL
-    if (yt) return { site: 'YouTube', short: /\/shorts\//.test(u), src: `https://www.youtube-nocookie.com/embed/${yt.id}?autoplay=1&playsinline=1&rel=0&start=${yt.start}` };
+    if (yt) return { site: 'YouTube', short: /\/shorts\//.test(u), src: `https://www.youtube-nocookie.com/embed/${yt.id}?autoplay=1&playsinline=1&rel=0&enablejsapi=1&origin=${encodeURIComponent(location.origin)}&start=${yt.start}` };
     const x = u.match(/^https?:\/\/(?:www\.|mobile\.)?(?:x|twitter)\.com\/\w+\/status(?:es)?\/(\d+)/);
     if (x) return { site: 'X', tweet: x[1] };
     let m = u.match(/^https?:\/\/(?:www\.)?instagram\.com\/(?:[\w.]+\/)?(p|reels?|tv)\/([\w-]+)/);
@@ -4794,10 +4795,16 @@ button:not(:disabled):active, [role="button"]:active, .tag-chip:active, .checks 
       f.referrerPolicy = 'strict-origin-when-cross-origin';
       f.src = src;
       msg.replaceWith(f);
+      if (info.site === 'YouTube') watchVidErrors(f, box, sizeSnsEmbed); // a video that cannot be embedded: a note and a button-style link to YouTube
       sizeSnsEmbed();
       showChips();
     };
-    if (info.src) { frame(info.src); return; }
+    if (info.src) {
+      // YouTube: the frame is bound to the player API before it starts loading (a slow or blocked API script is not waited for more than 2 seconds)
+      if (info.site === 'YouTube' && !(window.YT && window.YT.Player)) Promise.race([loadYtApi(), new Promise(r => setTimeout(r, 2000))]).then(() => { if (box.isConnected) frame(info.src); });
+      else frame(info.src);
+      return;
+    }
     if (info.tweet) {
       showChips();
       const holder = document.createElement('div');
@@ -5083,16 +5090,17 @@ button:not(:disabled):active, [role="button"]:active, .tag-chip:active, .checks 
     document.head.appendChild(sc);
   }));
   // 埋め込み禁止(100: 見つからない / 101・150: 埋め込みが許可されていない)を受け取ったら、注記とボタン形のリンクを出す
-  const markVidBlocked = box => {
+  // box = the player's frame (the link `a` is inside it); resize = what to call after the note was added (the popup's size follows the content)
+  const markVidBlocked = (box, resize) => {
     if (!box.isConnected || box.classList.contains('is-blocked')) return;
     box.classList.add('is-blocked');
     const note = document.createElement('span'); note.className = 'vid-blocked'; note.textContent = 'This video cannot be played here.';
-    box.insertBefore(note, box.querySelector('a'));
-    syncVidSize();
+    box.insertBefore(note, box.querySelector(':scope > a'));
+    if (resize) resize();
   };
-  const watchVidErrors = (f, box) => loadYtApi().then(YT => {
+  const watchVidErrors = (f, box, resize) => loadYtApi().then(YT => {
     if (!YT || !YT.Player || !f.isConnected) return;
-    new YT.Player(f, { events: { onError: e => { if (e && (e.data === 100 || e.data === 101 || e.data === 150)) markVidBlocked(box); } } });
+    new YT.Player(f, { events: { onError: e => { if (e && (e.data === 100 || e.data === 101 || e.data === 150)) markVidBlocked(box, resize); } } });
   }).catch(() => {});
   const playVid = link => {
     const grow = vidModalBox.classList.contains('is-idle-one') ? { h: vidModalBox.offsetHeight, w: vidModalBox.offsetWidth } : null;
@@ -5109,7 +5117,7 @@ button:not(:disabled):active, [role="button"]:active, .tag-chip:active, .checks 
     box.append(f, a);
     item.insertBefore(box, link);
     item.classList.add('is-playing');
-    watchVidErrors(f, box);
+    watchVidErrors(f, box, syncVidSize);
     syncVidSize();
     if (grow) animateVidSize(grow);
     box.scrollIntoView({ block: 'nearest', behavior: reduceMotion() ? 'auto' : 'smooth' });
