@@ -784,8 +784,21 @@ class TestSnsLongPressHelper(ViewerCase):
         pg.wait_for_selector("#snsModal a.sns-modal-link", state="visible")
         return pg
 
+    def settle(self, pg):
+        """番号ボタンの位置が止まるまで待つ(ポップアップの行は、開いた直後はアニメーションで動く。
+        動いている間に押すと、押している指の下からボタンが外れて、長押しが途切れる)"""
+        link = pg.locator("#snsModal a.sns-modal-link").first
+        prev = None
+        for _ in range(40):
+            box = link.bounding_box()
+            if box is not None and box == prev:
+                return box
+            prev = box
+            pg.wait_for_timeout(100)
+        return prev
+
     def press(self, pg, ms):
-        box = pg.locator("#snsModal a.sns-modal-link").first.bounding_box()
+        box = self.settle(pg)
         pg.mouse.move(box["x"] + box["width"] / 2, box["y"] + box["height"] / 2)
         pg.mouse.down()
         pg.wait_for_timeout(ms)
