@@ -2222,7 +2222,6 @@ html:has(#glih), body:has(#glih), :has(> #glih), :has(#glih):not(#glih) { backgr
     (codes || []).forEach(function (m) { var v = String(m).toUpperCase(), hit = false; all.forEach(function (b) { if (b.getAttribute('data-v') === v) { hit = true; if (v === 'G2' || v === 'L2') b.classList.add('gh-on'); else b.classList.add('on'); } }); if (!hit) extras.push(m); });
     all.forEach(function (b) { var v = b.getAttribute('data-v'); if (v !== 'G2' && v !== 'L2') b.onclick = function () { b.classList.toggle('on'); }; }); // G2 / L2 only show / hide the member rows (never written to sns)
     foldGroups(chips, true);
-    if (caption === 'with') lockByGroups(chips);
     return { box: chips, extras: extras, cap: cap };
   }
   // with is hidden until the + chip (next to G2 / L2 of the member chips) is ON: then the with chips (own G2 / L2) show below the member chips. + OFF hides them and clears the with picks. Returns sync() (after the chips were reset)
@@ -2231,8 +2230,11 @@ html:has(#glih), body:has(#glih), :has(> #glih), :has(#glih):not(#glih) { backgr
     function hasW() { return setW.extras.length > 0 || !!setW.box.querySelector('.chip.on,.chip.gh-on'); }
     function sync() { var on = pl.classList.contains('pl-on'); setW.cap.hidden = !on; setW.box.hidden = !on; }
     pl.onclick = function () { var on = !pl.classList.contains('pl-on'); pl.classList.toggle('pl-on', on); if (!on) { setW.extras.length = 0; if (setW.box._reset) setW.box._reset(); } sync(); };
+    // a member (poster) of this link cannot be chosen again in its with (the chip is locked; a chip that is already on stays clickable so it can be turned off)
+    function lockW() { [].forEach.call(setW.box.querySelectorAll('.chip'), function (b) { var v = b.getAttribute('data-v'); if (v === 'G2' || v === 'L2') return; var m = setM.box.querySelector('.chip[data-v=' + v + ']'), lock = !!(m && m.classList.contains('on')) && !b.classList.contains('on'); b.classList.toggle('glock', lock); b.disabled = lock; }); }
+    setM.box.addEventListener('click', function () { setTimeout(lockW, 0); }); setW.box.addEventListener('click', function () { setTimeout(lockW, 0); }); lockW(); setTimeout(lockW, 0);
     pl.classList.toggle('pl-on', hasW()); sync();
-    return { sync: function () { pl.classList.toggle('pl-on', hasW()); sync(); } };
+    return { sync: function () { pl.classList.toggle('pl-on', hasW()); sync(); lockW(); } };
   }
   function parseLine(l) { var u = urlOfLine(l), ps = l.split('|').map(function (x) { return x.trim(); }), ui = -1; ps.forEach(function (x, i) { if (ui < 0 && x.indexOf(u) >= 0) ui = i; }); if (ui < 0) ui = 0; var sm = splitMem(ps[ui + 1] || ''); return { pre: ps.slice(0, ui), url: ps[ui] || u, mem: sm.m, wth: sm.w, tg: (ps[ui + 2] || '').split(/[,\u3001]/).map(function (x) { return x.trim(); }).filter(function (x) { return x && x !== '-'; }) }; } // a lone `-` in the tags column = clear the tags of an existing link
   function labelOf(l) { var q = parseLine(l); return (q.mem.join(',') + (q.wth.length ? '+' + q.wth.join(',') : '') + (q.tg.length ? ' #' + q.tg.join(' #') : '')).trim(); }

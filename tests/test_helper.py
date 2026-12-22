@@ -190,7 +190,7 @@ class TestStartup(HelperCase):
 
 
 class TestGroupsLock(HelperCase):
-    """groups で選んだメンバーは、relations と sns の with では選べない"""
+    """groups で選んだメンバーは relations では選べない。sns の with は、その URL の member だけ選べない"""
 
     def test_relations_and_with_lock_group_members(self):
         pg = self.open()
@@ -209,7 +209,14 @@ class TestGroupsLock(HelperCase):
         wch = pg.locator(".snsh .chip[data-v=RIN]")
         self.assertEqual(wch.count(), 2)  # member と with
         self.assertFalse(wch.nth(0).is_disabled())  # member(投稿者)は対象外
+        self.assertFalse(wch.nth(1).is_disabled())  # with は groups ではロックしない
+        pg.locator(".snsh .chip[data-v=L2]").first.click()  # member 行は L2 で開く
+        wch.nth(0).click()  # その URL の member にすると with 側はロック
+        pg.wait_for_timeout(100)
         self.assertTrue(wch.nth(1).is_disabled())
+        wch.nth(0).click()
+        pg.wait_for_timeout(100)
+        self.assertFalse(wch.nth(1).is_disabled())
         self.assertEqual(self.errors, [])
 
 
