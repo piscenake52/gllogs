@@ -203787,7 +203787,8 @@
     "date": "20211222",
     "time": "",
     "contents": "BD",
-    "title": "BD　アニメ「ガル学。～聖ガールズスクエア学院～」+ライブ「ガル学。Anime LIVE 2021 ～ツナグツナグ～」",
+    "title": "BD アニメ「ガル学。～聖ガールズスクエア学院～」+ライブ「ガル学。Anime LIVE 2021 ～ツナグツナグ～」リリース",
+    "display_pc": "BD アニメ「ガル学。」+ライブ「ガル学。Anime LIVE 2021」リリース",
     "url": "https://m.ldhgirls-m.jp/news/detail?news_id=35967",
     "groups": [
       "G2",
@@ -203801,10 +203802,10 @@
       "TOA",
       "RAN"
     ],
+    "albumid": "eb86b0f13bb1",
     "tags": [
       "ガル学。"
-    ],
-    "albumid": "eb86b0f13bb1"
+    ]
   },
   {
     "logid": "cff7c37f1f7f",
