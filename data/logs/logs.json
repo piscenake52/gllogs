@@ -1437,6 +1437,53 @@
     ]
   },
   {
+    "logid": "3dc99d56bc73",
+    "date": "20261222",
+    "time": "1900",
+    "contents": "SNS",
+    "title": "ボ部",
+    "url": "https://www.tiktok.com/@laki20210922",
+    "groups": [
+      "L2",
+      "RIN",
+      "KAN"
+    ],
+    "tags": [
+      "クリスマス会",
+      "ボ部員",
+      "ボ部活"
+    ],
+    "sns": [
+      {
+        "type": "x",
+        "urls": [
+          {
+            "url": "https://x.com/Laki922official/status/2128709598240751879",
+            "member": [],
+            "tags": [
+              "ボ部掲示板"
+            ]
+          }
+        ]
+      },
+      {
+        "type": "instagram",
+        "urls": [
+          {
+            "url": "https://www.instagram.com/reel/Dgh0yytSn71/",
+            "member": [
+              "RIN",
+              "KAN"
+            ],
+            "tags": [
+              "ボブなの組体操"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
     "logid": "27d9caca039b",
     "date": "20261222",
     "time": "1805",
@@ -7325,53 +7372,6 @@
             "member": [],
             "tags": [
               "ライブ配信"
-            ]
-          }
-        ]
-      }
-    ]
-  },
-  {
-    "logid": "3dc99d56bc73",
-    "date": "20261204",
-    "time": "1800",
-    "contents": "SNS",
-    "title": "ボ部",
-    "url": "https://www.tiktok.com/@laki20210922",
-    "groups": [
-      "L2",
-      "RIN",
-      "KAN"
-    ],
-    "tags": [
-      "変な事はやっていない組体操",
-      "ボ部員",
-      "ボ部活"
-    ],
-    "sns": [
-      {
-        "type": "x",
-        "urls": [
-          {
-            "url": "https://x.com/Laki922official/status/2128709598240751879",
-            "member": [],
-            "tags": [
-              "ボ部掲示板"
-            ]
-          }
-        ]
-      },
-      {
-        "type": "instagram",
-        "urls": [
-          {
-            "url": "https://www.instagram.com/reel/Dgh0yytSn71/",
-            "member": [
-              "RIN",
-              "KAN"
-            ],
-            "tags": [
-              "ボブなの組体操"
             ]
           }
         ]
