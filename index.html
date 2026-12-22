@@ -640,6 +640,9 @@ body.wrap-mode .team-hearts { align-self: flex-start; margin-top: calc(var(--dat
 .items.is-animating { opacity: 0; transform: translateY(6px); }
 .item { display: flex; align-items: baseline; width: 100%; font-size: var(--fs-m); line-height: 1.4; color: var(--text); padding: 6px 2px; border-bottom: 1px solid var(--item-border); animation: accordionIn var(--dur-m) var(--ease-m) forwards; opacity: 0; transform: translateY(6px); }
 @keyframes accordionIn { to { opacity: 1; transform: translateY(0); } }
+.item.has-tags { transition: padding-bottom var(--dur-m) var(--ease-s), border-bottom-color var(--dur-s); }
+.item.has-tags.tag-edge, .item.has-tags.tag-flash { border-bottom-color: var(--accent); } /* where a press switches the tags of the row: PC = while the cursor is there, phone = flashes once when switched */
+@media (prefers-reduced-motion: reduce) { .item.has-tags { transition: none; } }
 .item.no-anim { animation: none; opacity: 1; transform: none; } /* ICON切替などの即時再描画:フェードインを付けずに差し替える */
 
 /* 日付・コンテンツ・タイトルを並べるコンテナ（スクロールはタイトルのみに限定） */
@@ -5920,12 +5923,26 @@ button:not(:disabled):active, [role="button"]:active, .tag-chip:active, .checks 
     if (tagMode) $('items').querySelectorAll('.item-title').forEach(tagIndent);
   };
   // 行の下端(下線のあたり)、またはタグの段の空いたところ(チップ以外)を押すと、その行のタグだけ表示/非表示を反転する(タグのある行のみ。ボタン・リンク・日付/タイトルなど他の操作は除く)
-  $('items').addEventListener('click', e => {
-    const w = e.target.closest('.item.has-tags'); if (!w) return;
-    if (e.target.closest('.item-tags')) { if (e.target.closest('button, a, [role="button"], .tag-chip')) return; } // タグが開いているとき、タグの段の空いたところ(チップ以外)を押しても閉じる
+  // the row whose tags this event position would switch (null = not a switching place). The click and the PC hover highlight (the line turns blue) share this
+  const tagEdgeRow = e => {
+    const w = e.target.closest && e.target.closest('.item.has-tags'); if (!w) return null;
+    if (e.target.closest('.item-tags')) { if (e.target.closest('button, a, [role="button"], .tag-chip')) return null; } // タグが開いているとき、タグの段の空いたところ(チップ以外)を押しても閉じる
     else {
-      if (e.target.closest('button, a, [role="button"], .tag-chip, .item-title, .item-date, .item-time, .item-contents, .item-contents-icon')) return;
-      const r = w.getBoundingClientRect(); if (e.clientY < r.bottom - 10) return;
+      if (e.target.closest('button, a, [role="button"], .tag-chip, .item-title, .item-date, .item-time, .item-contents, .item-contents-icon')) return null;
+      const r = w.getBoundingClientRect(); if (e.clientY < r.bottom - 10) return null;
+    }
+    return w;
+  };
+  if (window.matchMedia && matchMedia('(hover: hover) and (pointer: fine)').matches) { // PC: the line turns blue while the cursor is on a switching place
+    let edgeRow = null;
+    const setEdge = w => { if (w === edgeRow) return; if (edgeRow) edgeRow.classList.remove('tag-edge'); edgeRow = w; if (w) w.classList.add('tag-edge'); };
+    $('items').addEventListener('mousemove', e => setEdge(tagEdgeRow(e)));
+    $('items').addEventListener('mouseleave', () => setEdge(null));
+  }
+  $('items').addEventListener('click', e => {
+    const w = tagEdgeRow(e); if (!w) return;
+    if (window.matchMedia && matchMedia('(hover: none)').matches) { // phone: no cursor, so the line flashes blue once when the tags are switched
+      w.classList.add('tag-flash'); clearTimeout(w._flash); w._flash = setTimeout(() => w.classList.remove('tag-flash'), 260);
     }
     const showing = tagMode ? !w.classList.contains('tag-hide') : w.classList.contains('tag-show');
     if (tagMode) w.classList.toggle('tag-hide', showing); else w.classList.toggle('tag-show', !showing);

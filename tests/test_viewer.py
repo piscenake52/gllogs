@@ -61,11 +61,11 @@ class ViewerCase(unittest.TestCase):
         cls.browser.close()
         cls.pw.stop()
 
-    def open(self, logs, mode="ok", ls=None, viewport=(390, 900), wait=True, route_state=None):
+    def open(self, logs, mode="ok", ls=None, viewport=(390, 900), wait=True, route_state=None, ctx_opts=None):
         """index.html を開く。mode: ok / offline / 404 / 403 / 500 / badjson。
         route_state(dict)の 'mode' を後から書き換えると、以降の通信の挙動が変わる(再試行のテスト用)。"""
         ctx = self.browser.new_context(viewport={"width": viewport[0], "height": viewport[1]},
-                                       timezone_id="Asia/Tokyo", locale="ja-JP")
+                                       timezone_id="Asia/Tokyo", locale="ja-JP", **(ctx_opts or {}))
         self.addCleanup(ctx.close)
         init = {"gl_log_today_mode": "false"}
         init.update(ls or {})
@@ -553,6 +553,50 @@ class TestVideoThumbnails(ViewerCase):
         pg.wait_for_timeout(300)
         self.assertEqual(pg.locator("#vidModal .vid-blocked").count(), 0)
         self.assertEqual(pg.inner_text("#vidModal .vid-player a"), "Open in YouTube")
+
+
+class TestTagEdgeLine(ViewerCase):
+    """タグを切り替えられる場所(行の下端)に当たると、PCでは線が青くなる。スマホでは切り替えたとき1回だけ光る"""
+    LOGS = [row(2, "1700", "LIVE", "tagged", tags=["a", "b"]), row(3, "1600", "LIVE", "plain")]
+
+    def edge(self, pg, i):
+        return pg.evaluate("i => { const r = document.querySelectorAll('.item')[i].getBoundingClientRect(); return [r.left + r.width / 2, r.bottom - 3, r.top + r.height / 2]; }", i)
+
+    def color(self, pg, i):
+        return pg.evaluate("i => getComputedStyle(document.querySelectorAll('.item')[i]).borderBottomColor", i)
+
+    def test_pc_line_turns_blue_on_switching_place(self):
+        pg = self.open(self.LOGS, viewport=(1280, 800))
+        pg.wait_for_timeout(600)
+        base = self.color(pg, 0)
+        x, y_edge, y_mid = self.edge(pg, 0)
+        z = pg.evaluate("window.__zoom ? window.__zoom() : 1")
+        pg.mouse.move(x * z, y_mid * z)
+        pg.wait_for_timeout(300)
+        self.assertEqual(self.color(pg, 0), base)  # 行の途中では変わらない
+        pg.mouse.move(x * z, y_edge * z)
+        pg.wait_for_timeout(300)
+        self.assertNotEqual(self.color(pg, 0), base)
+        self.assertEqual(pg.evaluate("document.querySelectorAll('.item')[0].classList.contains('tag-edge')"), True)
+        pg.mouse.move(x * z, (pg.evaluate("document.querySelectorAll('.item')[1].getBoundingClientRect().bottom") - 3) * z)  # タグのない行は変わらない
+        pg.wait_for_timeout(300)
+        self.assertEqual(pg.evaluate("document.querySelectorAll('.item.tag-edge').length"), 0)
+        self.assertEqual(self.errors, [])
+
+    def test_phone_line_flashes_once_when_switched(self):
+        pg = self.open(self.LOGS, viewport=(390, 800), ctx_opts={"is_mobile": True, "has_touch": True})
+        pg.wait_for_timeout(600)
+        base = self.color(pg, 0)
+        x, y_edge, _ = self.edge(pg, 0)
+        pg.evaluate("([x, y]) => document.querySelectorAll('.item')[0].dispatchEvent(new MouseEvent('click', { bubbles: true, clientX: x, clientY: y }))", [x, y_edge])  # 実機のタップは近くのタイトルに寄せられることがあるため、クリックを直接送る
+        pg.wait_for_timeout(60)
+        self.assertEqual(pg.evaluate("document.querySelectorAll('.item')[0].classList.contains('tag-flash')"), True)
+        self.assertEqual(pg.evaluate("document.querySelectorAll('.item')[0].classList.contains('tag-show')"), True)  # 切り替えも従来どおり
+        pg.wait_for_timeout(600)
+        self.assertEqual(pg.evaluate("document.querySelectorAll('.item')[0].classList.contains('tag-flash')"), False)
+        self.assertEqual(self.color(pg, 0), base)
+        self.assertEqual(pg.evaluate("document.querySelectorAll('.item.tag-edge').length"), 0)  # スマホはホバーの青にならない
+        self.assertEqual(self.errors, [])
 
 
 class TestSnsEmbed(ViewerCase):
