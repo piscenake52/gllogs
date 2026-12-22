@@ -101,6 +101,8 @@ class ViewerCase(unittest.TestCase):
             body = json.dumps(SETLISTS) if "setlist" in u else "[]"
             if "songs.json" in u and "songs" in st:
                 body = json.dumps(st["songs"], ensure_ascii=False)
+            if "albums.json" in u and "albums" in st:
+                body = json.dumps(st["albums"], ensure_ascii=False)
             return r.fulfill(status=200, content_type="application/json", body=body)
 
         pg.route("**/*", handle)
@@ -1210,6 +1212,31 @@ class TestWidthResizeHandles(ViewerCase):
         self.assertGreaterEqual(hl["x"], -0.5, hl)      # 画面の外に出て、つかめなくならない
         self.assertLessEqual(hr["r"], vw + 0.5, (hr, vw))
         self.assertEqual(self.errors, [])
+
+
+class TestAlbumPopupLabels(ViewerCase):
+    """作品ポップアップの種別の表示。Blu-ray は、大文字ではなく正式な表記で出す"""
+
+    def open_album(self, album_type):
+        album = {"id": "aaaaaaaaaaaa", "title": "Drama Disc", "type": album_type, "artist": "Girls\u00b2", "date": "20211222",
+                 "editions": [{"name": "Normal", "format": "BD", "note": "AIXW-3", "price": 13200, "tracks": [{"no": 1, "title": "page01"}]}]}
+        pg = self.open([row(2, "1700", "BD", "Drama Disc", albumid="aaaaaaaaaaaa")], route_state={"albums": [album]})
+        pg.wait_for_function("document.querySelector('.alb-icon')")
+        pg.evaluate("document.querySelector('.alb-icon').click()")
+        pg.wait_for_selector("#albumModalOverlay.is-open .alb-meta")
+        return pg
+
+    def test_blu_ray_is_spelled_with_the_official_name(self):
+        pg = self.open_album("blu-ray")
+        self.assertEqual(pg.inner_text("#albumModalOverlay .alb-meta"), "Blu-ray / 2021.12.22")
+        self.assertIn("BD / \u00a513,200 / AIXW-3", pg.inner_text("#albumModalOverlay"))  # 盤の行(形式・価格・品番)は別の情報なので、そのまま
+        self.assertEqual(self.errors, [])
+
+    def test_other_types_stay_in_capitals(self):
+        for typ, label in (("single", "SINGLE"), ("mini album", "MINI ALBUM"), ("musiccard", "MUSIC CARD")):
+            with self.subTest(typ=typ):
+                pg = self.open_album(typ)
+                self.assertEqual(pg.inner_text("#albumModalOverlay .alb-meta"), label + " / 2021.12.22")
 
 
 if __name__ == "__main__":
