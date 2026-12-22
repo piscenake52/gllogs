@@ -186,7 +186,29 @@ def key_of(target, item):
     return vals
 
 
+SHORTS_RE = re.compile(r"^https?://(?:www\.|m\.)?youtube\.com/shorts/", re.I)
+
+
+def sort_sns_shorts(sns):
+    """snsの各typeの urls を、YouTube Shorts(URLが /shorts/)を後ろにして並べ直す(同じ種類の中の順番は変えない)。
+    viewer は番号を並び順で振るので、通常の動画が先・Shortsが後になる。変わらなければ同じ値をそのまま返す"""
+    if not isinstance(sns, list):
+        return sns
+    out, changed = [], False
+    for e in sns:
+        if isinstance(e, dict) and isinstance(e.get("urls"), list):
+            url_of = lambda u: u if isinstance(u, str) else (u.get("url") if isinstance(u, dict) else "")
+            urls = e["urls"]
+            srt = [u for u in urls if not SHORTS_RE.match(str(url_of(u) or ""))] + [u for u in urls if SHORTS_RE.match(str(url_of(u) or ""))]
+            if srt != urls:
+                e, changed = dict(e, urls=srt), True
+        out.append(e)
+    return out if changed else sns
+
+
 def reorder(target, item):
+    if isinstance(item.get("sns"), list):
+        item = dict(item, sns=sort_sns_shorts(item["sns"]))  # 登録のたびに、通常の動画を先・Shortsを後にそろえる
     ordered = {k: item[k] for k in target["order"] if k in item}
     for k, v in item.items():
         if k not in ordered:

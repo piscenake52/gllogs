@@ -624,7 +624,7 @@ class TestSnsEmbed(ViewerCase):
         ratio = lambda sel: pg.eval_on_selector(sel, "e=>{const r=e.getBoundingClientRect();return Math.round(r.width/r.height*100)/100}")
         self.assertEqual(ratio("#snsModal a[data-yt=abcdefghijk]"), 1.78)
         self.assertEqual(ratio("#snsModal a[data-short]"), 0.56)
-        self.assertLess(pg.eval_on_selector("#snsModal a[data-short]", "e=>e.offsetWidth"), pg.eval_on_selector("#snsModal a[data-yt=abcdefghijk]", "e=>e.offsetWidth") * 0.6)  # Shorts は狭い枠
+        self.assertLess(pg.eval_on_selector("#snsModal a[data-short]", "e=>e.offsetWidth"), pg.eval_on_selector("#snsModal a[data-yt=abcdefghijk]", "e=>e.offsetWidth") * 0.75)  # Shorts は3列なので狭い枠
         # 再生・表示中に、表示部分以外(タイトルなど)を触ると閉じる
         pg.click("#snsModal a[data-yt=abcdefghijk]")
         pg.wait_for_selector("#snsModal .sns-embed iframe", state="attached")
@@ -637,6 +637,26 @@ class TestSnsEmbed(ViewerCase):
         self.assertEqual(pg.locator("#snsModal .sns-embed").count(), 1)
         pg.click("#snsEmbedSwitch")  # OFF: 画像は消え(非表示)、番号だけに戻る
         self.assertFalse(pg.eval_on_selector("#snsModal .sns-thumb", "e=>e.offsetWidth>0"))
+        self.assertEqual(self.errors, [])
+
+    def test_youtube_shorts_listed_after_normal_in_columns_2_and_3(self):
+        yt = lambda i: {"url": "https://www.youtube.com/watch?v=" + chr(97 + i) * 11}
+        sh = lambda i: {"url": "https://www.youtube.com/shorts/" + chr(65 + i) * 11}
+        sns = [{"type": "youtube", "urls": [sh(0), yt(0), sh(1), yt(1), yt(2), sh(2), sh(3)]}]  # 並びが崩れたデータでも、表示は通常が先
+        pg = self.open([row(2, "1700", "SNS", "post", sns=sns)])
+        pg.route("https://i.ytimg.com/**", lambda r: r.abort())
+        pg.click("#linkToggleBtn")
+        pg.click(".link-icon")
+        pg.wait_for_selector("#snsModalOverlay.is-open")
+        pg.click("#snsEmbedSwitch")
+        pg.wait_for_timeout(700)
+        self.assertEqual(pg.eval_on_selector_all("#snsModal a[data-yt]", "a=>a.map(e=>!!e.dataset.short)"), [False, False, False, True, True, True, True])
+        tops = pg.eval_on_selector_all("#snsModal a[data-yt]", "a=>a.map(e=>Math.round(e.getBoundingClientRect().top))")
+        lefts = pg.eval_on_selector_all("#snsModal a[data-yt]", "a=>a.map(e=>Math.round(e.getBoundingClientRect().left))")
+        self.assertEqual(tops[0], tops[1])  # 通常は横に2つ
+        self.assertGreater(tops[2], tops[1])
+        self.assertTrue(tops[3] == tops[4] == tops[5] and tops[6] > tops[5])  # Shortsは横に3つ
+        self.assertTrue(lefts[3] < lefts[4] < lefts[5])
         self.assertEqual(self.errors, [])
 
     def test_close_button_stays_when_popup_scrolls(self):
@@ -693,7 +713,7 @@ class TestSnsEmbed(ViewerCase):
         pg.wait_for_selector("#snsModal .sns-embed iframe", state="attached")
         origin = pg.evaluate("encodeURIComponent(location.origin)")
         self.assertEqual(src(), ["https://www.youtube-nocookie.com/embed/abcdefghijk?autoplay=1&playsinline=1&rel=0&enablejsapi=1&origin=%s&start=30" % origin])
-        links[1].click()
+        links[2].click()  # 表示は通常 → チャンネル → Shorts の順(Shortsは後ろ)
         self.assertIn("/embed/ZYXWVUTSRQP?", src()[0])
         pg.wait_for_timeout(300)
         w, h = pg.eval_on_selector("#snsModal .sns-embed iframe", "e=>[e.offsetWidth,e.offsetHeight]")
@@ -702,10 +722,10 @@ class TestSnsEmbed(ViewerCase):
         pg.wait_for_timeout(300)
         w, h = pg.eval_on_selector("#snsModal .sns-embed iframe", "e=>[e.offsetWidth,e.offsetHeight]")
         self.assertLess(abs(h - w * 9 / 16), 3)  # 通常の動画は横長
-        links[1].click()
+        links[2].click()
         self.assertEqual(pg.inner_text("#snsModal .sns-embed > a"), "Open in YouTube")
         with pg.context.expect_page():
-            links[2].click()  # チャンネルのページは別タブ
+            links[1].click()  # チャンネルのページは別タブ
 
     def test_instagram_row_link_opens_single_popup(self):
         rows = [row(2, "1700", "SNS", "post", url="https://www.instagram.com/reel/AbC_d-1/"),

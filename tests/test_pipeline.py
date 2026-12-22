@@ -72,6 +72,21 @@ class LogsBasics(Repo):
         self.assertEqual(a, self.read("data/manifest.json"))  # 変化がなければマニフェストも変わらない
 
 
+class SnsShortsOrder(Repo):
+    def urls(self):
+        r = self.read("data/logs/logs.json")[0]
+        return [u["url"] for e in r["sns"] if e["type"] == "youtube" for u in e["urls"]]
+
+    def test_shorts_are_placed_after_normal_videos_on_register_and_update(self):
+        S, N1, N2 = "https://www.youtube.com/shorts/aaaaaaaaaaa", "https://www.youtube.com/watch?v=bbbbbbbbbbb", "https://www.youtube.com/watch?v=ccccccccccc"
+        self.submit(logs_body(sns="\n".join([S, N1])))
+        self.assertEqual(self.urls(), [N1, S])  # 登録時: 通常が先、Shortsが後
+        logid = self.read("data/logs/logs.json")[0]["logid"]
+        S2 = "https://www.youtube.com/shorts/ddddddddddd"
+        self.submit(body(logid=logid, sns="\n".join([S2, N2])), 2)
+        self.assertEqual(self.urls(), [N1, N2, S, S2])  # 追記しても、各グループの中の順番は変えない
+
+
 class SetlistAndVenueSync(Repo):
     SID = "202611011800"
 

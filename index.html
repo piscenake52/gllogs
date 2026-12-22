@@ -1157,14 +1157,16 @@ html.dark-mode .sns-modal-lamps > i, body.dark-mode .sns-modal-lamps > i { box-s
 .sns-embed > a { align-self: flex-end; color: var(--text); font-size: var(--fs-s); }
 .sns-embed-msg { font-size: var(--fs-s); text-align: center; padding: 16px 0; }
 .sns-modal-link.is-shown { border-color: var(--accent); box-shadow: 0 0 0 1px var(--accent); }
-/* EMBED ON: the YouTube links of the sns popup show thumbnails (2 columns; Shorts are 9:16). The number stays at the top left, the member lamps at the top right */
+/* EMBED ON: the YouTube links of the sns popup show thumbnails (normal videos 2 per row, Shorts 3 per row in a 9:16 frame). The number stays at the top left, the member lamps at the top right */
 .sns-thumb { display: none; }
 #snsModal.is-embed .sns-modal-type-row:has(.sns-modal-links.has-yt:not([data-fc="closed"])) { flex-direction: column; align-items: stretch; }
 #snsModal.is-embed .sns-modal-type-row:has(.sns-modal-links.has-yt:not([data-fc="closed"])) > .sns-modal-type-label { flex: 0 0 auto; }
-#snsModal.is-embed .sns-modal-links.has-yt:not([data-fc="closed"]) { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px 8px; align-items: start; justify-content: stretch; }
-#snsModal.is-embed .has-yt:not([data-fc="closed"]) .sns-modal-item { display: flex; flex-direction: column; align-items: stretch; gap: 3px; width: auto; }
+#snsModal.is-embed .sns-modal-links.has-yt:not([data-fc="closed"]) { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 10px 8px; align-items: start; justify-content: stretch; }
+#snsModal.is-embed .has-yt:not([data-fc="closed"]) .sns-modal-item { grid-column: span 3; display: flex; flex-direction: column; align-items: stretch; gap: 3px; width: auto; }
+#snsModal.is-embed .has-yt:not([data-fc="closed"]) .sns-modal-item:has(> [data-short]), #snsModal.is-embed .has-yt:not([data-fc="closed"]) .sns-modal-item:not(:has(> [data-yt])) { grid-column: span 2; } /* normal videos: 2 per row, Shorts: 3 per row */
+#snsModal.is-embed .has-yt:not([data-fc="closed"]) .sns-modal-item:not(:has(> [data-short])) + .sns-modal-item:has(> [data-short]) { grid-column: 1 / span 2; } /* the first Short starts a new row */
 #snsModal.is-embed .has-yt:not([data-fc="closed"]) .sns-modal-link[data-yt] { position: relative; display: block; width: 100%; height: auto; min-width: 0; padding: 0; aspect-ratio: 16 / 9; border-radius: var(--r-s, 8px); background: #000; }
-#snsModal.is-embed .has-yt:not([data-fc="closed"]) .sns-modal-link[data-yt][data-short] { aspect-ratio: 9 / 16; width: 56%; } /* Shorts: a narrower frame (the height is about 1.8 times a 16:9 one) */
+#snsModal.is-embed .has-yt:not([data-fc="closed"]) .sns-modal-link[data-yt][data-short] { aspect-ratio: 9 / 16; }
 #snsModal.is-embed .has-yt:not([data-fc="closed"]) .sns-modal-link[data-yt] { font-size: var(--fs-xs); color: #fff; text-shadow: 0 0 3px #000, 0 0 2px #000; text-align: left; padding: 3px 7px; z-index: 0; }
 #snsModal.is-embed .has-yt:not([data-fc="closed"]) .sns-thumb { display: block; position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; border-radius: inherit; opacity: 0; transition: opacity var(--dur-m); z-index: -1; }
 #snsModal.is-embed .has-yt:not([data-fc="closed"]) .sns-thumb.is-loaded { opacity: 1; }
@@ -4996,7 +4998,8 @@ button:not(:disabled):active, [role="button"]:active, .tag-chip:active, .checks 
       const rowsHtml = list
         .filter(entry => entry && typeof entry === 'object' && Array.isArray(entry.urls) && entry.urls.length)
         .map(entry => {
-          const mkLinks = urls => urls.map((u, i) => {
+          const isShortUrl = u => /^https?:\/\/(?:www\.|m\.)?youtube\.com\/shorts\//i.test(String((u && typeof u === 'object') ? u.url : u || '').trim());
+          const mkLinks = urls0 => urls0.filter(u => !isShortUrl(u)).concat(urls0.filter(isShortUrl)).map((u, i) => { // YouTube Shorts are listed after the normal videos (the data is also ordered so when it is registered)
             if (!shown.has(u)) return '';
             const n = i + 1;
             // urlsの各要素は、旧形式(文字列そのもの)・新形式({url, member})のどちらも受け付ける
