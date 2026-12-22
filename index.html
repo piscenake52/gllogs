@@ -1157,6 +1157,22 @@ html.dark-mode .sns-modal-lamps > i, body.dark-mode .sns-modal-lamps > i { box-s
 .sns-embed > a { align-self: flex-end; color: var(--text); font-size: var(--fs-s); }
 .sns-embed-msg { font-size: var(--fs-s); text-align: center; padding: 16px 0; }
 .sns-modal-link.is-shown { border-color: var(--accent); box-shadow: 0 0 0 1px var(--accent); }
+/* EMBED ON: the YouTube links of the sns popup show thumbnails (2 columns; Shorts are 9:16). The number stays at the top left, the member lamps at the top right */
+.sns-thumb { display: none; }
+#snsModal.is-embed .sns-modal-type-row:has(.sns-modal-links.has-yt:not([data-fc="closed"])) { flex-direction: column; align-items: stretch; }
+#snsModal.is-embed .sns-modal-type-row:has(.sns-modal-links.has-yt:not([data-fc="closed"])) > .sns-modal-type-label { flex: 0 0 auto; }
+#snsModal.is-embed .sns-modal-links.has-yt:not([data-fc="closed"]) { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px 8px; align-items: start; justify-content: stretch; }
+#snsModal.is-embed .has-yt:not([data-fc="closed"]) .sns-modal-item { display: flex; flex-direction: column; align-items: stretch; gap: 3px; width: auto; }
+#snsModal.is-embed .has-yt:not([data-fc="closed"]) .sns-modal-link[data-yt] { position: relative; display: block; width: 100%; height: auto; min-width: 0; padding: 0; aspect-ratio: 16 / 9; border-radius: var(--r-s, 8px); background: #000; }
+#snsModal.is-embed .has-yt:not([data-fc="closed"]) .sns-modal-link[data-yt][data-short] { aspect-ratio: 9 / 16; width: 56%; } /* Shorts: a narrower frame (the height is about 1.8 times a 16:9 one) */
+#snsModal.is-embed .has-yt:not([data-fc="closed"]) .sns-modal-link[data-yt] { font-size: var(--fs-xs); color: #fff; text-shadow: 0 0 3px #000, 0 0 2px #000; text-align: left; padding: 3px 7px; z-index: 0; }
+#snsModal.is-embed .has-yt:not([data-fc="closed"]) .sns-thumb { display: block; position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; border-radius: inherit; opacity: 0; transition: opacity var(--dur-m); z-index: -1; }
+#snsModal.is-embed .has-yt:not([data-fc="closed"]) .sns-thumb.is-loaded { opacity: 1; }
+#snsModal.is-embed .has-yt:not([data-fc="closed"]) .sns-modal-link.has-thumb::before { content: ""; position: absolute; z-index: 1; left: 50%; top: 50%; margin: -6px 0 0 -4px; border-left: 11px solid #fff; border-top: 6px solid transparent; border-bottom: 6px solid transparent; }
+#snsModal.is-embed .has-yt:not([data-fc="closed"]) .sns-modal-link.has-thumb::after { content: ""; position: absolute; left: 50%; top: 50%; width: 34px; height: 24px; margin: -12px 0 0 -17px; border-radius: 6px; background: rgba(0,0,0,.65); }
+#snsModal.is-embed .has-yt:not([data-fc="closed"]) .sns-modal-link.is-less { width: 40px; }
+#snsModal.is-embed .has-yt:not([data-fc="closed"]) .sns-modal-tagtext { display: none; }
+#snsModal.is-embed.is-tags .has-yt:not([data-fc="closed"]) .sns-modal-tagtext { display: flex; }
 .sns-tag-track { position: relative; width: 28px; height: 16px; border-radius: var(--r-pill); box-sizing: border-box; background: var(--btn-bg); border: 1px solid var(--input-border); transition: background-color var(--dur-m); }
 .sns-tag-knob { position: absolute; top: 1px; left: 1px; width: 12px; height: 12px; border-radius: 50%; background: var(--sub); transition: transform var(--dur-m) var(--ease-m), background-color var(--dur-m); }
 .sns-tag-switch[aria-checked="true"] .sns-tag-track { background: var(--accent); border-color: var(--accent); }
@@ -4828,10 +4844,32 @@ button:not(:disabled):active, [role="button"]:active, .tag-chip:active, .checks 
       .then(id => { if (box.isConnected) frame(player(id)); }) // 取得中に閉じた・別の番号にした場合は何もしない
       .catch(() => { msg.textContent = '\u3053\u3053\u3067\u306f\u8868\u793a\u3067\u304d\u307e\u305b\u3093'; });
   };
+  // EMBED ON: the YouTube links of the popup show their thumbnails (Shorts: a vertical 9:16 frame). OFF: no image is loaded
+  const loadSnsThumbs = () => snsModalBody.querySelectorAll('.sns-modal-link[data-yt]:not(.has-thumb)').forEach(link => {
+    const short = !!link.dataset.short, id = link.dataset.yt, img = document.createElement('img');
+    img.className = 'sns-thumb'; img.alt = ''; img.loading = 'lazy';
+    // 16:9 (mqdefault / maxresdefault) has no bars. A Shorts image is the vertical picture with black sides: the 9:16 frame crops it (cover). Shorts: the large one first, then hqdefault
+    const src = name => `https://i.ytimg.com/vi/${id}/${name}.jpg`;
+    let big = short;
+    const small = () => { big = false; img.src = src(short ? 'hqdefault' : 'mqdefault'); };
+    img.onload = () => { if (big && img.naturalWidth <= 120) small(); else img.classList.add('is-loaded'); };
+    img.onerror = () => { if (big) small(); };
+    img.src = src(short ? 'maxresdefault' : 'mqdefault');
+    link.classList.add('has-thumb');
+    link.appendChild(img);
+  });
   const setSnsEmbedMode = on => {
     snsEmbedSwitch.setAttribute('aria-checked', on ? 'true' : 'false');
-    if (!on) closeSnsEmbed();
+    snsModalBox.classList.toggle('is-embed', on);
+    if (!on) closeSnsEmbed(); else loadSnsThumbs();
   };
+  // while something is shown in the popup (a player / an embedded post), touching any other part of the popup stops and hides it (a number that toggles it, and the shown part itself, are not "other parts")
+  snsModalBox.addEventListener('click', e => {
+    if (!snsModalBox.classList.contains('has-embed') || e.target.closest('.sns-embed')) return;
+    const link = e.target.closest('a.sns-modal-link');
+    if (link && snsEmbedSwitch.getAttribute('aria-checked') === 'true' && !e.button && !e.ctrlKey && !e.metaKey && !e.shiftKey && embedOfUrl(link.getAttribute('href'))) return; // handled by showSnsEmbed (same number: closes, other number: switches)
+    closeSnsEmbed();
+  }, true);
   snsEmbedSwitch.onclick = () => {
     const on = snsEmbedSwitch.getAttribute('aria-checked') !== 'true';
     setSnsEmbedMode(on);
@@ -4980,8 +5018,10 @@ button:not(:disabled):active, [role="button"]:active, .tag-chip:active, .checks 
             // ホバー表示はURLではなく、そのリンクのtags(なければ表示しない)
             const linkTagList = (u && typeof u === 'object' && Array.isArray(u.tags)) ? u.tags.filter(Boolean) : [];
             const titleAttr = ''; // ホバー表示はなし
+            const ytInfo = isValid ? ytOfUrl(url.trim()) : null; // YouTube: the thumbnail (EMBED switch ON) needs the video id; Shorts are vertical
+            const ytAttr = ytInfo ? ` data-yt="${ytInfo.id}"${/\/shorts\//.test(url) ? ' data-short="1"' : ''}` : '';
             const btnHtml = isValid
-              ? `<a class="sns-modal-link${lampClass}" href="${escapeHtml(url)}"${titleAttr} target="_blank" rel="noopener noreferrer">${n}${lampHtml}</a>`
+              ? `<a class="sns-modal-link${lampClass}" href="${escapeHtml(url)}"${titleAttr}${ytAttr} target="_blank" rel="noopener noreferrer">${n}${lampHtml}</a>`
               : `<span class="sns-modal-link is-invalid${lampClass}" aria-disabled="true"${titleAttr}>${n}${lampHtml}</span>`;
             const tagTextHtml = linkTagList.length ? `<span class="sns-modal-tagtext">${linkTagList.map(t => `<button type="button" class="tag-chip" data-tag="${escapeHtml(t)}">${escapeHtml(t)}</button>`).join('')}</span>` : '';
             return `<span class="sns-modal-item">${btnHtml}${tagTextHtml}</span>`;
@@ -4997,6 +5037,7 @@ button:not(:disabled):active, [role="button"]:active, .tag-chip:active, .checks 
         .join('');
       snsModalBody.innerHTML = rowsHtml || '<div class="sns-modal-empty">NO LINKS</div>';
       snsModalBody.querySelectorAll('.is-fancam .sns-modal-links').forEach(limitChipRow);
+      snsModalBody.querySelectorAll('.sns-modal-links').forEach(l => l.classList.toggle('has-yt', !!l.querySelector('.sns-modal-link[data-yt]')));
       staggerSnsRows(snsModalBody);
       relayoutSnsLamps();
     } catch (err) {

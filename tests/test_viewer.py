@@ -601,6 +601,44 @@ class TestSnsEmbed(ViewerCase):
             pg.click(".link-icon")
             self.assertEqual(pg.get_attribute("#snsEmbedSwitch", "aria-checked"), "true")
 
+    def test_youtube_thumbnails_follow_embed_switch(self):
+        sns = [{"type": "youtube", "urls": [{"url": "https://www.youtube.com/watch?v=abcdefghijk", "member": ["YZH"]},
+                                            {"url": "https://www.youtube.com/shorts/ZYXWVUTSRQP"},
+                                            {"url": "https://www.youtube.com/@channel"}]}]
+        pg = self.open([row(2, "1700", "SNS", "post", sns=sns)])
+        reqs = []
+        pg.route("https://i.ytimg.com/**", lambda r: (reqs.append(r.request.url), r.abort()))
+        pg.route("https://www.youtube-nocookie.com/**", lambda r: r.fulfill(status=200, content_type="text/html", body="x"))
+        pg.click("#linkToggleBtn")
+        pg.click(".link-icon")
+        pg.wait_for_selector("#snsModalOverlay.is-open")
+        pg.wait_for_timeout(600)
+        self.assertEqual(pg.locator("#snsModal .sns-thumb").count(), 0)  # OFF: 画像は読み込まない
+        pg.click("#snsEmbedSwitch")
+        pg.wait_for_selector("#snsModal .sns-thumb", state="attached")
+        pg.wait_for_timeout(500)
+        self.assertEqual(pg.locator("#snsModal .sns-thumb").count(), 2)  # チャンネルのページは対象外
+        self.assertTrue(any("/vi/abcdefghijk/mqdefault.jpg" in u for u in reqs))
+        self.assertTrue(any("/vi/ZYXWVUTSRQP/maxresdefault.jpg" in u for u in reqs))
+        self.assertTrue(any("/vi/ZYXWVUTSRQP/hqdefault.jpg" in u for u in reqs))  # 大きい画像が無いとき(ここでは読込失敗)の代わり
+        ratio = lambda sel: pg.eval_on_selector(sel, "e=>{const r=e.getBoundingClientRect();return Math.round(r.width/r.height*100)/100}")
+        self.assertEqual(ratio("#snsModal a[data-yt=abcdefghijk]"), 1.78)
+        self.assertEqual(ratio("#snsModal a[data-short]"), 0.56)
+        self.assertLess(pg.eval_on_selector("#snsModal a[data-short]", "e=>e.offsetWidth"), pg.eval_on_selector("#snsModal a[data-yt=abcdefghijk]", "e=>e.offsetWidth") * 0.6)  # Shorts は狭い枠
+        # 再生・表示中に、表示部分以外(タイトルなど)を触ると閉じる
+        pg.click("#snsModal a[data-yt=abcdefghijk]")
+        pg.wait_for_selector("#snsModal .sns-embed iframe", state="attached")
+        pg.click("#snsModal .sns-modal-type-label")
+        self.assertEqual(pg.locator("#snsModal .sns-embed").count(), 0)
+        pg.click("#snsModal a[data-yt=abcdefghijk]")
+        pg.wait_for_selector("#snsModal .sns-embed iframe", state="attached")
+        pg.click("#snsModal a[data-short]")  # 別の番号は切り替え
+        pg.wait_for_function("document.querySelector('#snsModal .sns-embed iframe') && document.querySelector('#snsModal .sns-embed iframe').src.includes('ZYXWVUTSRQP')")
+        self.assertEqual(pg.locator("#snsModal .sns-embed").count(), 1)
+        pg.click("#snsEmbedSwitch")  # OFF: 画像は消え(非表示)、番号だけに戻る
+        self.assertFalse(pg.eval_on_selector("#snsModal .sns-thumb", "e=>e.offsetWidth>0"))
+        self.assertEqual(self.errors, [])
+
     def test_close_button_stays_when_popup_scrolls(self):
         sns = [{"type": "instagram", "urls": [{"url": "https://www.instagram.com/p/a%d/" % i} for i in range(80)]}]
         pg = self.open([row(2, "1700", "SNS", "post", sns=sns)], viewport=(390, 600))
