@@ -1751,6 +1751,28 @@
       "泥まみれデート",
       "笑い事じゃないハンカッティ",
       "がるがるちゃんねる"
+    ],
+    "sns": [
+      {
+        "type": "youtube",
+        "urls": [
+          {
+            "url": "https://youtube.com/shorts/Dy8GIUt7xYc",
+            "member": [
+              "YZH",
+              "MMK",
+              "MSK",
+              "YOK",
+              "KUR",
+              "MNM",
+              "KIR"
+            ],
+            "tags": [
+              "Short"
+            ]
+          }
+        ]
+      }
     ]
   },
   {
