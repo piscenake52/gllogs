@@ -1,0 +1,44 @@
+{
+  "date": "20261218",
+  "time": "1800",
+  "contents": "LIVE",
+  "title": "日本工学院八王子専門学校コンサート・イベント科 presents HACHI-ON 2027 Day2",
+  "display_pc": "HACHI-ON 2027 Day2",
+  "url": "https://eplus.jp/hachi-on-0202/",
+  "groups": [
+    "G2",
+    "YZH",
+    "MMK",
+    "MSK",
+    "YOK",
+    "KUR",
+    "MNM",
+    "KIR",
+    "L2",
+    "RIN",
+    "TBK",
+    "HIR",
+    "YUW",
+    "KAN",
+    "RRK",
+    "AKR",
+    "KIK"
+  ],
+  "_repeat": [
+    {
+      "date": "20261218",
+      "time": "1800",
+      "title": "日本工学院八王子専門学校コンサート・イベント科 presents HACHI-ON 2027 Day2 チケット販売開始",
+      "contents": "TICKET",
+      "url": "https://eplus.jp/hachi-on-0202/"
+    },
+    {
+      "date": "20270127",
+      "time": "1800",
+      "title": "日本工学院八王子専門学校コンサート・イベント科 presents HACHI-ON 2027 Day2 チケット販売終了",
+      "contents": "CLOSE",
+      "url": "https://eplus.jp/hachi-on-0202/"
+    }
+  ],
+  "_issue": "4612"
+}
