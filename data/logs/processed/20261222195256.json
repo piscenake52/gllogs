@@ -1,0 +1,27 @@
+{
+  "logid": "15cd0b21cb8c",
+  "groups": [
+    "G2",
+    "YZH",
+    "MMK",
+    "MSK",
+    "KUR"
+  ],
+  "sns": [
+    {
+      "type": "instagram",
+      "urls": [
+        {
+          "url": "https://www.instagram.com/p/DhLjeArmn2X/",
+          "member": [
+            "MSK"
+          ],
+          "tags": [
+            "スタイリストサイトウ"
+          ]
+        }
+      ]
+    }
+  ],
+  "_issue": "4615"
+}
