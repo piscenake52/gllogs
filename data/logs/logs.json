@@ -110707,6 +110707,19 @@
     ]
   },
   {
+    "logid": "fadad2bd2d21",
+    "date": "20241222",
+    "time": "2323",
+    "contents": "TV",
+    "title": "テレビ神奈川「はじめの一歩旅」",
+    "url": "https://girls2-fc.jp/page/familyNews/999235750924910592",
+    "groups": [
+      "L2",
+      "RIN",
+      "AKR"
+    ]
+  },
+  {
     "logid": "d79afcc0da6a",
     "date": "20241222",
     "time": "1200",
@@ -110775,6 +110788,13 @@
       "L2",
       "AKR"
     ]
+  },
+  {
+    "logid": "0ab1b9d2b49d",
+    "date": "20241222",
+    "contents": "ANNIVERSARY",
+    "ref": "fadad2bd2d21",
+    "suffix": "放送記念日"
   },
   {
     "logid": "eb087ad8777a",
