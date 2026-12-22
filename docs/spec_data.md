@@ -198,6 +198,7 @@ G2のメンバー: `YZH, MMK, MSK, YOK, KUR, MNM, KIR`(展開されるのはこ�
 
 - **typeの自動判定**(`SNS_HOSTS`): `x.com`/`twitter.com`=x、`instagram.com`、`youtube.com`/`youtu.be`、`tiktok.com`、`cl-live.com`=cl、`radiko.jp`=radiko、`girls2-fc.jp`=gl2family。サブドメインも一致する。判定できないURLは`etc`。偽装(`instagram.com.example.com`、`x.com@example.com`)は一致させない
 - `threads`/`line`は自動判定の対象外。使うときはテキスト欄に`threads | https://...`のようにtypeを直接書く
+- **YouTube の URL の形**(2026-12-21 の決定): 動画の URL は `https://www.youtube.com/watch?v=動画ID` にそろえる。`youtu.be` の形は使わない(`songs.json` の `videos` と `logs.json` の `url` / `sns` にあった youtu.be の172件を、2026-12-21 に変換した)。`t=` は `&t=` で残す。shorts と live は元の形のまま。`si` と `feature` は付けない(helper が外す)。viewer と `link_check.py` は、どの形でも動画 ID を読める。
 - **helperのsns入力補助**: URL欄+メンバーチップ+`add`ボタン。**typeのプルダウンは無い**(typeはサーバー側の自動判定。すでにある行を置き換えるときは、その行のtypeを残す)。G2/L2チップはメンバー行の表示切替で、G2/L2だけをONにして`add`すると`url | G2`の行になり全員に展開される。個別メンバーも選ぶとメンバーだけが書かれる。`add`すると、チップも含めて入力はリセットされる
 
 ### snsのwith(同写り)と、ポップアップ内の表示

@@ -43,6 +43,13 @@
   - send の結果表示(`.sendst`)は、結果の文に置き換わるときに同じフェードイン(`popIn`。クラス `glih-pop` を付け直して再生する)。
   - チップ(`.chip`)は、押している間だけ縮む(`scale(.94)`、0.12秒)。ON / OFF の色の切り替えは動かさない。
 - **公開**: GitHub Pages(`https://piscenake52.github.io/gllogs/`)。Blogger には貼らない。ファイルは UTF-8・改行は LF。
+- **URL の自動整形**(`stripTrack` / `stripField`): 貼り付け・ドロップ(`input`)と、欄を出たとき(`change`)に、値の中の http(s) の URL を整える。タイプ中は変えない。送る内容(Issue のクエリ)にも同じ除去をかける(変換はしない)。
+  - 全サイト: `utm_*`、`g_st`、`lang=ja` を外す。
+  - X: `s` `t` `a` を外し、`/status/N/photo/N` と `/video/N` を `/status/N` にし、twitter.com は x.com にそろえる。Instagram: クエリをすべて外す。TikTok: `_r` `_t`。LDH: `lang=jpn`。CL: `lang` `app` `nolayout` `theme` `replyFilter` `replyOrder`。
+  - YouTube: `si` と `feature`(2026-12-21 に追加)を外す。`t=` は残す。
+  - **youtu.be の変換**(2026-12-21 の決定): 入力・貼り付けた `youtu.be/動画ID`(ID は11文字)は `https://www.youtube.com/watch?v=動画ID` にそろえる(`?t=151` は `&t=151`)。shorts / live / music.youtube.com は変えない。送る内容と、登録済みの値(読み込んだだけの値)には変換をかけない。
+  - 欄を出たとき(`change`)に値を書き換えたら、1行の入力欄(`INPUT`)には `input` を発火して、videos の行などの派生の値を更新する。貼り付け欄(`TEXTAREA`)には発火しない(再解析されるため)。
+- **候補の検索キー**(2026-12-20 の決定): `normQ` は、NFKC・小文字化に加えて、**カタカナをひらがなに寄せる**。ひらがなで入力してもカタカナの候補が出る(逆も同じ)。候補の絞り込み(前方一致、`partial` は部分一致)、`id` 欄の検索のほか、同じ `normQ` を使う照合(アルバム名・曲名の一致、重複判定)にも効くため、ひらがなとカタカナだけが違う名前は同じとみなされる。
 - **setlist の必須項目**(2026-11-26): 新規とコピーは `artist` と `title` が必須(空白だけも不可)。空の欄は入力エラーの表示にし、`Check: …` を出して Issue と send を隠す。登録済みの更新は変更した項目だけを送る。
 - **告知文の読み取り**(2026-11-26): repeat の schedule の一番上に `notice` 欄と `read`。`parseNotice(text, today)` がルールで日程を読む(外部サービスは使わず、送信もしない)。
   - 日付は `M/D`・`M月D日`(年・曜日・時刻は省略可)。年がない日付は、約4か月前〜約1年先から、曜日が合って近いもの(合わなければ警告)。`24:00` は `2359`。
