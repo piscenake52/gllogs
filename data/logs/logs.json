@@ -2362,6 +2362,45 @@
     ]
   },
   {
+    "logid": "93764d5ea605",
+    "date": "20261223",
+    "time": "",
+    "contents": "SNS",
+    "title": "SNS　Girls²",
+    "groups": [
+      "G2",
+      "YZH",
+      "MMK",
+      "MSK",
+      "YOK",
+      "KUR",
+      "MNM",
+      "KIR"
+    ],
+    "sns": [
+      {
+        "type": "x",
+        "urls": [
+          {
+            "url": "https://x.com/Girls2_official/status/2135724811624362224",
+            "member": [
+              "YZH",
+              "MMK",
+              "MSK",
+              "YOK",
+              "KUR",
+              "MNM",
+              "KIR"
+            ],
+            "tags": [
+              "GENERATIONS × Girls²"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
     "logid": "cfafcac43c87",
     "date": "20261222",
     "time": "2000",
