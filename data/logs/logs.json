@@ -267957,6 +267957,53 @@
     ]
   },
   {
+    "logid": "996bc847a139",
+    "date": "20221224",
+    "time": "1600",
+    "contents": "TOUR",
+    "title": "Girls² Live Tour 2022 \"Shangri-la\" 東京公演",
+    "display_sp": "Live Tour 2022 \"Shangri-la\" 東京公演",
+    "url": "https://girls2-fc.jp/page/news/669880996421698400",
+    "venue": "東京ガーデンシアター",
+    "groups": [
+      "G2",
+      "YZH",
+      "MMK",
+      "MSK",
+      "YOK",
+      "KUR",
+      "MNM",
+      "KIR",
+      "TOA",
+      "RAN"
+    ],
+    "setlistid": "202212241600",
+    "tags": [
+      "東京ガーデンシアター"
+    ],
+    "sns": [
+      {
+        "type": "gl2family",
+        "urls": [
+          {
+            "url": "https://girls2-fc.jp/page/news/669880996421698400",
+            "member": [
+              "YZH",
+              "MMK",
+              "MSK",
+              "YOK",
+              "KUR",
+              "MNM",
+              "KIR",
+              "TOA",
+              "RAN"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
     "logid": "033c039fd268",
     "date": "20221224",
     "time": "1200",
@@ -268062,30 +268109,6 @@
           }
         ]
       }
-    ]
-  },
-  {
-    "logid": "996bc847a139",
-    "date": "20221224",
-    "time": "",
-    "contents": "TOUR",
-    "title": "Girls² Live Tour 2022 \"Shangri-la\" 東京公演",
-    "display_sp": "Live Tour 2022 \"Shangri-la\" 東京公演",
-    "venue": "東京ガーデンシアター",
-    "groups": [
-      "G2",
-      "YZH",
-      "MMK",
-      "MSK",
-      "YOK",
-      "KUR",
-      "MNM",
-      "KIR",
-      "TOA",
-      "RAN"
-    ],
-    "tags": [
-      "東京ガーデンシアター"
     ]
   },
   {
