@@ -599,6 +599,43 @@ class TestTagEdgeLine(ViewerCase):
         self.assertEqual(self.errors, [])
 
 
+class TestTagReshowOnTouch(ViewerCase):
+    """スマホ: タグを非表示にした行は、下の余白が広く、下端16px以内を押せば再表示できる(PCは10px)"""
+    LOGS = [row(2, "1700", "LIVE", "tagged", tags=["a", "b"])]
+
+    def click_at(self, pg, back):
+        z = pg.evaluate("window.__zoom ? window.__zoom() : 1")  # PC の html zoom: 座標は rect の zoom 倍
+        x, y = pg.evaluate("() => { const r = document.querySelector('.item').getBoundingClientRect(); return [r.left + r.width / 2, r.bottom]; }")
+        pg.mouse.click(x * z, (y - back) * z)
+        pg.wait_for_timeout(450)
+
+    def test_phone_hidden_row_has_wider_strip(self):
+        pg = self.open(self.LOGS, viewport=(390, 800), ctx_opts={"is_mobile": True, "has_touch": True})
+        pg.wait_for_timeout(500)
+        if not pg.evaluate("document.querySelector('.items').classList.contains('tag-mode')"):
+            pg.click("#tagToggleBtn")  # 全体のタグ表示ON
+        pg.wait_for_timeout(400)
+        self.click_at(pg, 3)  # この行だけ非表示
+        self.assertTrue(pg.evaluate("document.querySelector('.item').classList.contains('tag-hide')"))
+        self.assertEqual(pg.evaluate("parseFloat(getComputedStyle(document.querySelector('.item')).paddingBottom)"), 14)
+        self.click_at(pg, 13)  # 12px 上でも再表示できる
+        self.assertFalse(pg.evaluate("document.querySelector('.item').classList.contains('tag-hide')"))
+        self.assertEqual(self.errors, [])
+
+    def test_pc_hidden_row_keeps_narrow_strip(self):
+        pg = self.open(self.LOGS, viewport=(1280, 800))
+        pg.wait_for_timeout(500)
+        if not pg.evaluate("document.querySelector('.items').classList.contains('tag-mode')"):
+            pg.click("#tagToggleBtn")
+        pg.wait_for_timeout(400)
+        self.click_at(pg, 3)
+        self.assertTrue(pg.evaluate("document.querySelector('.item').classList.contains('tag-hide')"))
+        self.assertEqual(pg.evaluate("parseFloat(getComputedStyle(document.querySelector('.item')).paddingBottom)"), 6)
+        self.click_at(pg, 13)  # 10px より上は反応しない
+        self.assertTrue(pg.evaluate("document.querySelector('.item').classList.contains('tag-hide')"))
+        self.assertEqual(self.errors, [])
+
+
 class TestSnsEmbed(ViewerCase):
     def test_instagram_and_tiktok_open_inside_popup(self):
         urls = ["https://www.instagram.com/p/AbC_d-1/", "https://vt.tiktok.com/ZSabc123/",

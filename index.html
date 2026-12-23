@@ -641,6 +641,9 @@ body.wrap-mode .team-hearts { align-self: flex-start; margin-top: calc(var(--dat
 .item { display: flex; align-items: baseline; width: 100%; font-size: var(--fs-m); line-height: 1.4; color: var(--text); padding: 6px 2px; border-bottom: 1px solid var(--item-border); animation: accordionIn var(--dur-m) var(--ease-m) forwards; opacity: 0; transform: translateY(6px); }
 @keyframes accordionIn { to { opacity: 1; transform: translateY(0); } }
 .item.has-tags { transition: padding-bottom var(--dur-m) var(--ease-s), border-bottom-color var(--dur-s); }
+@media (pointer: coarse) { /* touch: a row whose tags are hidden has a taller bottom padding, a wider place to press it to show the tags again */
+  .items.tag-mode .item.has-tags.tag-hide, .items:not(.tag-mode) .item.has-tags:not(.tag-show) { padding-bottom: 14px; }
+}
 .item.has-tags.tag-edge, .item.has-tags.tag-flash { border-bottom-color: var(--accent); } /* where a press switches the tags of the row: PC = while the cursor is there, phone = flashes once when switched */
 @media (prefers-reduced-motion: reduce) { .item.has-tags { transition: none; } }
 .item.no-anim { animation: none; opacity: 1; transform: none; } /* ICON切替などの即時再描画:フェードインを付けずに差し替える */
@@ -5929,7 +5932,8 @@ button:not(:disabled):active, [role="button"]:active, .tag-chip:active, .checks 
     if (e.target.closest('.item-tags')) { if (e.target.closest('button, a, [role="button"], .tag-chip')) return null; } // タグが開いているとき、タグの段の空いたところ(チップ以外)を押しても閉じる
     else {
       if (e.target.closest('button, a, [role="button"], .tag-chip, .item-title, .item-date, .item-time, .item-contents, .item-contents-icon')) return null;
-      const r = w.getBoundingClientRect(); if (e.clientY < r.bottom - 10) return null;
+      const hid = tagMode ? w.classList.contains('tag-hide') : !w.classList.contains('tag-show'); // the row's tags are hidden now: only the bottom strip switches, so on a touch screen the strip is wider (the row has a taller bottom padding too)
+      const r = w.getBoundingClientRect(); if (e.clientY < r.bottom - (hid && matchMedia('(pointer: coarse)').matches ? 16 : 10)) return null;
     }
     return w;
   };
