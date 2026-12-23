@@ -2103,6 +2103,48 @@
     ]
   },
   {
+    "logid": "58bf3bef5425",
+    "date": "20261224",
+    "time": "1800",
+    "contents": "SNS",
+    "title": "Instagram Live　Girls²",
+    "groups": [
+      "G2",
+      "YZH",
+      "MMK",
+      "MSK",
+      "YOK",
+      "KUR",
+      "MNM",
+      "KIR"
+    ],
+    "tags": [
+      "クリスマスイブ配信"
+    ],
+    "sns": [
+      {
+        "type": "x",
+        "urls": [
+          {
+            "url": "https://x.com/Girls2_official/status/2135719477375594502",
+            "member": [
+              "YZH",
+              "MMK",
+              "MSK",
+              "YOK",
+              "KUR",
+              "MNM",
+              "KIR"
+            ],
+            "tags": [
+              "ライブ配信"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
     "logid": "c8ff92b051f0",
     "date": "20261224",
     "time": "1700",
