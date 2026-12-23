@@ -206,7 +206,51 @@ def sort_sns_shorts(sns):
     return out if changed else sns
 
 
+VIDEO_ICON_CONTENTS = ("GARUGARUCH", "YOUTUBE")  # index.html の VIDEO_ICON_CONTENTS と同じ
+YT_VIDEO_RE = re.compile(r"^https?://(?:www\.|m\.|music\.)?(?:youtu\.be/|youtube\.com/(?:watch\?(?:[^#]*&)?v=|shorts/|live/|embed/))[\w-]{11}(?![\w-])")  # index.html の ytOfUrl と同じ
+SNS_HOST_TYPES = (("x.com", "x"), ("twitter.com", "x"), ("instagram.com", "instagram"), ("tiktok.com", "tiktok"),
+                  ("youtube.com", "youtube"), ("youtu.be", "youtube"), ("cl-live.com", "cl"), ("radiko.jp", "radiko"),
+                  ("girls2-fc.jp", "gl2family"))
+
+
+def sns_type_of_url(url):
+    """urlのホストから sns の type を決める(どれにも当たらなければ etc)"""
+    m = re.match(r"^https?://([^/:?#]+)", str(url).strip(), re.I)
+    host = (m.group(1).lower() if m else "")
+    for h, t in SNS_HOST_TYPES:
+        if host == h or host.endswith("." + h):
+            return t
+    return "etc"
+
+
+def sync_url_to_sns(item):
+    """行の url を sns にも入れる(2026-12-23〜)。すでに sns のどこかに同じURLがあれば入れない。
+    映像アイコンが出る url(contents が GARUGARUCH/YOUTUBE で、url が YouTube の動画1本)は入れない。
+    member は行の groups から G2/L2 を除いた個人コード(個人が無ければ空)。変わらなければ同じ item を返す"""
+    url = str(item.get("url") or "").strip()
+    if not url:
+        return item
+    if str(item.get("contents") or "").strip().upper() in VIDEO_ICON_CONTENTS and YT_VIDEO_RE.match(url):
+        return item
+    sns = item.get("sns") if isinstance(item.get("sns"), list) else []
+    for e in sns:
+        for u in (e.get("urls") or []) if isinstance(e, dict) else []:
+            if (u.get("url") if isinstance(u, dict) else u) == url:
+                return item
+    t = sns_type_of_url(url)
+    rec = {"url": url, "member": [c for c in (item.get("groups") or []) if c not in ("G2", "L2")]}
+    sns = [dict(e) if isinstance(e, dict) else e for e in sns]
+    tgt = next((e for e in sns if isinstance(e, dict) and e.get("type") == t), None)
+    if tgt is None:
+        sns.append({"type": t, "urls": [rec]})
+    else:
+        tgt["urls"] = list(tgt.get("urls") or []) + [rec]
+    return dict(item, sns=sns)
+
+
 def reorder(target, item):
+    if target.get("name") == "logs":
+        item = sync_url_to_sns(item)
     if isinstance(item.get("sns"), list):
         item = dict(item, sns=sort_sns_shorts(item["sns"]))  # 登録のたびに、通常の動画を先・Shortsを後にそろえる
     ordered = {k: item[k] for k in target["order"] if k in item}

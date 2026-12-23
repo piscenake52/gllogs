@@ -72,6 +72,37 @@ class LogsBasics(Repo):
         self.assertEqual(a, self.read("data/manifest.json"))  # 変化がなければマニフェストも変わらない
 
 
+class UrlToSns(Repo):
+    def row(self):
+        return self.read("data/logs/logs.json")[0]
+
+    def test_url_is_also_registered_in_sns_without_duplicates(self):
+        U = "https://www.instagram.com/p/AAAA/"
+        self.submit(logs_body(url=U, **{"groups / Girls²": "G2, YZH"}))
+        sns = self.row()["sns"]
+        self.assertEqual(sns, [{"type": "instagram", "urls": [{"url": U, "member": ["YZH"]}]}])  # memberはgroupsの個人(G2/L2は除く)
+        logid = self.row()["logid"]
+        self.submit(body(logid=logid, title="変更"), 2)  # 更新しても重ねない
+        self.assertEqual(self.row()["sns"], sns)
+
+    def test_existing_sns_url_is_not_added_again(self):
+        U = "https://x.com/a/status/1"
+        self.submit(logs_body(url=U, sns="https://x.com/a/status/1"))
+        urls = [u["url"] for e in self.row()["sns"] for u in e["urls"]]
+        self.assertEqual(urls, [U])
+
+    def test_video_icon_url_is_not_added_but_other_contents_are(self):
+        Y = "https://www.youtube.com/watch?v=abcdefghijk"
+        self.submit(logs_body(contents="GARUGARUCH", url=Y))
+        self.assertNotIn("sns", self.row())  # 映像アイコンが出るurl
+        self.submit(logs_body(contents="LIVE", url=Y, title="別"), 2)
+        self.assertEqual(self.read("data/logs/logs.json")[1]["sns"][0]["type"], "youtube")
+
+    def test_other_hosts_become_etc_and_group_only_has_empty_member(self):
+        self.submit(logs_body(url="https://example.co.jp/news/1"))
+        self.assertEqual(self.row()["sns"], [{"type": "etc", "urls": [{"url": "https://example.co.jp/news/1", "member": []}]}])
+
+
 class SnsShortsOrder(Repo):
     def urls(self):
         r = self.read("data/logs/logs.json")[0]
