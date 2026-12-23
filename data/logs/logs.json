@@ -1183,14 +1183,32 @@
   {
     "logid": "3f07ba97dc2b",
     "date": "20261230",
-    "time": "2030",
+    "time": "2000",
     "contents": "RADIO",
-    "title": "文化放送 「Girls²のがるがるトーク！」",
+    "title": "文化放送 「Girls²のがるがるトーク！with ミキ～年忘れの60分SP～」",
+    "display_sp": "文化放送 「Girls²のがるがるトーク！with ミキ」",
+    "url": "https://radiko.jp/share/?t=20261230200000&sid=QRR",
     "groups": [
-      "G2"
+      "G2",
+      "MMK",
+      "YOK"
     ],
     "tags": [
       "がるがるトーク"
+    ],
+    "sns": [
+      {
+        "type": "radiko",
+        "urls": [
+          {
+            "url": "https://radiko.jp/share/?t=20261230200000&sid=QRR",
+            "member": [
+              "MMK",
+              "YOK"
+            ]
+          }
+        ]
+      }
     ]
   },
   {
