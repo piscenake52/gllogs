@@ -219,6 +219,13 @@ G2のメンバー: `YZH, MMK, MSK, YOK, KUR, MNM, KIR`(展開されるのはこ�
     - Fancamの行は、「+件数」を押して番号を開いた状態でサムネイルになる(閉じている間は従来の表示)。
     - 本番での見え方(画像の切り抜き)は未検証(開発環境から`i.ytimg.com`に接続できないため、ダミー画像で確認)。
   - 再生・表示中に、表示している部分(`.sns-embed`)以外のポップアップを触る(クリック・タップ。スクロールは除く)と、再生・表示をやめて閉じる。同じ番号を押すと閉じ、別の番号を押すと切り替わる(従来どおり)。YouTubeに限らず、X・Instagram・TikTokの埋め込みも同じ。
+  - **行のurlをsnsにも登録する**(2026-12-23〜): logsの行に`url`があるとき、登録・更新のたびに(`merge_json.py`の`sync_url_to_sns`を`reorder`から呼ぶ)、その`url`を`sns`にも入れる。
+    - すでに`sns`のどこか(どのtypeでも)に同じURLがあれば入れない(重複しない)。
+    - 映像アイコンが出るurlは入れない: contentsが`GARUGARUCH`か`YOUTUBE`で、urlがYouTubeの動画1本(viewerの`VIDEO_ICON_CONTENTS`・`ytOfUrl`と同じ条件)。contentsがそれ以外のYouTube urlは入れる(type `youtube`)。
+    - typeはホストで決める: x.com・twitter.comは`x`、instagram.comは`instagram`、tiktok.comは`tiktok`、youtube.com・youtu.beは`youtube`、cl-live.comは`cl`、radiko.jpは`radiko`、girls2-fc.jpは`gl2family`、どれでもなければ`etc`。同じtypeの要素があればその`urls`に足し、無ければ新しい要素を作る。
+    - `member`は行の`groups`からG2・L2を除いた個人コード(個人がいなければ空配列)。`with`・`tags`は付けない。
+    - 既存データ(2026-12-23): girls2-fc.jp以外の1,254件に追加した(etc 651 / radiko 280 / cl 228 / instagram 78 / youtube 7 / tiktok 7 / x 3)。girls2-fc.jpの行(11,275件)は、一括では追加せず、その行を更新したときに入る。viewerは`sns`がある行に🔗を出すため、一括追加するとFC行の約11,300件に🔗が付いてしまうことを避けた。
+    - 注意: 更新するたびに実行されるため、`sns`からそのurlを消しても、次にその行を更新すると戻る。
   - **並び(登録時)**: snsの各typeの`urls`は、YouTubeのShorts(URLが`/shorts/`)を後ろにして登録する(`merge_json.py`の`sort_sns_shorts`を`reorder`から呼ぶ。Issue・helper直送・更新・一括変更のどれでも同じ)。同じ種類の中の順番は変えない。番号は並び順で振られる。viewerも表示時に同じ並びにそろえる(データの順に関わらず、通常が先)。2026-12-23時点の既存データは、並べ替えが必要な行がなかった。
 
 ### snsのリンクごとのtags
