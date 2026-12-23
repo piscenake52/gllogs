@@ -3215,6 +3215,15 @@ html:has(#glih), body:has(#glih), :has(> #glih), :has(#glih):not(#glih) { backgr
     return '';
   }
   function tourBase(t) { t = String(t || ''); var i = Math.max(t.lastIndexOf('\u3000'), t.lastIndexOf(' ')); return i > 0 ? t.slice(0, i) : t; } // the title without the last space-separated part (the area part)
+  // the base of continue = the values now in the form (a value edited after loading / COPY is kept), not the loaded row. The date / time are digits, the others are the field text
+  function formRow(base) {
+    var r = {}; Object.keys(base).forEach(function (k) { r[k] = base[k]; });
+    ['date', 'time', 'contents', 'groups', 'relations', 'tags', 'title', 'url', 'display_pc', 'display_sp', 'sns'].forEach(function (k) {
+      var e = $('f-' + k); if (!e) return;
+      r[k] = (k === 'date' || k === 'time') ? digits(e.value) : e.value.trim();
+    });
+    return r;
+  }
   function continueFrom(row, mode) {
     var nd = nextOf(row, mode); if (!nd) return;
     // url / display_pc / display_sp / sns are carried in every mode (display_pc / display_sp: the #number goes up like the title; tour: the part after the last space is dropped like the title). Clear a carried field to leave it out of the entry.
@@ -3222,7 +3231,7 @@ html:has(#glih), body:has(#glih), :has(> #glih), :has(#glih):not(#glih) { backgr
     $('fid').value = ''; hideCands(); clearFound();
     $('fdd').value = fmtDigits(nd, 'date'); $('fdt').value = fmtDigits(row.time || '', 'time'); $('fany').checked = !row.time;
     topChanged();
-    [['contents', row.contents], ['groups', row.groups], ['relations', row.relations], ['tags', row.tags], ['title', mode === 'tour' ? tourBase(row.title) : bumpTitle(row.title, 1)], ['url', row.url], ['display_pc', dsp(row.display_pc)], ['display_sp', dsp(row.display_sp)], ['sns', fmtSns(row.sns)]].forEach(function (x) {
+    [['contents', row.contents], ['groups', row.groups], ['relations', row.relations], ['tags', row.tags], ['title', mode === 'tour' ? tourBase(row.title) : bumpTitle(row.title, 1)], ['url', row.url], ['display_pc', dsp(row.display_pc)], ['display_sp', dsp(row.display_sp)], ['sns', typeof row.sns === 'string' ? row.sns : fmtSns(row.sns)]].forEach(function (x) { // from the form the sns is already the text of the field
       var v = x[1]; if (Array.isArray(v)) v = v.join(','); if (v) setVal(x[0], String(v));
     });
     if ((mode === 'interval' || mode === 'schedule' || mode === 'tour') && $('rpmd')) { var tb = $('rpmd').querySelector('[data-m=' + mode + ']'); if (tb) tb.click(); } // repeat entry: the mode chip is pressed (the date is kept)
@@ -3230,7 +3239,7 @@ html:has(#glih), body:has(#glih), :has(> #glih), :has(#glih):not(#glih) { backgr
   [].forEach.call($('fcc').children, function (b) { // weekly / monthly / yearly: pressing one runs continue with that interval
     b.onclick = function () {
       if (!found || found.isNew || found.kind !== 'logs' || !found.row) return;
-      continueFrom(found.row, b.getAttribute('data-m'));
+      continueFrom(formRow(found.row), b.getAttribute('data-m'));
     };
   });
   // ---- songs tab: register / update one song (artist + title + link) of songs.json through the add_songs.yml form ----

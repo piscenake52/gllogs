@@ -1151,6 +1151,25 @@ class TestSetlist(HelperCase):
         for key in values:
             self.assertNotIn("bad", pg.get_attribute("#glih-f-" + key, "class"))
 
+    def test_repeat_buttons_use_the_edited_form_values(self):
+        """COPY で直した date / time / title / contents / url は、repeat ボタンで新しい入力にしても残る"""
+        pg = self.open("?id=abc123abc123#logs")
+        pg.wait_for_selector("#glih-f-date", state="attached")
+        pg.check("#glih-fcp", force=True)
+        for sel, v in (("#glih-n-date", "20301231"), ("#glih-n-time", "2359")):
+            pg.click(sel)
+            pg.keyboard.press("Control+A")
+            pg.keyboard.type(v)
+        pg.fill("#glih-f-title", "直した公演")
+        pg.fill("#glih-f-contents", "CLOSE")
+        pg.fill("#glih-f-url", "https://example.com/edited")
+        pg.click("#glih-fcc [data-m=interval]")
+        pg.wait_for_timeout(300)
+        self.assertEqual((pg.input_value("#glih-fdd"), pg.input_value("#glih-fdt")), ("2030/12/31", "23:59"))
+        self.assertEqual(pg.input_value("#glih-f-title"), "直した公演")
+        self.assertEqual(pg.input_value("#glih-f-contents"), "CLOSE")
+        self.assertEqual(pg.input_value("#glih-f-url"), "https://example.com/edited")
+
     def test_copied_setlist_needs_artist_and_title(self):
         pg = self.open("?id=202611011800#setlist", setlists=(self.OLD,))
         pg.wait_for_selector("#glih-f-songs", state="attached")
