@@ -268069,6 +268069,8 @@
     "time": "",
     "contents": "TOUR",
     "title": "Girls² Live Tour 2022 \"Shangri-la\" 東京公演",
+    "display_sp": "Live Tour 2022 \"Shangri-la\" 東京公演",
+    "venue": "東京ガーデンシアター",
     "groups": [
       "G2",
       "YZH",
@@ -268083,8 +268085,7 @@
     ],
     "tags": [
       "東京ガーデンシアター"
-    ],
-    "venue": "東京ガーデンシアター"
+    ]
   },
   {
     "logid": "3715928d45a5",
