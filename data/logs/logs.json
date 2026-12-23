@@ -1638,6 +1638,49 @@
     ]
   },
   {
+    "logid": "fc79d3c879a1",
+    "date": "20261226",
+    "time": "1200",
+    "contents": "CLOSE",
+    "title": "Girls² 12月スペシャル壁紙プレゼントキャンペーン 終了",
+    "display_sp": "Girls² 12月スペシャル壁紙プレゼントCP 終了",
+    "url": "https://girls2-fc.jp/page/familyNews/1260871503512076288",
+    "groups": [
+      "L2",
+      "RIN",
+      "TBK",
+      "HIR",
+      "YUW",
+      "KAN",
+      "RRK",
+      "AKR",
+      "KIK"
+    ],
+    "tags": [
+      "Merry Christmas 2026"
+    ],
+    "sns": [
+      {
+        "type": "gl2family",
+        "urls": [
+          {
+            "url": "https://girls2-fc.jp/page/familyNews/1260871503512076288",
+            "member": [
+              "RIN",
+              "TBK",
+              "HIR",
+              "YUW",
+              "KAN",
+              "RRK",
+              "AKR",
+              "KIK"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
     "logid": "28c63cc3841e",
     "date": "20261226",
     "time": "1030",
@@ -2255,6 +2298,49 @@
         "urls": [
           {
             "url": "https://girls2-fc.jp/page/familyNews/1263392126473863170",
+            "member": [
+              "RIN",
+              "TBK",
+              "HIR",
+              "YUW",
+              "KAN",
+              "RRK",
+              "AKR",
+              "KIK"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "logid": "fd3edf073e77",
+    "date": "20261223",
+    "time": "1200",
+    "contents": "FANCLUB",
+    "title": "Girls² 12月スペシャル壁紙プレゼントキャンペーン 開始",
+    "display_sp": "Girls² 12月スペシャル壁紙プレゼントCP 開始",
+    "url": "https://girls2-fc.jp/page/familyNews/1260871503512076288",
+    "groups": [
+      "L2",
+      "RIN",
+      "TBK",
+      "HIR",
+      "YUW",
+      "KAN",
+      "RRK",
+      "AKR",
+      "KIK"
+    ],
+    "tags": [
+      "Merry Christmas 2026"
+    ],
+    "sns": [
+      {
+        "type": "gl2family",
+        "urls": [
+          {
+            "url": "https://girls2-fc.jp/page/familyNews/1260871503512076288",
             "member": [
               "RIN",
               "TBK",
