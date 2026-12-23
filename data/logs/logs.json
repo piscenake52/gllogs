@@ -82,6 +82,25 @@
       "KUR",
       "MNM",
       "KIR"
+    ],
+    "sns": [
+      {
+        "type": "gl2family",
+        "urls": [
+          {
+            "url": "https://girls2-fc.jp/page/familyNews/1075903340228902912",
+            "member": [
+              "YZH",
+              "MMK",
+              "MSK",
+              "YOK",
+              "KUR",
+              "MNM",
+              "KIR"
+            ]
+          }
+        ]
+      }
     ]
   },
   {
@@ -282,6 +301,26 @@
     "tags": [
       "ダイアモンドホール",
       "LINK UP"
+    ],
+    "sns": [
+      {
+        "type": "gl2family",
+        "urls": [
+          {
+            "url": "https://girls2-fc.jp/page/familyNews/1231858087841759233",
+            "member": [
+              "RIN",
+              "TBK",
+              "HIR",
+              "YUW",
+              "KAN",
+              "RRK",
+              "AKR",
+              "KIK"
+            ]
+          }
+        ]
+      }
     ]
   },
   {
@@ -316,6 +355,26 @@
     "tags": [
       "大手町三井ホール",
       "LINK UP"
+    ],
+    "sns": [
+      {
+        "type": "gl2family",
+        "urls": [
+          {
+            "url": "https://girls2-fc.jp/page/familyNews/1231858087841759233",
+            "member": [
+              "RIN",
+              "TBK",
+              "HIR",
+              "YUW",
+              "KAN",
+              "RRK",
+              "AKR",
+              "KIK"
+            ]
+          }
+        ]
+      }
     ]
   },
   {
@@ -353,7 +412,34 @@
       "AKR",
       "KIK"
     ],
-    "setlistid": "202702021800"
+    "setlistid": "202702021800",
+    "sns": [
+      {
+        "type": "gl2family",
+        "urls": [
+          {
+            "url": "https://girls2-fc.jp/page/familyNews/1263656748808404994",
+            "member": [
+              "YZH",
+              "MMK",
+              "MSK",
+              "YOK",
+              "KUR",
+              "MNM",
+              "KIR",
+              "RIN",
+              "TBK",
+              "HIR",
+              "YUW",
+              "KAN",
+              "RRK",
+              "AKR",
+              "KIK"
+            ]
+          }
+        ]
+      }
+    ]
   },
   {
     "logid": "b43f223a9791",
@@ -687,6 +773,26 @@
     "tags": [
       "BIGCAT",
       "LINK UP"
+    ],
+    "sns": [
+      {
+        "type": "gl2family",
+        "urls": [
+          {
+            "url": "https://girls2-fc.jp/page/familyNews/1231858087841759233",
+            "member": [
+              "RIN",
+              "TBK",
+              "HIR",
+              "YUW",
+              "KAN",
+              "RRK",
+              "AKR",
+              "KIK"
+            ]
+          }
+        ]
+      }
     ]
   },
   {
@@ -886,6 +992,23 @@
             ]
           }
         ]
+      },
+      {
+        "type": "gl2family",
+        "urls": [
+          {
+            "url": "https://girls2-fc.jp/page/familyNews/1255705288913190912",
+            "member": [
+              "YZH",
+              "MMK",
+              "MSK",
+              "YOK",
+              "KUR",
+              "MNM",
+              "KIR"
+            ]
+          }
+        ]
       }
     ]
   },
@@ -930,6 +1053,23 @@
             ]
           }
         ]
+      },
+      {
+        "type": "gl2family",
+        "urls": [
+          {
+            "url": "https://girls2-fc.jp/page/familyNews/1264850287953182721",
+            "member": [
+              "YZH",
+              "MMK",
+              "MSK",
+              "YOK",
+              "KUR",
+              "MNM",
+              "KIR"
+            ]
+          }
+        ]
       }
     ]
   },
@@ -970,6 +1110,19 @@
             "member": [],
             "tags": [
               "番組公式サイト"
+            ]
+          }
+        ]
+      },
+      {
+        "type": "gl2family",
+        "urls": [
+          {
+            "url": "https://girls2-fc.jp/page/familyNews/1264850287953182721",
+            "member": [
+              "YZH",
+              "YOK",
+              "KIR"
             ]
           }
         ]
@@ -1067,6 +1220,17 @@
     ],
     "tags": [
       "Gtube"
+    ],
+    "sns": [
+      {
+        "type": "gl2family",
+        "urls": [
+          {
+            "url": "https://girls2-fc.jp/page/gtube",
+            "member": []
+          }
+        ]
+      }
     ]
   },
   {
@@ -1117,6 +1281,17 @@
             "member": [],
             "tags": [
               "公式サイト"
+            ]
+          }
+        ]
+      },
+      {
+        "type": "gl2family",
+        "urls": [
+          {
+            "url": "https://girls2-fc.jp/page/familyNews/1253161246576869376",
+            "member": [
+              "AKR"
             ]
           }
         ]
@@ -1244,6 +1419,25 @@
     ],
     "tags": [
       "Magic Xmas"
+    ],
+    "sns": [
+      {
+        "type": "gl2family",
+        "urls": [
+          {
+            "url": "https://girls2-fc.jp/page/familyNews/1249676238709063680",
+            "member": [
+              "YZH",
+              "MMK",
+              "MSK",
+              "YOK",
+              "KUR",
+              "MNM",
+              "KIR"
+            ]
+          }
+        ]
+      }
     ]
   },
   {
@@ -1267,6 +1461,26 @@
     ],
     "tags": [
       "Laki忘年会"
+    ],
+    "sns": [
+      {
+        "type": "gl2family",
+        "urls": [
+          {
+            "url": "https://girls2-fc.jp/page/familyNews/1256157828016504833",
+            "member": [
+              "RIN",
+              "TBK",
+              "HIR",
+              "YUW",
+              "KAN",
+              "RRK",
+              "AKR",
+              "KIK"
+            ]
+          }
+        ]
+      }
     ]
   },
   {
@@ -1290,6 +1504,26 @@
     ],
     "tags": [
       "Laki忘年会"
+    ],
+    "sns": [
+      {
+        "type": "gl2family",
+        "urls": [
+          {
+            "url": "https://girls2-fc.jp/page/familyNews/1256157828016504833",
+            "member": [
+              "RIN",
+              "TBK",
+              "HIR",
+              "YUW",
+              "KAN",
+              "RRK",
+              "AKR",
+              "KIK"
+            ]
+          }
+        ]
+      }
     ]
   },
   {
@@ -1313,6 +1547,26 @@
     ],
     "tags": [
       "Laki忘年会"
+    ],
+    "sns": [
+      {
+        "type": "gl2family",
+        "urls": [
+          {
+            "url": "https://girls2-fc.jp/page/familyNews/1256157828016504833",
+            "member": [
+              "RIN",
+              "TBK",
+              "HIR",
+              "YUW",
+              "KAN",
+              "RRK",
+              "AKR",
+              "KIK"
+            ]
+          }
+        ]
+      }
     ]
   },
   {
@@ -1336,6 +1590,26 @@
     ],
     "tags": [
       "Laki忘年会"
+    ],
+    "sns": [
+      {
+        "type": "gl2family",
+        "urls": [
+          {
+            "url": "https://girls2-fc.jp/page/familyNews/1256157828016504833",
+            "member": [
+              "RIN",
+              "TBK",
+              "HIR",
+              "YUW",
+              "KAN",
+              "RRK",
+              "AKR",
+              "KIK"
+            ]
+          }
+        ]
+      }
     ]
   },
   {
@@ -1357,6 +1631,26 @@
       "RRK",
       "AKR",
       "KIK"
+    ],
+    "sns": [
+      {
+        "type": "gl2family",
+        "urls": [
+          {
+            "url": "https://girls2-fc.jp/page/familyNews/1231858087841759233",
+            "member": [
+              "RIN",
+              "TBK",
+              "HIR",
+              "YUW",
+              "KAN",
+              "RRK",
+              "AKR",
+              "KIK"
+            ]
+          }
+        ]
+      }
     ]
   },
   {
@@ -1379,6 +1673,25 @@
     ],
     "tags": [
       "Magic Xmas"
+    ],
+    "sns": [
+      {
+        "type": "gl2family",
+        "urls": [
+          {
+            "url": "https://girls2-fc.jp/page/familyNews/1249676238709063680",
+            "member": [
+              "YZH",
+              "MMK",
+              "MSK",
+              "YOK",
+              "KUR",
+              "MNM",
+              "KIR"
+            ]
+          }
+        ]
+      }
     ]
   },
   {
@@ -1418,6 +1731,25 @@
     "setlistid": "202612251800",
     "tags": [
       "Seven Blooms Beyond"
+    ],
+    "sns": [
+      {
+        "type": "gl2family",
+        "urls": [
+          {
+            "url": "https://girls2-fc.jp/page/events/SevenBloomsBeyond",
+            "member": [
+              "YZH",
+              "MMK",
+              "MSK",
+              "YOK",
+              "KUR",
+              "MNM",
+              "KIR"
+            ]
+          }
+        ]
+      }
     ]
   },
   {
@@ -1503,6 +1835,26 @@
     ],
     "tags": [
       "Gtube"
+    ],
+    "sns": [
+      {
+        "type": "gl2family",
+        "urls": [
+          {
+            "url": "https://girls2-fc.jp/page/gtube/",
+            "member": [
+              "YZH",
+              "MMK",
+              "MSK",
+              "YOK",
+              "KUR",
+              "MNM",
+              "KIR",
+              "TOA"
+            ]
+          }
+        ]
+      }
     ]
   },
   {
@@ -1518,6 +1870,20 @@
       "L2",
       "RRK",
       "KIK"
+    ],
+    "sns": [
+      {
+        "type": "gl2family",
+        "urls": [
+          {
+            "url": "https://girls2-fc.jp/page/lucky2radio/",
+            "member": [
+              "RRK",
+              "KIK"
+            ]
+          }
+        ]
+      }
     ]
   },
   {
@@ -1652,6 +2018,25 @@
     ],
     "tags": [
       "Magic Xmas"
+    ],
+    "sns": [
+      {
+        "type": "gl2family",
+        "urls": [
+          {
+            "url": "https://girls2-fc.jp/page/familyNews/1249676238709063680",
+            "member": [
+              "YZH",
+              "MMK",
+              "MSK",
+              "YOK",
+              "KUR",
+              "MNM",
+              "KIR"
+            ]
+          }
+        ]
+      }
     ]
   },
   {
@@ -1727,7 +2112,26 @@
       "MNM",
       "KIR"
     ],
-    "setlistid": "202612231805"
+    "setlistid": "202612231805",
+    "sns": [
+      {
+        "type": "gl2family",
+        "urls": [
+          {
+            "url": "https://girls2-fc.jp/page/familyNews/1264829378819260416",
+            "member": [
+              "YZH",
+              "MMK",
+              "MSK",
+              "YOK",
+              "KUR",
+              "MNM",
+              "KIR"
+            ]
+          }
+        ]
+      }
+    ]
   },
   {
     "logid": "9d980431f034",
@@ -1772,6 +2176,25 @@
       "KUR",
       "MNM",
       "KIR"
+    ],
+    "sns": [
+      {
+        "type": "gl2family",
+        "urls": [
+          {
+            "url": "https://girls2-fc.jp/page/events/SevenBloomsBeyond",
+            "member": [
+              "YZH",
+              "MMK",
+              "MSK",
+              "YOK",
+              "KUR",
+              "MNM",
+              "KIR"
+            ]
+          }
+        ]
+      }
     ]
   },
   {
@@ -1877,6 +2300,23 @@
             ]
           }
         ]
+      },
+      {
+        "type": "gl2family",
+        "urls": [
+          {
+            "url": "https://girls2-fc.jp/page/familyNews/1264829378819260416",
+            "member": [
+              "YZH",
+              "MMK",
+              "MSK",
+              "YOK",
+              "KUR",
+              "MNM",
+              "KIR"
+            ]
+          }
+        ]
       }
     ]
   },
@@ -1938,6 +2378,19 @@
       "おしゃれかわいく",
       "撮影風景",
       "東京公演sold out"
+    ],
+    "sns": [
+      {
+        "type": "gl2family",
+        "urls": [
+          {
+            "url": "https://girls2-fc.jp/page/lucky2blogs/1264895264884260866",
+            "member": [
+              "RIN"
+            ]
+          }
+        ]
+      }
     ]
   },
   {
@@ -1956,6 +2409,19 @@
       "写真を撮ってたら",
       "嬉しお母さん",
       "降るなら積もってね"
+    ],
+    "sns": [
+      {
+        "type": "gl2family",
+        "urls": [
+          {
+            "url": "https://girls2-fc.jp/page/lucky2blogs/1264896663009361920",
+            "member": [
+              "KAN"
+            ]
+          }
+        ]
+      }
     ]
   },
   {
@@ -1974,6 +2440,19 @@
       "イルミと日彩",
       "猫耳イヤーマフ",
       "どの季節もキラキラしていたい"
+    ],
+    "sns": [
+      {
+        "type": "gl2family",
+        "urls": [
+          {
+            "url": "https://girls2-fc.jp/page/lucky2blogs/1264897917978673153",
+            "member": [
+              "HIR"
+            ]
+          }
+        ]
+      }
     ]
   },
   {
@@ -2000,6 +2479,19 @@
       "初代モブ",
       "東京ドイツ村伝説",
       "ゆずの彼女"
+    ],
+    "sns": [
+      {
+        "type": "gl2family",
+        "urls": [
+          {
+            "url": "https://girls2-fc.jp/page/minamiBlog/1264903309622247426",
+            "member": [
+              "MNM"
+            ]
+          }
+        ]
+      }
     ]
   },
   {
@@ -2023,6 +2515,19 @@
       "にやけちゃうね",
       "こゆとこの",
       "こゆの"
+    ],
+    "sns": [
+      {
+        "type": "gl2family",
+        "urls": [
+          {
+            "url": "https://girls2-fc.jp/page/kiraBlog/1264906681897189378",
+            "member": [
+              "KIR"
+            ]
+          }
+        ]
+      }
     ]
   },
   {
@@ -2041,6 +2546,19 @@
       "欲しかったカメラゲット",
       "最後の最後まで",
       "そんな今日は"
+    ],
+    "sns": [
+      {
+        "type": "gl2family",
+        "urls": [
+          {
+            "url": "https://girls2-fc.jp/page/yuzuhaBlog/1264901711143632896",
+            "member": [
+              "YZH"
+            ]
+          }
+        ]
+      }
     ]
   },
   {
@@ -2062,6 +2580,22 @@
       "念願の",
       "新入生代表てへぺろ",
       "食レポ担当"
+    ],
+    "sns": [
+      {
+        "type": "gl2family",
+        "urls": [
+          {
+            "url": "https://girls2-fc.jp/page/gtube/1256171026216124416",
+            "member": [
+              "TBK",
+              "YUW",
+              "RRK",
+              "KIK"
+            ]
+          }
+        ]
+      }
     ]
   },
   {
@@ -2141,6 +2675,17 @@
             ]
           }
         ]
+      },
+      {
+        "type": "gl2family",
+        "urls": [
+          {
+            "url": "https://girls2-fc.jp/page/lucky2blogs/1264546261894168576",
+            "member": [
+              "TBK"
+            ]
+          }
+        ]
       }
     ]
   },
@@ -2184,6 +2729,17 @@
             ]
           }
         ]
+      },
+      {
+        "type": "gl2family",
+        "urls": [
+          {
+            "url": "https://girls2-fc.jp/page/lucky2blogs/1264738997012267009",
+            "member": [
+              "KIK"
+            ]
+          }
+        ]
       }
     ]
   },
@@ -2215,6 +2771,17 @@
             ],
             "tags": [
               "日記更新"
+            ]
+          }
+        ]
+      },
+      {
+        "type": "gl2family",
+        "urls": [
+          {
+            "url": "https://girls2-fc.jp/page/lucky2blogs/1264739628141772800",
+            "member": [
+              "RRK"
             ]
           }
         ]
@@ -2261,6 +2828,17 @@
             ]
           }
         ]
+      },
+      {
+        "type": "gl2family",
+        "urls": [
+          {
+            "url": "https://girls2-fc.jp/page/lucky2blogs/1263395609189023745",
+            "member": [
+              "YUW"
+            ]
+          }
+        ]
       }
     ]
   },
@@ -2295,6 +2873,17 @@
             ]
           }
         ]
+      },
+      {
+        "type": "gl2family",
+        "urls": [
+          {
+            "url": "https://girls2-fc.jp/page/lucky2blogs/1264741577348087808",
+            "member": [
+              "AKR"
+            ]
+          }
+        ]
       }
     ]
   },
@@ -2317,6 +2906,19 @@
       "年下の女の子",
       "初出し情報多々AWAラウンジ",
       "楽しかった2026年"
+    ],
+    "sns": [
+      {
+        "type": "gl2family",
+        "urls": [
+          {
+            "url": "https://girls2-fc.jp/page/yuzuhaBlog/1264470598638108672",
+            "member": [
+              "YZH"
+            ]
+          }
+        ]
+      }
     ]
   },
   {
@@ -2474,6 +3076,22 @@
     "tags": [
       "2027年の野望！",
       "がるらじ"
+    ],
+    "sns": [
+      {
+        "type": "gl2family",
+        "urls": [
+          {
+            "url": "https://girls2-fc.jp/page/familyNews/1260453372096413696",
+            "member": [
+              "MSK",
+              "KIR",
+              "RIN",
+              "YUW"
+            ]
+          }
+        ]
+      }
     ]
   },
   {
@@ -2699,6 +3317,17 @@
             ]
           }
         ]
+      },
+      {
+        "type": "gl2family",
+        "urls": [
+          {
+            "url": "https://girls2-fc.jp/page/familyNews/1260149234573770753",
+            "member": [
+              "KUR"
+            ]
+          }
+        ]
       }
     ]
   },
@@ -2779,6 +3408,21 @@
     "tags": [
       "EASY",
       "リミスタ"
+    ],
+    "sns": [
+      {
+        "type": "gl2family",
+        "urls": [
+          {
+            "url": "https://girls2-fc.jp/page/familyNews/1259794814195466242",
+            "member": [
+              "MMK",
+              "MSK",
+              "YOK"
+            ]
+          }
+        ]
+      }
     ]
   },
   {
@@ -2804,6 +3448,13 @@
             "member": [],
             "tags": [
               "公開"
+            ]
+          },
+          {
+            "url": "https://girls2-fc.jp/page/girls2radio/1258646407745634306",
+            "member": [
+              "YZH",
+              "KUR"
             ]
           }
         ]
@@ -2964,6 +3615,25 @@
     "tags": [
       "EASY",
       "リミスタ"
+    ],
+    "sns": [
+      {
+        "type": "gl2family",
+        "urls": [
+          {
+            "url": "https://girls2-fc.jp/page/familyNews/1259794814195466242",
+            "member": [
+              "YZH",
+              "MMK",
+              "MSK",
+              "YOK",
+              "KUR",
+              "MNM",
+              "KIR"
+            ]
+          }
+        ]
+      }
     ]
   },
   {
@@ -2989,6 +3659,17 @@
             ],
             "tags": [
               "サイン色紙プレゼント"
+            ]
+          }
+        ]
+      },
+      {
+        "type": "gl2family",
+        "urls": [
+          {
+            "url": "https://girls2-fc.jp/page/familyNews/1260149234573770753",
+            "member": [
+              "KUR"
             ]
           }
         ]
@@ -3139,6 +3820,18 @@
             "tags": [
               "イベント詳細"
             ]
+          },
+          {
+            "url": "https://girls2-fc.jp/page/news/1257997058485256192",
+            "member": [
+              "YZH",
+              "MMK",
+              "MSK",
+              "YOK",
+              "KUR",
+              "MNM",
+              "KIR"
+            ]
           }
         ]
       }
@@ -3155,6 +3848,19 @@
     "groups": [
       "L2",
       "KAN"
+    ],
+    "sns": [
+      {
+        "type": "gl2family",
+        "urls": [
+          {
+            "url": "https://girls2-fc.jp/page/lucky2blogs/1263709697270087680",
+            "member": [
+              "KAN"
+            ]
+          }
+        ]
+      }
     ]
   },
   {
@@ -3168,6 +3874,19 @@
     "groups": [
       "L2",
       "RRK"
+    ],
+    "sns": [
+      {
+        "type": "gl2family",
+        "urls": [
+          {
+            "url": "https://girls2-fc.jp/page/lucky2blogs/1263710651646214146",
+            "member": [
+              "RRK"
+            ]
+          }
+        ]
+      }
     ]
   },
   {
@@ -3181,6 +3900,19 @@
     "groups": [
       "G2",
       "YZH"
+    ],
+    "sns": [
+      {
+        "type": "gl2family",
+        "urls": [
+          {
+            "url": "https://girls2-fc.jp/page/yuzuhaBlog/1263679376055074816",
+            "member": [
+              "YZH"
+            ]
+          }
+        ]
+      }
     ]
   },
   {
@@ -3194,6 +3926,19 @@
     "groups": [
       "G2",
       "MMK"
+    ],
+    "sns": [
+      {
+        "type": "gl2family",
+        "urls": [
+          {
+            "url": "https://girls2-fc.jp/page/momokaBlog/1263681198677295106",
+            "member": [
+              "MMK"
+            ]
+          }
+        ]
+      }
     ]
   },
   {
@@ -3227,6 +3972,22 @@
             "member": [],
             "tags": [
               "イベント情報"
+            ]
+          }
+        ]
+      },
+      {
+        "type": "gl2family",
+        "urls": [
+          {
+            "url": "https://girls2-fc.jp/page/news/1257997058485256192",
+            "member": [
+              "YZH",
+              "MMK",
+              "YOK",
+              "KUR",
+              "MNM",
+              "KIR"
             ]
           }
         ]
@@ -3396,6 +4157,19 @@
     "groups": [
       "L2",
       "KIK"
+    ],
+    "sns": [
+      {
+        "type": "gl2family",
+        "urls": [
+          {
+            "url": "https://girls2-fc.jp/page/lucky2blogs/1263396615784235010",
+            "member": [
+              "KIK"
+            ]
+          }
+        ]
+      }
     ]
   },
   {
@@ -3409,6 +4183,19 @@
     "groups": [
       "G2",
       "KIR"
+    ],
+    "sns": [
+      {
+        "type": "gl2family",
+        "urls": [
+          {
+            "url": "https://girls2-fc.jp/page/kiraBlog/1263397578104373250",
+            "member": [
+              "KIR"
+            ]
+          }
+        ]
+      }
     ]
   },
   {
@@ -3422,6 +4209,19 @@
     "groups": [
       "G2",
       "KUR"
+    ],
+    "sns": [
+      {
+        "type": "gl2family",
+        "urls": [
+          {
+            "url": "https://girls2-fc.jp/page/kureaBlog/1263398096541319170",
+            "member": [
+              "KUR"
+            ]
+          }
+        ]
+      }
     ]
   },
   {
@@ -3440,6 +4240,22 @@
     ],
     "tags": [
       "Gtube"
+    ],
+    "sns": [
+      {
+        "type": "gl2family",
+        "urls": [
+          {
+            "url": "https://girls2-fc.jp/page/gtube/1256170560883261441",
+            "member": [
+              "MSK",
+              "YOK",
+              "KUR",
+              "KIR"
+            ]
+          }
+        ]
+      }
     ]
   },
   {
@@ -3632,6 +4448,18 @@
             ]
           }
         ]
+      },
+      {
+        "type": "gl2family",
+        "urls": [
+          {
+            "url": "https://girls2-fc.jp/page/familyNews/1260159533896957953",
+            "member": [
+              "MNM",
+              "KIR"
+            ]
+          }
+        ]
       }
     ]
   },
@@ -3692,6 +4520,22 @@
     "tags": [
       "2027年の野望！",
       "がるらじ"
+    ],
+    "sns": [
+      {
+        "type": "gl2family",
+        "urls": [
+          {
+            "url": "https://girls2-fc.jp/page/familyNews/1260453372096413696",
+            "member": [
+              "MSK",
+              "KIR",
+              "RIN",
+              "YUW"
+            ]
+          }
+        ]
+      }
     ]
   },
   {
@@ -3731,6 +4575,19 @@
       "カワスイ",
       "アイソレがすごいシロフクロウ",
       "あいらぶナマケモノ"
+    ],
+    "sns": [
+      {
+        "type": "gl2family",
+        "urls": [
+          {
+            "url": "https://girls2-fc.jp/page/lucky2blogs/1263020469787820033",
+            "member": [
+              "AKR"
+            ]
+          }
+        ]
+      }
     ]
   },
   {
@@ -3749,6 +4606,19 @@
       "恩ちゃんが恩ちゃん",
       "衣装は真っ白",
       "ワンダンス全てが宝物"
+    ],
+    "sns": [
+      {
+        "type": "gl2family",
+        "urls": [
+          {
+            "url": "https://girls2-fc.jp/page/kiraBlog/1263110303978094593",
+            "member": [
+              "KIR"
+            ]
+          }
+        ]
+      }
     ]
   },
   {
@@ -3771,6 +4641,19 @@
       "初めてのトッピング",
       "希望の光",
       "ほぼ美咲日記"
+    ],
+    "sns": [
+      {
+        "type": "gl2family",
+        "urls": [
+          {
+            "url": "https://girls2-fc.jp/page/minamiBlog/1263108158532878338",
+            "member": [
+              "MNM"
+            ]
+          }
+        ]
+      }
     ]
   },
   {
@@ -3973,6 +4856,19 @@
       "Disney Christmas",
       "初三姉妹ディズニー",
       "大人げない姉達"
+    ],
+    "sns": [
+      {
+        "type": "gl2family",
+        "urls": [
+          {
+            "url": "https://girls2-fc.jp/page/lucky2blogs/1262710434876620800",
+            "member": [
+              "HIR"
+            ]
+          }
+        ]
+      }
     ]
   },
   {
@@ -3991,6 +4887,19 @@
       "晴れ舞台",
       "ツアーグッズビジュアル",
       "オレンジ色のえり"
+    ],
+    "sns": [
+      {
+        "type": "gl2family",
+        "urls": [
+          {
+            "url": "https://girls2-fc.jp/page/lucky2blogs/1262711597143425025",
+            "member": [
+              "TBK"
+            ]
+          }
+        ]
+      }
     ]
   },
   {
@@ -4083,6 +4992,19 @@
       "ヘアバンドカチューシャ",
       "グッズで組体操",
       "あと少し2026年"
+    ],
+    "sns": [
+      {
+        "type": "gl2family",
+        "urls": [
+          {
+            "url": "https://girls2-fc.jp/page/lucky2blogs/1262328643116335106",
+            "member": [
+              "KAN"
+            ]
+          }
+        ]
+      }
     ]
   },
   {
@@ -4101,6 +5023,19 @@
       "ぱちぱち",
       "わたし優等生",
       "2027年初っ端も"
+    ],
+    "sns": [
+      {
+        "type": "gl2family",
+        "urls": [
+          {
+            "url": "https://girls2-fc.jp/page/lucky2blogs/1262326529761738754",
+            "member": [
+              "RRK"
+            ]
+          }
+        ]
+      }
     ]
   },
   {
@@ -4124,6 +5059,19 @@
       "ストロガノフカラー",
       "フライパン係モリ",
       "来年もかんぱい"
+    ],
+    "sns": [
+      {
+        "type": "gl2family",
+        "urls": [
+          {
+            "url": "https://girls2-fc.jp/page/lucky2blogs/1262325531324448768",
+            "member": [
+              "AKR"
+            ]
+          }
+        ]
+      }
     ]
   },
   {
@@ -4146,6 +5094,26 @@
     ],
     "tags": [
       "Gtube"
+    ],
+    "sns": [
+      {
+        "type": "gl2family",
+        "urls": [
+          {
+            "url": "https://girls2-fc.jp/page/gtube/1256170065485627392",
+            "member": [
+              "RIN",
+              "TBK",
+              "HIR",
+              "YUW",
+              "KAN",
+              "RRK",
+              "AKR",
+              "KIK"
+            ]
+          }
+        ]
+      }
     ]
   },
   {
@@ -4171,6 +5139,13 @@
             "member": [],
             "tags": [
               "前編公開"
+            ]
+          },
+          {
+            "url": "https://girls2-fc.jp/page/lucky2radio/1260137723621015554",
+            "member": [
+              "RRK",
+              "KIK"
             ]
           }
         ]
@@ -4243,6 +5218,17 @@
             ]
           }
         ]
+      },
+      {
+        "type": "gl2family",
+        "urls": [
+          {
+            "url": "https://girls2-fc.jp/page/lucky2blogs/1261932681906618370",
+            "member": [
+              "RIN"
+            ]
+          }
+        ]
       }
     ]
   },
@@ -4257,6 +5243,20 @@
       "G2",
       "YZH",
       "MSK"
+    ],
+    "sns": [
+      {
+        "type": "gl2family",
+        "urls": [
+          {
+            "url": "https://girls2-fc.jp/page/familyNews/1255787416736759808",
+            "member": [
+              "YZH",
+              "MSK"
+            ]
+          }
+        ]
+      }
     ]
   },
   {
@@ -4385,6 +5385,17 @@
             ]
           }
         ]
+      },
+      {
+        "type": "gl2family",
+        "urls": [
+          {
+            "url": "https://girls2-fc.jp/page/familyNews/1260149234573770753",
+            "member": [
+              "KUR"
+            ]
+          }
+        ]
       }
     ]
   },
@@ -4419,6 +5430,17 @@
             ]
           }
         ]
+      },
+      {
+        "type": "gl2family",
+        "urls": [
+          {
+            "url": "https://girls2-fc.jp/page/lucky2blogs/1261571580949954560",
+            "member": [
+              "RRK"
+            ]
+          }
+        ]
       }
     ]
   },
@@ -4433,6 +5455,19 @@
     "groups": [
       "G2",
       "MNM"
+    ],
+    "sns": [
+      {
+        "type": "gl2family",
+        "urls": [
+          {
+            "url": "https://girls2-fc.jp/page/minamiBlog/1261623011342024704",
+            "member": [
+              "MNM"
+            ]
+          }
+        ]
+      }
     ]
   },
   {
@@ -4446,6 +5481,19 @@
     "groups": [
       "G2",
       "KUR"
+    ],
+    "sns": [
+      {
+        "type": "gl2family",
+        "urls": [
+          {
+            "url": "https://girls2-fc.jp/page/kureaBlog/1261622025223405570",
+            "member": [
+              "KUR"
+            ]
+          }
+        ]
+      }
     ]
   },
   {
@@ -4548,6 +5596,19 @@
             ]
           }
         ]
+      },
+      {
+        "type": "gl2family",
+        "urls": [
+          {
+            "url": "https://girls2-fc.jp/page/familyNews/1261210560683311105",
+            "member": [
+              "YZH",
+              "MMK",
+              "MSK"
+            ]
+          }
+        ]
       }
     ]
   },
@@ -4637,6 +5698,18 @@
             ]
           }
         ]
+      },
+      {
+        "type": "gl2family",
+        "urls": [
+          {
+            "url": "https://girls2-fc.jp/page/familyNews/1255787416736759808",
+            "member": [
+              "YZH",
+              "MSK"
+            ]
+          }
+        ]
       }
     ]
   },
@@ -4719,6 +5792,17 @@
             ]
           }
         ]
+      },
+      {
+        "type": "gl2family",
+        "urls": [
+          {
+            "url": "https://girls2-fc.jp/page/lucky2blogs/1261288378729496576",
+            "member": [
+              "YUW"
+            ]
+          }
+        ]
       }
     ]
   },
@@ -4761,6 +5845,17 @@
             ]
           }
         ]
+      },
+      {
+        "type": "gl2family",
+        "urls": [
+          {
+            "url": "https://girls2-fc.jp/page/lucky2blogs/1261295222365618178",
+            "member": [
+              "RRK"
+            ]
+          }
+        ]
       }
     ]
   },
@@ -4799,6 +5894,17 @@
             ]
           }
         ]
+      },
+      {
+        "type": "gl2family",
+        "urls": [
+          {
+            "url": "https://girls2-fc.jp/page/lucky2blogs/1261292910075183104",
+            "member": [
+              "AKR"
+            ]
+          }
+        ]
       }
     ]
   },
@@ -4830,6 +5936,17 @@
             ],
             "tags": [
               "日記更新"
+            ]
+          }
+        ]
+      },
+      {
+        "type": "gl2family",
+        "urls": [
+          {
+            "url": "https://girls2-fc.jp/page/kureaBlog/1261284536877056000",
+            "member": [
+              "KUR"
             ]
           }
         ]
@@ -4869,6 +5986,17 @@
             ],
             "tags": [
               "日記更新"
+            ]
+          }
+        ]
+      },
+      {
+        "type": "gl2family",
+        "urls": [
+          {
+            "url": "https://girls2-fc.jp/page/minamiBlog/1261285525654863873",
+            "member": [
+              "MNM"
             ]
           }
         ]
@@ -5064,6 +6192,17 @@
             ]
           }
         ]
+      },
+      {
+        "type": "gl2family",
+        "urls": [
+          {
+            "url": "https://girls2-fc.jp/page/lucky2blogs/1260901603402055682",
+            "member": [
+              "HIR"
+            ]
+          }
+        ]
       }
     ]
   },
@@ -5088,6 +6227,26 @@
     ],
     "tags": [
       "Gtube"
+    ],
+    "sns": [
+      {
+        "type": "gl2family",
+        "urls": [
+          {
+            "url": "https://girls2-fc.jp/page/gtube/1256168176547266561",
+            "member": [
+              "YZH",
+              "MMK",
+              "MSK",
+              "YOK",
+              "KUR",
+              "MNM",
+              "KIR",
+              "TOA"
+            ]
+          }
+        ]
+      }
     ]
   },
   {
@@ -5210,6 +6369,25 @@
     "tags": [
       "EASY",
       "リミスタ"
+    ],
+    "sns": [
+      {
+        "type": "gl2family",
+        "urls": [
+          {
+            "url": "https://girls2-fc.jp/page/familyNews/1259794814195466242",
+            "member": [
+              "YZH",
+              "MMK",
+              "MSK",
+              "YOK",
+              "KUR",
+              "MNM",
+              "KIR"
+            ]
+          }
+        ]
+      }
     ]
   },
   {
@@ -5244,6 +6422,19 @@
     "groups": [
       "L2",
       "AKR"
+    ],
+    "sns": [
+      {
+        "type": "gl2family",
+        "urls": [
+          {
+            "url": "https://girls2-fc.jp/page/lucky2blogs/1260543711415107584",
+            "member": [
+              "AKR"
+            ]
+          }
+        ]
+      }
     ]
   },
   {
@@ -5277,6 +6468,17 @@
             ]
           }
         ]
+      },
+      {
+        "type": "gl2family",
+        "urls": [
+          {
+            "url": "https://girls2-fc.jp/page/yuzuhaBlog/1260535445947678720",
+            "member": [
+              "YZH"
+            ]
+          }
+        ]
       }
     ]
   },
@@ -5300,6 +6502,19 @@
       "双子がいた",
       "名前のイニシャル",
       "初めてのかに団子"
+    ],
+    "sns": [
+      {
+        "type": "gl2family",
+        "urls": [
+          {
+            "url": "https://girls2-fc.jp/page/youkaBlog/1260530187389370369",
+            "member": [
+              "YOK"
+            ]
+          }
+        ]
+      }
     ]
   },
   {
@@ -5333,6 +6548,17 @@
             ]
           }
         ]
+      },
+      {
+        "type": "gl2family",
+        "urls": [
+          {
+            "url": "https://girls2-fc.jp/page/misakiBlog/1260531326344232960",
+            "member": [
+              "MSK"
+            ]
+          }
+        ]
       }
     ]
   },
@@ -5359,6 +6585,13 @@
             "member": [],
             "tags": [
               "がるらじ公開"
+            ]
+          },
+          {
+            "url": "https://girls2-fc.jp/page/girls2radio/1258639647165120512",
+            "member": [
+              "YZH",
+              "KUR"
             ]
           }
         ]
@@ -5437,6 +6670,19 @@
     "groups": [
       "G2",
       "YZH"
+    ],
+    "sns": [
+      {
+        "type": "gl2family",
+        "urls": [
+          {
+            "url": "https://girls2-fc.jp/page/yuzuhaBlog/1260134438084280320",
+            "member": [
+              "YZH"
+            ]
+          }
+        ]
+      }
     ]
   },
   {
@@ -5459,6 +6705,19 @@
       "インスタライブ",
       "いなくなった巻き",
       "Umbrella衣装の謎"
+    ],
+    "sns": [
+      {
+        "type": "gl2family",
+        "urls": [
+          {
+            "url": "https://girls2-fc.jp/page/youkaBlog/1260133147647934465",
+            "member": [
+              "YOK"
+            ]
+          }
+        ]
+      }
     ]
   },
   {
@@ -5477,6 +6736,19 @@
       "最近のお気に入り",
       "すっきり抹茶",
       "温かいうちに"
+    ],
+    "sns": [
+      {
+        "type": "gl2family",
+        "urls": [
+          {
+            "url": "https://girls2-fc.jp/page/momokaBlog/1260133828224090113",
+            "member": [
+              "MMK"
+            ]
+          }
+        ]
+      }
     ]
   },
   {
@@ -5495,6 +6767,19 @@
       "ペットショップで熊",
       "くまセンサー",
       "月刊わんこ完売"
+    ],
+    "sns": [
+      {
+        "type": "gl2family",
+        "urls": [
+          {
+            "url": "https://girls2-fc.jp/page/misakiBlog/1260132005195022338",
+            "member": [
+              "MSK"
+            ]
+          }
+        ]
+      }
     ]
   },
   {
@@ -5809,6 +7094,17 @@
             ]
           }
         ]
+      },
+      {
+        "type": "gl2family",
+        "urls": [
+          {
+            "url": "https://girls2-fc.jp/page/kureaBlog/1259776272783900673",
+            "member": [
+              "KUR"
+            ]
+          }
+        ]
       }
     ]
   },
@@ -5840,6 +7136,17 @@
             ],
             "tags": [
               "日記更新"
+            ]
+          }
+        ]
+      },
+      {
+        "type": "gl2family",
+        "urls": [
+          {
+            "url": "https://girls2-fc.jp/page/yuzuhaBlog/1259748970700210176",
+            "member": [
+              "YZH"
             ]
           }
         ]
@@ -5877,6 +7184,17 @@
             ]
           }
         ]
+      },
+      {
+        "type": "gl2family",
+        "urls": [
+          {
+            "url": "https://girls2-fc.jp/page/misakiBlog/1259778513553063937",
+            "member": [
+              "MSK"
+            ]
+          }
+        ]
       }
     ]
   },
@@ -5908,6 +7226,17 @@
             ],
             "tags": [
               "日記更新"
+            ]
+          }
+        ]
+      },
+      {
+        "type": "gl2family",
+        "urls": [
+          {
+            "url": "https://girls2-fc.jp/page/momokaBlog/1259753051841888256",
+            "member": [
+              "MMK"
             ]
           }
         ]
@@ -5954,6 +7283,17 @@
             ]
           }
         ]
+      },
+      {
+        "type": "gl2family",
+        "urls": [
+          {
+            "url": "https://girls2-fc.jp/page/lucky2blogs/1259747551486148609",
+            "member": [
+              "AKR"
+            ]
+          }
+        ]
       }
     ]
   },
@@ -5987,6 +7327,24 @@
             "member": [],
             "tags": [
               "Gtube更新"
+            ]
+          }
+        ]
+      },
+      {
+        "type": "gl2family",
+        "urls": [
+          {
+            "url": "https://girls2-fc.jp/page/gtube/1256167475989446658",
+            "member": [
+              "YZH",
+              "MMK",
+              "MSK",
+              "YOK",
+              "KUR",
+              "MNM",
+              "KIR",
+              "TOA"
             ]
           }
         ]
@@ -6399,6 +7757,33 @@
     ],
     "tags": [
       "マジカルテレフォン番外編"
+    ],
+    "sns": [
+      {
+        "type": "gl2family",
+        "urls": [
+          {
+            "url": "https://girls2-fc.jp/page/familyNews/1257636906930274305",
+            "member": [
+              "YZH",
+              "MMK",
+              "MSK",
+              "YOK",
+              "KUR",
+              "MNM",
+              "KIR",
+              "RIN",
+              "TBK",
+              "HIR",
+              "YUW",
+              "KAN",
+              "RRK",
+              "AKR",
+              "KIK"
+            ]
+          }
+        ]
+      }
     ]
   },
   {
@@ -6430,6 +7815,33 @@
     ],
     "tags": [
       "マジカルテレフォン番外編"
+    ],
+    "sns": [
+      {
+        "type": "gl2family",
+        "urls": [
+          {
+            "url": "https://girls2-fc.jp/page/familyNews/1257636906930274305",
+            "member": [
+              "YZH",
+              "MMK",
+              "MSK",
+              "YOK",
+              "KUR",
+              "MNM",
+              "KIR",
+              "RIN",
+              "TBK",
+              "HIR",
+              "YUW",
+              "KAN",
+              "RRK",
+              "AKR",
+              "KIK"
+            ]
+          }
+        ]
+      }
     ]
   },
   {
@@ -6494,6 +7906,17 @@
             ]
           }
         ]
+      },
+      {
+        "type": "gl2family",
+        "urls": [
+          {
+            "url": "https://girls2-fc.jp/page/lucky2blogs/1259660106727948288",
+            "member": [
+              "RRK"
+            ]
+          }
+        ]
       }
     ]
   },
@@ -6525,6 +7948,17 @@
             ],
             "tags": [
               "日記更新"
+            ]
+          }
+        ]
+      },
+      {
+        "type": "gl2family",
+        "urls": [
+          {
+            "url": "https://girls2-fc.jp/page/lucky2blogs/1259664466342051840",
+            "member": [
+              "KIK"
             ]
           }
         ]
@@ -6562,6 +7996,17 @@
             ],
             "tags": [
               "日記更新"
+            ]
+          }
+        ]
+      },
+      {
+        "type": "gl2family",
+        "urls": [
+          {
+            "url": "https://girls2-fc.jp/page/lucky2blogs/1259663747522232322",
+            "member": [
+              "AKR"
             ]
           }
         ]
@@ -6605,6 +8050,17 @@
             ],
             "tags": [
               "日記更新"
+            ]
+          }
+        ]
+      },
+      {
+        "type": "gl2family",
+        "urls": [
+          {
+            "url": "https://girls2-fc.jp/page/lucky2blogs/1259659150942535682",
+            "member": [
+              "YUW"
             ]
           }
         ]
@@ -6940,6 +8396,17 @@
             ]
           }
         ]
+      },
+      {
+        "type": "gl2family",
+        "urls": [
+          {
+            "url": "https://girls2-fc.jp/page/lucky2blogs/1258781108657455104",
+            "member": [
+              "RIN"
+            ]
+          }
+        ]
       }
     ]
   },
@@ -6974,6 +8441,17 @@
             ]
           }
         ]
+      },
+      {
+        "type": "gl2family",
+        "urls": [
+          {
+            "url": "https://girls2-fc.jp/page/momokaBlog/1259085279625478144",
+            "member": [
+              "MMK"
+            ]
+          }
+        ]
       }
     ]
   },
@@ -7003,6 +8481,17 @@
             "member": [],
             "tags": [
               "日記更新"
+            ]
+          }
+        ]
+      },
+      {
+        "type": "gl2family",
+        "urls": [
+          {
+            "url": "https://girls2-fc.jp/page/kiraBlog/1259088605758881792",
+            "member": [
+              "KIR"
             ]
           }
         ]
@@ -7682,6 +9171,17 @@
             ]
           }
         ]
+      },
+      {
+        "type": "gl2family",
+        "urls": [
+          {
+            "url": "https://girls2-fc.jp/page/momokaBlog/1258625696138264578",
+            "member": [
+              "MMK"
+            ]
+          }
+        ]
       }
     ]
   },
@@ -7701,6 +9201,19 @@
       "がるがるトーク",
       "ラジオのお仕事",
       "ネタ集め"
+    ],
+    "sns": [
+      {
+        "type": "gl2family",
+        "urls": [
+          {
+            "url": "https://girls2-fc.jp/page/kureaBlog/1258626524756574209",
+            "member": [
+              "KUR"
+            ]
+          }
+        ]
+      }
     ]
   },
   {
@@ -7731,6 +9244,17 @@
             ],
             "tags": [
               "日記更新"
+            ]
+          }
+        ]
+      },
+      {
+        "type": "gl2family",
+        "urls": [
+          {
+            "url": "https://girls2-fc.jp/page/youkaBlog/1258627705176326145",
+            "member": [
+              "YOK"
             ]
           }
         ]
@@ -7768,6 +9292,17 @@
             ]
           }
         ]
+      },
+      {
+        "type": "gl2family",
+        "urls": [
+          {
+            "url": "https://girls2-fc.jp/page/lucky2blogs/1258661577335242753",
+            "member": [
+              "TBK"
+            ]
+          }
+        ]
       }
     ]
   },
@@ -7802,6 +9337,17 @@
             ],
             "tags": [
               "日記更新"
+            ]
+          }
+        ]
+      },
+      {
+        "type": "gl2family",
+        "urls": [
+          {
+            "url": "https://girls2-fc.jp/page/lucky2blogs/1258657300634140672",
+            "member": [
+              "KAN"
             ]
           }
         ]
@@ -8254,6 +9800,33 @@
     ],
     "tags": [
       "マジカルテレフォン番外編"
+    ],
+    "sns": [
+      {
+        "type": "gl2family",
+        "urls": [
+          {
+            "url": "https://girls2-fc.jp/page/familyNews/1257636906930274305",
+            "member": [
+              "YZH",
+              "MMK",
+              "MSK",
+              "YOK",
+              "KUR",
+              "MNM",
+              "KIR",
+              "RIN",
+              "TBK",
+              "HIR",
+              "YUW",
+              "KAN",
+              "RRK",
+              "AKR",
+              "KIK"
+            ]
+          }
+        ]
+      }
     ]
   },
   {
@@ -8285,6 +9858,33 @@
     ],
     "tags": [
       "マジカルテレフォン番外編"
+    ],
+    "sns": [
+      {
+        "type": "gl2family",
+        "urls": [
+          {
+            "url": "https://girls2-fc.jp/page/familyNews/1257636906930274305",
+            "member": [
+              "YZH",
+              "MMK",
+              "MSK",
+              "YOK",
+              "KUR",
+              "MNM",
+              "KIR",
+              "RIN",
+              "TBK",
+              "HIR",
+              "YUW",
+              "KAN",
+              "RRK",
+              "AKR",
+              "KIK"
+            ]
+          }
+        ]
+      }
     ]
   },
   {
@@ -8385,6 +9985,24 @@
             "member": [],
             "tags": [
               "Gtube更新"
+            ]
+          }
+        ]
+      },
+      {
+        "type": "gl2family",
+        "urls": [
+          {
+            "url": "https://girls2-fc.jp/page/gtube/1256071430680870913",
+            "member": [
+              "YZH",
+              "MMK",
+              "MSK",
+              "YOK",
+              "KUR",
+              "MNM",
+              "KIR",
+              "TOA"
             ]
           }
         ]
@@ -8724,6 +10342,26 @@
     ],
     "tags": [
       "LINK UP"
+    ],
+    "sns": [
+      {
+        "type": "gl2family",
+        "urls": [
+          {
+            "url": "https://girls2-fc.jp/page/familyNews/1257207854528462848",
+            "member": [
+              "RIN",
+              "TBK",
+              "HIR",
+              "YUW",
+              "KAN",
+              "RRK",
+              "AKR",
+              "KIK"
+            ]
+          }
+        ]
+      }
     ]
   },
   {
@@ -8849,6 +10487,17 @@
             ]
           }
         ]
+      },
+      {
+        "type": "gl2family",
+        "urls": [
+          {
+            "url": "https://girls2-fc.jp/page/yuzuhaBlog/1258221501019062273",
+            "member": [
+              "YZH"
+            ]
+          }
+        ]
       }
     ]
   },
@@ -8891,6 +10540,17 @@
             ]
           }
         ]
+      },
+      {
+        "type": "gl2family",
+        "urls": [
+          {
+            "url": "https://girls2-fc.jp/page/kiraBlog/1258219717466783744",
+            "member": [
+              "KIR"
+            ]
+          }
+        ]
       }
     ]
   },
@@ -8925,6 +10585,17 @@
             ]
           }
         ]
+      },
+      {
+        "type": "gl2family",
+        "urls": [
+          {
+            "url": "https://girls2-fc.jp/page/lucky2blogs/1258216348513730561",
+            "member": [
+              "HIR"
+            ]
+          }
+        ]
       }
     ]
   },
@@ -8951,6 +10622,17 @@
             "member": [],
             "tags": [
               "公式サイト"
+            ]
+          }
+        ]
+      },
+      {
+        "type": "gl2family",
+        "urls": [
+          {
+            "url": "https://girls2-fc.jp/page/familyNews/1250316514922332161",
+            "member": [
+              "KUR"
             ]
           }
         ]
@@ -9090,6 +10772,19 @@
             "member": [],
             "tags": [
               "会員限定グッズ"
+            ]
+          },
+          {
+            "url": "https://girls2-fc.jp/page/familyNews/1255807314577850368",
+            "member": [
+              "RIN",
+              "TBK",
+              "HIR",
+              "YUW",
+              "KAN",
+              "RRK",
+              "AKR",
+              "KIK"
             ]
           }
         ]
@@ -9287,6 +10982,17 @@
             ]
           }
         ]
+      },
+      {
+        "type": "gl2family",
+        "urls": [
+          {
+            "url": "https://girls2-fc.jp/page/kureaBlog/1257564032844431360",
+            "member": [
+              "KUR"
+            ]
+          }
+        ]
       }
     ]
   },
@@ -9318,6 +11024,17 @@
             ],
             "tags": [
               "日記更新"
+            ]
+          }
+        ]
+      },
+      {
+        "type": "gl2family",
+        "urls": [
+          {
+            "url": "https://girls2-fc.jp/page/youkaBlog/1257959859739951105",
+            "member": [
+              "YOK"
             ]
           }
         ]
@@ -9355,6 +11072,17 @@
             ]
           }
         ]
+      },
+      {
+        "type": "gl2family",
+        "urls": [
+          {
+            "url": "https://girls2-fc.jp/page/youkaBlog/1257956337455726592",
+            "member": [
+              "YOK"
+            ]
+          }
+        ]
       }
     ]
   },
@@ -9386,6 +11114,17 @@
             ],
             "tags": [
               "日記更新"
+            ]
+          }
+        ]
+      },
+      {
+        "type": "gl2family",
+        "urls": [
+          {
+            "url": "https://girls2-fc.jp/page/momokaBlog/1257954285459603458",
+            "member": [
+              "MMK"
             ]
           }
         ]
@@ -9423,6 +11162,17 @@
             ]
           }
         ]
+      },
+      {
+        "type": "gl2family",
+        "urls": [
+          {
+            "url": "https://girls2-fc.jp/page/kureaBlog/1257953194693099522",
+            "member": [
+              "KUR"
+            ]
+          }
+        ]
       }
     ]
   },
@@ -9454,6 +11204,17 @@
             ],
             "tags": [
               "日記更新"
+            ]
+          }
+        ]
+      },
+      {
+        "type": "gl2family",
+        "urls": [
+          {
+            "url": "https://girls2-fc.jp/page/momokaBlog/1257951940088692736",
+            "member": [
+              "MMK"
             ]
           }
         ]
@@ -9846,6 +11607,18 @@
             ]
           }
         ]
+      },
+      {
+        "type": "gl2family",
+        "urls": [
+          {
+            "url": "https://girls2-fc.jp/page/familyNews/1252903558051790850",
+            "member": [
+              "YOK",
+              "KIR"
+            ]
+          }
+        ]
       }
     ]
   },
@@ -9985,6 +11758,24 @@
             "member": [],
             "tags": [
               "FC情報"
+            ]
+          }
+        ]
+      },
+      {
+        "type": "gl2family",
+        "urls": [
+          {
+            "url": "https://girls2-fc.jp/page/gtube/1256071051062804482",
+            "member": [
+              "RIN",
+              "TBK",
+              "HIR",
+              "YUW",
+              "KAN",
+              "RRK",
+              "AKR",
+              "KIK"
             ]
           }
         ]
@@ -10199,6 +11990,23 @@
             ],
             "tags": [
               "出演情報"
+            ]
+          }
+        ]
+      },
+      {
+        "type": "gl2family",
+        "urls": [
+          {
+            "url": "https://girls2-fc.jp/page/familyNews/1255705288913190912",
+            "member": [
+              "YZH",
+              "MMK",
+              "MSK",
+              "YOK",
+              "KUR",
+              "MNM",
+              "KIR"
             ]
           }
         ]
@@ -10463,6 +12271,17 @@
             ]
           }
         ]
+      },
+      {
+        "type": "gl2family",
+        "urls": [
+          {
+            "url": "https://girls2-fc.jp/page/familyNews/1253161246576869376",
+            "member": [
+              "AKR"
+            ]
+          }
+        ]
       }
     ]
   },
@@ -10549,6 +12368,19 @@
             "tags": [
               "会員限定グッズ"
             ]
+          },
+          {
+            "url": "https://girls2-fc.jp/page/familyNews/1255807314577850368",
+            "member": [
+              "RIN",
+              "TBK",
+              "HIR",
+              "YUW",
+              "KAN",
+              "RRK",
+              "AKR",
+              "KIK"
+            ]
           }
         ]
       },
@@ -10597,6 +12429,24 @@
             "member": [],
             "tags": [
               "11月の壁紙"
+            ]
+          }
+        ]
+      },
+      {
+        "type": "gl2family",
+        "urls": [
+          {
+            "url": "https://girls2-fc.jp/page/familyNews/1257207854528462848",
+            "member": [
+              "RIN",
+              "TBK",
+              "HIR",
+              "YUW",
+              "KAN",
+              "RRK",
+              "AKR",
+              "KIK"
             ]
           }
         ]
@@ -10660,6 +12510,17 @@
             ]
           }
         ]
+      },
+      {
+        "type": "gl2family",
+        "urls": [
+          {
+            "url": "https://girls2-fc.jp/page/minamiBlog/1256943594602758145",
+            "member": [
+              "MNM"
+            ]
+          }
+        ]
       }
     ]
   },
@@ -10692,6 +12553,17 @@
             ],
             "tags": [
               "日記更新"
+            ]
+          }
+        ]
+      },
+      {
+        "type": "gl2family",
+        "urls": [
+          {
+            "url": "https://girls2-fc.jp/page/lucky2blogs/1257122609670127617",
+            "member": [
+              "RIN"
             ]
           }
         ]
@@ -10729,6 +12601,17 @@
             ]
           }
         ]
+      },
+      {
+        "type": "gl2family",
+        "urls": [
+          {
+            "url": "https://girls2-fc.jp/page/lucky2blogs/1257122141728407552",
+            "member": [
+              "YUW"
+            ]
+          }
+        ]
       }
     ]
   },
@@ -10763,6 +12646,17 @@
             ]
           }
         ]
+      },
+      {
+        "type": "gl2family",
+        "urls": [
+          {
+            "url": "https://girls2-fc.jp/page/lucky2blogs/1257121533399138304",
+            "member": [
+              "KAN"
+            ]
+          }
+        ]
       }
     ]
   },
@@ -10794,6 +12688,17 @@
             ],
             "tags": [
               "日記更新"
+            ]
+          }
+        ]
+      },
+      {
+        "type": "gl2family",
+        "urls": [
+          {
+            "url": "https://girls2-fc.jp/page/lucky2blogs/1257120771063414784",
+            "member": [
+              "TBK"
             ]
           }
         ]
@@ -10834,6 +12739,18 @@
             ],
             "tags": [
               "日記更新"
+            ]
+          }
+        ]
+      },
+      {
+        "type": "gl2family",
+        "urls": [
+          {
+            "url": "https://girls2-fc.jp/page/lucky2blogs/1257119362414804993",
+            "member": [
+              "AKR",
+              "KIK"
             ]
           }
         ]
@@ -11103,6 +13020,31 @@
             "member": []
           }
         ]
+      },
+      {
+        "type": "gl2family",
+        "urls": [
+          {
+            "url": "https://girls2-fc.jp/page/familyNews/1240527629740670978",
+            "member": [
+              "YZH",
+              "MMK",
+              "MSK",
+              "YOK",
+              "KUR",
+              "MNM",
+              "KIR",
+              "RIN",
+              "TBK",
+              "HIR",
+              "YUW",
+              "KAN",
+              "RRK",
+              "AKR",
+              "KIK"
+            ]
+          }
+        ]
       }
     ]
   },
@@ -11144,6 +13086,31 @@
             "member": []
           }
         ]
+      },
+      {
+        "type": "gl2family",
+        "urls": [
+          {
+            "url": "https://girls2-fc.jp/page/familyNews/1240527629740670978",
+            "member": [
+              "YZH",
+              "MMK",
+              "MSK",
+              "YOK",
+              "KUR",
+              "MNM",
+              "KIR",
+              "RIN",
+              "TBK",
+              "HIR",
+              "YUW",
+              "KAN",
+              "RRK",
+              "AKR",
+              "KIK"
+            ]
+          }
+        ]
       }
     ]
   },
@@ -11163,6 +13130,19 @@
       "賢くなりたい22歳",
       "にゃんにゃん歳",
       "たまに刺す爪"
+    ],
+    "sns": [
+      {
+        "type": "gl2family",
+        "urls": [
+          {
+            "url": "https://girls2-fc.jp/page/momokaBlog/1256591124592590849",
+            "member": [
+              "MMK"
+            ]
+          }
+        ]
+      }
     ]
   },
   {
@@ -11181,6 +13161,19 @@
       "冬newダウン",
       "間違いないポニテ",
       "乗っけてハムスター"
+    ],
+    "sns": [
+      {
+        "type": "gl2family",
+        "urls": [
+          {
+            "url": "https://girls2-fc.jp/page/kureaBlog/1256592289833156610",
+            "member": [
+              "KUR"
+            ]
+          }
+        ]
+      }
     ]
   },
   {
@@ -11199,6 +13192,19 @@
       "絶賛緊張なう",
       "Lakiフラッグ",
       "発見会場の外で"
+    ],
+    "sns": [
+      {
+        "type": "gl2family",
+        "urls": [
+          {
+            "url": "https://girls2-fc.jp/page/lucky2blogs/1256594450306564096",
+            "member": [
+              "KIK"
+            ]
+          }
+        ]
+      }
     ]
   },
   {
@@ -11217,6 +13223,19 @@
       "たくさん無敵スマイル",
       "たくさんボケ",
       "サライの頃から"
+    ],
+    "sns": [
+      {
+        "type": "gl2family",
+        "urls": [
+          {
+            "url": "https://girls2-fc.jp/page/lucky2blogs/1256593251381542913",
+            "member": [
+              "RIN"
+            ]
+          }
+        ]
+      }
     ]
   },
   {
@@ -11488,6 +13507,23 @@
             ]
           }
         ]
+      },
+      {
+        "type": "gl2family",
+        "urls": [
+          {
+            "url": "https://girls2-fc.jp/page/wallpaper/1252202976852836352",
+            "member": [
+              "YZH",
+              "MMK",
+              "MSK",
+              "YOK",
+              "KUR",
+              "MNM",
+              "KIR"
+            ]
+          }
+        ]
       }
     ]
   },
@@ -11626,6 +13662,19 @@
       "お母さんデート",
       "こわい時の流れ",
       "ハリー・ポッター"
+    ],
+    "sns": [
+      {
+        "type": "gl2family",
+        "urls": [
+          {
+            "url": "https://girls2-fc.jp/page/lucky2blogs/1256203985874845698",
+            "member": [
+              "RRK"
+            ]
+          }
+        ]
+      }
     ]
   },
   {
@@ -11644,6 +13693,19 @@
       "自分探しの旅",
       "兵庫の星",
       "ソロデビュー"
+    ],
+    "sns": [
+      {
+        "type": "gl2family",
+        "urls": [
+          {
+            "url": "https://girls2-fc.jp/page/momokaBlog/1256207710064476162",
+            "member": [
+              "MMK"
+            ]
+          }
+        ]
+      }
     ]
   },
   {
@@ -11662,6 +13724,19 @@
       "恩ちゃん",
       "原点ダンス",
       "ここがスタート地点"
+    ],
+    "sns": [
+      {
+        "type": "gl2family",
+        "urls": [
+          {
+            "url": "https://girls2-fc.jp/page/kiraBlog/1256204721094393857",
+            "member": [
+              "KIR"
+            ]
+          }
+        ]
+      }
     ]
   },
   {
@@ -11688,6 +13763,19 @@
       "BLUEチーム",
       "ゲーム風の名札",
       "アイスケーキ"
+    ],
+    "sns": [
+      {
+        "type": "gl2family",
+        "urls": [
+          {
+            "url": "https://girls2-fc.jp/page/minamiBlog/1256207144181563393",
+            "member": [
+              "MNM"
+            ]
+          }
+        ]
+      }
     ]
   },
   {
@@ -11719,6 +13807,24 @@
             "member": [],
             "tags": [
               "受付開始"
+            ]
+          }
+        ]
+      },
+      {
+        "type": "gl2family",
+        "urls": [
+          {
+            "url": "https://girls2-fc.jp/page/familyNews/1231858087841759233",
+            "member": [
+              "RIN",
+              "TBK",
+              "HIR",
+              "YUW",
+              "KAN",
+              "RRK",
+              "AKR",
+              "KIK"
             ]
           }
         ]
@@ -11969,6 +14075,18 @@
             "tags": [
               "公演情報"
             ]
+          },
+          {
+            "url": "https://girls2-fc.jp/page/familyNews/1256087384185896960",
+            "member": [
+              "YZH",
+              "MMK",
+              "MSK",
+              "YOK",
+              "KUR",
+              "MNM",
+              "KIR"
+            ]
           }
         ]
       }
@@ -12010,6 +14128,17 @@
             ]
           }
         ]
+      },
+      {
+        "type": "gl2family",
+        "urls": [
+          {
+            "url": "https://girls2-fc.jp/page/lucky2blogs/1255811428640620546",
+            "member": [
+              "TBK"
+            ]
+          }
+        ]
       }
     ]
   },
@@ -12047,6 +14176,17 @@
             ]
           }
         ]
+      },
+      {
+        "type": "gl2family",
+        "urls": [
+          {
+            "url": "https://girls2-fc.jp/page/lucky2blogs/1255815876448354306",
+            "member": [
+              "KAN"
+            ]
+          }
+        ]
       }
     ]
   },
@@ -12078,6 +14218,17 @@
             ],
             "tags": [
               "日記更新"
+            ]
+          }
+        ]
+      },
+      {
+        "type": "gl2family",
+        "urls": [
+          {
+            "url": "https://girls2-fc.jp/page/lucky2blogs/1255812508195749889",
+            "member": [
+              "HIR"
             ]
           }
         ]
@@ -12118,6 +14269,17 @@
             ]
           }
         ]
+      },
+      {
+        "type": "gl2family",
+        "urls": [
+          {
+            "url": "https://girls2-fc.jp/page/lucky2blogs/1255824853802418176",
+            "member": [
+              "AKR"
+            ]
+          }
+        ]
       }
     ]
   },
@@ -12155,6 +14317,17 @@
             ]
           }
         ]
+      },
+      {
+        "type": "gl2family",
+        "urls": [
+          {
+            "url": "https://girls2-fc.jp/page/minamiBlog/1255843904545095681",
+            "member": [
+              "MNM"
+            ]
+          }
+        ]
       }
     ]
   },
@@ -12186,6 +14359,17 @@
             ],
             "tags": [
               "日記更新"
+            ]
+          }
+        ]
+      },
+      {
+        "type": "gl2family",
+        "urls": [
+          {
+            "url": "https://girls2-fc.jp/page/youkaBlog/1255841460289273857",
+            "member": [
+              "YOK"
             ]
           }
         ]
@@ -12223,6 +14407,17 @@
             ]
           }
         ]
+      },
+      {
+        "type": "gl2family",
+        "urls": [
+          {
+            "url": "https://girls2-fc.jp/page/yuzuhaBlog/1255840510442995713",
+            "member": [
+              "YZH"
+            ]
+          }
+        ]
       }
     ]
   },
@@ -12254,6 +14449,17 @@
             ],
             "tags": [
               "日記更新"
+            ]
+          }
+        ]
+      },
+      {
+        "type": "gl2family",
+        "urls": [
+          {
+            "url": "https://girls2-fc.jp/page/kureaBlog/1255842684510142465",
+            "member": [
+              "KUR"
             ]
           }
         ]
@@ -12303,6 +14509,24 @@
             ],
             "tags": [
               "FC情報"
+            ]
+          }
+        ]
+      },
+      {
+        "type": "gl2family",
+        "urls": [
+          {
+            "url": "https://girls2-fc.jp/page/gtube/1245591534305280000",
+            "member": [
+              "RIN",
+              "TBK",
+              "HIR",
+              "YUW",
+              "KAN",
+              "RRK",
+              "AKR",
+              "KIK"
             ]
           }
         ]
@@ -12844,6 +15068,33 @@
     ],
     "tags": [
       "LDH LIVE EXPO"
+    ],
+    "sns": [
+      {
+        "type": "gl2family",
+        "urls": [
+          {
+            "url": "https://girls2-fc.jp/page/familyNews/1254287997126311938",
+            "member": [
+              "YZH",
+              "MMK",
+              "MSK",
+              "YOK",
+              "KUR",
+              "MNM",
+              "KIR",
+              "RIN",
+              "TBK",
+              "HIR",
+              "YUW",
+              "KAN",
+              "RRK",
+              "AKR",
+              "KIK"
+            ]
+          }
+        ]
+      }
     ]
   },
   {
@@ -12891,6 +15142,31 @@
             ]
           }
         ]
+      },
+      {
+        "type": "gl2family",
+        "urls": [
+          {
+            "url": "https://girls2-fc.jp/page/familyNews/1254287997126311938",
+            "member": [
+              "YZH",
+              "MMK",
+              "MSK",
+              "YOK",
+              "KUR",
+              "MNM",
+              "KIR",
+              "RIN",
+              "TBK",
+              "HIR",
+              "YUW",
+              "KAN",
+              "RRK",
+              "AKR",
+              "KIK"
+            ]
+          }
+        ]
       }
     ]
   },
@@ -12915,6 +15191,25 @@
     "tags": [
       "EASY",
       "リミスタ"
+    ],
+    "sns": [
+      {
+        "type": "gl2family",
+        "urls": [
+          {
+            "url": "https://girls2-fc.jp/page/familyNews/1255078230444998657",
+            "member": [
+              "YZH",
+              "MMK",
+              "MSK",
+              "YOK",
+              "KUR",
+              "MNM",
+              "KIR"
+            ]
+          }
+        ]
+      }
     ]
   },
   {
@@ -12972,6 +15267,17 @@
             ]
           }
         ]
+      },
+      {
+        "type": "gl2family",
+        "urls": [
+          {
+            "url": "https://girls2-fc.jp/page/lucky2blogs/1255420617725837314",
+            "member": [
+              "RIN"
+            ]
+          }
+        ]
       }
     ]
   },
@@ -13006,6 +15312,17 @@
             ]
           }
         ]
+      },
+      {
+        "type": "gl2family",
+        "urls": [
+          {
+            "url": "https://girls2-fc.jp/page/misakiBlog/1255422947875618818",
+            "member": [
+              "MSK"
+            ]
+          }
+        ]
       }
     ]
   },
@@ -13037,6 +15354,17 @@
             ],
             "tags": [
               "日記更新"
+            ]
+          }
+        ]
+      },
+      {
+        "type": "gl2family",
+        "urls": [
+          {
+            "url": "https://girls2-fc.jp/page/yuzuhaBlog/1255477537140637697",
+            "member": [
+              "YZH"
             ]
           }
         ]
@@ -13437,6 +15765,23 @@
             ]
           }
         ]
+      },
+      {
+        "type": "gl2family",
+        "urls": [
+          {
+            "url": "https://girls2-fc.jp/page/wallpaper/1252202976852836352",
+            "member": [
+              "YZH",
+              "MMK",
+              "MSK",
+              "YOK",
+              "KUR",
+              "MNM",
+              "KIR"
+            ]
+          }
+        ]
       }
     ]
   },
@@ -13643,6 +15988,17 @@
             ]
           }
         ]
+      },
+      {
+        "type": "gl2family",
+        "urls": [
+          {
+            "url": "https://girls2-fc.jp/page/lucky2blogs/1255095888632610818",
+            "member": [
+              "AKR"
+            ]
+          }
+        ]
       }
     ]
   },
@@ -13674,6 +16030,17 @@
             ],
             "tags": [
               "日記更新"
+            ]
+          }
+        ]
+      },
+      {
+        "type": "gl2family",
+        "urls": [
+          {
+            "url": "https://girls2-fc.jp/page/lucky2blogs/1255093835361419266",
+            "member": [
+              "RRK"
             ]
           }
         ]
@@ -13711,6 +16078,17 @@
             ],
             "tags": [
               "日記更新"
+            ]
+          }
+        ]
+      },
+      {
+        "type": "gl2family",
+        "urls": [
+          {
+            "url": "https://girls2-fc.jp/page/lucky2blogs/1255092427195154432",
+            "member": [
+              "KAN"
             ]
           }
         ]
@@ -13756,6 +16134,17 @@
             ]
           }
         ]
+      },
+      {
+        "type": "gl2family",
+        "urls": [
+          {
+            "url": "https://girls2-fc.jp/page/yuzuhaBlog/1255347390651564034",
+            "member": [
+              "YZH"
+            ]
+          }
+        ]
       }
     ]
   },
@@ -13787,6 +16176,17 @@
             ],
             "tags": [
               "日記更新"
+            ]
+          }
+        ]
+      },
+      {
+        "type": "gl2family",
+        "urls": [
+          {
+            "url": "https://girls2-fc.jp/page/youkaBlog/1255348182632628225",
+            "member": [
+              "YOK"
             ]
           }
         ]
@@ -13826,6 +16226,13 @@
             "member": [],
             "tags": [
               "公開"
+            ]
+          },
+          {
+            "url": "https://girls2-fc.jp/page/lucky2radio/1253616029087563778",
+            "member": [
+              "TBK",
+              "AKR"
             ]
           }
         ]
@@ -14084,6 +16491,26 @@
       "RRK",
       "AKR",
       "KIK"
+    ],
+    "sns": [
+      {
+        "type": "gl2family",
+        "urls": [
+          {
+            "url": "https://girls2-fc.jp/page/familyNews/1231858087841759233",
+            "member": [
+              "RIN",
+              "TBK",
+              "HIR",
+              "YUW",
+              "KAN",
+              "RRK",
+              "AKR",
+              "KIK"
+            ]
+          }
+        ]
+      }
     ]
   },
   {
@@ -14255,6 +16682,25 @@
     "tags": [
       "壁掛け用",
       "卓上用"
+    ],
+    "sns": [
+      {
+        "type": "gl2family",
+        "urls": [
+          {
+            "url": "https://girls2-fc.jp/page/familyNews/1253261438793809920",
+            "member": [
+              "YZH",
+              "MMK",
+              "MSK",
+              "YOK",
+              "KUR",
+              "MNM",
+              "KIR"
+            ]
+          }
+        ]
+      }
     ]
   },
   {
@@ -14278,6 +16724,26 @@
     "tags": [
       "壁掛け用",
       "卓上用"
+    ],
+    "sns": [
+      {
+        "type": "gl2family",
+        "urls": [
+          {
+            "url": "https://girls2-fc.jp/page/familyNews/1253261438793809920",
+            "member": [
+              "RIN",
+              "TBK",
+              "HIR",
+              "YUW",
+              "KAN",
+              "RRK",
+              "AKR",
+              "KIK"
+            ]
+          }
+        ]
+      }
     ]
   },
   {
@@ -14293,6 +16759,19 @@
     ],
     "tags": [
       "お祝いメッセージ"
+    ],
+    "sns": [
+      {
+        "type": "gl2family",
+        "urls": [
+          {
+            "url": "https://girls2-fc.jp/page/familyNews/1248482345363701762",
+            "member": [
+              "YUW"
+            ]
+          }
+        ]
+      }
     ]
   },
   {
@@ -14625,6 +17104,17 @@
             ]
           }
         ]
+      },
+      {
+        "type": "gl2family",
+        "urls": [
+          {
+            "url": "https://girls2-fc.jp/page/youkaBlog/1254675814373392384",
+            "member": [
+              "YOK"
+            ]
+          }
+        ]
       }
     ]
   },
@@ -14656,6 +17146,17 @@
             ],
             "tags": [
               "日記更新"
+            ]
+          }
+        ]
+      },
+      {
+        "type": "gl2family",
+        "urls": [
+          {
+            "url": "https://girls2-fc.jp/page/lucky2blogs/1254975559557971969",
+            "member": [
+              "YUW"
             ]
           }
         ]
@@ -14704,6 +17205,18 @@
             ]
           }
         ]
+      },
+      {
+        "type": "gl2family",
+        "urls": [
+          {
+            "url": "https://girls2-fc.jp/page/staffdiary/1254978333418979328",
+            "member": [
+              "YUW",
+              "STF"
+            ]
+          }
+        ]
       }
     ]
   },
@@ -14739,6 +17252,24 @@
             "member": [],
             "tags": [
               "Gtube更新"
+            ]
+          }
+        ]
+      },
+      {
+        "type": "gl2family",
+        "urls": [
+          {
+            "url": "https://girls2-fc.jp/page/gtube/1245586999348297729",
+            "member": [
+              "YZH",
+              "MMK",
+              "MSK",
+              "YOK",
+              "KUR",
+              "MNM",
+              "KIR",
+              "TOA"
             ]
           }
         ]
@@ -14827,6 +17358,17 @@
             "member": [],
             "tags": [
               "応援広告"
+            ]
+          }
+        ]
+      },
+      {
+        "type": "gl2family",
+        "urls": [
+          {
+            "url": "https://girls2-fc.jp/page/familyNews/1248482345363701762",
+            "member": [
+              "YUW"
             ]
           }
         ]
@@ -15027,6 +17569,22 @@
     "tags": [
       "今年の漢字",
       "がるらじ"
+    ],
+    "sns": [
+      {
+        "type": "gl2family",
+        "urls": [
+          {
+            "url": "https://girls2-fc.jp/page/familyNews/1250739413537783809",
+            "member": [
+              "YZH",
+              "KUR",
+              "RRK",
+              "KIK"
+            ]
+          }
+        ]
+      }
     ]
   },
   {
@@ -15112,6 +17670,25 @@
     "tags": [
       "EASY",
       "EASY衣装スペシャル"
+    ],
+    "sns": [
+      {
+        "type": "gl2family",
+        "urls": [
+          {
+            "url": "https://girls2-fc.jp/page/familyNews/1248472701371154434",
+            "member": [
+              "YZH",
+              "MMK",
+              "MSK",
+              "YOK",
+              "KUR",
+              "MNM",
+              "KIR"
+            ]
+          }
+        ]
+      }
     ]
   },
   {
@@ -15135,6 +17712,25 @@
     "tags": [
       "EASY",
       "EASY衣装スペシャル"
+    ],
+    "sns": [
+      {
+        "type": "gl2family",
+        "urls": [
+          {
+            "url": "https://girls2-fc.jp/page/familyNews/1248472701371154434",
+            "member": [
+              "YZH",
+              "MMK",
+              "MSK",
+              "YOK",
+              "KUR",
+              "MNM",
+              "KIR"
+            ]
+          }
+        ]
+      }
     ]
   },
   {
@@ -15158,6 +17754,25 @@
     "tags": [
       "EASY",
       "EASY衣装スペシャル"
+    ],
+    "sns": [
+      {
+        "type": "gl2family",
+        "urls": [
+          {
+            "url": "https://girls2-fc.jp/page/familyNews/1248472701371154434",
+            "member": [
+              "YZH",
+              "MMK",
+              "MSK",
+              "YOK",
+              "KUR",
+              "MNM",
+              "KIR"
+            ]
+          }
+        ]
+      }
     ]
   },
   {
@@ -15195,6 +17810,17 @@
             ]
           }
         ]
+      },
+      {
+        "type": "gl2family",
+        "urls": [
+          {
+            "url": "https://girls2-fc.jp/page/lucky2blogs/1254408722864668674",
+            "member": [
+              "KIK"
+            ]
+          }
+        ]
       }
     ]
   },
@@ -15229,6 +17855,17 @@
             ]
           }
         ]
+      },
+      {
+        "type": "gl2family",
+        "urls": [
+          {
+            "url": "https://girls2-fc.jp/page/youkaBlog/1254296092728623106",
+            "member": [
+              "YOK"
+            ]
+          }
+        ]
       }
     ]
   },
@@ -15253,6 +17890,25 @@
     "tags": [
       "EASY",
       "EASY衣装スペシャル"
+    ],
+    "sns": [
+      {
+        "type": "gl2family",
+        "urls": [
+          {
+            "url": "https://girls2-fc.jp/page/familyNews/1248472701371154434",
+            "member": [
+              "YZH",
+              "MMK",
+              "MSK",
+              "YOK",
+              "KUR",
+              "MNM",
+              "KIR"
+            ]
+          }
+        ]
+      }
     ]
   },
   {
@@ -15274,6 +17930,25 @@
     ],
     "tags": [
       "EASY"
+    ],
+    "sns": [
+      {
+        "type": "gl2family",
+        "urls": [
+          {
+            "url": "https://girls2-fc.jp/page/familyNews/1249619545639878658",
+            "member": [
+              "YZH",
+              "MMK",
+              "MSK",
+              "YOK",
+              "KUR",
+              "MNM",
+              "KIR"
+            ]
+          }
+        ]
+      }
     ]
   },
   {
@@ -15296,6 +17971,25 @@
     ],
     "tags": [
       "EASY"
+    ],
+    "sns": [
+      {
+        "type": "gl2family",
+        "urls": [
+          {
+            "url": "https://girls2-fc.jp/page/familyNews/1249619545639878658",
+            "member": [
+              "YZH",
+              "MMK",
+              "MSK",
+              "YOK",
+              "KUR",
+              "MNM",
+              "KIR"
+            ]
+          }
+        ]
+      }
     ]
   },
   {
@@ -15489,6 +18183,19 @@
     ],
     "tags": [
       "お祝いメッセージ"
+    ],
+    "sns": [
+      {
+        "type": "gl2family",
+        "urls": [
+          {
+            "url": "https://girls2-fc.jp/page/familyNews/1248481215401426945",
+            "member": [
+              "RIN"
+            ]
+          }
+        ]
+      }
     ]
   },
   {
@@ -15602,6 +18309,23 @@
             ]
           }
         ]
+      },
+      {
+        "type": "gl2family",
+        "urls": [
+          {
+            "url": "https://girls2-fc.jp/page/familyNews/1242678361440911361",
+            "member": [
+              "YZH",
+              "MMK",
+              "MSK",
+              "YOK",
+              "KUR",
+              "MNM",
+              "KIR"
+            ]
+          }
+        ]
       }
     ]
   },
@@ -15633,6 +18357,17 @@
             ],
             "tags": [
               "日記更新"
+            ]
+          }
+        ]
+      },
+      {
+        "type": "gl2family",
+        "urls": [
+          {
+            "url": "https://girls2-fc.jp/page/kiraBlog/1254005270565093377",
+            "member": [
+              "KIR"
             ]
           }
         ]
@@ -15670,6 +18405,17 @@
             ]
           }
         ]
+      },
+      {
+        "type": "gl2family",
+        "urls": [
+          {
+            "url": "https://girls2-fc.jp/page/lucky2blogs/1254000148061618178",
+            "member": [
+              "HIR"
+            ]
+          }
+        ]
       }
     ]
   },
@@ -15689,6 +18435,19 @@
       "プリプリお肉",
       "漢字覚えたし",
       "学びのあるクッキング"
+    ],
+    "sns": [
+      {
+        "type": "gl2family",
+        "urls": [
+          {
+            "url": "https://girls2-fc.jp/page/lucky2blogs/1254001077406138370",
+            "member": [
+              "YUW"
+            ]
+          }
+        ]
+      }
     ]
   },
   {
@@ -15719,6 +18478,17 @@
             ],
             "tags": [
               "日記更新"
+            ]
+          }
+        ]
+      },
+      {
+        "type": "gl2family",
+        "urls": [
+          {
+            "url": "https://girls2-fc.jp/page/lucky2blogs/1254002430811570176",
+            "member": [
+              "KIK"
             ]
           }
         ]
@@ -15754,6 +18524,17 @@
             "member": [],
             "tags": [
               "日記更新"
+            ]
+          }
+        ]
+      },
+      {
+        "type": "gl2family",
+        "urls": [
+          {
+            "url": "https://girls2-fc.jp/page/staffdiary/1253713478288408578",
+            "member": [
+              "STF"
             ]
           }
         ]
@@ -15793,6 +18574,17 @@
             ]
           }
         ]
+      },
+      {
+        "type": "gl2family",
+        "urls": [
+          {
+            "url": "https://girls2-fc.jp/page/familyNews/1248481215401426945",
+            "member": [
+              "RIN"
+            ]
+          }
+        ]
       }
     ]
   },
@@ -15815,6 +18607,25 @@
     ],
     "tags": [
       "EASY"
+    ],
+    "sns": [
+      {
+        "type": "gl2family",
+        "urls": [
+          {
+            "url": "https://girls2-fc.jp/page/familyNews/1249619545639878658",
+            "member": [
+              "YZH",
+              "MMK",
+              "MSK",
+              "YOK",
+              "KUR",
+              "MNM",
+              "KIR"
+            ]
+          }
+        ]
+      }
     ]
   },
   {
@@ -15837,6 +18648,25 @@
     ],
     "tags": [
       "EASY"
+    ],
+    "sns": [
+      {
+        "type": "gl2family",
+        "urls": [
+          {
+            "url": "https://girls2-fc.jp/page/familyNews/1249619545639878658",
+            "member": [
+              "YZH",
+              "MMK",
+              "MSK",
+              "YOK",
+              "KUR",
+              "MNM",
+              "KIR"
+            ]
+          }
+        ]
+      }
     ]
   },
   {
@@ -16049,6 +18879,17 @@
             ]
           }
         ]
+      },
+      {
+        "type": "gl2family",
+        "urls": [
+          {
+            "url": "https://girls2-fc.jp/page/familyNews/1247700520039088129",
+            "member": [
+              "YOK"
+            ]
+          }
+        ]
       }
     ]
   },
@@ -16133,6 +18974,17 @@
             ]
           }
         ]
+      },
+      {
+        "type": "gl2family",
+        "urls": [
+          {
+            "url": "https://girls2-fc.jp/page/lucky2blogs/1253623707734114305",
+            "member": [
+              "TBK"
+            ]
+          }
+        ]
       }
     ]
   },
@@ -16156,6 +19008,19 @@
       "いろんなところで",
       "HiGH&LOWきっかけ",
       "大股で進むストローク"
+    ],
+    "sns": [
+      {
+        "type": "gl2family",
+        "urls": [
+          {
+            "url": "https://girls2-fc.jp/page/momokaBlog/1253622370174763008",
+            "member": [
+              "MMK"
+            ]
+          }
+        ]
+      }
     ]
   },
   {
@@ -16504,6 +19369,19 @@
     "groups": [
       "G2",
       "MMK"
+    ],
+    "sns": [
+      {
+        "type": "gl2family",
+        "urls": [
+          {
+            "url": "https://girls2-fc.jp/page/familyNews/1248480177797726208",
+            "member": [
+              "MMK"
+            ]
+          }
+        ]
+      }
     ]
   },
   {
@@ -16557,6 +19435,17 @@
             "member": [],
             "tags": [
               "公式サイト"
+            ]
+          }
+        ]
+      },
+      {
+        "type": "gl2family",
+        "urls": [
+          {
+            "url": "https://girls2-fc.jp/page/familyNews/1253161246576869376",
+            "member": [
+              "AKR"
             ]
           }
         ]
@@ -16632,6 +19521,25 @@
     "tags": [
       "壁掛け用",
       "卓上用"
+    ],
+    "sns": [
+      {
+        "type": "gl2family",
+        "urls": [
+          {
+            "url": "https://girls2-fc.jp/page/familyNews/1253261438793809920",
+            "member": [
+              "YZH",
+              "MMK",
+              "MSK",
+              "YOK",
+              "KUR",
+              "MNM",
+              "KIR"
+            ]
+          }
+        ]
+      }
     ]
   },
   {
@@ -16655,6 +19563,26 @@
     "tags": [
       "壁掛け用",
       "卓上用"
+    ],
+    "sns": [
+      {
+        "type": "gl2family",
+        "urls": [
+          {
+            "url": "https://girls2-fc.jp/page/familyNews/1253261438793809920",
+            "member": [
+              "RIN",
+              "TBK",
+              "HIR",
+              "YUW",
+              "KAN",
+              "RRK",
+              "AKR",
+              "KIK"
+            ]
+          }
+        ]
+      }
     ]
   },
   {
@@ -16676,6 +19604,22 @@
     "tags": [
       "今年の漢字",
       "がるらじ"
+    ],
+    "sns": [
+      {
+        "type": "gl2family",
+        "urls": [
+          {
+            "url": "https://girls2-fc.jp/page/familyNews/1250739413537783809",
+            "member": [
+              "YZH",
+              "KUR",
+              "RRK",
+              "KIK"
+            ]
+          }
+        ]
+      }
     ]
   },
   {
@@ -16694,6 +19638,19 @@
       "WORK≒LiFE",
       "好評な足音",
       "ひたすらランニングマン"
+    ],
+    "sns": [
+      {
+        "type": "gl2family",
+        "urls": [
+          {
+            "url": "https://girls2-fc.jp/page/lucky2blogs/1253514194444091392",
+            "member": [
+              "KAN"
+            ]
+          }
+        ]
+      }
     ]
   },
   {
@@ -16732,6 +19689,17 @@
             ]
           }
         ]
+      },
+      {
+        "type": "gl2family",
+        "urls": [
+          {
+            "url": "https://girls2-fc.jp/page/misakiBlog/1253528870749995010",
+            "member": [
+              "MSK"
+            ]
+          }
+        ]
       }
     ]
   },
@@ -16762,6 +19730,19 @@
             "member": [],
             "tags": [
               "FC情報"
+            ]
+          }
+        ]
+      },
+      {
+        "type": "gl2family",
+        "urls": [
+          {
+            "url": "https://girls2-fc.jp/page/gtube/1245586137561432065",
+            "member": [
+              "RIN",
+              "AKR",
+              "KIK"
             ]
           }
         ]
@@ -16803,6 +19784,13 @@
             "tags": [
               "エピソード募集"
             ]
+          },
+          {
+            "url": "https://girls2-fc.jp/page/girls2radio/1250680036189536257",
+            "member": [
+              "MMK",
+              "YOK"
+            ]
           }
         ]
       }
@@ -16821,6 +19809,19 @@
     ],
     "tags": [
       "お祝いメッセージ"
+    ],
+    "sns": [
+      {
+        "type": "gl2family",
+        "urls": [
+          {
+            "url": "https://girls2-fc.jp/page/familyNews/1248480177797726208",
+            "member": [
+              "MMK"
+            ]
+          }
+        ]
+      }
     ]
   },
   {
@@ -16845,6 +19846,26 @@
     ],
     "tags": [
       "LINK UP"
+    ],
+    "sns": [
+      {
+        "type": "gl2family",
+        "urls": [
+          {
+            "url": "https://girls2-fc.jp/page/familyNews/1231858087841759233",
+            "member": [
+              "RIN",
+              "TBK",
+              "HIR",
+              "YUW",
+              "KAN",
+              "RRK",
+              "AKR",
+              "KIK"
+            ]
+          }
+        ]
+      }
     ]
   },
   {
@@ -16868,6 +19889,25 @@
     ],
     "tags": [
       "EASY"
+    ],
+    "sns": [
+      {
+        "type": "gl2family",
+        "urls": [
+          {
+            "url": "https://girls2-fc.jp/page/news/1220585245363929088",
+            "member": [
+              "YZH",
+              "MMK",
+              "MSK",
+              "YOK",
+              "KUR",
+              "MNM",
+              "KIR"
+            ]
+          }
+        ]
+      }
     ]
   },
   {
@@ -17077,6 +20117,25 @@
     "tags": [
       "EASY",
       "EASY衣装スペシャル"
+    ],
+    "sns": [
+      {
+        "type": "gl2family",
+        "urls": [
+          {
+            "url": "https://girls2-fc.jp/page/familyNews/1248472701371154434",
+            "member": [
+              "YZH",
+              "MMK",
+              "MSK",
+              "YOK",
+              "KUR",
+              "MNM",
+              "KIR"
+            ]
+          }
+        ]
+      }
     ]
   },
   {
@@ -17150,6 +20209,17 @@
             ]
           }
         ]
+      },
+      {
+        "type": "gl2family",
+        "urls": [
+          {
+            "url": "https://girls2-fc.jp/page/kureaBlog/1253133877422063617",
+            "member": [
+              "KUR"
+            ]
+          }
+        ]
       }
     ]
   },
@@ -17187,6 +20257,17 @@
             ]
           }
         ]
+      },
+      {
+        "type": "gl2family",
+        "urls": [
+          {
+            "url": "https://girls2-fc.jp/page/lucky2blogs/1253140414580391938",
+            "member": [
+              "AKR"
+            ]
+          }
+        ]
       }
     ]
   },
@@ -17221,6 +20302,17 @@
             ],
             "tags": [
               "日記更新"
+            ]
+          }
+        ]
+      },
+      {
+        "type": "gl2family",
+        "urls": [
+          {
+            "url": "https://girls2-fc.jp/page/lucky2blogs/1252628893836247040",
+            "member": [
+              "YUW"
             ]
           }
         ]
@@ -17323,6 +20415,23 @@
             "member": [],
             "tags": [
               "リリース情報"
+            ]
+          }
+        ]
+      },
+      {
+        "type": "gl2family",
+        "urls": [
+          {
+            "url": "https://girls2-fc.jp/page/familyNews/1243395330959998976",
+            "member": [
+              "YZH",
+              "MMK",
+              "MSK",
+              "YOK",
+              "KUR",
+              "MNM",
+              "KIR"
             ]
           }
         ]
@@ -17519,6 +20628,18 @@
             ]
           }
         ]
+      },
+      {
+        "type": "gl2family",
+        "urls": [
+          {
+            "url": "https://girls2-fc.jp/page/familyNews/1250007596761350144",
+            "member": [
+              "YZH",
+              "MNM"
+            ]
+          }
+        ]
       }
     ]
   },
@@ -17582,6 +20703,17 @@
             ]
           }
         ]
+      },
+      {
+        "type": "gl2family",
+        "urls": [
+          {
+            "url": "https://girls2-fc.jp/page/yuzuhaBlog/1252462359063035904",
+            "member": [
+              "YZH"
+            ]
+          }
+        ]
       }
     ]
   },
@@ -17616,6 +20748,17 @@
             ]
           }
         ]
+      },
+      {
+        "type": "gl2family",
+        "urls": [
+          {
+            "url": "https://girls2-fc.jp/page/kiraBlog/1252208267845697538",
+            "member": [
+              "KIR"
+            ]
+          }
+        ]
       }
     ]
   },
@@ -17647,6 +20790,17 @@
             ],
             "tags": [
               "日記更新"
+            ]
+          }
+        ]
+      },
+      {
+        "type": "gl2family",
+        "urls": [
+          {
+            "url": "https://girls2-fc.jp/page/kureaBlog/1252468575415828482",
+            "member": [
+              "KUR"
             ]
           }
         ]
@@ -17702,6 +20856,25 @@
     ],
     "tags": [
       "Magic Xmas"
+    ],
+    "sns": [
+      {
+        "type": "gl2family",
+        "urls": [
+          {
+            "url": "https://girls2-fc.jp/page/familyNews/1249676238709063680",
+            "member": [
+              "YZH",
+              "MMK",
+              "MSK",
+              "YOK",
+              "KUR",
+              "MNM",
+              "KIR"
+            ]
+          }
+        ]
+      }
     ]
   },
   {
@@ -17956,6 +21129,23 @@
             ]
           }
         ]
+      },
+      {
+        "type": "gl2family",
+        "urls": [
+          {
+            "url": "https://girls2-fc.jp/page/familyNews/1243395330959998976",
+            "member": [
+              "YZH",
+              "MMK",
+              "MSK",
+              "YOK",
+              "KUR",
+              "MNM",
+              "KIR"
+            ]
+          }
+        ]
       }
     ]
   },
@@ -17999,6 +21189,23 @@
             ]
           }
         ]
+      },
+      {
+        "type": "gl2family",
+        "urls": [
+          {
+            "url": "https://girls2-fc.jp/page/familyNews/1243395330959998976",
+            "member": [
+              "YZH",
+              "MMK",
+              "MSK",
+              "YOK",
+              "KUR",
+              "MNM",
+              "KIR"
+            ]
+          }
+        ]
       }
     ]
   },
@@ -18022,6 +21229,25 @@
     ],
     "tags": [
       "Magic Xmas"
+    ],
+    "sns": [
+      {
+        "type": "gl2family",
+        "urls": [
+          {
+            "url": "https://girls2-fc.jp/page/familyNews/1249676238709063680",
+            "member": [
+              "YZH",
+              "MMK",
+              "MSK",
+              "YOK",
+              "KUR",
+              "MNM",
+              "KIR"
+            ]
+          }
+        ]
+      }
     ]
   },
   {
@@ -18043,6 +21269,25 @@
     ],
     "tags": [
       "EASY"
+    ],
+    "sns": [
+      {
+        "type": "gl2family",
+        "urls": [
+          {
+            "url": "https://girls2-fc.jp/page/familyNews/1250007401579413504",
+            "member": [
+              "YZH",
+              "MMK",
+              "MSK",
+              "YOK",
+              "KUR",
+              "MNM",
+              "KIR"
+            ]
+          }
+        ]
+      }
     ]
   },
   {
@@ -18091,6 +21336,17 @@
             ]
           }
         ]
+      },
+      {
+        "type": "gl2family",
+        "urls": [
+          {
+            "url": "https://girls2-fc.jp/page/lucky2blogs/1252174158402420736",
+            "member": [
+              "HIR"
+            ]
+          }
+        ]
       }
     ]
   },
@@ -18130,6 +21386,17 @@
             ]
           }
         ]
+      },
+      {
+        "type": "gl2family",
+        "urls": [
+          {
+            "url": "https://girls2-fc.jp/page/lucky2blogs/1252175898455572481",
+            "member": [
+              "AKR"
+            ]
+          }
+        ]
       }
     ]
   },
@@ -18161,6 +21428,17 @@
             ],
             "tags": [
               "日記更新"
+            ]
+          }
+        ]
+      },
+      {
+        "type": "gl2family",
+        "urls": [
+          {
+            "url": "https://girls2-fc.jp/page/lucky2blogs/1252182304139247616",
+            "member": [
+              "TBK"
             ]
           }
         ]
@@ -18201,6 +21479,17 @@
             ]
           }
         ]
+      },
+      {
+        "type": "gl2family",
+        "urls": [
+          {
+            "url": "https://girls2-fc.jp/page/lucky2blogs/1252170865680842754",
+            "member": [
+              "RIN"
+            ]
+          }
+        ]
       }
     ]
   },
@@ -18232,6 +21521,17 @@
             ],
             "tags": [
               "日記更新"
+            ]
+          }
+        ]
+      },
+      {
+        "type": "gl2family",
+        "urls": [
+          {
+            "url": "https://girls2-fc.jp/page/lucky2blogs/1252178148217323520",
+            "member": [
+              "KIK"
             ]
           }
         ]
@@ -18275,6 +21575,17 @@
             ]
           }
         ]
+      },
+      {
+        "type": "gl2family",
+        "urls": [
+          {
+            "url": "https://girls2-fc.jp/page/kiraBlog/1252192653332709377",
+            "member": [
+              "KIR"
+            ]
+          }
+        ]
       }
     ]
   },
@@ -18309,6 +21620,17 @@
             ],
             "tags": [
               "日記更新"
+            ]
+          }
+        ]
+      },
+      {
+        "type": "gl2family",
+        "urls": [
+          {
+            "url": "https://girls2-fc.jp/page/minamiBlog/1252197697796964352",
+            "member": [
+              "MNM"
             ]
           }
         ]
@@ -18349,6 +21671,17 @@
             ]
           }
         ]
+      },
+      {
+        "type": "gl2family",
+        "urls": [
+          {
+            "url": "https://girls2-fc.jp/page/kureaBlog/1252190344657764353",
+            "member": [
+              "KUR"
+            ]
+          }
+        ]
       }
     ]
   },
@@ -18380,6 +21713,17 @@
             ],
             "tags": [
               "日記更新"
+            ]
+          }
+        ]
+      },
+      {
+        "type": "gl2family",
+        "urls": [
+          {
+            "url": "https://girls2-fc.jp/page/momokaBlog/1252185741560119297",
+            "member": [
+              "MMK"
             ]
           }
         ]
@@ -18427,6 +21771,24 @@
             ],
             "tags": [
               "FC情報"
+            ]
+          }
+        ]
+      },
+      {
+        "type": "gl2family",
+        "urls": [
+          {
+            "url": "https://girls2-fc.jp/page/gtube/1245585658026655745",
+            "member": [
+              "RIN",
+              "TBK",
+              "HIR",
+              "YUW",
+              "KAN",
+              "RRK",
+              "AKR",
+              "KIK"
             ]
           }
         ]
@@ -18778,6 +22140,17 @@
             ]
           }
         ]
+      },
+      {
+        "type": "gl2family",
+        "urls": [
+          {
+            "url": "https://girls2-fc.jp/page/lucky2blogs/1252076173534429186",
+            "member": [
+              "AKR"
+            ]
+          }
+        ]
       }
     ]
   },
@@ -18812,6 +22185,17 @@
             ],
             "tags": [
               "日記更新"
+            ]
+          }
+        ]
+      },
+      {
+        "type": "gl2family",
+        "urls": [
+          {
+            "url": "https://girls2-fc.jp/page/momokaBlog/1252083227716222976",
+            "member": [
+              "MMK"
             ]
           }
         ]
@@ -18853,6 +22237,17 @@
             ]
           }
         ]
+      },
+      {
+        "type": "gl2family",
+        "urls": [
+          {
+            "url": "https://girls2-fc.jp/page/misakiBlog/1252080513284308992",
+            "member": [
+              "MSK"
+            ]
+          }
+        ]
       }
     ]
   },
@@ -18889,6 +22284,23 @@
             ]
           }
         ]
+      },
+      {
+        "type": "gl2family",
+        "urls": [
+          {
+            "url": "https://girls2-fc.jp/page/familyNews/1243395330959998976",
+            "member": [
+              "YZH",
+              "MMK",
+              "MSK",
+              "YOK",
+              "KUR",
+              "MNM",
+              "KIR"
+            ]
+          }
+        ]
       }
     ]
   },
@@ -18912,6 +22324,25 @@
     ],
     "tags": [
       "EASY"
+    ],
+    "sns": [
+      {
+        "type": "gl2family",
+        "urls": [
+          {
+            "url": "https://girls2-fc.jp/page/familyNews/1249619545639878658",
+            "member": [
+              "YZH",
+              "MMK",
+              "MSK",
+              "YOK",
+              "KUR",
+              "MNM",
+              "KIR"
+            ]
+          }
+        ]
+      }
     ]
   },
   {
@@ -18933,6 +22364,25 @@
     ],
     "tags": [
       "EASY"
+    ],
+    "sns": [
+      {
+        "type": "gl2family",
+        "urls": [
+          {
+            "url": "https://girls2-fc.jp/page/familyNews/1249619545639878658",
+            "member": [
+              "YZH",
+              "MMK",
+              "MSK",
+              "YOK",
+              "KUR",
+              "MNM",
+              "KIR"
+            ]
+          }
+        ]
+      }
     ]
   },
   {
@@ -19056,6 +22506,25 @@
     "tags": [
       "EASY",
       "EASY衣装スペシャル"
+    ],
+    "sns": [
+      {
+        "type": "gl2family",
+        "urls": [
+          {
+            "url": "https://girls2-fc.jp/page/familyNews/1248472701371154434",
+            "member": [
+              "YZH",
+              "MMK",
+              "MSK",
+              "YOK",
+              "KUR",
+              "MNM",
+              "KIR"
+            ]
+          }
+        ]
+      }
     ]
   },
   {
@@ -19080,6 +22549,26 @@
     ],
     "tags": [
       "LINK UP"
+    ],
+    "sns": [
+      {
+        "type": "gl2family",
+        "urls": [
+          {
+            "url": "https://girls2-fc.jp/page/familyNews/1231858087841759233",
+            "member": [
+              "RIN",
+              "TBK",
+              "HIR",
+              "YUW",
+              "KAN",
+              "RRK",
+              "AKR",
+              "KIK"
+            ]
+          }
+        ]
+      }
     ]
   },
   {
@@ -19262,6 +22751,23 @@
             "member": []
           }
         ]
+      },
+      {
+        "type": "gl2family",
+        "urls": [
+          {
+            "url": "https://girls2-fc.jp/page/news/1238014635328667650",
+            "member": [
+              "YZH",
+              "MMK",
+              "MSK",
+              "YOK",
+              "KUR",
+              "MNM",
+              "KIR"
+            ]
+          }
+        ]
       }
     ]
   },
@@ -19296,6 +22802,17 @@
             ]
           }
         ]
+      },
+      {
+        "type": "gl2family",
+        "urls": [
+          {
+            "url": "https://girls2-fc.jp/page/lucky2blogs/1251168580582506497",
+            "member": [
+              "TBK"
+            ]
+          }
+        ]
       }
     ]
   },
@@ -19327,6 +22844,17 @@
             ],
             "tags": [
               "日記更新"
+            ]
+          }
+        ]
+      },
+      {
+        "type": "gl2family",
+        "urls": [
+          {
+            "url": "https://girls2-fc.jp/page/yuzuhaBlog/1251468727237476353",
+            "member": [
+              "YZH"
             ]
           }
         ]
@@ -19379,6 +22907,13 @@
             "member": [],
             "tags": [
               "公開"
+            ]
+          },
+          {
+            "url": "https://girls2-fc.jp/page/lucky2radio/1249681122736996352",
+            "member": [
+              "TBK",
+              "AKR"
             ]
           }
         ]
@@ -19579,6 +23114,19 @@
     "tags": [
       "ピノちゃん",
       "月刊わんこ"
+    ],
+    "sns": [
+      {
+        "type": "gl2family",
+        "urls": [
+          {
+            "url": "https://girls2-fc.jp/page/familyNews/1250307584548667394",
+            "member": [
+              "MSK"
+            ]
+          }
+        ]
+      }
     ]
   },
   {
@@ -19831,6 +23379,23 @@
             ]
           }
         ]
+      },
+      {
+        "type": "gl2family",
+        "urls": [
+          {
+            "url": "https://girls2-fc.jp/page/news/1238012060911009792",
+            "member": [
+              "YZH",
+              "MMK",
+              "MSK",
+              "YOK",
+              "KUR",
+              "MNM",
+              "KIR"
+            ]
+          }
+        ]
       }
     ]
   },
@@ -19894,6 +23459,17 @@
             ]
           }
         ]
+      },
+      {
+        "type": "gl2family",
+        "urls": [
+          {
+            "url": "https://girls2-fc.jp/page/lucky2blogs/1251068032013303809",
+            "member": [
+              "HIR"
+            ]
+          }
+        ]
       }
     ]
   },
@@ -19925,6 +23501,17 @@
             ],
             "tags": [
               "日記更新"
+            ]
+          }
+        ]
+      },
+      {
+        "type": "gl2family",
+        "urls": [
+          {
+            "url": "https://girls2-fc.jp/page/lucky2blogs/1251070927098085378",
+            "member": [
+              "YUW"
             ]
           }
         ]
@@ -19962,6 +23549,17 @@
             ]
           }
         ]
+      },
+      {
+        "type": "gl2family",
+        "urls": [
+          {
+            "url": "https://girls2-fc.jp/page/lucky2blogs/1251070197649899522",
+            "member": [
+              "KIK"
+            ]
+          }
+        ]
       }
     ]
   },
@@ -19993,6 +23591,17 @@
             ],
             "tags": [
               "日記更新"
+            ]
+          }
+        ]
+      },
+      {
+        "type": "gl2family",
+        "urls": [
+          {
+            "url": "https://girls2-fc.jp/page/yuzuhaBlog/1251080783095922690",
+            "member": [
+              "YZH"
             ]
           }
         ]
@@ -20766,6 +24375,23 @@
             ]
           }
         ]
+      },
+      {
+        "type": "gl2family",
+        "urls": [
+          {
+            "url": "https://girls2-fc.jp/page/familyNews/1250043919136194562",
+            "member": [
+              "YZH",
+              "MMK",
+              "MSK",
+              "YOK",
+              "KUR",
+              "MNM",
+              "KIR"
+            ]
+          }
+        ]
       }
     ]
   },
@@ -20798,6 +24424,33 @@
     ],
     "tags": [
       "LDH LIVE EXPO"
+    ],
+    "sns": [
+      {
+        "type": "gl2family",
+        "urls": [
+          {
+            "url": "https://girls2-fc.jp/page/familyNews/1248141670411665408",
+            "member": [
+              "YZH",
+              "MMK",
+              "MSK",
+              "YOK",
+              "KUR",
+              "MNM",
+              "KIR",
+              "RIN",
+              "TBK",
+              "HIR",
+              "YUW",
+              "KAN",
+              "RRK",
+              "AKR",
+              "KIK"
+            ]
+          }
+        ]
+      }
     ]
   },
   {
@@ -20816,6 +24469,19 @@
       "前置きが長い",
       "ラッキーラーメン",
       "柚ワールド"
+    ],
+    "sns": [
+      {
+        "type": "gl2family",
+        "urls": [
+          {
+            "url": "https://girls2-fc.jp/page/yuzuhaBlog/1250760621440368642",
+            "member": [
+              "YZH"
+            ]
+          }
+        ]
+      }
     ]
   },
   {
@@ -20860,6 +24526,24 @@
             ],
             "tags": [
               "FC情報"
+            ]
+          }
+        ]
+      },
+      {
+        "type": "gl2family",
+        "urls": [
+          {
+            "url": "https://girls2-fc.jp/page/gtube/1245581313784676352",
+            "member": [
+              "RIN",
+              "TBK",
+              "HIR",
+              "YUW",
+              "KAN",
+              "RRK",
+              "AKR",
+              "KIK"
             ]
           }
         ]
@@ -21475,6 +25159,25 @@
     "tags": [
       "EASY",
       "EASY衣装スペシャル"
+    ],
+    "sns": [
+      {
+        "type": "gl2family",
+        "urls": [
+          {
+            "url": "https://girls2-fc.jp/page/familyNews/1248472701371154434",
+            "member": [
+              "YZH",
+              "MMK",
+              "MSK",
+              "YOK",
+              "KUR",
+              "MNM",
+              "KIR"
+            ]
+          }
+        ]
+      }
     ]
   },
   {
@@ -21490,6 +25193,19 @@
     ],
     "tags": [
       "月刊わんこ"
+    ],
+    "sns": [
+      {
+        "type": "gl2family",
+        "urls": [
+          {
+            "url": "https://girls2-fc.jp/page/familyNews/1250307584548667394",
+            "member": [
+              "MSK"
+            ]
+          }
+        ]
+      }
     ]
   },
   {
@@ -21508,6 +25224,19 @@
       "生誕イベント",
       "もう成人",
       "仮免は17歳6ヶ月から"
+    ],
+    "sns": [
+      {
+        "type": "gl2family",
+        "urls": [
+          {
+            "url": "https://girls2-fc.jp/page/lucky2blogs/1250398964025393153",
+            "member": [
+              "TBK"
+            ]
+          }
+        ]
+      }
     ]
   },
   {
@@ -21526,6 +25255,19 @@
       "想像してた22歳",
       "ときめいて22歳",
       "鍛え上げられた母"
+    ],
+    "sns": [
+      {
+        "type": "gl2family",
+        "urls": [
+          {
+            "url": "https://girls2-fc.jp/page/yuzuhaBlog/1250398021317820418",
+            "member": [
+              "YZH"
+            ]
+          }
+        ]
+      }
     ]
   },
   {
@@ -21550,6 +25292,26 @@
     ],
     "tags": [
       "LINK UP"
+    ],
+    "sns": [
+      {
+        "type": "gl2family",
+        "urls": [
+          {
+            "url": "https://girls2-fc.jp/page/familyNews/1231858087841759233",
+            "member": [
+              "RIN",
+              "TBK",
+              "HIR",
+              "YUW",
+              "KAN",
+              "RRK",
+              "AKR",
+              "KIK"
+            ]
+          }
+        ]
+      }
     ]
   },
   {
@@ -21761,6 +25523,25 @@
     "tags": [
       "Seven Blooms Beyond",
       "Christmas Special"
+    ],
+    "sns": [
+      {
+        "type": "gl2family",
+        "urls": [
+          {
+            "url": "https://girls2-fc.jp/page/familyNews/1248104556416466946",
+            "member": [
+              "YZH",
+              "MMK",
+              "MSK",
+              "YOK",
+              "KUR",
+              "MNM",
+              "KIR"
+            ]
+          }
+        ]
+      }
     ]
   },
   {
@@ -21784,6 +25565,25 @@
     "tags": [
       "EASY",
       "EASY衣装スペシャル"
+    ],
+    "sns": [
+      {
+        "type": "gl2family",
+        "urls": [
+          {
+            "url": "https://girls2-fc.jp/page/familyNews/1248472701371154434",
+            "member": [
+              "YZH",
+              "MMK",
+              "MSK",
+              "YOK",
+              "KUR",
+              "MNM",
+              "KIR"
+            ]
+          }
+        ]
+      }
     ]
   },
   {
@@ -21825,6 +25625,17 @@
             ],
             "tags": [
               "Happy Birthday"
+            ]
+          }
+        ]
+      },
+      {
+        "type": "gl2family",
+        "urls": [
+          {
+            "url": "https://girls2-fc.jp/page/familyNews/1248478903853383681",
+            "member": [
+              "HIR"
             ]
           }
         ]
@@ -22275,6 +26086,19 @@
       "お芋フェス",
       "こんなにおいも",
       "ばりうまい"
+    ],
+    "sns": [
+      {
+        "type": "gl2family",
+        "urls": [
+          {
+            "url": "https://girls2-fc.jp/page/lucky2blogs/1250020303703113728",
+            "member": [
+              "RRK"
+            ]
+          }
+        ]
+      }
     ]
   },
   {
@@ -22296,6 +26120,19 @@
       "コラボキャス配信",
       "6年前の今日",
       "一緒に乾杯"
+    ],
+    "sns": [
+      {
+        "type": "gl2family",
+        "urls": [
+          {
+            "url": "https://girls2-fc.jp/page/lucky2blogs/1250021275124891650",
+            "member": [
+              "KAN"
+            ]
+          }
+        ]
+      }
     ]
   },
   {
@@ -22322,6 +26159,27 @@
       "未公開写真＆動画",
       "くるくる日彩",
       "19歳ラスト"
+    ],
+    "sns": [
+      {
+        "type": "gl2family",
+        "urls": [
+          {
+            "url": "https://girls2-fc.jp/page/staffdiary/1250023650795454464",
+            "member": [
+              "RIN",
+              "TBK",
+              "HIR",
+              "YUW",
+              "KAN",
+              "RRK",
+              "AKR",
+              "KIK",
+              "STF"
+            ]
+          }
+        ]
+      }
     ]
   },
   {
@@ -22348,6 +26206,18 @@
             "member": [],
             "tags": [
               "番組サイト"
+            ]
+          }
+        ]
+      },
+      {
+        "type": "gl2family",
+        "urls": [
+          {
+            "url": "https://girls2-fc.jp/page/familyNews/1250031162181550080",
+            "member": [
+              "MSK",
+              "KIR"
             ]
           }
         ]
@@ -22442,6 +26312,25 @@
     ],
     "tags": [
       "Magic Xmas"
+    ],
+    "sns": [
+      {
+        "type": "gl2family",
+        "urls": [
+          {
+            "url": "https://girls2-fc.jp/page/familyNews/1249676238709063680",
+            "member": [
+              "YZH",
+              "MMK",
+              "MSK",
+              "YOK",
+              "KUR",
+              "MNM",
+              "KIR"
+            ]
+          }
+        ]
+      }
     ]
   },
   {
@@ -22477,6 +26366,18 @@
             "member": [],
             "tags": [
               "全特典絵柄解禁"
+            ]
+          },
+          {
+            "url": "https://girls2-fc.jp/page/news/1220569487942615041",
+            "member": [
+              "YZH",
+              "MMK",
+              "MSK",
+              "YOK",
+              "KUR",
+              "MNM",
+              "KIR"
             ]
           }
         ]
