@@ -2183,10 +2183,31 @@
     "contents": "RADIO",
     "title": "文化放送 「Girls²のがるがるトーク！」",
     "groups": [
-      "G2"
+      "G2",
+      "YZH",
+      "KUR",
+      "KIR"
     ],
     "tags": [
       "がるがるトーク"
+    ],
+    "sns": [
+      {
+        "type": "x",
+        "urls": [
+          {
+            "url": "https://x.com/Girls2_official/status/2135701821079597104",
+            "member": [
+              "YZH",
+              "KUR",
+              "KIR"
+            ],
+            "tags": [
+              "ただいま放送中"
+            ]
+          }
+        ]
+      }
     ]
   },
   {
