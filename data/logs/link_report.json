@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-22T00:17:53Z",
- "total": 12391,
- "checked": 12391,
+ "updated": "2026-12-23T22:52:29Z",
+ "total": 12407,
+ "checked": 12407,
  "ng": 44,
  "items": [
   {
@@ -414,17 +414,6 @@
    "since": 1795493504
   },
   {
-   "url": "https://girls2-fc.jp/page/gtube/",
-   "logids": [
-    "b73aa1de5963"
-   ],
-   "fields": [
-    "url"
-   ],
-   "reason": "page not found (site title only)",
-   "since": 1797630748
-  },
-  {
    "url": "https://girls2-fc.jp/page/magicaltelephone/634960553151824937",
    "logids": [
     "c09baf9b61c4"
@@ -500,6 +489,17 @@
    ],
    "reason": "HTTP 404",
    "since": 1796786744
+  },
+  {
+   "url": "https://girls2-fc.jp/page/gtube/",
+   "logids": [
+    "ef662c61e972"
+   ],
+   "fields": [
+    "url"
+   ],
+   "reason": "page not found (site title only)",
+   "since": 1797630748
   },
   {
    "url": "https://qlover.jp/girls/video/sm4V5hSYtxZP5i4hHs5NC9Vy",
