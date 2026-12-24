@@ -256,7 +256,7 @@ SNS_TOUCHED = set()  # 今回の登録・更新で触れた行の logid(あと�
 def propagate_sns_rows(main_data, logids=None):
     """行の sns のリンク(x / instagram / tiktok / youtube / cl)を、同じ日のグループ別のSNS行
     (title: SNS　Girls² / SNS　Laki / 両方なら SNS　Girls² / Laki)にも入れる(2026-12-24〜)。
-    - 元の行の groups に G2 / L2 があるものだけ。SNS行(contents=SNS)自身と、映像アイコンが出るurlは除く
+    - 元の行の groups に G2 / L2 があるものだけ。SNS行(contents=SNS)自身・DIARY の行(日記の更新通知)と、映像アイコンが出るurlは除く
     - どれかのSNS行にすでに同じURLがあれば入れない(重複しない)。その日のSNS行が無ければ新しく作る
     - リンクの member / with / tags は元のまま。SNS行の groups には、個人がすでに並んでいる行だけ、新しい member を足す
     - 元の行から後でリンクを消しても、SNS行のリンクは消さない。logids が None なら全行が対象。入れたリンクの数と新しく作った行の数を返す"""
@@ -269,7 +269,7 @@ def propagate_sns_rows(main_data, logids=None):
     by_key = {(r.get("date"), r.get("title")): r for r in sns_rows}
     added = created = 0
     fresh = set()  # この呼び出しで新しく作ったSNS行(groupsは、グループのコード+リンクのmemberの合計にする)
-    src_rows = [r for r in main_data if r.get("contents") != "SNS" and (logids is None or r.get("logid") in logids)]
+    src_rows = [r for r in main_data if r.get("contents") not in ("SNS", "DIARY") and (logids is None or r.get("logid") in logids)]
     for r in src_rows:
         key = tuple(c for c in ("G2", "L2") if c in (r.get("groups") or []))
         if not key or not isinstance(r.get("sns"), list):
@@ -312,7 +312,7 @@ def propagate_sns_rows(main_data, logids=None):
 def reorder(target, item):
     if target.get("name") == "logs":
         item = sync_url_to_sns(item)
-        if item.get("logid") and item.get("contents") != "SNS":
+        if item.get("logid") and item.get("contents") not in ("SNS", "DIARY"):
             SNS_TOUCHED.add(item["logid"])
     if isinstance(item.get("sns"), list):
         item = dict(item, sns=sort_sns_shorts(item["sns"]))  # 登録のたびに、通常の動画を先・Shortsを後にそろえる

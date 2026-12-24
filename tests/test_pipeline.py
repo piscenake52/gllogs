@@ -106,6 +106,7 @@ class SnsToGroupRows(Repo):
         self.submit(logs_body(contents="GARUGARUCH", url="https://www.youtube.com/watch?v=abcdefghijk"))
         self.submit(logs_body(title="FC", sns="https://girls2-fc.jp/diary/1"), 2)
         self.submit(logs_body(title="SNS\u3000Girls²", contents="SNS", sns="https://x.com/z/status/3", **{"groups / Girls²": "G2"}), 3)
+        self.submit(logs_body(title="日記", contents="DIARY", sns="https://x.com/d/status/4", **{"groups / Girls²": "G2"}), 4)  # DIARY(日記の更新通知)
         rows = self.sns_rows()
         self.assertEqual(list(rows), [self.G2T])
         self.assertEqual(self.urls(rows[self.G2T]), ["https://x.com/z/status/3"])  # 自分のリンクだけ(複製されない)
