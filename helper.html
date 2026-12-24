@@ -4368,7 +4368,10 @@ html:has(#glih), body:has(#glih), :has(> #glih), :has(#glih):not(#glih) { backgr
     var u = $('f-url'), t = $('f-title'), c = $('f-contents'), g = $('f-groups'); if (!u || !t || !c || !g) return;
     var cur = u.value.trim(); if (cur && cur !== liveUrlLast) return; // a value typed by hand is kept
     var ct = c.value.trim().toUpperCase(), ti = t.value.trim(), mem = g.value.split(/[,\u3001\s]+/).map(function (x) { return x.trim().toUpperCase(); }).filter(function (x) { return x && x !== 'G2' && x !== 'L2'; }), url = '';
-    if (mem.length === 1) {
+    if (ct === 'SNS' && ti.indexOf('TikTok Live') === 0) { // TikTok: the group account (members of one group, or the group only); both groups = nothing
+      var gx = g.value.split(/[,\u3001\s]+/).map(function (x) { return x.trim().toUpperCase(); }), has2 = gx.indexOf('G2') >= 0 || mem.some(function (x) { return FOLD_G2.indexOf(x) >= 0; }), hasL = gx.indexOf('L2') >= 0 || mem.some(function (x) { return FOLD_L2.indexOf(x) >= 0; });
+      if (has2 !== hasL) url = has2 ? 'https://www.tiktok.com/@girls20190625' : 'https://www.tiktok.com/@laki20210922';
+    } else if (mem.length === 1) {
       if (ct === 'SNS' && ti.indexOf('Instagram Live') === 0 && LIVE_ACC.ig[mem[0]]) url = 'https://www.instagram.com/' + LIVE_ACC.ig[mem[0]];
       else if (ct === 'CL' && ti.indexOf('CL\u30ad\u30e3\u30b9') === 0 && LIVE_ACC.cl[mem[0]]) url = 'https://www.cl-live.com/artists/' + LIVE_ACC.cl[mem[0]];
     }

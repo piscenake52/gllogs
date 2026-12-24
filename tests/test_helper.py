@@ -301,9 +301,12 @@ class TestLogs(HelperCase):
         pg = setup("L2,KIK", "CL", "CLキャス\u3000佐藤妃希")
         self.assertEqual(pg.input_value("#glih-f-url"), "https://www.cl-live.com/artists/sato_kiki")
         for groups, contents, title in (("G2,YZH,MMK", "SNS", "Instagram Live"), ("G2", "SNS", "Instagram Live"),
-                                        ("L2,KIK", "SNS", "Instagram Live"), ("G2,YZH", "SNS", "TikTok Live")):
+                                        ("L2,KIK", "SNS", "Instagram Live"), ("G2,L2", "SNS", "TikTok Live"), ("G2,YZH,RIN", "SNS", "TikTok Live")):
             with self.subTest(groups=groups, title=title):
                 self.assertEqual(setup(groups, contents, title).input_value("#glih-f-url"), "")
+        for groups, url in (("G2", "@girls20190625"), ("G2,YZH,MMK", "@girls20190625"), ("L2,RIN", "@laki20210922")):
+            with self.subTest(tiktok=groups):
+                self.assertEqual(setup(groups, "SNS", "TikTok Live").input_value("#glih-f-url"), "https://www.tiktok.com/" + url)
         pg = setup("G2,YZH", "SNS", "Instagram Live")
         pg.fill("#glih-f-url", "https://www.instagram.com/reel/XXXX/")
         pg.fill("#glih-f-title", "Instagram Live\u3000小田柚葉")
