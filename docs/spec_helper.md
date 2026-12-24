@@ -260,3 +260,26 @@ ASCII のみの制約は 2026-11-27 に廃止した(Blogger に貼らなくな�
 - 送るデータの形(artist / member)は従来のまま。
 
 - helper(setlist / albums): artist と member を1つの「artist」欄に統合。artist の入力欄(Girls² / Laki 以外の名前も自由入力できる)と Girls² / Laki のチップの下に、member のチップ(G2 / L2 と各メンバー)を並べる。member のテキスト欄は隠し、値だけ保持する。メンバーを選ぶと artist のチップも連動する(G2のメンバー = Girls²、L2のメンバー = Laki。artist 欄に手で入れた他の名前は残す)。
+
+## helper: paste json / paste text(2026-11-28〜11-30)
+
+- 共通: 「paste json」「paste text」は枠つきのボタン。押すと枠ごと 0.18s で開閉(reduced-motion では動かさない)。入力欄の右上の ✕ で消す(clear ボタンは無い)。paste text は読み取った値をフォームに入れるだけで、send を押すまで何も送らない。
+- logs の `paste json`(logs タブ。行を決めた後=新規/更新の対象が決まったあとは隠す): `data/logs/queue/` と同じ JSON(配列 / 1件 / 1件ずつ並べたもの)を貼る。行ごとに検査して new / update / delete / bulk を一覧にし、エラーがあるとき(行番号つき)は send を出さない。送信は `data/inbox/<id>.json`(`{"template":"queue_logs","items":[...]}`)で、`scripts/inbox_to_json.py` が受ける。delete / bulk を含むときは確認を挟む。送信成功後は send を押せなくする(同じ内容の二重送信を避ける)。
+- logs の `paste text`(time 欄の下): 1行1項目で date / time / contents / member / title / url を読む。行の形で判別し、どれでもない最初の行を title にする。url が同じ登録済み行があれば更新、同日の1件、または DIARY の1件なら自動で対象にする。それ以外の一致は手で選ぶか新規にする。member はメンバー名(姓名・名のみ)から groups も付ける。読めなかった行は一覧に残す。
+- albums の `paste text`(title 欄の下): 発売日 / 種別(album・single・ep・mini album)/ 価格(税込を優先)/ 品番 / 曲順(`1.` `1)` `1 曲名` 形式。番号だけの行は次の行が曲名)を読む。曲順より下の行は読まない。songs.json に無い曲名は `not in songs.json (N)` と出す。
+- songs の `paste text`(title の下): artist / title / YouTube の url / uta-net の url を読む。
+- setlist の `paste text`: 公演名 / 日付・会場 / 番号つきの曲。メンバー名だけの行は曲のメンバー、`(EN)` は encore。songs.json の登録名とは、全角半角の違いだけを吸収して合わせる。
+- 未確認: 曲行の `( )` 内の読み分けの細部(コード `spSong` / `lpParse` / `alPaste` が基準)。
+
+## helper: bulk の url 置換と title の対象(2026-12-06)
+
+- bulk の操作に `url`(url の一部を置換)を追加。before の文字列を含む行だけが対象で、after が空なら url を消す(消した結果が空になる行は対象外)。
+- `title` 操作は、対象の項目を `title` / `display_pc` / `display_sp` のチップで選ぶ(初期は title)。Issue の `bulk target` は選んだ項目をカンマ区切りで渡す。
+
+## helper: DIARY の sns リンクの自動入力(2026-12-06)
+
+- contents が DIARY の行で sns のリンクを入れると、tags が空なら `日記更新` を入れる。メンバーも with も未指定なら、行の groups のメンバーを member に入れる(ランプの空きを減らす)。
+
+## helper: repeat はフォームの現在の値から作る(2026-12-23)
+
+- `repeat`(interval / schedule / tour)のボタンは、読み込んだ行ではなく**フォームの現在の値**(date / time / contents / groups / relations / tags / title / url / display_pc / display_sp / sns)から次の入力を作る。COPY のあとに直した date や time が元に戻らない。

@@ -4,6 +4,18 @@
 
 ## 変更の履歴(新しい順)
 
+- **2026-12-24(SNS行)** 行の `url` を `sns` にも、行の SNS リンクを同じ日の `SNS　Girls²` / `SNS　Laki` / `SNS　Girls² / Laki` の行にも登録する(重複なし・映像アイコンの url は除く・無ければ行を新規作成)。既存データにも反映済み(SNS行 251件を新規作成)。
+- **2026-12-23(viewer / helper)** タグ切替の行の下端は、PC は線が青く、スマホは切替時に1回光る。スマホでタグを隠した行は下の余白を広げて再表示しやすくした。helper の `repeat` はフォームの現在の値から作る。
+- **2026-12-22(snsポップアップ)** YouTube のサムネイル(EMBED スイッチ連動・Shorts は縦枠)を追加。Shorts は通常動画の後ろに並べ(登録時に並べ替え)、通常2列・Shorts3列。表示中に他の部分を触ると閉じる。helper の sns `with` は groups ではロックせず、その URL の member だけ選べない。
+- **2026-12-20〜12-22(viewer / helper)** 埋め込みのブロック検出(onError 100/101/150)と `Open in YouTube`、幅ハンドルを枠の外へ、アルバムの Blu-ray 表記、`youtu.be/ID` を `watch?v=ID` で入れる、helper の検索でカタカナをひらがなに寄せる。
+- **2026-12-08(データ)** ラッキートーク関連、Instagram Live / TikTok Live / CLキャス、公式カレンダーの締切・終了系などを登録。RADIO と GARUGARUCH の連番を整理。
+- **2026-12-07(viewer / データ)** Web サイトの枠内表示(確認済みのサイトのみ)、文字サイズのバーは離したときに反映、sns 番号ボタンの長押しで helper を開く、Open in の表記統一、グループ行・setlist の整理。
+- **2026-12-06(画面内表示 / helper)** sns ポップアップで Instagram / TikTok / X / YouTube を画面内表示、地図の短縮URLを座標の対応表で表示(`resolve_maps.py`)、ANNIVERSARYLIVE(Girls² 3rd / 5th / 7th を LIVE から変更)、helper の bulk に url 置換と title の対象選択、DIARY の sns 自動入力。
+- **2026-12-05(viewer)** GARUGARUCH / YOUTUBE の行に映像アイコンとヘッダーの表示切替、URL の追跡パラメータの除去対象を追加、helper の SNS 行の title(G2+L2 は `SNS　Girls² / Laki`)。
+- **2026-12-04(viewer)** 映像ポップアップに THUMBNAIL スイッチ(PC は幅をドラッグで変更)、OFFICIAL LINKS に公式 X・Instagram・CL を追加、helper の logs `+ schedule` の不具合修正。
+- **2026-12-03(データ)** albums の収録曲・盤の内容を公式に合わせて補完、songs の videos と歌詞リンクを追加、X・Instagram・YouTube・TikTok の追跡パラメータを除去。
+- **2026-12-02(viewer / データ)** 披露実績の LATEST に経過日数と数え直すアニメーション、HELP に OFFICIAL LINKS、`N周年記念日`、setlist の `tr`(トロッコ)と28公演の曲目補完。
+- **2026-11-28〜11-30(helper)** `paste json`(logs)と `paste text`(logs / albums / songs / setlist)を追加。
 - **2026-11-27(viewer の公開先)** 閲覧ページを GitHub Pages で公開するようにした。`index.html` を push するとテスト用(`/viewer/preview/`)に反映し、Actions の `Release viewer` で本番(`/viewer/`)に反映する(前の版にも戻せる)。Blogger の投稿は読み込み用の `loader.txt` に差し替えた(サイトのアドレスは同じ)。`scripts/build_viewer.py`・`release_viewer.yml`・`tests/test_build_viewer.py` を追加。旧仕様: 「`index.html` を Blogger のサイトに貼って使う」。
 - **2026-11-27(updated >)** `data/manifest.json` に `updated`(中身が変わった日時)を追加し、`updated >` は `logs.json` の更新日を出すようにした。Blogger のフィードの読み込みは廃止。旧仕様: manifest は「時刻は入れず、内容が同じなら書き換えない」。
 - **2026-11-27(仕様書の分割)** SPEC.md を入口にして、内容を `docs/spec_viewer.md` / `docs/spec_helper.md` / `docs/spec_data.md` に分けた。

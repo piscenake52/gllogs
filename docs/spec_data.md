@@ -352,3 +352,11 @@ YYYYMMDD [時刻] [| タイトル [| contents [| URL [| display_sp]]]]
 - helperのalbums type チップの2行表示はスマホ幅のみ。画面幅800px以上(PC)では8個を1行に並べる。
 
 - helper(albums の曲目・edition): 画面幅800px以上(PC)では、ボタン(→ ↑ ↓ ✕)を入力欄の右に1行で表示(スマホは入力欄の下)。
+
+## 2026-12 のデータ整備(経緯)
+
+- setlist の type に `tr`(トロッコ)を追加。ポップアップは「トロッコ」、helper のチップは cart を表示。DT / Dance Track は `DANCE TRACK` に統一。
+- GARUGARUCH / YOUTUBE の行は、url が単独の YouTube 動画なら映像アイコンの対象。RADIO の新規タイトルには連番を付けない(既存の連番は削除済み)。
+- URL の追跡用パラメータ(utm_ / g_st / lang=ja、X・Instagram・YouTube・TikTok の各パラメータ)は helper が自動で除く。登録済みの分は一括で修正済み(規則は `docs/spec_helper.md`)。
+- 公式カレンダーの締切・終了系 130件、Instagram Live / TikTok Live / CLキャス 299件、ラッキートーク関連 102件などを登録(件数は登録時点)。
+
