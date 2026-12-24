@@ -4388,6 +4388,30 @@ html:has(#glih), body:has(#glih), :has(> #glih), :has(#glih):not(#glih) { backgr
   }
   root.addEventListener('input', function (e) { if (e.target && /^f-(title|contents|groups)$/.test(e.target.id.replace(/^glih-/, ''))) liveUrlAuto(); });
   root.addEventListener('change', function (e) { if (e.target && /^f-(title|contents|groups)$/.test(e.target.id.replace(/^glih-/, ''))) liveUrlAuto(); });
+  // new logs row, title typed: (1) groups still empty + a full member name in the title -> groups = group codes + those members. (2) time is empty ("anytime") + the same title was registered with one usual time -> a button under the title offers it
+  function titleMembersAuto() {
+    var t = $('f-title'), g = $('f-groups'); if (!found || found.kind !== 'logs' || !found.isNew || !t || !g || g.value.trim() !== '') return;
+    var ord = typeof BK_ORD !== 'undefined' ? BK_ORD : Object.keys(MEMBER_NAMES), mem = ord.filter(function (c) { return MEMBER_NAMES[c] && t.value.indexOf(MEMBER_NAMES[c]) >= 0; });
+    if (mem.length) setVal('groups', lpGroups(mem).join(', '));
+  }
+  function usualTime(title) { // the most used time of the rows with this title (2+ rows, at least half of them, never empty)
+    var rows = cache.logs || ix.logs || [], cnt = {}, n = 0, key = String(title || '').trim(); if (!key) return null;
+    rows.forEach(function (r) { if (r && String(r.title || '').trim() === key) { n++; var tm = String(r.time || ''); if (/^\d{4}$/.test(tm)) cnt[tm] = (cnt[tm] || 0) + 1; } });
+    var best = Object.keys(cnt).sort(function (a, b) { return cnt[b] - cnt[a]; })[0];
+    return best && cnt[best] >= 2 && cnt[best] * 2 >= n ? { t: best, n: cnt[best] } : null;
+  }
+  function timeHint() {
+    var t = $('f-title'), h = $('fth'), ok = !!(found && found.kind === 'logs' && found.isNew && t && $('fdt') && $('fdt').value === ''), u = ok ? usualTime(t.value) : null;
+    if (!u) { if (h) h.hidden = true; return; }
+    if (!h) {
+      h = document.createElement('div'); h.id = 'glih-fth'; h.className = 'field'; var b = document.createElement('button'); b.type = 'button'; b.className = 'small'; b.id = 'glih-fthb'; h.appendChild(b);
+      var host = t.closest('.fbox') || t.closest('.field'); host.parentNode.insertBefore(h, host.nextSibling);
+      b.onclick = function () { var v = b.dataset.t; if (!v) return; $('fdt').value = fmtDigits(v, 'time'); $('fany').checked = false; topChanged(); timeHint(); };
+    }
+    var bt = $('fthb'); bt.dataset.t = u.t; bt.textContent = 'time ' + u.t.slice(0, 2) + ':' + u.t.slice(2) + ' (' + u.n + ')'; h.hidden = false;
+  }
+  root.addEventListener('input', function (e) { if (e.target && e.target.id === 'glih-f-title') { titleMembersAuto(); timeHint(); } else if (e.target && e.target.id === 'glih-fdt') timeHint(); });
+  root.addEventListener('change', function (e) { if (e.target && e.target.id === 'glih-fany') setTimeout(timeHint, 0); });
   function topReady(kind) {
     var dv = digits($('fdd').value), tv = digits($('fdt').value), dOk = okDate(dv), tOk = okTime(tv);
     $('fdd').classList.toggle('bad', dv !== '' && !dOk); $('fdt').classList.toggle('bad', tv !== '' && !tOk);

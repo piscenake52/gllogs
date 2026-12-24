@@ -334,6 +334,39 @@ class TestLogs(HelperCase):
         pg.click("#glih-fsnrow label")
         self.assertNotIn("sns_text", self.issue(pg) or {})
 
+    def test_member_name_in_title_fills_empty_groups_only(self):
+        """新規 logs: groups が空のとき、title にメンバーの氏名があれば groups を入れる(空でなければ触らない)"""
+        pg = self.open()
+        self.new_log(pg)
+        pg.fill("#glih-f-title", "CLキャス\u3000山口綺羅")
+        self.assertEqual(pg.input_value("#glih-f-groups"), "G2, KIR")
+        pg.fill("#glih-f-title", "CLキャス\u3000小田柚葉")  # すでに groups があるので、そのまま
+        self.assertEqual(pg.input_value("#glih-f-groups"), "G2, KIR")
+        pg = self.open()
+        self.new_log(pg)
+        pg.fill("#glih-f-title", "CLキャス\u3000小田柚葉・佐藤妃希")
+        self.assertEqual(pg.input_value("#glih-f-groups"), "G2, L2, YZH, KIK")
+
+    def test_usual_time_of_the_same_title_is_offered_when_time_is_empty(self):
+        rows = tuple(dict(LOG, logid="%012d" % i, title="定例の番組", time="2000") for i in range(1, 4)) + (dict(LOG, logid="9" * 12, title="定例の番組", time="1900"),)
+        pg = self.open(logs=rows)
+        pg.fill("#glih-fdd", "20261201")
+        pg.check("#glih-fany", force=True)
+        pg.wait_for_selector("#glih-f-title", state="attached")
+        pg.fill("#glih-f-title", "定例の番組")
+        pg.wait_for_selector("#glih-fthb")
+        self.assertEqual(pg.inner_text("#glih-fthb"), "time 20:00 (3)")
+        pg.click("#glih-fthb")
+        pg.wait_for_timeout(300)
+        self.assertEqual(pg.input_value("#glih-fdt"), "20:00")
+        self.assertTrue(pg.is_hidden("#glih-fthb"))
+        pg = self.open(logs=rows)
+        pg.fill("#glih-fdd", "20261201")
+        pg.check("#glih-fany", force=True)
+        pg.wait_for_selector("#glih-f-title", state="attached")
+        pg.fill("#glih-f-title", "別の番組")
+        self.assertEqual(pg.locator("#glih-fthb").count(), 0)
+
     def test_hiragana_query_hits_katakana_candidates(self):
         """ひらがなで入力しても、カタカナの既存タグが候補に出る(逆も同じ)"""
         for typed in ("\u3089\u3044", "\u30e9\u30a4"):
