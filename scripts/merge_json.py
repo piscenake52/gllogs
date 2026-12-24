@@ -299,12 +299,14 @@ def sns_is_official(sns_type, url, accounts):
 def propagate_sns_rows(main_data, logids=None, force=()):
     """行の sns のリンク(x / instagram / tiktok / youtube / cl)を、同じ日のグループ別のSNS行
     (title: SNS　Girls² / SNS　Laki / 両方なら SNS　Girls² / Laki)にも入れる(2026-12-24〜)。
-    - 元の行の groups に G2 / L2 があるものだけ。SNS行(contents=SNS)自身・DIARY の行(日記の更新通知)と、映像アイコンが出るurlは除く
+    - 元の行の groups に G2 / L2 があるものだけ。SNS行(contents=SNS)自身・DIARY の行(日記の更新通知)と、映像アイコンが出るurl(ほかの行のリンクにあるものも含む)は除く
     - アカウント名がURLから分かるリンクは、data/sns_accounts.json にあるアカウントだけ。force(「SNS行に含める」をONにした登録の logid)の行は、どのアカウントでも入れる
     - どれかのSNS行にすでに同じURLがあれば入れない(重複しない)。その日のSNS行が無ければ新しく作る
     - リンクの member / with / tags は元のまま。SNS行の groups には、個人がすでに並んでいる行だけ、新しい member を足す
     - 元の行から後でリンクを消しても、SNS行のリンクは消さない。logids が None なら全行が対象。入れたリンクの数と新しく作った行の数を返す"""
     accounts = load_sns_accounts()
+    icon_urls = {str(r.get("url") or "").strip() for r in main_data  # 映像アイコンが出る行のurl(ほかの行のリンクにあっても、SNS行には入れない)
+                 if str(r.get("contents") or "").strip().upper() in VIDEO_ICON_CONTENTS and YT_VIDEO_RE.match(str(r.get("url") or "").strip())}
     sns_rows = [r for r in main_data if r.get("contents") == "SNS"]
     seen = set()
     for r in sns_rows:
@@ -330,7 +332,7 @@ def propagate_sns_rows(main_data, logids=None, force=()):
                     continue
                 if r.get("logid") not in force and not sns_is_official(e["type"], url, accounts):
                     continue
-                if str(r.get("contents") or "").strip().upper() in VIDEO_ICON_CONTENTS and YT_VIDEO_RE.match(url):
+                if url in icon_urls or (str(r.get("contents") or "").strip().upper() in VIDEO_ICON_CONTENTS and YT_VIDEO_RE.match(url)):
                     continue
                 tgt = by_key.get((r.get("date"), title))
                 if tgt is None:

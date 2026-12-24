@@ -230,7 +230,7 @@ G2のメンバー: `YZH, MMK, MSK, YOK, KUR, MNM, KIR`(展開されるのはこ�
     - 振り分けは、元の行の`groups`だけで決める: G2のみ→`SNS　Girls²`、L2のみ→`SNS　Laki`、G2とL2の両方→`SNS　Girls² / Laki`(どちらも無ければ入れない)。リンクのmemberでは振り分けない。
     - 同じ日付・同じtitleのSNS行にリンクを足す。無ければ新しく作る(time=空、contents=`SNS`、groups=グループのコード+入れたリンクのmemberの個人コード。memberが無ければコードだけ)。既存のSNS行のgroupsは、個人コードがすでに並んでいる行だけ、新しいmemberを足す(「G2だけ」は全員の意味なので変えない)。
     - 重複しない: どのSNS行(contentsが`SNS`の行)にでも同じURLがあれば入れない。YouTubeのShortsは、SNS行でも後ろに並べる。
-    - 入れないもの: SNS行自身のリンク、contentsが`DIARY`の行(日記の更新通知)のリンク、映像アイコンが出るurl(contentsが`GARUGARUCH`/`YOUTUBE`でurlがYouTubeの動画1本)。リンクの`member`/`with`/`tags`は元のまま引き継ぐ。
+    - 入れないもの: SNS行自身のリンク、contentsが`DIARY`の行(日記の更新通知)のリンク、映像アイコンが出るurl(contentsが`GARUGARUCH`/`YOUTUBE`でurlがYouTubeの動画1本。ほかの行のリンクに同じURLがあっても入れない)。リンクの`member`/`with`/`tags`は元のまま引き継ぐ。
     - **公式アカウントだけ入れる**(2026-12-24〜): URLからアカウント名が分かるリンクは、`data/sns_accounts.json`(種類`x`/`instagram`/`tiktok`/`youtube`ごとのアカウント名の配列。大文字小文字は区別しない)にあるものだけ入れる。アカウント名がURLに無いもの(Instagramの`/p/`・`/reel/`、CLの投稿、YouTubeの動画、Xの`/i/`)は判定できないので入れる。ファイルが無い・読めないときは判定しない。追加したいアカウントは、このファイルに足す(足したあとの反映は`propagate_sns_rows`を全行に実行する)。
     - 公式以外のアカウントのリンクは、helperの「SNS rows」チェックをONにして登録したときだけ入れる(Issueの項目`SNS行 / 文字入力`=`sns`。`merge_json`が`_sns_include`として受け、行には保存しない。その登録1回だけ有効)。
     - 元の行から後でリンクを消しても、SNS行のリンクは消さない。
