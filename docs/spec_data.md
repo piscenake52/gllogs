@@ -230,7 +230,9 @@ G2のメンバー: `YZH, MMK, MSK, YOK, KUR, MNM, KIR`(展開されるのはこ�
     - 振り分けは、元の行の`groups`だけで決める: G2のみ→`SNS　Girls²`、L2のみ→`SNS　Laki`、G2とL2の両方→`SNS　Girls² / Laki`(どちらも無ければ入れない)。リンクのmemberでは振り分けない。
     - 同じ日付・同じtitleのSNS行にリンクを足す。無ければ新しく作る(time=空、contents=`SNS`、groups=グループのコード+入れたリンクのmemberの個人コード。memberが無ければコードだけ)。既存のSNS行のgroupsは、個人コードがすでに並んでいる行だけ、新しいmemberを足す(「G2だけ」は全員の意味なので変えない)。
     - 重複しない: どのSNS行(contentsが`SNS`の行)にでも同じURLがあれば入れない。YouTubeのShortsは、SNS行でも後ろに並べる。
-    - 入れないもの: SNS行自身のリンク、映像アイコンが出るurl(contentsが`GARUGARUCH`/`YOUTUBE`でurlがYouTubeの動画1本)。リンクの`member`/`with`/`tags`は元のまま引き継ぐ。
+    - 入れないもの: SNS行自身のリンク、contentsが`DIARY`の行(日記の更新通知)のリンク、映像アイコンが出るurl(contentsが`GARUGARUCH`/`YOUTUBE`でurlがYouTubeの動画1本)。リンクの`member`/`with`/`tags`は元のまま引き継ぐ。
+    - **公式アカウントだけ入れる**(2026-12-24〜): URLからアカウント名が分かるリンクは、`data/sns_accounts.json`(種類`x`/`instagram`/`tiktok`/`youtube`ごとのアカウント名の配列。大文字小文字は区別しない)にあるものだけ入れる。アカウント名がURLに無いもの(Instagramの`/p/`・`/reel/`、CLの投稿、YouTubeの動画、Xの`/i/`)は判定できないので入れる。ファイルが無い・読めないときは判定しない。追加したいアカウントは、このファイルに足す(足したあとの反映は`propagate_sns_rows`を全行に実行する)。
+    - 公式以外のアカウントのリンクは、helperの「SNS rows」チェックをONにして登録したときだけ入れる(Issueの項目`SNS行 / 文字入力`=`sns`。`merge_json`が`_sns_include`として受け、行には保存しない。その登録1回だけ有効)。
     - 元の行から後でリンクを消しても、SNS行のリンクは消さない。
     - 既存データ(2026-12-24): 全期間に反映した(リンク1,607件、新しく作ったSNS行251行[Laki 118 / Girls² 97 / Girls² / Laki 36]、リンクを足した既存の行140行)。2023-09-28より前の日付のSNS行も作られた(45行)。
     - 注意: 更新するたびに実行されるため、`sns`からそのurlを消しても、次にその行を更新すると戻る。
@@ -359,4 +361,6 @@ YYYYMMDD [時刻] [| タイトル [| contents [| URL [| display_sp]]]]
 - GARUGARUCH / YOUTUBE の行は、url が単独の YouTube 動画なら映像アイコンの対象。RADIO の新規タイトルには連番を付けない(既存の連番は削除済み)。
 - URL の追跡用パラメータ(utm_ / g_st / lang=ja、X・Instagram・YouTube・TikTok の各パラメータ)は helper が自動で除く。登録済みの分は一括で修正済み(規則は `docs/spec_helper.md`)。
 - 公式カレンダーの締切・終了系 130件、Instagram Live / TikTok Live / CLキャス 299件、ラッキートーク関連 102件などを登録(件数は登録時点)。
+
+- 既存データ(2026-12-24): DIARY 由来のリンク148件(SNS行9行)と、公式以外のアカウントのリンク515件(SNS行48行)を削除し、登録前から入っていた110件は残した。その後、公式として追加した8アカウント(`joqrgirls` `joqrlucky` `ldhliveexpo` `TOKYO_HEADLINE` `pop_813` `wandance_movie` `NATSLIVE_app` `girls2_lemonade`)の130件を戻した(SNS行36行を再作成)。メンバーのXアカウントとYouTubeの公式チャンネルは、リストに無い(未登録)。
 

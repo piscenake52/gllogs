@@ -283,3 +283,13 @@ ASCII のみの制約は 2026-11-27 に廃止した(Blogger に貼らなくな�
 ## helper: repeat はフォームの現在の値から作る(2026-12-23)
 
 - `repeat`(interval / schedule / tour)のボタンは、読み込んだ行ではなく**フォームの現在の値**(date / time / contents / groups / relations / tags / title / url / display_pc / display_sp / sns)から次の入力を作る。COPY のあとに直した date や time が元に戻らない。
+
+## helper: SNS rows チェックとアカウントURLの自動入力(2026-12-24)
+
+- logs の url 欄のすぐ下の `SNS rows` チェック: ON で登録すると、その登録のリンク(url と sns)は公式アカウント以外でもグループ別SNS行に入る(`docs/spec_data.md`)。1回限りで、保存しない。Issue には `sns_text=sns` を付ける。フォームを作り直すとOFFに戻る。
+- Instagram Live / TikTok Live / CLキャス の url の自動入力(新規登録のときだけ。url が空、または自動で入れた値のとき):
+  - title が `Instagram Live`(contents SNS)/ `CLキャス`(contents CL)で始まり、メンバーが1人: そのメンバーのアカウントURL(Instagram は Girls² の7人と Laki の HIR・YUW・KAN、CL は全15人。未登録のメンバーは入れない)。
+  - グループのみ、または同じグループの複数メンバー: グループのアカウントURL。Girls² と Laki の両方なら入れない。
+  - `TikTok Live`: メンバーの人数に関わらずグループのアカウントURL(個人のアカウントは持たない)。
+  - 放送ごとのURLは、後から手で上書きする。手で入れた url は上書きしない。
+
