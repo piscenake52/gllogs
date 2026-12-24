@@ -286,6 +286,29 @@ class TestLogs(HelperCase):
                             "e.dispatchEvent(new Event('input', { bubbles: true })); }", groups)
                 pg.fill("#glih-f-contents", "SNS")
                 self.assertEqual(pg.input_value("#glih-f-title"), "SNS\u3000" + name)
+    def test_live_title_with_one_member_fills_account_url(self):
+        """新規 logs: Instagram Live / CLキャス の title + メンバー1人 -> url にアカウントURL。複数人・手入力・登録なしは入れない"""
+        def setup(groups, contents, title):
+            pg = self.open()
+            self.new_log(pg)
+            pg.evaluate("v => { const e = document.getElementById('glih-f-groups'); e.value = v; "
+                        "e.dispatchEvent(new Event('input', { bubbles: true })); }", groups)
+            pg.fill("#glih-f-contents", contents)
+            pg.fill("#glih-f-title", title)
+            return pg
+        pg = setup("G2,YZH", "SNS", "Instagram Live\u3000小田柚葉")
+        self.assertEqual(pg.input_value("#glih-f-url"), "https://www.instagram.com/girls2_yuzu_official")
+        pg = setup("L2,KIK", "CL", "CLキャス\u3000佐藤妃希")
+        self.assertEqual(pg.input_value("#glih-f-url"), "https://www.cl-live.com/artists/sato_kiki")
+        for groups, contents, title in (("G2,YZH,MMK", "SNS", "Instagram Live"), ("G2", "SNS", "Instagram Live"),
+                                        ("L2,KIK", "SNS", "Instagram Live"), ("G2,YZH", "SNS", "TikTok Live")):
+            with self.subTest(groups=groups, title=title):
+                self.assertEqual(setup(groups, contents, title).input_value("#glih-f-url"), "")
+        pg = setup("G2,YZH", "SNS", "Instagram Live")
+        pg.fill("#glih-f-url", "https://www.instagram.com/reel/XXXX/")
+        pg.fill("#glih-f-title", "Instagram Live\u3000小田柚葉")
+        self.assertEqual(pg.input_value("#glih-f-url"), "https://www.instagram.com/reel/XXXX/")
+
     def test_hiragana_query_hits_katakana_candidates(self):
         """ひらがなで入力しても、カタカナの既存タグが候補に出る(逆も同じ)"""
         for typed in ("\u3089\u3044", "\u30e9\u30a4"):

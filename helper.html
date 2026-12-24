@@ -4358,6 +4358,25 @@ html:has(#glih), body:has(#glih), :has(> #glih), :has(#glih):not(#glih) { backgr
   }
   // ---- logs / setlist tabs share one panel. new mode: nothing loaded, date / time (or anytime) at the top make a blank form. edit mode: a loaded row (the top date / time are hidden) ----
   function setVal(key, v) { var el = $('f-' + key); if (el && el.value !== v) { el.value = v; el.dispatchEvent(new Event('input', { bubbles: true })); } }
+  // new logs row: a title that starts with Instagram Live / TikTok Live / CL cast + exactly one member -> url = that member's account page (replaced by hand later with the url of the broadcast). Nothing is filled for 2+ members, for a group only, or for an unknown account.
+  var LIVE_ACC = {
+    ig: { YZH: 'girls2_yuzu_official', MMK: 'girls2_momodatteba_official', MSK: 'girls2_misaki_official', YOK: 'girls2_yoka_official', KUR: 'girls2_kurea_official', MNM: 'girls2_minami_official', KIR: 'girls2_kira_official', HIR: 'laki_hiiro_official_', YUW: 'laki_yuwa_official', KAN: 'laki_kanna_official' },
+    cl: { YZH: 'oda_y', MMK: 'sumitani_m', MSK: 'tsuruya_m', YOK: 'ogawa_youka', KUR: 'masuda_k', MNM: 'hishida_m', KIR: 'yamaguchi_k', RIN: 'lucky_yamaguchi_r', TBK: 'nagayama_t', HIR: 'fukasawa_h', YUW: 'higa_y', KAN: 'lucky_sato_k', RRK: 'uemura_r', AKR: 'mori_a', KIK: 'sato_kiki' }
+  }, liveUrlLast = '';
+  function liveUrlAuto() {
+    if (!found || found.kind !== 'logs' || !found.isNew) return;
+    var u = $('f-url'), t = $('f-title'), c = $('f-contents'), g = $('f-groups'); if (!u || !t || !c || !g) return;
+    var cur = u.value.trim(); if (cur && cur !== liveUrlLast) return; // a value typed by hand is kept
+    var ct = c.value.trim().toUpperCase(), ti = t.value.trim(), mem = g.value.split(/[,\u3001\s]+/).map(function (x) { return x.trim().toUpperCase(); }).filter(function (x) { return x && x !== 'G2' && x !== 'L2'; }), url = '';
+    if (mem.length === 1) {
+      if (ct === 'SNS' && ti.indexOf('Instagram Live') === 0 && LIVE_ACC.ig[mem[0]]) url = 'https://www.instagram.com/' + LIVE_ACC.ig[mem[0]];
+      else if (ct === 'CL' && ti.indexOf('CL\u30ad\u30e3\u30b9') === 0 && LIVE_ACC.cl[mem[0]]) url = 'https://www.cl-live.com/artists/' + LIVE_ACC.cl[mem[0]];
+    }
+    if (url === cur) return;
+    liveUrlLast = url; u.value = url; u.dispatchEvent(new Event('input', { bubbles: true }));
+  }
+  root.addEventListener('input', function (e) { if (e.target && /^f-(title|contents|groups)$/.test(e.target.id.replace(/^glih-/, ''))) liveUrlAuto(); });
+  root.addEventListener('change', function (e) { if (e.target && /^f-(title|contents|groups)$/.test(e.target.id.replace(/^glih-/, ''))) liveUrlAuto(); });
   function topReady(kind) {
     var dv = digits($('fdd').value), tv = digits($('fdt').value), dOk = okDate(dv), tOk = okTime(tv);
     $('fdd').classList.toggle('bad', dv !== '' && !dOk); $('fdt').classList.toggle('bad', tv !== '' && !tOk);
