@@ -277,6 +277,31 @@
     ]
   },
   {
+    "logid": "16cc7dd101cb",
+    "date": "20270331",
+    "time": "",
+    "contents": "SNS",
+    "title": "SNS　Girls² / Laki",
+    "groups": [
+      "G2",
+      "L2"
+    ],
+    "sns": [
+      {
+        "type": "x",
+        "urls": [
+          {
+            "url": "https://x.com/ldhliveexpo/status/2129545276604264656",
+            "member": [],
+            "tags": [
+              "LDH LIVE EXPO"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
     "logid": "6da7dc31e040",
     "date": "20270321",
     "time": "1700",
@@ -2221,12 +2246,26 @@
     "time": "2030",
     "contents": "SNS",
     "title": "Instagram Live　山口綺羅",
+    "url": "https://www.instagram.com/reel/DhVKjHyCcEC/",
     "groups": [
       "G2",
       "KIR"
     ],
     "tags": [
       "2026年思い出振り返り会"
+    ],
+    "sns": [
+      {
+        "type": "instagram",
+        "urls": [
+          {
+            "url": "https://www.instagram.com/reel/DhVKjHyCcEC/",
+            "member": [
+              "KIR"
+            ]
+          }
+        ]
+      }
     ]
   },
   {
@@ -6974,6 +7013,42 @@
             ],
             "tags": [
               "my choreographyyy"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "logid": "670e4cdaff07",
+    "date": "20261212",
+    "time": "",
+    "contents": "SNS",
+    "title": "SNS　Girls²",
+    "groups": [
+      "G2",
+      "KIR"
+    ],
+    "sns": [
+      {
+        "type": "x",
+        "urls": [
+          {
+            "url": "https://x.com/wandance_movie/status/2131705706369966252",
+            "member": [
+              "KIR"
+            ],
+            "tags": [
+              "OFF SHOT"
+            ]
+          },
+          {
+            "url": "https://x.com/wandance_movie/status/2131675525207011662",
+            "member": [
+              "KIR"
+            ],
+            "tags": [
+              "EVENT REPORT"
             ]
           }
         ]
@@ -126382,6 +126457,33 @@
     ]
   },
   {
+    "logid": "87a35a39787a",
+    "date": "20251125",
+    "time": "",
+    "contents": "SNS",
+    "title": "SNS　Laki",
+    "groups": [
+      "L2",
+      "AKR"
+    ],
+    "sns": [
+      {
+        "type": "x",
+        "urls": [
+          {
+            "url": "https://x.com/TOKYO_HEADLINE/status/1993156720085147865",
+            "member": [
+              "AKR"
+            ],
+            "tags": [
+              "TOKYO HEADLINE"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
     "logid": "36b8dcec385d",
     "date": "20251124",
     "time": "2359",
@@ -130858,6 +130960,33 @@
               "MNM",
               "KIR",
               "TOA"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "logid": "3a4e8c61de8b",
+    "date": "20251028",
+    "time": "",
+    "contents": "SNS",
+    "title": "SNS　Laki",
+    "groups": [
+      "L2",
+      "AKR"
+    ],
+    "sns": [
+      {
+        "type": "x",
+        "urls": [
+          {
+            "url": "https://x.com/TOKYO_HEADLINE/status/1983011572525183380",
+            "member": [
+              "AKR"
+            ],
+            "tags": [
+              "TOKYO HEADLINE"
             ]
           }
         ]
@@ -135740,6 +135869,33 @@
               "MNM",
               "KIR",
               "TOA"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "logid": "12c378da4bf5",
+    "date": "20250923",
+    "time": "",
+    "contents": "SNS",
+    "title": "SNS　Laki",
+    "groups": [
+      "L2",
+      "AKR"
+    ],
+    "sns": [
+      {
+        "type": "x",
+        "urls": [
+          {
+            "url": "https://x.com/TOKYO_HEADLINE/status/1970330359985496524",
+            "member": [
+              "AKR"
+            ],
+            "tags": [
+              "TOKYO HEADLINE"
             ]
           }
         ]
@@ -151314,6 +151470,27 @@
     ]
   },
   {
+    "logid": "016d79a3cc5f",
+    "date": "20250603",
+    "time": "",
+    "contents": "SNS",
+    "title": "SNS　Girls²",
+    "groups": [
+      "G2"
+    ],
+    "sns": [
+      {
+        "type": "x",
+        "urls": [
+          {
+            "url": "https://x.com/joqrgirls/status/1929441173170421832",
+            "member": []
+          }
+        ]
+      }
+    ]
+  },
+  {
     "logid": "d58eedf430de",
     "date": "20250602",
     "time": "2000",
@@ -153411,6 +153588,27 @@
     ]
   },
   {
+    "logid": "2f2ab67eb2d0",
+    "date": "20250520",
+    "time": "",
+    "contents": "SNS",
+    "title": "SNS　Girls²",
+    "groups": [
+      "G2"
+    ],
+    "sns": [
+      {
+        "type": "x",
+        "urls": [
+          {
+            "url": "https://x.com/joqrgirls/status/1924377950562263396",
+            "member": []
+          }
+        ]
+      }
+    ]
+  },
+  {
     "logid": "5a04c0dbabca",
     "date": "20250519",
     "time": "1700",
@@ -155018,6 +155216,27 @@
             "member": [
               "HIR"
             ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "logid": "53f0743737df",
+    "date": "20250507",
+    "time": "",
+    "contents": "SNS",
+    "title": "SNS　Girls²",
+    "groups": [
+      "G2"
+    ],
+    "sns": [
+      {
+        "type": "x",
+        "urls": [
+          {
+            "url": "https://x.com/joqrgirls/status/1919738412313047320",
+            "member": []
           }
         ]
       }
@@ -158156,6 +158375,27 @@
             "member": [
               "KAN"
             ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "logid": "82e0de9eb894",
+    "date": "20250415",
+    "time": "",
+    "contents": "SNS",
+    "title": "SNS　Girls²",
+    "groups": [
+      "G2"
+    ],
+    "sns": [
+      {
+        "type": "x",
+        "urls": [
+          {
+            "url": "https://x.com/joqrgirls/status/1911668726744928576",
+            "member": []
           }
         ]
       }
@@ -162534,6 +162774,48 @@
     ]
   },
   {
+    "logid": "cf20a2ee9689",
+    "date": "20250318",
+    "time": "",
+    "contents": "SNS",
+    "title": "SNS　Girls²",
+    "groups": [
+      "G2"
+    ],
+    "sns": [
+      {
+        "type": "x",
+        "urls": [
+          {
+            "url": "https://x.com/joqrgirls/status/1901548436924846424",
+            "member": []
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "logid": "fa524750cb44",
+    "date": "20250318",
+    "time": "",
+    "contents": "SNS",
+    "title": "SNS　Laki",
+    "groups": [
+      "L2"
+    ],
+    "sns": [
+      {
+        "type": "x",
+        "urls": [
+          {
+            "url": "https://x.com/joqrlucky/status/1901549846529781780",
+            "member": []
+          }
+        ]
+      }
+    ]
+  },
+  {
     "logid": "d5f6325c282f",
     "date": "20250317",
     "time": "2230",
@@ -163054,6 +163336,27 @@
               "KIR",
               "TOA"
             ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "logid": "50fc376bacbd",
+    "date": "20250314",
+    "time": "",
+    "contents": "SNS",
+    "title": "SNS　Laki",
+    "groups": [
+      "L2"
+    ],
+    "sns": [
+      {
+        "type": "x",
+        "urls": [
+          {
+            "url": "https://x.com/joqrlucky/status/1900546880884641802",
+            "member": []
           }
         ]
       }
@@ -165916,6 +166219,48 @@
     ]
   },
   {
+    "logid": "902649e01c8e",
+    "date": "20250225",
+    "time": "",
+    "contents": "SNS",
+    "title": "SNS　Girls²",
+    "groups": [
+      "G2"
+    ],
+    "sns": [
+      {
+        "type": "x",
+        "urls": [
+          {
+            "url": "https://x.com/joqrgirls/status/1893948725380137296",
+            "member": []
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "logid": "6df4b741b46c",
+    "date": "20250225",
+    "time": "",
+    "contents": "SNS",
+    "title": "SNS　Laki",
+    "groups": [
+      "L2"
+    ],
+    "sns": [
+      {
+        "type": "x",
+        "urls": [
+          {
+            "url": "https://x.com/joqrlucky/status/1893946792779100404",
+            "member": []
+          }
+        ]
+      }
+    ]
+  },
+  {
     "logid": "eb13bccc18d7",
     "date": "20250224",
     "time": "2230",
@@ -168766,6 +169111,48 @@
               "AKR",
               "KIK"
             ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "logid": "8a41443c3e4f",
+    "date": "20250204",
+    "time": "",
+    "contents": "SNS",
+    "title": "SNS　Girls²",
+    "groups": [
+      "G2"
+    ],
+    "sns": [
+      {
+        "type": "x",
+        "urls": [
+          {
+            "url": "https://x.com/joqrgirls/status/1886332335672733708",
+            "member": []
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "logid": "e6b152c3313b",
+    "date": "20250204",
+    "time": "",
+    "contents": "SNS",
+    "title": "SNS　Laki",
+    "groups": [
+      "L2"
+    ],
+    "sns": [
+      {
+        "type": "x",
+        "urls": [
+          {
+            "url": "https://x.com/joqrlucky/status/1886331420098080787",
+            "member": []
           }
         ]
       }
@@ -172080,6 +172467,48 @@
     ]
   },
   {
+    "logid": "1b51e9698d89",
+    "date": "20250114",
+    "time": "",
+    "contents": "SNS",
+    "title": "SNS　Girls²",
+    "groups": [
+      "G2"
+    ],
+    "sns": [
+      {
+        "type": "x",
+        "urls": [
+          {
+            "url": "https://x.com/joqrgirls/status/1878713786192068681",
+            "member": []
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "logid": "e113a3975392",
+    "date": "20250114",
+    "time": "",
+    "contents": "SNS",
+    "title": "SNS　Laki",
+    "groups": [
+      "L2"
+    ],
+    "sns": [
+      {
+        "type": "x",
+        "urls": [
+          {
+            "url": "https://x.com/joqrlucky/status/1878712790854345066",
+            "member": []
+          }
+        ]
+      }
+    ]
+  },
+  {
     "logid": "bfe7f7b8cbcb",
     "date": "20250113",
     "time": "2230",
@@ -175230,6 +175659,27 @@
     ]
   },
   {
+    "logid": "952492392488",
+    "date": "20241224",
+    "time": "",
+    "contents": "SNS",
+    "title": "SNS　Laki",
+    "groups": [
+      "L2"
+    ],
+    "sns": [
+      {
+        "type": "x",
+        "urls": [
+          {
+            "url": "https://x.com/joqrlucky/status/1871105506494026029",
+            "member": []
+          }
+        ]
+      }
+    ]
+  },
+  {
     "logid": "9c93d7d1b71c",
     "date": "20241223",
     "time": "2230",
@@ -175951,6 +176401,27 @@
             "member": [
               "RIN"
             ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "logid": "86b54a13531d",
+    "date": "20241219",
+    "time": "",
+    "contents": "SNS",
+    "title": "SNS　Girls²",
+    "groups": [
+      "G2"
+    ],
+    "sns": [
+      {
+        "type": "x",
+        "urls": [
+          {
+            "url": "https://x.com/joqrgirls/status/1869315200421417024",
+            "member": []
           }
         ]
       }
@@ -177326,6 +177797,48 @@
             "member": [
               "YZH"
             ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "logid": "02f0917bbe7c",
+    "date": "20241210",
+    "time": "",
+    "contents": "SNS",
+    "title": "SNS　Girls²",
+    "groups": [
+      "G2"
+    ],
+    "sns": [
+      {
+        "type": "x",
+        "urls": [
+          {
+            "url": "https://x.com/joqrgirls/status/1866016471488565310",
+            "member": []
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "logid": "0fd40725c3ac",
+    "date": "20241210",
+    "time": "",
+    "contents": "SNS",
+    "title": "SNS　Laki",
+    "groups": [
+      "L2"
+    ],
+    "sns": [
+      {
+        "type": "x",
+        "urls": [
+          {
+            "url": "https://x.com/joqrlucky/status/1866017868971962486",
+            "member": []
           }
         ]
       }
@@ -180436,6 +180949,27 @@
               "AKR",
               "KIK"
             ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "logid": "c481c72d669c",
+    "date": "20241119",
+    "time": "",
+    "contents": "SNS",
+    "title": "SNS　Laki",
+    "groups": [
+      "L2"
+    ],
+    "sns": [
+      {
+        "type": "x",
+        "urls": [
+          {
+            "url": "https://x.com/joqrlucky/status/1858409104089502063",
+            "member": []
           }
         ]
       }
@@ -187078,6 +187612,27 @@
     ]
   },
   {
+    "logid": "67da3c1ab68a",
+    "date": "20241008",
+    "time": "",
+    "contents": "SNS",
+    "title": "SNS　Laki",
+    "groups": [
+      "L2"
+    ],
+    "sns": [
+      {
+        "type": "x",
+        "urls": [
+          {
+            "url": "https://x.com/joqrlucky/status/1843213451734495724",
+            "member": []
+          }
+        ]
+      }
+    ]
+  },
+  {
     "logid": "82b971dee595",
     "date": "20241007",
     "time": "2230",
@@ -190484,6 +191039,27 @@
     ]
   },
   {
+    "logid": "f2c3749f69bd",
+    "date": "20240917",
+    "time": "",
+    "contents": "SNS",
+    "title": "SNS　Laki",
+    "groups": [
+      "L2"
+    ],
+    "sns": [
+      {
+        "type": "x",
+        "urls": [
+          {
+            "url": "https://x.com/joqrlucky/status/1835613515224326271",
+            "member": []
+          }
+        ]
+      }
+    ]
+  },
+  {
     "logid": "aaeef0cfb88a",
     "date": "20240916",
     "time": "2230",
@@ -193391,6 +193967,27 @@
     ]
   },
   {
+    "logid": "5ea2be47ba91",
+    "date": "20240826",
+    "time": "",
+    "contents": "SNS",
+    "title": "SNS　Laki",
+    "groups": [
+      "L2"
+    ],
+    "sns": [
+      {
+        "type": "x",
+        "urls": [
+          {
+            "url": "https://x.com/joqrlucky/status/1827594115489656981",
+            "member": []
+          }
+        ]
+      }
+    ]
+  },
+  {
     "logid": "5eee977b1f53",
     "date": "20240825",
     "time": "2000",
@@ -194382,6 +194979,27 @@
             "member": [
               "MMK"
             ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "logid": "19f6384daf58",
+    "date": "20240820",
+    "time": "",
+    "contents": "SNS",
+    "title": "SNS　Girls²",
+    "groups": [
+      "G2"
+    ],
+    "sns": [
+      {
+        "type": "x",
+        "urls": [
+          {
+            "url": "https://x.com/joqrgirls/status/1825440373717803326",
+            "member": []
           }
         ]
       }
@@ -196062,6 +196680,27 @@
               "TOA",
               "RAN"
             ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "logid": "918a496f192a",
+    "date": "20240806",
+    "time": "",
+    "contents": "SNS",
+    "title": "SNS　Laki",
+    "groups": [
+      "L2"
+    ],
+    "sns": [
+      {
+        "type": "x",
+        "urls": [
+          {
+            "url": "https://x.com/joqrlucky/status/1820389846877340091",
+            "member": []
           }
         ]
       }
@@ -198959,6 +199598,27 @@
             "member": [
               "KAN"
             ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "logid": "8eb460e201ed",
+    "date": "20240717",
+    "time": "",
+    "contents": "SNS",
+    "title": "SNS　Laki",
+    "groups": [
+      "L2"
+    ],
+    "sns": [
+      {
+        "type": "x",
+        "urls": [
+          {
+            "url": "https://x.com/joqrlucky/status/1813159964292309460",
+            "member": []
           }
         ]
       }
@@ -204756,6 +205416,31 @@
               "AKR",
               "KIK"
             ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "logid": "c0df09d95179",
+    "date": "20240604",
+    "time": "",
+    "contents": "SNS",
+    "title": "SNS　Laki",
+    "groups": [
+      "L2"
+    ],
+    "sns": [
+      {
+        "type": "x",
+        "urls": [
+          {
+            "url": "https://x.com/joqrlucky/status/1797530315738816721",
+            "member": []
+          },
+          {
+            "url": "https://x.com/joqrlucky/status/1797531410066219212",
+            "member": []
           }
         ]
       }
@@ -220560,6 +221245,27 @@
     "ref": "376b1dbe340b"
   },
   {
+    "logid": "6af157b0ae55",
+    "date": "20240213",
+    "time": "",
+    "contents": "SNS",
+    "title": "SNS　Girls²",
+    "groups": [
+      "G2"
+    ],
+    "sns": [
+      {
+        "type": "x",
+        "urls": [
+          {
+            "url": "https://x.com/joqrgirls/status/1756587452444422146",
+            "member": []
+          }
+        ]
+      }
+    ]
+  },
+  {
     "logid": "f98fdcbbd512",
     "date": "20240212",
     "time": "1800",
@@ -221614,6 +222320,27 @@
             "member": [
               "KAN"
             ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "logid": "16210c0f6079",
+    "date": "20240205",
+    "time": "",
+    "contents": "SNS",
+    "title": "SNS　Laki",
+    "groups": [
+      "L2"
+    ],
+    "sns": [
+      {
+        "type": "x",
+        "urls": [
+          {
+            "url": "https://x.com/joqrlucky/status/1754140495314587786",
+            "member": []
           }
         ]
       }
@@ -288704,6 +289431,51 @@
     "suffix": "開催記念日"
   },
   {
+    "logid": "6bd75bd450eb",
+    "date": "20221029",
+    "time": "",
+    "contents": "SNS",
+    "title": "SNS　Girls² / Laki",
+    "groups": [
+      "G2",
+      "L2",
+      "RIN",
+      "TBK",
+      "HIR",
+      "YUW",
+      "KAN",
+      "RRK",
+      "AKR",
+      "KIK",
+      "YUR"
+    ],
+    "sns": [
+      {
+        "type": "x",
+        "urls": [
+          {
+            "url": "https://x.com/joqrlucky/status/1575432715641331712",
+            "member": []
+          },
+          {
+            "url": "https://x.com/joqrlucky/status/1582706384910811137",
+            "member": [
+              "RIN",
+              "TBK",
+              "HIR",
+              "YUW",
+              "KAN",
+              "RRK",
+              "AKR",
+              "KIK",
+              "YUR"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
     "logid": "131dff07aeef",
     "date": "20221028",
     "time": "1700",
@@ -290155,6 +290927,42 @@
     ]
   },
   {
+    "logid": "94ad4a71e151",
+    "date": "20221020",
+    "time": "",
+    "contents": "SNS",
+    "title": "SNS　Laki",
+    "groups": [
+      "L2",
+      "RIN",
+      "HIR",
+      "RRK"
+    ],
+    "sns": [
+      {
+        "type": "x",
+        "urls": [
+          {
+            "url": "https://x.com/joqrlucky/status/1580516460841271298",
+            "member": [
+              "RIN",
+              "HIR",
+              "RRK"
+            ]
+          },
+          {
+            "url": "https://x.com/joqrlucky/status/1583052910627196928",
+            "member": [
+              "RIN",
+              "HIR",
+              "RRK"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
     "logid": "f6f2ebbddc0c",
     "date": "20221019",
     "time": "2130",
@@ -291077,6 +291885,38 @@
             "member": [
               "YUW"
             ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "logid": "c3d1137c4a54",
+    "date": "20221013",
+    "time": "",
+    "contents": "SNS",
+    "title": "SNS　Laki",
+    "groups": [
+      "L2",
+      "TBK",
+      "KAN",
+      "KIK"
+    ],
+    "sns": [
+      {
+        "type": "x",
+        "urls": [
+          {
+            "url": "https://x.com/joqrlucky/status/1580509212966547457",
+            "member": [
+              "TBK",
+              "KAN",
+              "KIK"
+            ]
+          },
+          {
+            "url": "https://x.com/joqrlucky/status/1580488431800492033",
+            "member": []
           }
         ]
       }
@@ -292054,6 +292894,34 @@
           {
             "url": "https://girls2-fc.jp/page/lucky2blogs/707761553172071518",
             "member": [
+              "YUR"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "logid": "f7107c8da2bc",
+    "date": "20221006",
+    "time": "",
+    "contents": "SNS",
+    "title": "SNS　Laki",
+    "groups": [
+      "L2",
+      "YUW",
+      "AKR",
+      "YUR"
+    ],
+    "sns": [
+      {
+        "type": "x",
+        "urls": [
+          {
+            "url": "https://x.com/joqrlucky/status/1577979166774816768",
+            "member": [
+              "YUW",
+              "AKR",
               "YUR"
             ]
           }
@@ -447821,860 +448689,6 @@
             "url": "https://www.ldh.co.jp/eng/management/tsuruya_m/",
             "member": [
               "MSK"
-            ]
-          }
-        ]
-      }
-    ]
-  },
-  {
-    "logid": "16cc7dd101cb",
-    "date": "20270331",
-    "time": "",
-    "contents": "SNS",
-    "title": "SNS　Girls² / Laki",
-    "groups": [
-      "G2",
-      "L2"
-    ],
-    "sns": [
-      {
-        "type": "x",
-        "urls": [
-          {
-            "url": "https://x.com/ldhliveexpo/status/2129545276604264656",
-            "member": [],
-            "tags": [
-              "LDH LIVE EXPO"
-            ]
-          }
-        ]
-      }
-    ]
-  },
-  {
-    "logid": "670e4cdaff07",
-    "date": "20261212",
-    "time": "",
-    "contents": "SNS",
-    "title": "SNS　Girls²",
-    "groups": [
-      "G2",
-      "KIR"
-    ],
-    "sns": [
-      {
-        "type": "x",
-        "urls": [
-          {
-            "url": "https://x.com/wandance_movie/status/2131705706369966252",
-            "member": [
-              "KIR"
-            ],
-            "tags": [
-              "OFF SHOT"
-            ]
-          },
-          {
-            "url": "https://x.com/wandance_movie/status/2131675525207011662",
-            "member": [
-              "KIR"
-            ],
-            "tags": [
-              "EVENT REPORT"
-            ]
-          }
-        ]
-      }
-    ]
-  },
-  {
-    "logid": "87a35a39787a",
-    "date": "20251125",
-    "time": "",
-    "contents": "SNS",
-    "title": "SNS　Laki",
-    "groups": [
-      "L2",
-      "AKR"
-    ],
-    "sns": [
-      {
-        "type": "x",
-        "urls": [
-          {
-            "url": "https://x.com/TOKYO_HEADLINE/status/1993156720085147865",
-            "member": [
-              "AKR"
-            ],
-            "tags": [
-              "TOKYO HEADLINE"
-            ]
-          }
-        ]
-      }
-    ]
-  },
-  {
-    "logid": "3a4e8c61de8b",
-    "date": "20251028",
-    "time": "",
-    "contents": "SNS",
-    "title": "SNS　Laki",
-    "groups": [
-      "L2",
-      "AKR"
-    ],
-    "sns": [
-      {
-        "type": "x",
-        "urls": [
-          {
-            "url": "https://x.com/TOKYO_HEADLINE/status/1983011572525183380",
-            "member": [
-              "AKR"
-            ],
-            "tags": [
-              "TOKYO HEADLINE"
-            ]
-          }
-        ]
-      }
-    ]
-  },
-  {
-    "logid": "12c378da4bf5",
-    "date": "20250923",
-    "time": "",
-    "contents": "SNS",
-    "title": "SNS　Laki",
-    "groups": [
-      "L2",
-      "AKR"
-    ],
-    "sns": [
-      {
-        "type": "x",
-        "urls": [
-          {
-            "url": "https://x.com/TOKYO_HEADLINE/status/1970330359985496524",
-            "member": [
-              "AKR"
-            ],
-            "tags": [
-              "TOKYO HEADLINE"
-            ]
-          }
-        ]
-      }
-    ]
-  },
-  {
-    "logid": "016d79a3cc5f",
-    "date": "20250603",
-    "time": "",
-    "contents": "SNS",
-    "title": "SNS　Girls²",
-    "groups": [
-      "G2"
-    ],
-    "sns": [
-      {
-        "type": "x",
-        "urls": [
-          {
-            "url": "https://x.com/joqrgirls/status/1929441173170421832",
-            "member": []
-          }
-        ]
-      }
-    ]
-  },
-  {
-    "logid": "2f2ab67eb2d0",
-    "date": "20250520",
-    "time": "",
-    "contents": "SNS",
-    "title": "SNS　Girls²",
-    "groups": [
-      "G2"
-    ],
-    "sns": [
-      {
-        "type": "x",
-        "urls": [
-          {
-            "url": "https://x.com/joqrgirls/status/1924377950562263396",
-            "member": []
-          }
-        ]
-      }
-    ]
-  },
-  {
-    "logid": "53f0743737df",
-    "date": "20250507",
-    "time": "",
-    "contents": "SNS",
-    "title": "SNS　Girls²",
-    "groups": [
-      "G2"
-    ],
-    "sns": [
-      {
-        "type": "x",
-        "urls": [
-          {
-            "url": "https://x.com/joqrgirls/status/1919738412313047320",
-            "member": []
-          }
-        ]
-      }
-    ]
-  },
-  {
-    "logid": "82e0de9eb894",
-    "date": "20250415",
-    "time": "",
-    "contents": "SNS",
-    "title": "SNS　Girls²",
-    "groups": [
-      "G2"
-    ],
-    "sns": [
-      {
-        "type": "x",
-        "urls": [
-          {
-            "url": "https://x.com/joqrgirls/status/1911668726744928576",
-            "member": []
-          }
-        ]
-      }
-    ]
-  },
-  {
-    "logid": "cf20a2ee9689",
-    "date": "20250318",
-    "time": "",
-    "contents": "SNS",
-    "title": "SNS　Girls²",
-    "groups": [
-      "G2"
-    ],
-    "sns": [
-      {
-        "type": "x",
-        "urls": [
-          {
-            "url": "https://x.com/joqrgirls/status/1901548436924846424",
-            "member": []
-          }
-        ]
-      }
-    ]
-  },
-  {
-    "logid": "fa524750cb44",
-    "date": "20250318",
-    "time": "",
-    "contents": "SNS",
-    "title": "SNS　Laki",
-    "groups": [
-      "L2"
-    ],
-    "sns": [
-      {
-        "type": "x",
-        "urls": [
-          {
-            "url": "https://x.com/joqrlucky/status/1901549846529781780",
-            "member": []
-          }
-        ]
-      }
-    ]
-  },
-  {
-    "logid": "50fc376bacbd",
-    "date": "20250314",
-    "time": "",
-    "contents": "SNS",
-    "title": "SNS　Laki",
-    "groups": [
-      "L2"
-    ],
-    "sns": [
-      {
-        "type": "x",
-        "urls": [
-          {
-            "url": "https://x.com/joqrlucky/status/1900546880884641802",
-            "member": []
-          }
-        ]
-      }
-    ]
-  },
-  {
-    "logid": "902649e01c8e",
-    "date": "20250225",
-    "time": "",
-    "contents": "SNS",
-    "title": "SNS　Girls²",
-    "groups": [
-      "G2"
-    ],
-    "sns": [
-      {
-        "type": "x",
-        "urls": [
-          {
-            "url": "https://x.com/joqrgirls/status/1893948725380137296",
-            "member": []
-          }
-        ]
-      }
-    ]
-  },
-  {
-    "logid": "6df4b741b46c",
-    "date": "20250225",
-    "time": "",
-    "contents": "SNS",
-    "title": "SNS　Laki",
-    "groups": [
-      "L2"
-    ],
-    "sns": [
-      {
-        "type": "x",
-        "urls": [
-          {
-            "url": "https://x.com/joqrlucky/status/1893946792779100404",
-            "member": []
-          }
-        ]
-      }
-    ]
-  },
-  {
-    "logid": "8a41443c3e4f",
-    "date": "20250204",
-    "time": "",
-    "contents": "SNS",
-    "title": "SNS　Girls²",
-    "groups": [
-      "G2"
-    ],
-    "sns": [
-      {
-        "type": "x",
-        "urls": [
-          {
-            "url": "https://x.com/joqrgirls/status/1886332335672733708",
-            "member": []
-          }
-        ]
-      }
-    ]
-  },
-  {
-    "logid": "e6b152c3313b",
-    "date": "20250204",
-    "time": "",
-    "contents": "SNS",
-    "title": "SNS　Laki",
-    "groups": [
-      "L2"
-    ],
-    "sns": [
-      {
-        "type": "x",
-        "urls": [
-          {
-            "url": "https://x.com/joqrlucky/status/1886331420098080787",
-            "member": []
-          }
-        ]
-      }
-    ]
-  },
-  {
-    "logid": "1b51e9698d89",
-    "date": "20250114",
-    "time": "",
-    "contents": "SNS",
-    "title": "SNS　Girls²",
-    "groups": [
-      "G2"
-    ],
-    "sns": [
-      {
-        "type": "x",
-        "urls": [
-          {
-            "url": "https://x.com/joqrgirls/status/1878713786192068681",
-            "member": []
-          }
-        ]
-      }
-    ]
-  },
-  {
-    "logid": "e113a3975392",
-    "date": "20250114",
-    "time": "",
-    "contents": "SNS",
-    "title": "SNS　Laki",
-    "groups": [
-      "L2"
-    ],
-    "sns": [
-      {
-        "type": "x",
-        "urls": [
-          {
-            "url": "https://x.com/joqrlucky/status/1878712790854345066",
-            "member": []
-          }
-        ]
-      }
-    ]
-  },
-  {
-    "logid": "952492392488",
-    "date": "20241224",
-    "time": "",
-    "contents": "SNS",
-    "title": "SNS　Laki",
-    "groups": [
-      "L2"
-    ],
-    "sns": [
-      {
-        "type": "x",
-        "urls": [
-          {
-            "url": "https://x.com/joqrlucky/status/1871105506494026029",
-            "member": []
-          }
-        ]
-      }
-    ]
-  },
-  {
-    "logid": "86b54a13531d",
-    "date": "20241219",
-    "time": "",
-    "contents": "SNS",
-    "title": "SNS　Girls²",
-    "groups": [
-      "G2"
-    ],
-    "sns": [
-      {
-        "type": "x",
-        "urls": [
-          {
-            "url": "https://x.com/joqrgirls/status/1869315200421417024",
-            "member": []
-          }
-        ]
-      }
-    ]
-  },
-  {
-    "logid": "02f0917bbe7c",
-    "date": "20241210",
-    "time": "",
-    "contents": "SNS",
-    "title": "SNS　Girls²",
-    "groups": [
-      "G2"
-    ],
-    "sns": [
-      {
-        "type": "x",
-        "urls": [
-          {
-            "url": "https://x.com/joqrgirls/status/1866016471488565310",
-            "member": []
-          }
-        ]
-      }
-    ]
-  },
-  {
-    "logid": "0fd40725c3ac",
-    "date": "20241210",
-    "time": "",
-    "contents": "SNS",
-    "title": "SNS　Laki",
-    "groups": [
-      "L2"
-    ],
-    "sns": [
-      {
-        "type": "x",
-        "urls": [
-          {
-            "url": "https://x.com/joqrlucky/status/1866017868971962486",
-            "member": []
-          }
-        ]
-      }
-    ]
-  },
-  {
-    "logid": "c481c72d669c",
-    "date": "20241119",
-    "time": "",
-    "contents": "SNS",
-    "title": "SNS　Laki",
-    "groups": [
-      "L2"
-    ],
-    "sns": [
-      {
-        "type": "x",
-        "urls": [
-          {
-            "url": "https://x.com/joqrlucky/status/1858409104089502063",
-            "member": []
-          }
-        ]
-      }
-    ]
-  },
-  {
-    "logid": "67da3c1ab68a",
-    "date": "20241008",
-    "time": "",
-    "contents": "SNS",
-    "title": "SNS　Laki",
-    "groups": [
-      "L2"
-    ],
-    "sns": [
-      {
-        "type": "x",
-        "urls": [
-          {
-            "url": "https://x.com/joqrlucky/status/1843213451734495724",
-            "member": []
-          }
-        ]
-      }
-    ]
-  },
-  {
-    "logid": "f2c3749f69bd",
-    "date": "20240917",
-    "time": "",
-    "contents": "SNS",
-    "title": "SNS　Laki",
-    "groups": [
-      "L2"
-    ],
-    "sns": [
-      {
-        "type": "x",
-        "urls": [
-          {
-            "url": "https://x.com/joqrlucky/status/1835613515224326271",
-            "member": []
-          }
-        ]
-      }
-    ]
-  },
-  {
-    "logid": "5ea2be47ba91",
-    "date": "20240826",
-    "time": "",
-    "contents": "SNS",
-    "title": "SNS　Laki",
-    "groups": [
-      "L2"
-    ],
-    "sns": [
-      {
-        "type": "x",
-        "urls": [
-          {
-            "url": "https://x.com/joqrlucky/status/1827594115489656981",
-            "member": []
-          }
-        ]
-      }
-    ]
-  },
-  {
-    "logid": "19f6384daf58",
-    "date": "20240820",
-    "time": "",
-    "contents": "SNS",
-    "title": "SNS　Girls²",
-    "groups": [
-      "G2"
-    ],
-    "sns": [
-      {
-        "type": "x",
-        "urls": [
-          {
-            "url": "https://x.com/joqrgirls/status/1825440373717803326",
-            "member": []
-          }
-        ]
-      }
-    ]
-  },
-  {
-    "logid": "918a496f192a",
-    "date": "20240806",
-    "time": "",
-    "contents": "SNS",
-    "title": "SNS　Laki",
-    "groups": [
-      "L2"
-    ],
-    "sns": [
-      {
-        "type": "x",
-        "urls": [
-          {
-            "url": "https://x.com/joqrlucky/status/1820389846877340091",
-            "member": []
-          }
-        ]
-      }
-    ]
-  },
-  {
-    "logid": "8eb460e201ed",
-    "date": "20240717",
-    "time": "",
-    "contents": "SNS",
-    "title": "SNS　Laki",
-    "groups": [
-      "L2"
-    ],
-    "sns": [
-      {
-        "type": "x",
-        "urls": [
-          {
-            "url": "https://x.com/joqrlucky/status/1813159964292309460",
-            "member": []
-          }
-        ]
-      }
-    ]
-  },
-  {
-    "logid": "c0df09d95179",
-    "date": "20240604",
-    "time": "",
-    "contents": "SNS",
-    "title": "SNS　Laki",
-    "groups": [
-      "L2"
-    ],
-    "sns": [
-      {
-        "type": "x",
-        "urls": [
-          {
-            "url": "https://x.com/joqrlucky/status/1797530315738816721",
-            "member": []
-          },
-          {
-            "url": "https://x.com/joqrlucky/status/1797531410066219212",
-            "member": []
-          }
-        ]
-      }
-    ]
-  },
-  {
-    "logid": "6af157b0ae55",
-    "date": "20240213",
-    "time": "",
-    "contents": "SNS",
-    "title": "SNS　Girls²",
-    "groups": [
-      "G2"
-    ],
-    "sns": [
-      {
-        "type": "x",
-        "urls": [
-          {
-            "url": "https://x.com/joqrgirls/status/1756587452444422146",
-            "member": []
-          }
-        ]
-      }
-    ]
-  },
-  {
-    "logid": "16210c0f6079",
-    "date": "20240205",
-    "time": "",
-    "contents": "SNS",
-    "title": "SNS　Laki",
-    "groups": [
-      "L2"
-    ],
-    "sns": [
-      {
-        "type": "x",
-        "urls": [
-          {
-            "url": "https://x.com/joqrlucky/status/1754140495314587786",
-            "member": []
-          }
-        ]
-      }
-    ]
-  },
-  {
-    "logid": "6bd75bd450eb",
-    "date": "20221029",
-    "time": "",
-    "contents": "SNS",
-    "title": "SNS　Girls² / Laki",
-    "groups": [
-      "G2",
-      "L2",
-      "RIN",
-      "TBK",
-      "HIR",
-      "YUW",
-      "KAN",
-      "RRK",
-      "AKR",
-      "KIK",
-      "YUR"
-    ],
-    "sns": [
-      {
-        "type": "x",
-        "urls": [
-          {
-            "url": "https://x.com/joqrlucky/status/1575432715641331712",
-            "member": []
-          },
-          {
-            "url": "https://x.com/joqrlucky/status/1582706384910811137",
-            "member": [
-              "RIN",
-              "TBK",
-              "HIR",
-              "YUW",
-              "KAN",
-              "RRK",
-              "AKR",
-              "KIK",
-              "YUR"
-            ]
-          }
-        ]
-      }
-    ]
-  },
-  {
-    "logid": "94ad4a71e151",
-    "date": "20221020",
-    "time": "",
-    "contents": "SNS",
-    "title": "SNS　Laki",
-    "groups": [
-      "L2",
-      "RIN",
-      "HIR",
-      "RRK"
-    ],
-    "sns": [
-      {
-        "type": "x",
-        "urls": [
-          {
-            "url": "https://x.com/joqrlucky/status/1580516460841271298",
-            "member": [
-              "RIN",
-              "HIR",
-              "RRK"
-            ]
-          },
-          {
-            "url": "https://x.com/joqrlucky/status/1583052910627196928",
-            "member": [
-              "RIN",
-              "HIR",
-              "RRK"
-            ]
-          }
-        ]
-      }
-    ]
-  },
-  {
-    "logid": "c3d1137c4a54",
-    "date": "20221013",
-    "time": "",
-    "contents": "SNS",
-    "title": "SNS　Laki",
-    "groups": [
-      "L2",
-      "TBK",
-      "KAN",
-      "KIK"
-    ],
-    "sns": [
-      {
-        "type": "x",
-        "urls": [
-          {
-            "url": "https://x.com/joqrlucky/status/1580509212966547457",
-            "member": [
-              "TBK",
-              "KAN",
-              "KIK"
-            ]
-          },
-          {
-            "url": "https://x.com/joqrlucky/status/1580488431800492033",
-            "member": []
-          }
-        ]
-      }
-    ]
-  },
-  {
-    "logid": "f7107c8da2bc",
-    "date": "20221006",
-    "time": "",
-    "contents": "SNS",
-    "title": "SNS　Laki",
-    "groups": [
-      "L2",
-      "YUW",
-      "AKR",
-      "YUR"
-    ],
-    "sns": [
-      {
-        "type": "x",
-        "urls": [
-          {
-            "url": "https://x.com/joqrlucky/status/1577979166774816768",
-            "member": [
-              "YUW",
-              "AKR",
-              "YUR"
             ]
           }
         ]
