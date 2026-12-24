@@ -1204,17 +1204,6 @@
     ],
     "tags": [
       "がるがるちゃんねる"
-    ],
-    "sns": [
-      {
-        "type": "youtube",
-        "urls": [
-          {
-            "url": "https://youtube.com/@girls2.official",
-            "member": []
-          }
-        ]
-      }
     ]
   },
   {
@@ -1326,17 +1315,6 @@
     ],
     "tags": [
       "がるがるちゃんねる"
-    ],
-    "sns": [
-      {
-        "type": "youtube",
-        "urls": [
-          {
-            "url": "https://youtube.com/@girls2.official",
-            "member": []
-          }
-        ]
-      }
     ]
   },
   {
@@ -4237,21 +4215,6 @@
     "tags": [
       "EASY",
       "リミスタ"
-    ],
-    "sns": [
-      {
-        "type": "gl2family",
-        "urls": [
-          {
-            "url": "https://girls2-fc.jp/page/familyNews/1259794814195466242",
-            "member": [
-              "MMK",
-              "MSK",
-              "YOK"
-            ]
-          }
-        ]
-      }
     ]
   },
   {
@@ -27738,18 +27701,6 @@
             "member": [],
             "tags": [
               "販売ページ"
-            ]
-          }
-        ]
-      },
-      {
-        "type": "youtube",
-        "urls": [
-          {
-            "url": "https://www.youtube.com/@Girls2.official",
-            "member": [
-              "MSK",
-              "YOK"
             ]
           }
         ]

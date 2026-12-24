@@ -161,8 +161,10 @@ class UrlToSns(Repo):
         Y = "https://www.youtube.com/watch?v=abcdefghijk"
         self.submit(logs_body(contents="GARUGARUCH", url=Y))
         self.assertNotIn("sns", self.row())  # 映像アイコンが出るurl
+        self.submit(logs_body(contents="YOUTUBE", url="https://www.youtube.com/@Girls2.official", title="チャンネル"), 3)  # GARUGARUCH / YOUTUBE は url の形に関係なく入れない
+        self.assertNotIn("sns", self.read("data/logs/logs.json")[1])
         self.submit(logs_body(contents="LIVE", url=Y, title="別"), 2)
-        self.assertEqual(self.read("data/logs/logs.json")[1]["sns"][0]["type"], "youtube")
+        self.assertEqual(self.read("data/logs/logs.json")[-1]["sns"][0]["type"], "youtube")
 
     def test_other_hosts_become_etc_and_group_only_has_empty_member(self):
         self.submit(logs_body(url="https://example.co.jp/news/1"))

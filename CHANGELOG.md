@@ -4,6 +4,7 @@
 
 ## 変更の履歴(新しい順)
 
+- **2026-12-24(url→sns)** contents が GARUGARUCH / YOUTUBE の行は、url の形に関係なく自身の `sns` に自動登録しない(以前は動画1本の url だけ除外)。自動で入っていた4件を削除。
 - **2026-12-24(SNS行の対象・helper)** SNS行に自動で入れるのを公式アカウントに限定(`data/sns_accounts.json`)。DIARY は対象外にした。helper に `SNS rows` チェックを追加(ON の登録だけ、他のアカウントも入れる)。Instagram Live / TikTok Live / CLキャス の url にアカウントURLを自動入力。登録済みの DIARY 由来 148件・公式以外 515件を SNS行から削除し、追加した8アカウント分 130件を戻した。
 - **2026-12-24(SNS行)** 行の `url` を `sns` にも、行の SNS リンクを同じ日の `SNS　Girls²` / `SNS　Laki` / `SNS　Girls² / Laki` の行にも登録する(重複なし・映像アイコンの url は除く・無ければ行を新規作成)。既存データにも反映済み(SNS行 251件を新規作成)。
 - **2026-12-23(viewer / helper)** タグ切替の行の下端は、PC は線が青く、スマホは切替時に1回光る。スマホでタグを隠した行は下の余白を広げて再表示しやすくした。helper の `repeat` はフォームの現在の値から作る。

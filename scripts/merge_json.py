@@ -225,13 +225,13 @@ def sns_type_of_url(url):
 
 def sync_url_to_sns(item):
     """行の url を sns にも入れる(2026-12-23〜)。すでに sns のどこかに同じURLがあれば入れない。
-    映像アイコンが出る url(contents が GARUGARUCH/YOUTUBE で、url が YouTube の動画1本)は入れない。
+    contents が GARUGARUCH / YOUTUBE の行(映像アイコンが出る行)は、url の形に関係なく入れない(2026-12-24〜。以前は動画1本の url だけ除外)。
     member は行の groups から G2/L2 を除いた個人コード(個人が無ければ空)。変わらなければ同じ item を返す"""
     url = str(item.get("url") or "").strip()
     if not url:
         return item
-    if str(item.get("contents") or "").strip().upper() in VIDEO_ICON_CONTENTS and YT_VIDEO_RE.match(url):
-        return item
+    if str(item.get("contents") or "").strip().upper() in VIDEO_ICON_CONTENTS:
+        return item  # GARUGARUCH / YOUTUBE の行は、url の形に関係なく入れない
     sns = item.get("sns") if isinstance(item.get("sns"), list) else []
     for e in sns:
         for u in (e.get("urls") or []) if isinstance(e, dict) else []:

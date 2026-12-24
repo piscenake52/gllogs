@@ -221,7 +221,7 @@ G2のメンバー: `YZH, MMK, MSK, YOK, KUR, MNM, KIR`(展開されるのはこ�
   - 再生・表示中に、表示している部分(`.sns-embed`)以外のポップアップを触る(クリック・タップ。スクロールは除く)と、再生・表示をやめて閉じる。同じ番号を押すと閉じ、別の番号を押すと切り替わる(従来どおり)。YouTubeに限らず、X・Instagram・TikTokの埋め込みも同じ。
   - **行のurlをsnsにも登録する**(2026-12-23〜): logsの行に`url`があるとき、登録・更新のたびに(`merge_json.py`の`sync_url_to_sns`を`reorder`から呼ぶ)、その`url`を`sns`にも入れる。
     - すでに`sns`のどこか(どのtypeでも)に同じURLがあれば入れない(重複しない)。
-    - 映像アイコンが出るurlは入れない: contentsが`GARUGARUCH`か`YOUTUBE`で、urlがYouTubeの動画1本(viewerの`VIDEO_ICON_CONTENTS`・`ytOfUrl`と同じ条件)。contentsがそれ以外のYouTube urlは入れる(type `youtube`)。
+    - contentsが`GARUGARUCH`か`YOUTUBE`の行(viewerの`VIDEO_ICON_CONTENTS`。映像アイコンが出る行)は、urlの形(動画・チャンネルなど)に関係なく、自身の`sns`に入れない(2026-12-24〜。それ以前はYouTubeの動画1本のurlだけ除外していた)。contentsがそれ以外のYouTube urlは入れる(type `youtube`)。
     - typeはホストで決める: x.com・twitter.comは`x`、instagram.comは`instagram`、tiktok.comは`tiktok`、youtube.com・youtu.beは`youtube`、cl-live.comは`cl`、radiko.jpは`radiko`、girls2-fc.jpは`gl2family`、どれでもなければ`etc`。同じtypeの要素があればその`urls`に足し、無ければ新しい要素を作る。
     - `member`は行の`groups`からG2・L2を除いた個人コード(個人がいなければ空配列)。`with`・`tags`は付けない。
     - 既存データ(2026-12-23): girls2-fc.jp以外の1,254件に追加した(etc 651 / radiko 280 / cl 228 / instagram 78 / youtube 7 / tiktok 7 / x 3)。girls2-fc.jpの行(11,275件)は、一括では追加せず、その行を更新したときに入る。viewerは`sns`がある行に🔗を出すため、一括追加するとFC行の約11,300件に🔗が付いてしまうことを避けた。
@@ -364,3 +364,4 @@ YYYYMMDD [時刻] [| タイトル [| contents [| URL [| display_sp]]]]
 
 - 既存データ(2026-12-24): DIARY 由来のリンク148件(SNS行9行)と、公式以外のアカウントのリンク515件(SNS行48行)を削除し、登録前から入っていた110件は残した。その後、公式として追加した8アカウント(`joqrgirls` `joqrlucky` `ldhliveexpo` `TOKYO_HEADLINE` `pop_813` `wandance_movie` `NATSLIVE_app` `girls2_lemonade`)の130件を戻した(SNS行36行を再作成)。メンバーのXアカウントとYouTubeの公式チャンネルは、リストに無い(未登録)。
 
+- 既存データ(2026-12-24): GARUGARUCH / YOUTUBE の行で、urlの自動登録で入っていた`sns`のリンク4件(チャンネルurl・girls2-fc.jpのお知らせ)を削除した。
