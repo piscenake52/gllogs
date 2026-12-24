@@ -225,6 +225,14 @@ G2のメンバー: `YZH, MMK, MSK, YOK, KUR, MNM, KIR`(展開されるのはこ�
     - typeはホストで決める: x.com・twitter.comは`x`、instagram.comは`instagram`、tiktok.comは`tiktok`、youtube.com・youtu.beは`youtube`、cl-live.comは`cl`、radiko.jpは`radiko`、girls2-fc.jpは`gl2family`、どれでもなければ`etc`。同じtypeの要素があればその`urls`に足し、無ければ新しい要素を作る。
     - `member`は行の`groups`からG2・L2を除いた個人コード(個人がいなければ空配列)。`with`・`tags`は付けない。
     - 既存データ(2026-12-23): girls2-fc.jp以外の1,254件に追加した(etc 651 / radiko 280 / cl 228 / instagram 78 / youtube 7 / tiktok 7 / x 3)。girls2-fc.jpの行(11,275件)は、一括では追加せず、その行を更新したときに入る。viewerは`sns`がある行に🔗を出すため、一括追加するとFC行の約11,300件に🔗が付いてしまうことを避けた。
+  - **SNSリンクを、グループ別のSNS行にも登録する**(2026-12-24〜): 登録・更新した行(contentsが`SNS`でない行)の`sns`のリンクを、同じ日付の「SNS行」にも入れる(`merge_json.py`の`propagate_sns_rows`。登録・更新の処理が終わったあとに、触れた行だけを対象に実行する)。
+    - 対象のリンクの種類: `x` / `instagram` / `tiktok` / `youtube` / `cl`。gl2family・etc・radikoなどは入れない。
+    - 振り分けは、元の行の`groups`だけで決める: G2のみ→`SNS　Girls²`、L2のみ→`SNS　Laki`、G2とL2の両方→`SNS　Girls² / Laki`(どちらも無ければ入れない)。リンクのmemberでは振り分けない。
+    - 同じ日付・同じtitleのSNS行にリンクを足す。無ければ新しく作る(time=空、contents=`SNS`、groups=グループのコード+入れたリンクのmemberの個人コード。memberが無ければコードだけ)。既存のSNS行のgroupsは、個人コードがすでに並んでいる行だけ、新しいmemberを足す(「G2だけ」は全員の意味なので変えない)。
+    - 重複しない: どのSNS行(contentsが`SNS`の行)にでも同じURLがあれば入れない。YouTubeのShortsは、SNS行でも後ろに並べる。
+    - 入れないもの: SNS行自身のリンク、映像アイコンが出るurl(contentsが`GARUGARUCH`/`YOUTUBE`でurlがYouTubeの動画1本)。リンクの`member`/`with`/`tags`は元のまま引き継ぐ。
+    - 元の行から後でリンクを消しても、SNS行のリンクは消さない。
+    - 既存データ(2026-12-24): 全期間に反映した(リンク1,607件、新しく作ったSNS行251行[Laki 118 / Girls² 97 / Girls² / Laki 36]、リンクを足した既存の行140行)。2023-09-28より前の日付のSNS行も作られた(45行)。
     - 注意: 更新するたびに実行されるため、`sns`からそのurlを消しても、次にその行を更新すると戻る。
   - **並び(登録時)**: snsの各typeの`urls`は、YouTubeのShorts(URLが`/shorts/`)を後ろにして登録する(`merge_json.py`の`sort_sns_shorts`を`reorder`から呼ぶ。Issue・helper直送・更新・一括変更のどれでも同じ)。同じ種類の中の順番は変えない。番号は並び順で振られる。viewerも表示時に同じ並びにそろえる(データの順に関わらず、通常が先)。2026-12-23時点の既存データは、並べ替えが必要な行がなかった。
 
