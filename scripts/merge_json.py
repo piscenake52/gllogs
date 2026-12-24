@@ -248,9 +248,72 @@ def sync_url_to_sns(item):
     return dict(item, sns=sns)
 
 
+SNS_ROW_TYPES = ("x", "instagram", "tiktok", "youtube", "cl")  # グループ別のSNS行にも入れるリンクの種類
+SNS_ROW_TITLES = {("G2",): "SNS\u3000Girls²", ("L2",): "SNS\u3000Laki", ("G2", "L2"): "SNS\u3000Girls² / Laki"}
+SNS_TOUCHED = set()  # 今回の登録・更新で触れた行の logid(あとで SNS 行に反映する)
+
+
+def propagate_sns_rows(main_data, logids=None):
+    """行の sns のリンク(x / instagram / tiktok / youtube / cl)を、同じ日のグループ別のSNS行
+    (title: SNS　Girls² / SNS　Laki / 両方なら SNS　Girls² / Laki)にも入れる(2026-12-24〜)。
+    - 元の行の groups に G2 / L2 があるものだけ。SNS行(contents=SNS)自身と、映像アイコンが出るurlは除く
+    - どれかのSNS行にすでに同じURLがあれば入れない(重複しない)。その日のSNS行が無ければ新しく作る
+    - リンクの member / with / tags は元のまま。SNS行の groups には、個人がすでに並んでいる行だけ、新しい member を足す
+    - 元の行から後でリンクを消しても、SNS行のリンクは消さない。logids が None なら全行が対象。入れたリンクの数と新しく作った行の数を返す"""
+    sns_rows = [r for r in main_data if r.get("contents") == "SNS"]
+    seen = set()
+    for r in sns_rows:
+        for e in r.get("sns") or []:
+            for u in (e.get("urls") or []) if isinstance(e, dict) else []:
+                seen.add(u.get("url") if isinstance(u, dict) else u)
+    by_key = {(r.get("date"), r.get("title")): r for r in sns_rows}
+    added = created = 0
+    fresh = set()  # この呼び出しで新しく作ったSNS行(groupsは、グループのコード+リンクのmemberの合計にする)
+    src_rows = [r for r in main_data if r.get("contents") != "SNS" and (logids is None or r.get("logid") in logids)]
+    for r in src_rows:
+        key = tuple(c for c in ("G2", "L2") if c in (r.get("groups") or []))
+        if not key or not isinstance(r.get("sns"), list):
+            continue
+        title = SNS_ROW_TITLES[key]
+        for e in r["sns"]:
+            if not isinstance(e, dict) or e.get("type") not in SNS_ROW_TYPES:
+                continue
+            for u in e.get("urls") or []:
+                rec = dict(u) if isinstance(u, dict) else {"url": u}
+                url = str(rec.get("url") or "").strip()
+                if not url or url in seen:
+                    continue
+                if str(r.get("contents") or "").strip().upper() in VIDEO_ICON_CONTENTS and YT_VIDEO_RE.match(url):
+                    continue
+                tgt = by_key.get((r.get("date"), title))
+                if tgt is None:
+                    tgt = {"logid": generate_logid({}, main_data), "date": r.get("date"), "time": "", "contents": "SNS", "title": title,
+                           "groups": list(key), "sns": []}
+                    main_data.append(tgt)
+                    by_key[(r.get("date"), title)] = tgt
+                    created += 1
+                    fresh.add(id(tgt))
+                snsl = tgt.setdefault("sns", [])
+                ent = next((x for x in snsl if isinstance(x, dict) and x.get("type") == e["type"]), None)
+                if ent is None:
+                    ent = {"type": e["type"], "urls": []}
+                    snsl.append(ent)
+                ent["urls"] = list(ent.get("urls") or []) + [{k: rec[k] for k in ("url", "member", "with", "tags") if k in rec} | {"url": url}]
+                seen.add(url)
+                added += 1
+                mem = [c for c in (rec.get("member") or []) if c not in ("G2", "L2")]
+                g = tgt.get("groups") or []
+                if mem and (id(tgt) in fresh or any(c not in ("G2", "L2") for c in g)):  # 既存行は、個人がすでに並んでいる行だけ(「G2だけ」は全員の意味なので変えない)
+                    tgt["groups"] = add_member_groups(g, mem)
+                tgt["sns"] = sort_sns_shorts(tgt["sns"])
+    return added, created
+
+
 def reorder(target, item):
     if target.get("name") == "logs":
         item = sync_url_to_sns(item)
+        if item.get("logid") and item.get("contents") != "SNS":
+            SNS_TOUCHED.add(item["logid"])
     if isinstance(item.get("sns"), list):
         item = dict(item, sns=sort_sns_shorts(item["sns"]))  # 登録のたびに、通常の動画を先・Shortsを後にそろえる
     ordered = {k: item[k] for k in target["order"] if k in item}
@@ -1376,6 +1439,11 @@ def process_target(target, issue_map):
 
     changed = stats["added"] + stats["updated"] + stats["deleted"]
 
+    if changed and target["name"] == "logs" and SNS_TOUCHED:
+        n_add, n_new = propagate_sns_rows(main_data, set(SNS_TOUCHED))
+        if n_add:
+            NOTICES.append(f"- **SNS行**: 登録・更新した行のSNSリンク {n_add} 件を、同じ日のグループ別のSNS行にも入れました（新しく作った行 {n_new}）")
+    SNS_TOUCHED.clear()
     if changed:
         if target["sort_key"]:
             main_data.sort(key=target["sort_key"], reverse=target["sort_reverse"])

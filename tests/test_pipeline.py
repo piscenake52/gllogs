@@ -72,6 +72,45 @@ class LogsBasics(Repo):
         self.assertEqual(a, self.read("data/manifest.json"))  # 変化がなければマニフェストも変わらない
 
 
+class SnsToGroupRows(Repo):
+    G2T, L2T, BOTH = "SNS\u3000Girls²", "SNS\u3000Laki", "SNS\u3000Girls² / Laki"
+
+    def sns_rows(self):
+        return {r["title"]: r for r in self.read("data/logs/logs.json") if r["contents"] == "SNS"}
+
+    def urls(self, row):
+        return [u["url"] for e in row["sns"] for u in e["urls"]]
+
+    def test_sns_links_go_to_the_group_sns_row_of_the_same_day(self):
+        X, I = "https://x.com/a/status/1", "https://www.instagram.com/p/BBBB/"
+        self.submit(logs_body(sns="\n".join([X, I]), **{"groups / Girls²": "G2"}))
+        rows = self.sns_rows()
+        self.assertEqual(list(rows), [self.G2T])
+        r = rows[self.G2T]
+        self.assertEqual((r["date"], r["groups"], sorted(self.urls(r))), ("20261101", ["G2"], sorted([X, I])))
+        # 同じ日の別の行のリンクは、同じSNS行に足され、すでにあるURLは重ならない
+        self.submit(logs_body(title="別の公演", sns="\n".join([X, "https://www.tiktok.com/@a/video/9"]), **{"groups / Girls²": "G2"}), 2)
+        r = self.sns_rows()[self.G2T]
+        self.assertEqual(len(self.urls(r)), 3)
+        self.assertEqual(len(self.urls(r)), len(set(self.urls(r))))
+
+    def test_both_groups_use_the_combined_row_and_laki_uses_its_own(self):
+        self.submit(logs_body(sns="https://x.com/a/status/1"))  # groups 未指定は G2, L2
+        self.assertEqual(list(self.sns_rows()), [self.BOTH])
+        self.assertEqual(self.sns_rows()[self.BOTH]["groups"], ["G2", "L2"])
+        self.submit(logs_body(title="Lakiだけ", sns="https://x.com/b/status/2", **{"groups / Laki": "L2"}), 2)
+        self.assertEqual(sorted(self.sns_rows()), sorted([self.BOTH, self.L2T]))
+
+    def test_not_propagated_when_excluded(self):
+        # 映像アイコンが出るURL、SNSの種類でないURL、SNS行自身
+        self.submit(logs_body(contents="GARUGARUCH", url="https://www.youtube.com/watch?v=abcdefghijk"))
+        self.submit(logs_body(title="FC", sns="https://girls2-fc.jp/diary/1"), 2)
+        self.submit(logs_body(title="SNS\u3000Girls²", contents="SNS", sns="https://x.com/z/status/3", **{"groups / Girls²": "G2"}), 3)
+        rows = self.sns_rows()
+        self.assertEqual(list(rows), [self.G2T])
+        self.assertEqual(self.urls(rows[self.G2T]), ["https://x.com/z/status/3"])  # 自分のリンクだけ(複製されない)
+
+
 class UrlToSns(Repo):
     def row(self):
         return self.read("data/logs/logs.json")[0]
