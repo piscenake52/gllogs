@@ -317,6 +317,23 @@ class TestLogs(HelperCase):
         pg.fill("#glih-f-title", "Instagram Live\u3000小田柚葉")
         self.assertEqual(pg.input_value("#glih-f-url"), "https://www.instagram.com/reel/XXXX/")
 
+    def test_sns_rows_checkbox_under_url_sends_sns_text(self):
+        """url の下の「SNS rows」チェック: ON のときだけ Issue に sns_text=sns を付ける(新規 logs)"""
+        pg = self.open()
+        self.new_log(pg)
+        pg.fill("#glih-f-title", "テスト")
+        pg.fill("#glih-f-contents", "LIVE")
+        order = pg.evaluate("() => { const u = document.getElementById('glih-f-url').closest('.field'); "
+                            "return u.nextElementSibling && u.nextElementSibling.id; }")
+        self.assertEqual(order, "glih-fsnrow")
+        self.assertNotIn("sns_text", self.issue(pg) or {})
+        pg.press("#glih-f-contents", "Tab")  # 入力欄を離れて候補欄が閉じ、位置が落ち着いてから押す
+        pg.wait_for_timeout(400)
+        pg.click("#glih-fsnrow label")  # 実際の操作(ラベルを押す)
+        self.assertEqual(self.issue(pg).get("sns_text"), "sns")
+        pg.click("#glih-fsnrow label")
+        self.assertNotIn("sns_text", self.issue(pg) or {})
+
     def test_hiragana_query_hits_katakana_candidates(self):
         """ひらがなで入力しても、カタカナの既存タグが候補に出る(逆も同じ)"""
         for typed in ("\u3089\u3044", "\u30e9\u30a4"):

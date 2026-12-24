@@ -112,6 +112,31 @@ class SnsToGroupRows(Repo):
         self.assertEqual(self.urls(rows[self.G2T]), ["https://x.com/z/status/3"])  # 自分のリンクだけ(複製されない)
 
 
+class SnsOfficialAccounts(Repo):
+    T = "SNS\u3000Girls²"
+    OFF, OTH = "https://x.com/Girls2_official/status/1", "https://x.com/someone_else/status/2"
+
+    def urls(self):
+        rows = [r for r in self.read("data/logs/logs.json") if r["contents"] == "SNS"]
+        return sorted(u["url"] for r in rows for e in r["sns"] for u in e["urls"])
+
+    def setUp(self):
+        super().setUp()
+        self.write("data/sns_accounts.json", {"x": ["Girls2_official"], "instagram": ["girls2_official"]})
+
+    def test_only_listed_accounts_go_to_the_sns_row(self):
+        IG = "https://www.instagram.com/reel/AAAA/"  # アカウント名が URL に無いものは判定できないので入れる
+        self.submit(logs_body(sns="\n".join([self.OFF, self.OTH, IG, "https://www.instagram.com/other_acc/"]), **{"groups / Girls²": "G2"}))
+        self.assertEqual(self.urls(), sorted([self.OFF, IG]))
+
+    def test_include_option_adds_other_accounts_for_that_registration_only(self):
+        self.submit(logs_body(sns=self.OTH, **{"groups / Girls²": "G2", "SNS行 / 文字入力": "sns"}))
+        self.assertEqual(self.urls(), [self.OTH])
+        self.assertNotIn("_sns_include", self.read("data/logs/logs.json")[0])  # 保存しない
+        self.submit(logs_body(title="別", sns="https://x.com/other2/status/3", **{"groups / Girls²": "G2"}), 2)  # OFF のとき
+        self.assertEqual(self.urls(), [self.OTH])
+
+
 class UrlToSns(Repo):
     def row(self):
         return self.read("data/logs/logs.json")[0]

@@ -146,7 +146,8 @@
   "copy_text": "COPY / 文字入力",
   "anniv": "ANNIVERSARY",
   "anniv_text": "ANNIVERSARY / 文字入力",
-  "anniv_suffix": "ANNIVERSARY / 付与文言"
+  "anniv_suffix": "ANNIVERSARY / 付与文言",
+  "sns_text": "SNS行 / 文字入力"
  },
  "labels_ss": {
   "setlistid": "setlistid",

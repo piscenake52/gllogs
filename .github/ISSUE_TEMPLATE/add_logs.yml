@@ -25,6 +25,11 @@ body:
         - label: "コピーして新規登録"
 
   - type: input
+    id: sns_text
+    attributes:
+      label: "SNS行 / 文字入力"
+
+  - type: input
     id: anniv_text
     attributes:
       label: "ANNIVERSARY / 文字入力"

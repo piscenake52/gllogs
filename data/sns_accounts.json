@@ -1,0 +1,28 @@
+{
+  "_note": "SNS行(SNS　Girls² / SNS　Laki)に自動で入れるアカウント。種類ごとにアカウント名(大文字小文字は区別しない)。URLにアカウント名が無いリンク(Instagramの投稿・CLの投稿・YouTubeの動画など)は、判定できないので入れる。ここに無いアカウントは、helperの「SNS行に含める」をONにした登録のときだけ入れる。",
+  "x": [
+    "Girls2_official",
+    "Laki922official",
+    "Lucky2_official",
+    "CL_OFFICIAL_ACC"
+  ],
+  "instagram": [
+    "girls2_official",
+    "laki_official0922",
+    "girls2_yuzu_official",
+    "girls2_momodatteba_official",
+    "girls2_misaki_official",
+    "girls2_yoka_official",
+    "girls2_kurea_official",
+    "girls2_minami_official",
+    "girls2_kira_official",
+    "laki_hiiro_official_",
+    "laki_yuwa_official",
+    "laki_kanna_official"
+  ],
+  "tiktok": [
+    "girls20190625",
+    "laki20210922"
+  ],
+  "youtube": []
+}

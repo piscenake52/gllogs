@@ -253,13 +253,58 @@ SNS_ROW_TITLES = {("G2",): "SNS\u3000Girls²", ("L2",): "SNS\u3000Laki", ("G2", 
 SNS_TOUCHED = set()  # 今回の登録・更新で触れた行の logid(あとで SNS 行に反映する)
 
 
-def propagate_sns_rows(main_data, logids=None):
+SNS_ACCOUNTS_FILE = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "data", "sns_accounts.json")
+SNS_FORCE = set()  # 「SNS行に含める」をONにした登録の logid(公式アカウント以外のリンクも SNS行に入れる)
+_FORCE_CUR = [False]  # いま処理している項目が ON か
+
+
+def load_sns_accounts():
+    try:
+        with open(SNS_ACCOUNTS_FILE, encoding="utf-8") as fh:
+            d = json.load(fh)
+    except (OSError, ValueError):
+        return None  # ファイルが無い・読めないときは、判定しない(すべて入れる)
+    return {k: {str(x).lower() for x in v} for k, v in d.items() if isinstance(v, list)}
+
+
+def sns_handle(sns_type, url):
+    """URL に含まれるアカウント名(小文字)。URL から分からなければ None"""
+    m = re.match(r"https?://(?:www\.|m\.)?([^/?#]+)/([^?#]*)", str(url).strip(), re.I)
+    if not m:
+        return None
+    parts = [x for x in m.group(2).split("/") if x]
+    if not parts:
+        return None
+    if sns_type == "x":
+        return None if parts[0].lower() in ("i", "intent", "share", "home") else parts[0].lower()
+    if sns_type == "instagram":
+        if parts[0].lower() == "stories" and len(parts) > 1:
+            return parts[1].lower()
+        return None if parts[0].lower() in ("p", "reel", "reels", "tv", "stories", "explore", "s") else parts[0].lower()
+    if sns_type == "tiktok":
+        return parts[0][1:].lower() if parts[0].startswith("@") else None
+    if sns_type == "youtube":
+        return parts[0][1:].lower() if parts[0].startswith("@") else None
+    return None
+
+
+def sns_is_official(sns_type, url, accounts):
+    """アカウント名が URL から分かるときだけ、sns_accounts.json にあるかで判定する(分からないものは True)"""
+    if accounts is None:
+        return True
+    h = sns_handle(sns_type, url)
+    return h is None or h in accounts.get(sns_type, set())
+
+
+def propagate_sns_rows(main_data, logids=None, force=()):
     """行の sns のリンク(x / instagram / tiktok / youtube / cl)を、同じ日のグループ別のSNS行
     (title: SNS　Girls² / SNS　Laki / 両方なら SNS　Girls² / Laki)にも入れる(2026-12-24〜)。
     - 元の行の groups に G2 / L2 があるものだけ。SNS行(contents=SNS)自身・DIARY の行(日記の更新通知)と、映像アイコンが出るurlは除く
+    - アカウント名がURLから分かるリンクは、data/sns_accounts.json にあるアカウントだけ。force(「SNS行に含める」をONにした登録の logid)の行は、どのアカウントでも入れる
     - どれかのSNS行にすでに同じURLがあれば入れない(重複しない)。その日のSNS行が無ければ新しく作る
     - リンクの member / with / tags は元のまま。SNS行の groups には、個人がすでに並んでいる行だけ、新しい member を足す
     - 元の行から後でリンクを消しても、SNS行のリンクは消さない。logids が None なら全行が対象。入れたリンクの数と新しく作った行の数を返す"""
+    accounts = load_sns_accounts()
     sns_rows = [r for r in main_data if r.get("contents") == "SNS"]
     seen = set()
     for r in sns_rows:
@@ -282,6 +327,8 @@ def propagate_sns_rows(main_data, logids=None):
                 rec = dict(u) if isinstance(u, dict) else {"url": u}
                 url = str(rec.get("url") or "").strip()
                 if not url or url in seen:
+                    continue
+                if r.get("logid") not in force and not sns_is_official(e["type"], url, accounts):
                     continue
                 if str(r.get("contents") or "").strip().upper() in VIDEO_ICON_CONTENTS and YT_VIDEO_RE.match(url):
                     continue
@@ -314,6 +361,8 @@ def reorder(target, item):
         item = sync_url_to_sns(item)
         if item.get("logid") and item.get("contents") not in ("SNS", "DIARY"):
             SNS_TOUCHED.add(item["logid"])
+            if _FORCE_CUR[0]:
+                SNS_FORCE.add(item["logid"])
     if isinstance(item.get("sns"), list):
         item = dict(item, sns=sort_sns_shorts(item["sns"]))  # 登録のたびに、通常の動画を先・Shortsを後にそろえる
     ordered = {k: item[k] for k in target["order"] if k in item}
@@ -1057,6 +1106,13 @@ def apply_album(target, main_data, raw):
 
 
 def apply_item(target, main_data, raw, issue_map):
+    try:
+        return _apply_item(target, main_data, raw, issue_map)
+    finally:
+        _FORCE_CUR[0] = False  # 1項目ごとに戻す(ほかの処理に持ち越さない)
+
+
+def _apply_item(target, main_data, raw, issue_map):
     """戻り値: added / updated / deleted / notfound / conflict / invalid"""
     name = target["name"]
     if name == "albums":
@@ -1065,6 +1121,7 @@ def apply_item(target, main_data, raw, issue_map):
     issue = str(item.pop("_issue", "") or "")
     anniv = bool(item.pop("_anniversary", False)) if name == "logs" else False
     anniv_sx = item.pop("_anniv_suffix", "") if name == "logs" else ""
+    _FORCE_CUR[0] = bool(item.pop("_sns_include", False)) if name == "logs" else False
 
     if item.pop("_delete", False):
         return apply_delete(target, main_data, item, issue_map)
@@ -1440,10 +1497,12 @@ def process_target(target, issue_map):
     changed = stats["added"] + stats["updated"] + stats["deleted"]
 
     if changed and target["name"] == "logs" and SNS_TOUCHED:
-        n_add, n_new = propagate_sns_rows(main_data, set(SNS_TOUCHED))
+        n_add, n_new = propagate_sns_rows(main_data, set(SNS_TOUCHED), set(SNS_FORCE))
         if n_add:
             NOTICES.append(f"- **SNS行**: 登録・更新した行のSNSリンク {n_add} 件を、同じ日のグループ別のSNS行にも入れました（新しく作った行 {n_new}）")
     SNS_TOUCHED.clear()
+    SNS_FORCE.clear()
+    _FORCE_CUR[0] = False
     if changed:
         if target["sort_key"]:
             main_data.sort(key=target["sort_key"], reverse=target["sort_reverse"])

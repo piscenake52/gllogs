@@ -2444,6 +2444,7 @@ html:has(#glih), body:has(#glih), :has(> #glih), :has(#glih):not(#glih) { backgr
     if (found.id) p[def.idKey] = found.id;
     var an = annivState();
     if (an.send) { p.anniv_text = 'ANNIVERSARY'; p.anniv_suffix = an.suffix; n++; dl.push(['anniv.', an.suffix]); }
+    if (found.kind === 'logs' && $('fsn') && $('fsn').checked) { p.sns_text = 'sns'; n++; dl.push(['SNS rows', 'also other accounts']); }
     if (found.kind === 'logs' && !found.isNew && $('fcp').checked) p.copy_text = 'copy';
     def.fields.forEach(function (f) {
       var el = $('f-' + f.k), cur = el.value, ch = cur !== orig[f.k];
@@ -2678,6 +2679,10 @@ html:has(#glih), body:has(#glih), :has(> #glih), :has(#glih):not(#glih) { backgr
       if (f.chk) { (f.chk === 2 ? addWeatherChips : addSourceChips)(wrap, lb, el); box.appendChild(wrap); return; } // OFFICIAL / UNOFFICIAL: two exclusive chips (the text box stays hidden and keeps the value; both off = empty)
       wrap.appendChild(lb); wrap.appendChild(el); (kind === 'logs' && f.k === 'sns' ? snsHolder(box, el) : box).appendChild(wrap); addClear(el); addRevert(el, f.k); if (kind === 'logs' && (f.k === 'groups' || f.k === 'relations')) addGroupChips(el); if (kind === 'logs' && f.k === 'setlistid') addJump(el); if (kind === 'logs' && (f.k === 'url' || f.k === 'map')) addOpen(el, 51); if (kind === 'logs' && f.k === 'map') addMapHtml(el); if (kind === 'logs' && f.k === 'sns') addSnsHelper(el); if (kind === 'logs' && (f.k === 'tags' || f.k === 'sns')) addOrigToggles(el, f.k); if (kind === 'logs' && f.k === 'tags') addSuggest(el, tagOptsSmart, null, true, true, function () { return 12; }); if (kind === 'logs' && f.k === 'sns') addNewSnsList(el); if (kind === 'logs' && f.k === 'contents') addSuggest(el, lxContents, null, true); if (kind === 'logs' && f.k === 'venue') { addSuggest(el, venueOpts, null, true, false, function () { return 12; }); el.addEventListener('focus', venueNeed); } if (kind === 'logs' && f.k === 'title') addSuggest(el, logsTitleOpts, null, true, false, function () { return 8; }); if (kind === 'setlist' && f.k === 'venue') addSuggest(el, venueOptions, null, true); if (kind === 'setlist' && f.k === 'artist') addArtistChips(el); if (kind === 'setlist' && f.k === 'member') addGroupChips(el, true); if (kind === 'setlist' && f.k === 'songs') addSongsList(el, row, isNew); if (kind === 'logs' && (f.k === 'date' || f.k === 'time')) useNative(el, f.k, f.k);
     });
+    if (kind === 'logs') { // under url: "include in the SNS rows" (one registration only, not saved). Off = only the accounts of data/sns_accounts.json go to the SNS rows
+      var uf = $('f-url') && $('f-url').closest('.field');
+      if (uf) { var sr = document.createElement('div'); sr.className = 'field'; sr.id = 'glih-fsnrow'; sr.innerHTML = '<label class="chk cpchip"><input type="checkbox" id="glih-fsn">SNS rows</label><span class="chk" style="margin-left:8px">also links of other accounts</span>'; uf.parentNode.insertBefore(sr, uf.nextSibling); $('fsn').addEventListener('change', updateFind); }
+    }
     if (kind === 'logs' && !isNew && $('f-time')) addAnyCopy($('f-time'));
     if (kind === 'logs' && !isNew) { var tf = $('f-time'), tfl = tf && tf.closest('.field'); if (tfl) { box.insertBefore($('fcprow'), tfl.nextSibling); box.insertBefore($('fcontrow'), $('fcprow').nextSibling); } } // existing logs: copy / next go right under the form's own time
     var jb = $('fjson'); jb.classList.remove('bad'); $('fcprow').hidden = !!isNew; $('fjrow').hidden = false; refreshJson(true); setJsonOpen(jsonOpen);

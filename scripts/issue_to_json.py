@@ -1098,6 +1098,8 @@ def main():
             data["_anniversary"] = True  # mergeで、参照型のANNIVERSARYを一緒に作る（mergeで取り除く）
             sx = f.get("anniv_suffix", "").strip()
             data["_anniv_suffix"] = "" if sx in ("", "None", "_No response_") else sx  # タイトルの後ろに「半角スペース+この文言」を付けて表示する（空なら 記念日）
+        if f.get("sns_text", "").strip().lower() == "sns":
+            data["_sns_include"] = True  # mergeで、公式アカウント以外のリンクも SNS行に入れる(mergeで取り除く)
         if repeat_ops:
             data["_repeat"] = repeat_ops
         if copy_req:
