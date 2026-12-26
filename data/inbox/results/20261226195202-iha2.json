@@ -1,0 +1,12 @@
+{
+ "id": "20261226195202-iha2",
+ "status": "done",
+ "time": "2026-12-26 19:52:27 JST",
+ "template": "queue_logs",
+ "queue_files": [
+  "data/logs/queue/20261226195202-iha2.json"
+ ],
+ "errors": [],
+ "notes": [],
+ "skipped": false
+}
