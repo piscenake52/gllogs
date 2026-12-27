@@ -2477,6 +2477,12 @@
     "title": "SNS　Girls²",
     "groups": [
       "G2",
+      "YZH",
+      "MMK",
+      "MSK",
+      "YOK",
+      "KUR",
+      "MNM",
       "KIR"
     ],
     "sns": [
@@ -2490,6 +2496,26 @@
             ],
             "tags": [
               "絶賛発売中"
+            ]
+          }
+        ]
+      },
+      {
+        "type": "tiktok",
+        "urls": [
+          {
+            "url": "https://vt.tiktok.com/ZStNw1WCm/",
+            "member": [
+              "YZH",
+              "MMK",
+              "MSK",
+              "YOK",
+              "KUR",
+              "MNM",
+              "KIR"
+            ],
+            "tags": [
+              "東京ドイツ村"
             ]
           }
         ]
