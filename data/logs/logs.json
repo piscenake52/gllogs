@@ -1374,6 +1374,7 @@
     "time": "1800",
     "contents": "SNS",
     "title": "Instagram Live　Laki",
+    "url": "https://www.instagram.com/reel/DhfKuYCD0bo/",
     "groups": [
       "L2",
       "RIN",
@@ -1394,6 +1395,24 @@
             "member": [],
             "tags": [
               "今年最後の配信"
+            ]
+          }
+        ]
+      },
+      {
+        "type": "instagram",
+        "urls": [
+          {
+            "url": "https://www.instagram.com/reel/DhfKuYCD0bo/",
+            "member": [
+              "RIN",
+              "TBK",
+              "HIR",
+              "YUW",
+              "KAN",
+              "RRK",
+              "AKR",
+              "KIK"
             ]
           }
         ]
