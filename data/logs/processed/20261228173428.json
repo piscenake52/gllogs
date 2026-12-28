@@ -1,0 +1,41 @@
+{
+  "logid": "f446044899b2",
+  "date": "20261228",
+  "time": "1800",
+  "url": "!clear",
+  "groups": [
+    "L2",
+    "RIN",
+    "TBK",
+    "HIR",
+    "YUW",
+    "KAN",
+    "RRK",
+    "AKR",
+    "KIK"
+  ],
+  "tags": [
+    "!clear"
+  ],
+  "sns": [
+    {
+      "type": "x",
+      "urls": [
+        {
+          "url": "https://x.com/Laki922official/status/2137463133472166207?2A=CBQHa3SxlOVNfnf8UXE",
+          "member": [],
+          "tags": [
+            "今年最後の配信"
+          ]
+        }
+      ]
+    },
+    {
+      "_remove": "https://x.com/Laki922official/status/2128772162068893764"
+    },
+    {
+      "_remove": "https://www.instagram.com/reel/DghVWgmiQnR/"
+    }
+  ],
+  "_issue": "4655"
+}
