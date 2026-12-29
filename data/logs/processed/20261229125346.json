@@ -1,0 +1,28 @@
+{
+  "date": "20261229",
+  "contents": "SNS",
+  "title": "SNS　Girls²",
+  "groups": [
+    "G2",
+    "MSK",
+    "YOK"
+  ],
+  "sns": [
+    {
+      "type": "x",
+      "urls": [
+        {
+          "url": "https://x.com/oshitabi_update/status/2137745443090301047",
+          "member": [
+            "MSK",
+            "YOK"
+          ],
+          "tags": [
+            "推し旅"
+          ]
+        }
+      ]
+    }
+  ],
+  "_issue": "4661"
+}

@@ -1388,6 +1388,35 @@
     ]
   },
   {
+    "logid": "f43041c1c5be",
+    "date": "20261229",
+    "time": "",
+    "contents": "SNS",
+    "title": "SNS　Girls²",
+    "groups": [
+      "G2",
+      "MSK",
+      "YOK"
+    ],
+    "sns": [
+      {
+        "type": "x",
+        "urls": [
+          {
+            "url": "https://x.com/oshitabi_update/status/2137745443090301047",
+            "member": [
+              "MSK",
+              "YOK"
+            ],
+            "tags": [
+              "推し旅"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
     "logid": "f446044899b2",
     "date": "20261228",
     "time": "1800",
