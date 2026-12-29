@@ -1359,6 +1359,24 @@
     "tags": [
       "EASY",
       "リミスタ"
+    ],
+    "sns": [
+      {
+        "type": "x",
+        "urls": [
+          {
+            "url": "https://x.com/Girls2_official/status/2137826635210735652?RO=BzUtx3nW-LlGDba2QUE",
+            "member": [
+              "MMK",
+              "MSK",
+              "YOK"
+            ],
+            "tags": [
+              "Thank You"
+            ]
+          }
+        ]
+      }
     ]
   },
   {
@@ -1577,6 +1595,7 @@
     "title": "SNS　Girls²",
     "groups": [
       "G2",
+      "MMK",
       "MSK",
       "YOK"
     ],
@@ -1592,6 +1611,17 @@
             ],
             "tags": [
               "推し旅"
+            ]
+          },
+          {
+            "url": "https://x.com/Girls2_official/status/2137826635210735652?RO=BzUtx3nW-LlGDba2QUE",
+            "member": [
+              "MMK",
+              "MSK",
+              "YOK"
+            ],
+            "tags": [
+              "Thank You"
             ]
           }
         ]
