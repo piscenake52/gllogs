@@ -1,0 +1,12 @@
+{
+ "id": "20261229140525-pptr",
+ "status": "done",
+ "time": "2026-12-29 14:05:48 JST",
+ "template": "queue_logs",
+ "queue_files": [
+  "data/logs/queue/20261229140525-pptr.json"
+ ],
+ "errors": [],
+ "notes": [],
+ "skipped": false
+}
