@@ -1325,6 +1325,21 @@
             ]
           }
         ]
+      },
+      {
+        "type": "x",
+        "urls": [
+          {
+            "url": "https://x.com/Girls2_official/status/2138206459171324363?SJ=Gc82_MVMs_IoQiA1sec",
+            "member": [
+              "MMK",
+              "YOK"
+            ],
+            "tags": [
+              "ラジオ情報"
+            ]
+          }
+        ]
       }
     ]
   },
@@ -1388,6 +1403,35 @@
             "url": "https://girls2-fc.jp/page/misakiBlog/1267758498171584514",
             "member": [
               "MSK"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "logid": "6142f3eab9f6",
+    "date": "20261230",
+    "time": "",
+    "contents": "SNS",
+    "title": "SNS　Girls²",
+    "groups": [
+      "G2",
+      "MMK",
+      "YOK"
+    ],
+    "sns": [
+      {
+        "type": "x",
+        "urls": [
+          {
+            "url": "https://x.com/Girls2_official/status/2138206459171324363?SJ=Gc82_MVMs_IoQiA1sec",
+            "member": [
+              "MMK",
+              "YOK"
+            ],
+            "tags": [
+              "ラジオ情報"
             ]
           }
         ]
