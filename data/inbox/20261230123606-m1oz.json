@@ -1,0 +1,30 @@
+{
+ "template": "queue_logs",
+ "created": "2026-12-30T03:36:06Z",
+ "items": [
+  {
+   "date": "20261230",
+   "time": "1200",
+   "contents": "DIARY",
+   "title": "はじめてのったよ！",
+   "display_pc": "小川桜花　はじめてのったよ！",
+   "url": "https://girls2-fc.jp/page/youkaBlog/1267435577767100416",
+   "groups": [
+    "G2",
+    "YOK"
+   ]
+  },
+  {
+   "date": "20261230",
+   "time": "1200",
+   "contents": "DIARY",
+   "title": "最高のクリスマス🎄🧚‍♀️❤️",
+   "display_pc": "鶴屋美咲　最高のクリスマス🎄🧚‍♀️❤️",
+   "url": "https://girls2-fc.jp/page/misakiBlog/1267758498171584514",
+   "groups": [
+    "G2",
+    "MSK"
+   ]
+  }
+ ]
+}
