@@ -1,0 +1,38 @@
+{
+  "date": "20270101",
+  "contents": "SNS",
+  "title": "SNS　Girls²",
+  "groups": [
+    "G2",
+    "YZH",
+    "MMK",
+    "MSK",
+    "YOK",
+    "KUR",
+    "MNM",
+    "KIR"
+  ],
+  "sns": [
+    {
+      "type": "x",
+      "urls": [
+        {
+          "url": "https://x.com/Girls2_official/status/2138636303982063721?R5=PU5MWNLhSS5mdp5dT9U",
+          "member": [
+            "YZH",
+            "MMK",
+            "MSK",
+            "YOK",
+            "KUR",
+            "MNM",
+            "KIR"
+          ],
+          "tags": [
+            "このあと生放送"
+          ]
+        }
+      ]
+    }
+  ],
+  "_issue": "4673"
+}
