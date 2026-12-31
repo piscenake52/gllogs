@@ -1272,6 +1272,66 @@
     ]
   },
   {
+    "logid": "3ad4fe9df3ed",
+    "date": "20261231",
+    "time": "",
+    "contents": "CL",
+    "title": "POST　Girls²",
+    "groups": [
+      "G2",
+      "YZH"
+    ],
+    "sns": [
+      {
+        "type": "cl",
+        "urls": [
+          {
+            "url": "https://www.cl-live.com/posts/7DqCkHaz8t4qZom1Moi2SU",
+            "member": [
+              "YZH"
+            ],
+            "with": [
+              "MSK"
+            ],
+            "tags": [
+              "それでは良いお年を"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "logid": "6a17f4cfb475",
+    "date": "20261231",
+    "time": "",
+    "contents": "SNS",
+    "title": "SNS　Girls²",
+    "groups": [
+      "G2",
+      "YZH"
+    ],
+    "sns": [
+      {
+        "type": "cl",
+        "urls": [
+          {
+            "url": "https://www.cl-live.com/posts/7DqCkHaz8t4qZom1Moi2SU",
+            "member": [
+              "YZH"
+            ],
+            "with": [
+              "MSK"
+            ],
+            "tags": [
+              "それでは良いお年を"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
     "logid": "969b1280bf46",
     "date": "20261230",
     "time": "2100",
