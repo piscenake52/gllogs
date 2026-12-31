@@ -1202,6 +1202,63 @@
     ]
   },
   {
+    "logid": "2d26cc0587d9",
+    "date": "20270101",
+    "time": "0200",
+    "contents": "TV",
+    "title": "TBSテレビ「CDTV ライブ！ライブ！\n年越しカウントダウンFes.​ ​2026→2027」",
+    "url": "https://girls2-fc.jp/page/familyNews/1264850287953182721",
+    "groups": [
+      "G2",
+      "YZH",
+      "MSK",
+      "YOK",
+      "KIR"
+    ],
+    "tags": [
+      "LDH選抜 踊ってみた企画"
+    ],
+    "sns": [
+      {
+        "type": "x",
+        "urls": [
+          {
+            "url": "https://x.com/Girls2_official/status/2134998564136992897",
+            "member": [],
+            "tags": [
+              "テレビ出演情報"
+            ]
+          }
+        ]
+      },
+      {
+        "type": "etc",
+        "urls": [
+          {
+            "url": "https://www.tbs.co.jp/cdtv_livelive/",
+            "member": [],
+            "tags": [
+              "番組公式サイト"
+            ]
+          }
+        ]
+      },
+      {
+        "type": "gl2family",
+        "urls": [
+          {
+            "url": "https://girls2-fc.jp/page/familyNews/1264850287953182721",
+            "member": [
+              "YZH",
+              "YOK",
+              "KIR"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
     "logid": "d67daa266a82",
     "date": "20261231",
     "time": "2345",
@@ -1255,62 +1312,6 @@
               "YOK",
               "KUR",
               "MNM",
-              "KIR"
-            ]
-          }
-        ]
-      }
-    ]
-  },
-  {
-    "logid": "2d26cc0587d9",
-    "date": "20261231",
-    "time": "2345",
-    "contents": "TV",
-    "title": "TBSテレビ「CDTV ライブ！ライブ！\n年越しカウントダウンFes.​ ​2026→2027」",
-    "url": "https://girls2-fc.jp/page/familyNews/1264850287953182721",
-    "groups": [
-      "G2",
-      "YZH",
-      "YOK",
-      "KIR"
-    ],
-    "tags": [
-      "LDH選抜 踊ってみた企画"
-    ],
-    "sns": [
-      {
-        "type": "x",
-        "urls": [
-          {
-            "url": "https://x.com/Girls2_official/status/2134998564136992897",
-            "member": [],
-            "tags": [
-              "テレビ出演情報"
-            ]
-          }
-        ]
-      },
-      {
-        "type": "etc",
-        "urls": [
-          {
-            "url": "https://www.tbs.co.jp/cdtv_livelive/",
-            "member": [],
-            "tags": [
-              "番組公式サイト"
-            ]
-          }
-        ]
-      },
-      {
-        "type": "gl2family",
-        "urls": [
-          {
-            "url": "https://girls2-fc.jp/page/familyNews/1264850287953182721",
-            "member": [
-              "YZH",
-              "YOK",
               "KIR"
             ]
           }
