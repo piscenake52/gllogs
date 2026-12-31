@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-30T23:30:20Z",
- "total": 12431,
- "checked": 12431,
+ "updated": "2026-12-31T23:24:53Z",
+ "total": 12450,
+ "checked": 12450,
  "ng": 44,
  "items": [
   {
@@ -168,17 +168,6 @@
    ],
    "reason": "HTTP 404",
    "since": 1796786742
-  },
-  {
-   "url": "https://girls2-fc.jp/page/gtube",
-   "logids": [
-    "5245ca3f0cca"
-   ],
-   "fields": [
-    "url"
-   ],
-   "reason": "page not found (site title only)",
-   "since": 1796114256
   },
   {
    "url": "https://www.ldh-liveschedule.jp/sys/tour/44706/",
@@ -489,6 +478,18 @@
    ],
    "reason": "HTTP 404",
    "since": 1796786744
+  },
+  {
+   "url": "https://girls2-fc.jp/page/gtube",
+   "logids": [
+    "df1e9f21f892",
+    "5245ca3f0cca"
+   ],
+   "fields": [
+    "url"
+   ],
+   "reason": "page not found (site title only)",
+   "since": 1796114256
   },
   {
    "url": "https://girls2-fc.jp/page/gtube/",
