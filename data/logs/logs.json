@@ -1141,6 +1141,43 @@
     ]
   },
   {
+    "logid": "ed5dd81521a4",
+    "date": "20270101",
+    "time": "1800",
+    "contents": "GOODS",
+    "title": "HAPPY BAG 2027販売開始",
+    "url": "https://girls2-fc.jp/page/familyNews/1267706995159334912",
+    "groups": [
+      "G2",
+      "YZH",
+      "MMK",
+      "MSK",
+      "YOK",
+      "KUR",
+      "MNM",
+      "KIR"
+    ],
+    "sns": [
+      {
+        "type": "gl2family",
+        "urls": [
+          {
+            "url": "https://girls2-fc.jp/page/familyNews/1267706995159334912",
+            "member": [
+              "YZH",
+              "MMK",
+              "MSK",
+              "YOK",
+              "KUR",
+              "MNM",
+              "KIR"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
     "logid": "ceee415e1db0",
     "date": "20270101",
     "time": "0400",
