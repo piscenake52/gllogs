@@ -1,0 +1,12 @@
+{
+ "id": "20270101011153-0yla",
+ "status": "done",
+ "time": "2027-01-01 01:12:15 JST",
+ "template": "queue_logs",
+ "queue_files": [
+  "data/logs/queue/20270101011153-0yla.json"
+ ],
+ "errors": [],
+ "notes": [],
+ "skipped": false
+}
