@@ -1298,6 +1298,46 @@
     ]
   },
   {
+    "logid": "07f16e0a86c1",
+    "date": "20270101",
+    "time": "",
+    "contents": "SNS",
+    "title": "SNS　Girls²",
+    "groups": [
+      "G2",
+      "YZH",
+      "MMK",
+      "MSK",
+      "YOK",
+      "KUR",
+      "MNM",
+      "KIR"
+    ],
+    "sns": [
+      {
+        "type": "x",
+        "urls": [
+          {
+            "url": "https://x.com/wwschannel/status/2138653655482138772?Ow=zO6PQlHqovVs5uPx4c0",
+            "member": [
+              "YZH",
+              "MMK",
+              "MSK",
+              "YOK",
+              "KUR",
+              "MNM",
+              "KIR"
+            ],
+            "tags": [
+              "WWSチャンネル",
+              "あけおめメッセージ"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
     "logid": "d67daa266a82",
     "date": "20261231",
     "time": "2345",
