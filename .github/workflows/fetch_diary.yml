@@ -1,0 +1,22 @@
+name: Fetch diary (trial)
+
+# 日記一覧を取得して未登録分を表示するだけの試験用。手動実行のみで、データは書き換えない
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.10'
+      - run: pip install playwright
+      - run: playwright install --with-deps chromium
+      - name: Fetch diary lists
+        run: python scripts/fetch_diary.py
