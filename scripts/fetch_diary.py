@@ -1,9 +1,14 @@
 #!/usr/bin/env python3
-"""girls2-fc.jp の日記一覧(各1ページ目)を取得し、未登録分を表示する。データは書き換えない。"""
+"""girls2-fc.jp の日記一覧(各1ページ目)を取得する。
+  fetch_diary.py               取得して未登録分を表示するだけ
+  fetch_diary.py --save FILE   取得結果を FILE に保存(取得0件や異常があれば保存せず失敗)
+  fetch_diary.py --queue FILE  FILE のうち未登録分を data/logs/queue/ に置く(反映は merge_json.py)
+"""
 import json
 import os
 import re
 import sys
+import time
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -91,24 +96,61 @@ def scrape():
     return result
 
 
-def main():
+def registered_urls():
     logs = json.loads((ROOT / "data/logs/logs.json").read_text(encoding="utf-8"))
-    registered = {str(r.get("url") or "").strip() for r in logs}
-    lines, failed = [], False
-    for kind, (status, rows) in scrape().items():
+    return {str(r.get("url") or "").strip() for r in logs}
+
+
+def env_append(name, text):
+    if os.environ.get(name):
+        with open(os.environ[name], "a", encoding="utf-8") as f:
+            f.write(text)
+
+
+def check(results, registered):
+    """-> (全レコード, 表示する行, 失敗か, 全件未登録の一覧)"""
+    records, lines, failed, overflow = [], [], False, []
+    for kind, (status, rows) in results.items():
         pairs = [to_record(kind, row) for row in rows]
         new = unregistered([r for r, _ in pairs], registered)
         bad = [(r, b) for r, b in pairs if b]
         failed = failed or not rows or bool(bad)
+        if rows and len(new) == len(rows):
+            overflow.append(kind)  # 1ページ分がすべて未登録 = 2ページ目以降に取りこぼしがあるかもしれない
+        records += [r for r, _ in pairs]
         lines.append(f"## {kind}: HTTP {status} / 取得 {len(rows)} / 未登録 {len(new)} / 異常 {len(bad)}")
         lines += ["- 未登録: " + json.dumps(r, ensure_ascii=False) for r in new]
         lines += [f"- 異常({','.join(b)}): " + json.dumps(r, ensure_ascii=False) for r, b in bad]
+    return records, lines, failed, overflow
+
+
+def queue(path):
+    new = unregistered(json.loads(Path(path).read_text(encoding="utf-8")), registered_urls())
+    if new:
+        qdir = ROOT / "data/logs/queue"
+        qdir.mkdir(parents=True, exist_ok=True)
+        out = qdir / f"diary_{time.strftime('%Y%m%d_%H%M%S', time.gmtime())}.json"
+        out.write_text(json.dumps(new, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    print(f"登録するもの: {len(new)}件")
+    return 0
+
+
+def main(argv):
+    if argv[:1] == ["--queue"]:
+        return queue(argv[1])
+    records, lines, failed, overflow = check(scrape(), registered_urls())
     text = "\n".join(lines) + "\n"
     print(text)
-    if os.environ.get("GITHUB_STEP_SUMMARY"):
-        Path(os.environ["GITHUB_STEP_SUMMARY"]).write_text(text, encoding="utf-8")
-    return 1 if failed else 0
+    env_append("GITHUB_STEP_SUMMARY", text)
+    if overflow:
+        env_append("GITHUB_OUTPUT", f"overflow={','.join(overflow)}\n")
+    if failed:
+        print("::error::取得できない一覧か、異常な行があります。今回は登録しません")
+        return 1
+    if argv[:1] == ["--save"]:
+        Path(argv[1]).write_text(json.dumps(records, ensure_ascii=False), encoding="utf-8")
+    return 0
 
 
 if __name__ == "__main__":
-    sys.exit(main())
+    sys.exit(main(sys.argv[1:]))

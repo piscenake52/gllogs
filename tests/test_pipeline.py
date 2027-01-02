@@ -113,6 +113,15 @@ class SnsToGroupRows(Repo):
         self.assertEqual(self.urls(rows[self.G2T]), ["https://x.com/z/status/3"])  # 自分のリンクだけ(複製されない)
 
 
+class DiaryUrlOnce(Repo):
+    def test_same_diary_url_is_added_once(self):
+        d = {"date": "20270101", "time": "1200", "contents": "DIARY", "title": "a", "url": "https://girls2-fc.jp/page/kiraBlog/1", "groups": ["G2", "KIR"]}
+        self.write("data/logs/queue/a.json", [d, dict(d, title="b")])
+        self.merge_ok()
+        rows = [r for r in self.read("data/logs/logs.json") if r.get("url") == d["url"]]
+        self.assertEqual([r["title"] for r in rows], ["a"])
+
+
 class SnsOfficialAccounts(Repo):
     T = "SNS\u3000Girls²"
     OFF, OTH = "https://x.com/Girls2_official/status/1", "https://x.com/someone_else/status/2"

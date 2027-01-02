@@ -26,6 +26,11 @@ class FetchDiaryTest(unittest.TestCase):
         recs = [{"url": u} for u in ("a", "b", "b", "", "c")]
         self.assertEqual([r["url"] for r in fd.unregistered(recs, {"a"})], ["b", "c"])
 
+    def test_check(self):
+        res = {"L2": (200, [row("kana", "1")]), "G2": (200, [row("kira", "2"), row("kira", "3")]), "STAFF": (200, [])}
+        records, _, failed, overflow = fd.check(res, {fd.BASE + "kiraBlog/2"})
+        self.assertEqual((len(records), failed, overflow), (3, True, ["L2"]))
+
 
 if __name__ == "__main__":
     unittest.main()

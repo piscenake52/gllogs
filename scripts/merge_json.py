@@ -1177,6 +1177,13 @@ def _apply_item(target, main_data, raw, issue_map):
             main_data[matches[0]] = reorder(target, main_data[matches[0]])
             return "updated"
 
+    # 日記(ファンクラブ)は1投稿=1URL。同じURLの日記があれば新規登録しない
+    url = str(item.get("url") or "").strip()
+    if name == "logs" and item.get("contents") == "DIARY" and url.startswith("https://girls2-fc.jp/page/") \
+            and any(e.get("contents") == "DIARY" and str(e.get("url") or "").strip() == url for e in main_data):
+        NOTICES.append(f"- **logs**: `{url}` の日記はすでにあるため登録しませんでした")
+        return "conflict"
+
     new_item = finalize_new(target, clean_new(item), main_data)
     if new_item is None:
         return "invalid"
