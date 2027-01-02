@@ -1141,6 +1141,46 @@
     ]
   },
   {
+    "logid": "9be6edd082f9",
+    "date": "20270102",
+    "time": "",
+    "contents": "SNS",
+    "title": "SNS　Girls²",
+    "groups": [
+      "G2",
+      "YZH",
+      "MMK",
+      "MSK",
+      "YOK",
+      "KUR",
+      "MNM",
+      "KIR"
+    ],
+    "sns": [
+      {
+        "type": "x",
+        "urls": [
+          {
+            "url": "https://x.com/Girls2_official/status/2139318485452980270",
+            "member": [
+              "YZH",
+              "MMK",
+              "MSK",
+              "YOK",
+              "KUR",
+              "MNM",
+              "KIR"
+            ],
+            "tags": [
+              "オフがる",
+              "がるがる香水"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
     "logid": "ed5dd81521a4",
     "date": "20270101",
     "time": "1800",
